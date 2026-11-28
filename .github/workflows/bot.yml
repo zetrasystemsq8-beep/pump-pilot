@@ -1,0 +1,66 @@
+name: PumpPilot bot (paper trading)
+
+on:
+  schedule:
+    # Every 30 minutes, safe for a PRIVATE repo's free minutes.
+    # PUBLIC repo (free runners): you may use '3-58/5 * * * *' for every 5 minutes.
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+    inputs:
+      command:
+        description: What to do
+        type: choice
+        default: run
+        options: [run, doctor, report, telegram-test, reset-portfolio]
+
+# Nothing by default; the one job asks for the single permission it needs.
+permissions: {}
+
+# Only one run may touch the portfolio at a time.
+concurrency:
+  group: pumppilot-state
+  cancel-in-progress: false
+
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # needed to push the bot-state branch
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Validate configuration
+        run: npm run validate
+
+      - name: Restore saved state
+        id: restore
+        run: bash scripts/state-restore.sh
+
+      - name: Run PumpPilot
+        env:
+          COMMAND: ${{ inputs.command || 'run' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          case "$COMMAND" in
+            run|doctor|telegram-test) node src/main.js "$COMMAND" ;;
+            report) node src/main.js report | tee -a "$GITHUB_STEP_SUMMARY" ;;
+            reset-portfolio) node src/main.js reset --confirm ;;
+            *) echo "Unknown command"; exit 1 ;;
+          esac
+
+      - name: Save state
+        if: ${{ always() && steps.restore.outcome == 'success' }}
+        env:
+          ALLOW_EMPTY_STATE: ${{ inputs.command == 'reset-portfolio' && '1' || '0' }}
+        run: bash scripts/state-save.sh

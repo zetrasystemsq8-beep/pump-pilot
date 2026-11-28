@@ -1,0 +1,20 @@
+{
+  "name": "pump-pilot",
+  "version": "1.0.0",
+  "description": "Autonomous Pump.fun token scanner and PAPER-TRADING simulator. No wallets, no real money.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/main.js run",
+    "loop": "node src/main.js loop",
+    "test": "node --test",
+    "validate": "node src/main.js validate",
+    "doctor": "node src/main.js doctor",
+    "sample": "node src/main.js sample",
+    "report": "node src/main.js report",
+    "backtest": "node src/main.js backtest",
+    "telegram-test": "node src/main.js telegram-test",
+    "reset": "node src/main.js reset"
+  }
+}
