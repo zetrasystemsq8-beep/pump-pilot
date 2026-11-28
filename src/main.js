@@ -57,7 +57,7 @@ export async function runOnce({ config, dir = dataDir(), sources, telegram, now 
     await writeFileAtomic(join(reports, `daily-${dayKey(now)}.md`), buildDailyReport(state, config, dayKey(now)));
     if (config.recording.enabled) await recordSnapshots(dir, result.frame, config.recording.retainDays);
     log(report);
-    if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, report);
+    if (!sources && process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, report);
     await (telegram ?? createTelegram(config)).send(messages);
 
     const stats = Object.values(live.http?.stats ?? {});
