@@ -1,0 +1,212 @@
+{
+ "updatedAt": 1795905420902,
+ "settings": {
+  "initialBalanceUsd": 1,
+  "seed": "pumppilot",
+  "scanIntervalMinutes": 5,
+  "costProfile": "lab",
+  "costProfiles": {
+   "lab": {
+    "description": "HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.",
+    "baseFeeSol": 0.000005,
+    "priorityFeeSol": 0,
+    "tokenAccountRentSol": 0,
+    "maxRoundTripCostPct": 25
+   },
+   "realistic": {
+    "description": "Base fee, priority fee and refundable token-account rent. Expect almost no trades with micro positions.",
+    "baseFeeSol": 0.000005,
+    "priorityFeeSol": 0.0001,
+    "tokenAccountRentSol": 0.00203928,
+    "maxRoundTripCostPct": 12
+   }
+  },
+  "execution": {
+   "platformFeePct": 1.25,
+   "baseSlippagePct": 1,
+   "randomSlippagePct": 2,
+   "maxBuySlippagePct": 10,
+   "maxSellSlippagePct": 35,
+   "buyFailureProbability": 0.05,
+   "sellFailureProbability": 0.05,
+   "maxSellLiquiditySharePct": 5,
+   "minExitLiquidityUsd": 500,
+   "fallbackSolPriceUsd": 250
+  },
+  "discovery": {
+   "dexIds": [
+    "pump-fun",
+    "pumpswap"
+   ],
+   "newPoolPages": 2,
+   "useDexScreenerFallback": true,
+   "maxTokenAgeHours": 24,
+   "maxWatchHours": 24,
+   "maxTracked": 50,
+   "maxSeenTokens": 5000,
+   "maxEvaluationsBeforeReject": 4,
+   "maxMissedCyclesForWatch": 6
+  },
+  "enrichment": {
+   "useRugCheck": true,
+   "useGeckoTokenInfo": true,
+   "maxRugCheckPerCycle": 12,
+   "maxGeckoInfoPerCycle": 1,
+   "ttlMinutes": 30,
+   "maxAgeForEntryMinutes": 45
+  },
+  "scoring": {
+   "weights": {
+    "liquidity": 25,
+    "volume": 20,
+    "buyers": 15,
+    "holders": 15,
+    "momentumAge": 10,
+    "creatorRisk": 15
+   },
+   "entryScore": 80,
+   "watchScore": 65,
+   "minConfidence": 0.85,
+   "minAgeMinutes": 15,
+   "idealMaxAgeHours": 6,
+   "minLiquidityUsd": 8000,
+   "fullLiquidityUsd": 40000,
+   "minVolumeH1Usd": 2000,
+   "fullVolumeH1Usd": 30000,
+   "minBuyersH1": 20,
+   "fullBuyersH1": 120,
+   "softFlagPenalty": 6
+  },
+  "risk": {
+   "idealTop10Pct": 20,
+   "maxTop10Pct": 45,
+   "maxSingleHolderPct": 15,
+   "idealCreatorPct": 2,
+   "maxCreatorPct": 10,
+   "minHolders": 50,
+   "fullHolders": 400,
+   "maxLiquidityDropPct": 30,
+   "maxVolumeToLiquidityH1": 15,
+   "maxBuysPerBuyer": 4,
+   "maxSellBuyRatio": 2,
+   "minTxnsForPatternChecks": 20,
+   "volumeSpikeMultiple": 6,
+   "buyerSurgeMultiple": 5,
+   "similarHolderClusterSize": 5,
+   "maxInsidersDetected": 10,
+   "rejectMintAuthority": true,
+   "rejectFreezeAuthority": true,
+   "hardRejectRiskNames": [
+    "Creator history of rugged tokens",
+    "Freeze Authority still enabled",
+    "Mint Authority still enabled",
+    "Permanent Control Enabled"
+   ]
+  },
+  "entry": {
+   "minObservations": 2,
+   "minObservationGapMinutes": 3,
+   "minPriceChangeM5Pct": -6,
+   "maxPriceChangeM5Pct": 20,
+   "minPriceChangeH1Pct": -10,
+   "maxPriceChangeH1Pct": 150,
+   "maxPriceJumpSinceLastCheckPct": 25
+  },
+  "sizing": {
+   "targetPositionUsd": 0.01,
+   "minPositionUsd": 0.007,
+   "maxPositionUsd": 0.02,
+   "maxOpenPositions": 10,
+   "maxDeployedUsd": 0.1,
+   "maxExposurePct": 15,
+   "maxLiquiditySharePct": 0.5,
+   "cashFloorUsd": 0.5,
+   "allowReentry": false,
+   "maxNewPositionsPerCycle": 2,
+   "maxEntriesPerDay": 15,
+   "maxDailyLossPct": 3,
+   "maxDrawdownHaltPct": 10
+  },
+  "exit": {
+   "stopLossPct": 25,
+   "takeProfitLevels": [
+    {
+     "gainPct": 50,
+     "sellFraction": 0.5
+    },
+    {
+     "gainPct": 150,
+     "sellFraction": 0.5
+    }
+   ],
+   "fullTakeProfitPct": 400,
+   "trailingStop": {
+    "enabled": true,
+    "activationPct": 30,
+    "trailPct": 25
+   },
+   "liquidityDropExitPct": 40,
+   "scoreExitBelow": 40,
+   "scoreExitCycles": 3,
+   "sellBuyRatioExit": 2.5,
+   "minTxnsForSellPressure": 20,
+   "momentumDropH1Pct": 20,
+   "momentumSellFraction": 0.5,
+   "maxHoldingHours": null,
+   "unknownLiquidityExitCycles": 3,
+   "staleAfterMissedCycles": 3,
+   "writeOffAfterMissedHours": 72
+  },
+  "profitAllocation": {
+   "reinvestPct": 50,
+   "protectedReservePct": 30,
+   "operatingReservePct": 20
+  },
+  "http": {
+   "timeoutMs": 10000,
+   "maxRetries": 2,
+   "backoffBaseMs": 1000,
+   "maxBackoffMs": 15000,
+   "runDeadlineMs": 150000
+  },
+  "sources": {
+   "geckoterminal": {
+    "baseUrl": "https://api.geckoterminal.com/api/v2",
+    "requestsPerMinute": 5,
+    "maxRequestsPerRun": 5
+   },
+   "dexscreener": {
+    "baseUrl": "https://api.dexscreener.com",
+    "requestsPerMinute": 50,
+    "maxRequestsPerRun": 8
+   },
+   "rugcheck": {
+    "baseUrl": "https://api.rugcheck.xyz",
+    "requestsPerMinute": 12,
+    "maxRequestsPerRun": 12
+   }
+  },
+  "telegram": {
+   "enabled": true,
+   "performanceEveryRuns": 48,
+   "errorRepeatMinutes": 180,
+   "notify": {
+    "botStarted": true,
+    "tokenDiscovered": false,
+    "tokenWatched": true,
+    "buy": true,
+    "sell": true,
+    "stopLoss": true,
+    "takeProfit": true,
+    "positionClosed": true,
+    "performance": true,
+    "dailySummary": true,
+    "errors": true
+   }
+  },
+  "recording": {
+   "enabled": false,
+   "retainDays": 7
+  }
+ }
+}
