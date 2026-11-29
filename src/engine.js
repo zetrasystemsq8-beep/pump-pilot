@@ -14,6 +14,7 @@ import { isNum, usd, pct } from './util.js';
 
 const HISTORY = 24;
 const MAX_FAILED_BUYS = 3;
+const MAX_CREATOR_LOOKUPS = 3;
 
 const observation = (s, score = null) => ({
   time: s.observedAt, poolAddress: s.poolAddress, priceUsd: s.priceUsd, liquidityUsd: s.liquidityUsd, score,
@@ -110,6 +111,7 @@ export async function runCycle({ state, sources, config, now }) {
     .map((p) => ({ mint: p.mint, poolAddresses: [data.get(p.mint).poolAddress], current: p.security }));
   // Positions with very old data come first, then unchecked candidates, then routine refreshes.
   const overdue = (r) => !r.current || now - r.current.fetchedAt >= config.enrichment.ttlMinutes * 4 * 60000;
+  const almost = [];
   const unchecked = [];
   const rechecks = [];
   Object.values(watchlist.tokens)
@@ -120,9 +122,15 @@ export async function runCycle({ state, sources, config, now }) {
     // Tokens without any data first, then watched ones.
     .sort((a, b) => Boolean(a.security) - Boolean(b.security) || (b.status === 'watch') - (a.status === 'watch')
       || (a.security?.fetchedAt ?? 0) - (b.security?.fetchedAt ?? 0))
-    .forEach((t) => (t.security ? rechecks : unchecked)
-      .push({ mint: t.mint, poolAddresses: [t.poolAddress, data.get(t.mint).poolAddress], current: t.security }));
-  const requests = [...held.filter(overdue), ...unchecked, ...held.filter((r) => !overdue(r)), ...rechecks];
+    .forEach((t) => {
+      const request = { mint: t.mint, poolAddresses: [t.poolAddress, data.get(t.mint).poolAddress], current: t.security };
+      const needsCreator = t.status === 'watch' && t.security?.creatorPct === null && (t.creatorLookups ?? 0) < MAX_CREATOR_LOOKUPS;
+      if (needsCreator && almost.length < config.enrichment.maxGeckoInfoPerCycle) {
+        t.creatorLookups = (t.creatorLookups ?? 0) + 1;
+        almost.push(request);
+      } else (t.security ? rechecks : unchecked).push(request);
+    });
+  const requests = [...held.filter(overdue), ...almost, ...unchecked, ...held.filter((r) => !overdue(r)), ...rechecks];
   const security = await fetchEnrichment({ requests, sources, config, now, errors });
 
   // 4. Existing positions

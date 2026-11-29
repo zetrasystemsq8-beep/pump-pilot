@@ -61,39 +61,52 @@ export async function fetchMarketData({ targets, known = new Map(), sources, con
 /**
  * Fetch holder/creator data for tokens that need it, within the per-run budget.
  * `requests` is in priority order: { mint, poolAddresses, current }.
+ * Order of sources: GoPlus, RugCheck (optional), then GeckoTerminal to fill gaps.
  */
 export async function fetchEnrichment({ requests, sources, config, now, errors }) {
   const e = config.enrichment;
   const out = new Map();
-  let rug = 0;
-  let gecko = 0;
-  let rugDown = false;
-  let geckoDown = false;
+  const make = (enabled, max, fetch) => ({ enabled, max, used: 0, down: false, fetch });
+  const primary = [
+    make(e.useGoPlus, e.maxGoPlusPerCycle, (r) => sources.goplus.report(r.mint, r.poolAddresses)),
+    make(e.useRugCheck, e.maxRugCheckPerCycle, (r) => sources.rug.report(r.mint, r.poolAddresses)),
+  ];
+  const gecko = make(e.useGeckoTokenInfo, e.maxGeckoInfoPerCycle, (r) => sources.gecko.tokenInfo(r.mint));
+
+  const ask = async (provider, request) => {
+    if (!provider.enabled || provider.down || provider.used >= provider.max) return null;
+    provider.used += 1;
+    try {
+      return await provider.fetch(request);
+    } catch (error) {
+      // "No data yet" is normal for a new token: it stays unknown, without a warning.
+      if (error.kind !== 'no-data') errors.push(`enrichment: ${error.message}`);
+      if (['rate-limit', 'budget', 'deadline'].includes(error.kind)) provider.down = true;
+      return null;
+    }
+  };
+  const incomplete = (d) => !d || d.top10Pct === null || d.creatorPct === null;
+  // No point spending a request on a token that already fails a hard safety rule.
+  const alreadyUnsafe = (d) => Boolean(d) && (d.mintAuthority === true || d.freezeAuthority === true
+    || d.top10Pct > config.risk.maxTop10Pct || d.largestHolderPct > config.risk.maxSingleHolderPct);
+
   for (const request of requests) {
-    if (request.current && now - request.current.fetchedAt < e.ttlMinutes * 60000) continue;
+    const { current } = request;
+    const fresh = current && now - current.fetchedAt < e.ttlMinutes * 60000;
+    if (fresh && (!incomplete(current) || alreadyUnsafe(current))) continue;
     let data = null;
-    if (e.useRugCheck && !rugDown && rug < e.maxRugCheckPerCycle) {
-      rug += 1;
-      try {
-        data = await sources.rug.report(request.mint, request.poolAddresses);
-      } catch (error) {
-        errors.push(`enrichment: ${error.message}`);
-        if (['rate-limit', 'budget', 'deadline'].includes(error.kind)) rugDown = true;
+    if (!fresh) {
+      for (const provider of primary) {
+        if (!incomplete(data)) break;
+        const found = await ask(provider, request);
+        if (found) data = mergeSecurity(data, found);
       }
     }
-    const incomplete = !data || data.top10Pct === null || data.creatorPct === null;
-    if (incomplete && e.useGeckoTokenInfo && !geckoDown && gecko < e.maxGeckoInfoPerCycle) {
-      gecko += 1;
-      try {
-        data = mergeSecurity(data, await sources.gecko.tokenInfo(request.mint));
-      } catch (error) {
-        errors.push(`enrichment: ${error.message}`);
-        if (['rate-limit', 'budget', 'deadline'].includes(error.kind)) geckoDown = true;
-      }
-    }
-    // A weaker second source must not replace a fuller earlier report, only add warnings to it.
-    if (data?.source === 'geckoterminal-info' && request.current?.source?.startsWith('rugcheck')) {
-      data = mergeSecurity(request.current, data);
+    const base = data ?? (fresh ? current : null);
+    if (incomplete(base) && !alreadyUnsafe(base)) {
+      const info = await ask(gecko, request);
+      // A weaker source alone must not replace a fuller earlier report, only add to it.
+      if (info) data = mergeSecurity(base ?? current, info);
     }
     if (data) out.set(request.mint, data);
   }

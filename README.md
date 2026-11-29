@@ -155,10 +155,11 @@ discover -> refresh market data -> holder/creator checks -> manage open position
 |---|---|---|
 | [GeckoTerminal](https://docs.coingecko.com/docs/keyless-public-api) | New pools, prices, liquidity, volume, buyers/sellers | Keyless limit is roughly 5 calls a minute per IP. CoinGecko does not recommend keyless access for scheduled production use. Attribution required; their API terms apply. |
 | [DexScreener](https://docs.dexscreener.com/api/reference) | Fallback prices and discovery | No unique buyer counts |
-| RugCheck | Holders, creator share, mint/freeze authority, risk labels | Little published field documentation or limit information |
+| [GoPlus](https://docs.gopluslabs.io/reference/response-detail-1) | Holders, mint/freeze authority, dangerous token powers | Creator share only when it names the creator; GeckoTerminal fills that gap |
+| RugCheck | Optional extra (`useRugCheck`, off by default) | Returned `unable to generate report` for every token tested in late November 2026 |
 
-The adapters were written from published documentation and public descriptions and tested against
-sample responses, **not** against the live services. Run `npm run doctor` first. If a format has
+GeckoTerminal and DexScreener have passed a live check. The GoPlus adapter is tested against a real
+response; the others against sample responses. Run `npm run doctor` first. If a format has
 changed, only the file in `src/adapters/` needs fixing. No Solana RPC is used.
 
 ### Scanner
@@ -278,6 +279,8 @@ security data, and tuning on the same week will overfit. Test changes on later d
 - Fee settings are fixed assumptions and PumpSwap fees vary by market cap.
 - Without a SOL price the bot assumes a high one (`fallbackSolPriceUsd`), overstating fees.
 - Holder data can include unlabelled pool or exchange wallets, causing false rejections.
+- GoPlus lists only ten holders, so removing pools assumes the worst case for the unlisted ones.
+- Creator share needs GeckoTerminal for many tokens, limited to 2 per run, so entries can take a few runs.
 
 ## Troubleshooting
 
@@ -285,6 +288,7 @@ security data, and tuning on the same week will overfit. Test changes on later d
 |---|---|
 | No trades | Read the decisions in the report. Common: "still observing", "liquidity unavailable", "round-trip cost", "required safety data unknown". Do not loosen safety rules just to force trades. |
 | `HTTP 429` warnings | Normal occasionally. If constant, run less often or lower `newPoolPages`. |
+| `unable to generate report` | RugCheck is failing. Leave `useRugCheck` off. |
 | `doctor` fails on one source | The service is down, blocking you, or changed format. Check its adapter. |
 | "... is not valid JSON" / "failed validation" | Restore that file from an earlier `bot-state` commit, or run `reset-portfolio`. |
 | "another run is active" | Delete `data/run.lock` if nothing is running. |
@@ -292,4 +296,4 @@ security data, and tuning on the same week will overfit. Test changes on later d
 | Schedule not firing | Workflow must be on the default branch and enabled; delays are normal. |
 | No Telegram messages | Check both secrets, message your bot once, run `telegram-test`. |
 
-Market data by GeckoTerminal, DexScreener and RugCheck.
+Market data by GeckoTerminal and DexScreener. Security data by GoPlus.

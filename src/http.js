@@ -1,4 +1,4 @@
-import { sleep as realSleep, clamp } from './util.js';
+import { sleep as realSleep, clamp, cleanText } from './util.js';
 
 export class HttpError extends Error {
   constructor(message, { status = null, kind = 'network' } = {}) {
@@ -56,7 +56,13 @@ export function createHttpClient(config, deps = {}) {
         if (!response.ok) {
           const header = Number(response.headers?.get?.('retry-after'));
           if (Number.isFinite(header) && header > 0) retryAfterMs = header * 1000;
-          throw new HttpError(`${sourceName}: HTTP ${response.status}`, {
+          // Keep the server's own explanation: it tells "not found" apart from an outage.
+          let detail = '';
+          try {
+            const message = JSON.parse(await response.text())?.error;
+            if (typeof message === 'string') detail = ` (${cleanText(message, 80)})`;
+          } catch { /* no readable error body */ }
+          throw new HttpError(`${sourceName}: HTTP ${response.status}${detail}`, {
             status: response.status,
             kind: response.status === 429 ? 'rate-limit' : 'http',
           });

@@ -67,7 +67,7 @@ test('the portfolio stays consistent across separate runs on disk', async () => 
 
 test('total API failure means no trades and a saved portfolio', async () => {
   const down = async () => { throw new Error('offline'); };
-  const sources = { gecko: { newPools: down, pools: down, tokenInfo: down }, dex: { latestPumpMints: down, pairsForMints: down }, rug: { report: down } };
+  const sources = { gecko: { newPools: down, pools: down, tokenInfo: down }, dex: { latestPumpMints: down, pairsForMints: down }, rug: { report: down }, goplus: { report: down } };
   const state = newState(config, START);
   const result = await runCycle({ state, sources, config, now: START });
   assert.equal(state.history.trades.length, 0);

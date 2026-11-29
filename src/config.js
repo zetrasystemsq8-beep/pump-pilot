@@ -38,7 +38,8 @@ const SCHEMA = {
     maxSeenTokens: int(100, 200000), maxEvaluationsBeforeReject: int(1, 100), maxMissedCyclesForWatch: int(1, 1000),
   },
   enrichment: {
-    useRugCheck: bool, useGeckoTokenInfo: bool, maxRugCheckPerCycle: int(0, 100),
+    useGoPlus: bool, useRugCheck: bool, useGeckoTokenInfo: bool,
+    maxGoPlusPerCycle: int(0, 100), maxRugCheckPerCycle: int(0, 100),
     maxGeckoInfoPerCycle: int(0, 20), ttlMinutes: n(1), maxAgeForEntryMinutes: n(1),
   },
   scoring: {
@@ -86,7 +87,7 @@ const SCHEMA = {
     timeoutMs: int(100, 60000), maxRetries: int(0, 10), backoffBaseMs: int(0, 60000),
     maxBackoffMs: int(0, 120000), runDeadlineMs: int(1000, 600000),
   },
-  sources: { geckoterminal: source, dexscreener: source, rugcheck: source },
+  sources: { geckoterminal: source, dexscreener: source, goplus: source, rugcheck: source },
   telegram: {
     enabled: bool, performanceEveryRuns: int(0), errorRepeatMinutes: n(0),
     notify: {

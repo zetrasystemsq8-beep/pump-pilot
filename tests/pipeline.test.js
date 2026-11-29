@@ -24,17 +24,19 @@ const poolBody = {
   } }],
   included: [{ id: `solana_${mint}`, attributes: { name: 'Live', symbol: 'LIVE' } }],
 };
-const report = {
-  token: { supply: 1e15, mintAuthority: null, freezeAuthority: null }, creatorBalance: 0, totalHolders: 700, rugged: false,
-  topHolders: [{ owner: poolAddress, address: 'v', pct: 60 }, { owner: 'a', address: 'a', pct: 4 }, { owner: 'b', address: 'b', pct: 3 }],
-  markets: [{ pubkey: poolAddress }], risks: [],
-};
+const holder = (account, pct) => ({ account, token_account: `${account}t`, balance: String(pct * 1e7), percent: String(pct / 100) });
+const security = { code: 1, message: 'ok', result: { [mint]: {
+  total_supply: '1000000000', holder_count: '700', creators: [{ address: address('C', 'Crea'), malicious_address: 0 }],
+  mintable: { status: '0', authority: [] }, freezable: { status: '0', authority: [] }, non_transferable: '0',
+  holders: [holder(poolAddress, 60), holder('a', 4), holder('b', 3), ...'cdefghi'.split('').map((x, i) => holder(x, 1.5 - i * 0.15))],
+  dex: [{ id: poolAddress }],
+} } };
 
 const fakeFetch = async (url) => {
   let body;
   if (url.includes('/new_pools')) body = url.endsWith('page=1') ? poolBody : { data: [] };
   else if (url.includes('/pools/multi/')) body = poolBody;
-  else if (url.includes('rugcheck')) body = report;
+  else if (url.includes('gopluslabs')) body = { code: 1, result: { [url.split('=')[1]]: security.result[mint] } };
   else return { ok: false, status: 404, headers: { get: () => null }, text: async () => '' };
   return { ok: true, status: 200, headers: { get: () => null }, text: async () => JSON.stringify(body) };
 };
@@ -54,7 +56,8 @@ test('discover, watch, then buy through the real adapters', async () => {
   assert.equal(state.positions.open.length, 1);
   assert.equal(state.positions.open[0].symbol, 'LIVE');
   assert.equal(state.history.trades.length, 1);
-  assert.equal(state.positions.open[0].security.top10Pct, 7);
+  assert.equal(state.positions.open[0].security.source, 'goplus');
+  assert.ok(state.positions.open[0].security.top10Pct < 15);
   assert.ok(messages.some((m) => m.includes('BUY (paper) LIVE')));
 });
 

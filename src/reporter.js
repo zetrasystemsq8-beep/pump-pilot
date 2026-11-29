@@ -94,7 +94,7 @@ export function buildReport(state, config, { title = 'PumpPilot report', result 
       lines.push('', '## Warnings', ...[...new Set(result.errors)].slice(0, 15).map((e) => `- ${cleanText(e, 220)}`));
     }
   }
-  lines.push('', 'Market data: GeckoTerminal, DexScreener and RugCheck.', '');
+  lines.push('', 'Data: GeckoTerminal, DexScreener and GoPlus.', '');
   return lines.join('\n');
 }
 

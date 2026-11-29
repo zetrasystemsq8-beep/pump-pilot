@@ -40,17 +40,19 @@
     "useDexScreenerFallback": true,
     "maxTokenAgeHours": 24,
     "maxWatchHours": 24,
-    "maxTracked": 50,
+    "maxTracked": 20,
     "maxSeenTokens": 5000,
     "maxEvaluationsBeforeReject": 4,
     "maxMissedCyclesForWatch": 6
   },
 
   "enrichment": {
-    "useRugCheck": true,
+    "useGoPlus": true,
+    "useRugCheck": false,
     "useGeckoTokenInfo": true,
+    "maxGoPlusPerCycle": 12,
     "maxRugCheckPerCycle": 12,
-    "maxGeckoInfoPerCycle": 1,
+    "maxGeckoInfoPerCycle": 2,
     "ttlMinutes": 30,
     "maxAgeForEntryMinutes": 45
   },
@@ -101,7 +103,13 @@
       "Creator history of rugged tokens",
       "Freeze Authority still enabled",
       "Mint Authority still enabled",
-      "Permanent Control Enabled"
+      "Permanent Control Enabled",
+      "Balance can be changed by authority",
+      "Token can be closed by authority",
+      "Transfer hook present",
+      "Transfer fee present",
+      "Creator flagged as malicious",
+      "Mint authority flagged as malicious"
     ]
   },
 
@@ -176,6 +184,11 @@
       "baseUrl": "https://api.dexscreener.com",
       "requestsPerMinute": 50,
       "maxRequestsPerRun": 8
+    },
+    "goplus": {
+      "baseUrl": "https://api.gopluslabs.io",
+      "requestsPerMinute": 20,
+      "maxRequestsPerRun": 12
     },
     "rugcheck": {
       "baseUrl": "https://api.rugcheck.xyz",

@@ -4,9 +4,15 @@ import { newState } from './persistence.js';
 
 export function frameSources(getFrame) {
   const unavailable = async () => {
-    throw new Error('not available in replay data');
+    throw Object.assign(new Error('not available in replay data'), { kind: 'no-data' });
   };
   const stamp = (pool) => ({ ...pool, observedAt: getFrame().time });
+  const recorded = async (mint) => {
+    const found = getFrame().security?.[mint];
+    // Missing recordings behave like a token the provider does not know yet.
+    if (!found) throw Object.assign(new Error('no recorded security data'), { kind: 'no-data' });
+    return { ...found, fetchedAt: getFrame().time };
+  };
   return {
     gecko: {
       newPools: async (page) => (page === 1 ? getFrame().pools.map(stamp) : []),
@@ -14,13 +20,8 @@ export function frameSources(getFrame) {
       tokenInfo: unavailable,
     },
     dex: { pairsForMints: async () => [], latestPumpMints: async () => [] },
-    rug: {
-      report: async (mint) => {
-        const found = getFrame().security?.[mint];
-        if (!found) throw new Error('no recorded security data');
-        return { ...found, fetchedAt: getFrame().time };
-      },
-    },
+    goplus: { report: (mint) => recorded(mint) },
+    rug: { report: unavailable },
   };
 }
 

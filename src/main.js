@@ -7,6 +7,7 @@ import { createHttpClient } from './http.js';
 import { createGeckoTerminal } from './adapters/geckoterminal.js';
 import { createDexScreener } from './adapters/dexscreener.js';
 import { createRugCheck } from './adapters/rugcheck.js';
+import { createGoPlus } from './adapters/goplus.js';
 import { runCycle } from './engine.js';
 import { loadState, saveState, withLock, writeFileAtomic, recordSnapshots, StateError } from './persistence.js';
 import { buildReport, buildDailyReport, shortSummary } from './reporter.js';
@@ -24,6 +25,7 @@ export function liveSources(config, deps = {}) {
     http,
     gecko: createGeckoTerminal(http, now),
     dex: createDexScreener(http, now),
+    goplus: createGoPlus(http, now),
     rug: createRugCheck(http, now),
   };
 }
@@ -66,6 +68,9 @@ export async function runOnce({ config, dir = dataDir(), sources, telegram, now 
   });
 }
 
+// A long-established token, used to tell "service down" apart from "token too new".
+const REFERENCE_MINT = 'DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263';
+
 /** Call every data source once and show what came back. */
 export async function doctor(config, log = console.log, sources = liveSources(config)) {
   let ok = true;
@@ -84,21 +89,31 @@ export async function doctor(config, log = console.log, sources = liveSources(co
     const dexes = [...new Set(pools.map((p) => p.dex))].join(', ');
     if (!pools.length) throw new Error('response parsed but contained no pools');
     if (!pools.some((p) => p.priceUsd !== null && p.createdAt !== null)) throw new Error('pools lack price or creation time: the format may have changed');
-    sample = pump.find((p) => p.liquidityUsd !== null) ?? pump[0] ?? pools[0];
+    sample = [...pump].sort((a, b) => (b.liquidityUsd ?? -1) - (a.liquidityUsd ?? -1))[0] ?? pools[0];
     return `${pools.length} pools, ${pump.length} from Pump.fun/PumpSwap, ${pools.filter((p) => p.liquidityUsd !== null).length} with liquidity (dex ids: ${dexes})`;
   });
+  const security = (source, mint, pools = []) => async () => {
+    const s = await source.report(mint, pools);
+    const known = ['top10Pct', 'creatorPct', 'holderCount', 'mintAuthority', 'freezeAuthority'].filter((k) => s[k] !== null);
+    if (!known.length) throw new Error('no usable fields: the format may have changed');
+    return `usable fields: ${known.join(', ')}`;
+  };
+  if (config.enrichment.useGoPlus) {
+    await check('GoPlus security (established token)', true, security(sources.goplus, REFERENCE_MINT));
+  }
+  if (config.enrichment.useRugCheck) {
+    await check('RugCheck (established token)', false, security(sources.rug, REFERENCE_MINT));
+  }
   if (sample) {
     await check('GeckoTerminal pool refresh', true, async () => {
       const [p] = await sources.gecko.pools([sample.poolAddress]);
       if (!p) throw new Error('pool not returned');
       return `${p.symbol} price ${p.priceUsd}, liquidity ${p.liquidityUsd}, 1h buyers ${p.txns.h1.buyers}`;
     });
-    await check('RugCheck report', config.enrichment.useRugCheck, async () => {
-      const s = await sources.rug.report(sample.mint, [sample.poolAddress]);
-      const known = ['top10Pct', 'creatorPct', 'holderCount', 'mintAuthority', 'freezeAuthority'].filter((k) => s[k] !== null);
-      if (!known.length) throw new Error('no usable fields: the format may have changed');
-      return `usable fields: ${known.join(', ')}`;
-    });
+    if (config.enrichment.useGoPlus) {
+      // Very new tokens may not be indexed yet, so this one is only a warning.
+      await check('GoPlus security (new token)', false, security(sources.goplus, sample.mint, [sample.poolAddress]));
+    }
     await check('GeckoTerminal token info', false, async () => {
       const s = await sources.gecko.tokenInfo(sample.mint);
       return `top10 ${s.top10Pct}, creator ${s.creatorPct}`;
