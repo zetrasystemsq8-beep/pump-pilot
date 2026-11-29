@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.000000
 - Realised P/L after those fees: $0.000000
-- A real token account also needs about $0.144159 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.143405 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,33 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (0 watched, 44 still being checked)
+## Watchlist (0 watched, 14 still being checked)
 - empty
 
-## This run (cycle 2)
-- New tokens discovered: 31
-- REJECT Datacat: liquidity down 100% from recent high
-- REJECT KarenBench: liquidity down 46% from recent high
-- REJECT KARENBENCH: liquidity down 55% from recent high
-- REJECT-FOR-NOW YO: liquidity below minimum
-- REJECT-FOR-NOW KarenBench: liquidity below minimum
-- REJECT RICK: liquidity down 99% from recent high
-- REJECT-FOR-NOW SI: liquidity below minimum
-- REJECT-FOR-NOW ALWOLF629: liquidity below minimum
+## This run (cycle 3)
+- New tokens discovered: 19
 - REJECT-FOR-NOW Bron: volume below minimum
-- REJECT $DOOOM: liquidity down 45% from recent high
 - REJECT-FOR-NOW sol: liquidity below minimum
 - REJECT-FOR-NOW OTC: liquidity below minimum
-- REJECT-FOR-NOW $SNOWDOG: liquidity below minimum
-- REJECT-FOR-NOW ch: liquidity below minimum
-- REJECT-FOR-NOW MGOAT: liquidity below minimum
-- REJECT-FOR-NOW PNCH: liquidity below minimum
-- REJECT-FOR-NOW Bench: liquidity below minimum
-- REJECT-FOR-NOW GNB: liquidity below minimum
-- REJECT-FOR-NOW GIGACLAUS: liquidity below minimum
-- REJECT-FOR-NOW JIMY: liquidity below minimum
-- REJECT-FOR-NOW bibinu: liquidity below minimum
-- REJECT-FOR-NOW SOOTS: liquidity below minimum
-- REJECT SpaceXCoin: liquidity down 100% from recent high
+- REJECT MLN: liquidity down 55% from recent high
+- REJECT-FOR-NOW CRIME: liquidity below minimum
+- REJECT-FOR-NOW farmed: liquidity below minimum
+- REJECT BАLLS: liquidity down 100% from recent high
+- REJECT-FOR-NOW GIGACAT: liquidity below minimum
+- REJECT BI: liquidity down 37% from recent high
+- REJECT Datacat: liquidity down 100% from recent high
+- REJECT BAMBOO: liquidity down 76% from recent high
+- REJECT MoonBoy: liquidity down 100% from recent high
+- REJECT-FOR-NOW DEGEN: liquidity below minimum
 
-Market data: GeckoTerminal, DexScreener and RugCheck.
+Data: GeckoTerminal, DexScreener and GoPlus.
