@@ -4,7 +4,7 @@ on:
   schedule:
     # Every 30 minutes, safe for a PRIVATE repo's free minutes.
     # PUBLIC repo (free runners): you may use '3-58/5 * * * *' for every 5 minutes.
-    - cron: '13,43 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       command:
