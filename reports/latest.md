@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.000000
 - Realised P/L after those fees: $0.000000
-- A real token account also needs about $0.137626 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.131907 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,17 +33,19 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (0 watched, 16 still being checked)
+## Watchlist (0 watched, 12 still being checked)
 - empty
 
-## This run (cycle 11)
-- New tokens discovered: 37
-- REJECT-FOR-NOW JAM: liquidity below minimum
-- REJECT QI: liquidity down 41% from recent high
-- REJECT QAL: liquidity down 38% from recent high
-- REJECT QAL: liquidity down 100% from recent high
-- REJECT-FOR-NOW DUMP: liquidity below minimum
-- REJECT-FOR-NOW Mousebrain: liquidity below minimum
-- REJECT Clangho: liquidity down 100% from recent high
+## This run (cycle 12)
+- New tokens discovered: 35
+- REJECT-FOR-NOW BetOnBlak: liquidity below minimum
+- REJECT ICE: liquidity down 100% from recent high
+- REJECT JENSEN: liquidity down 100% from recent high
+- REJECT-FOR-NOW $AURA: liquidity below minimum
+- REJECT Banger: liquidity down 55% from recent high
+- REJECT ELON: liquidity down 100% from recent high
+- REJECT Dog Think: liquidity down 100% from recent high
+- REJECT-FOR-NOW Banger: liquidity below minimum
+- REJECT QMONEY: liquidity down 58% from recent high
 
 Data: GeckoTerminal, DexScreener and GoPlus.
