@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.000000
 - Realised P/L after those fees: $0.000000
-- A real token account also needs about $0.116014 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.115782 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,19 +33,20 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 18 still being checked)
-- ACR: score 78.86 - score 78.86 / confidence 0.85 not eligible - HP2fWBPPzzMFAoohuUi6Sx95bfYSELe7DimT1NuEdGkE
-- JENSEN: score 77.09 - score 77.09 / confidence 0.85 not eligible - 6maor1cS8keLnEMYdMuGHgWPwkPm3W4ymZWwzCXKWskK
+## Watchlist (2 watched, 17 still being checked)
+- ACR: score 78.73 - score 78.73 / confidence 0.85 not eligible - HP2fWBPPzzMFAoohuUi6Sx95bfYSELe7DimT1NuEdGkE
+- JENSEN: score 77.14 - score 77.14 / confidence 0.85 not eligible - 6maor1cS8keLnEMYdMuGHgWPwkPm3W4ymZWwzCXKWskK
 
-## This run (cycle 31)
-- New tokens discovered: 28
+## This run (cycle 32)
+- New tokens discovered: 32
 - REJECT-FOR-NOW TOXIC: volume below minimum
-- WATCH ACR: score 78.86 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH ACR: score 78.73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW GNB: too few buyers
-- WATCH JENSEN: score 77.09 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Quanticula: score 57.47 below 65
-- REJECT-FOR-NOW POLYBEAR: liquidity below minimum
-- REJECT-FOR-NOW Jesus: score 42.27 below 65
+- WATCH JENSEN: score 77.14 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW Quanticula: score 57.4 below 65
+- REJECT POLYBEAR: liquidity down 30% from recent high
+- REJECT-FOR-NOW Jesus: score 43.33 below 65
 - REJECT-FOR-NOW frogemoji: liquidity below minimum
+- REJECT-FOR-NOW M€SSi: liquidity below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
