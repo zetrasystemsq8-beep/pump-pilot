@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.000000
 - Realised P/L after those fees: $0.000000
-- A real token account also needs about $0.116708 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.116683 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,18 +33,19 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 18 still being checked)
-- Blep: score 69.1 - score 69.1 / confidence 0.85 not eligible - 3ztYpe5VAKo9qXmt66RKmTVukzCRycCPzMhniG16TSXS
+## Watchlist (2 watched, 17 still being checked)
+- ACR: score 79 - score 79 / confidence 0.85 not eligible - HP2fWBPPzzMFAoohuUi6Sx95bfYSELe7DimT1NuEdGkE
+- Blep: score 72.7 - score 72.7 / confidence 0.85 not eligible - 3ztYpe5VAKo9qXmt66RKmTVukzCRycCPzMhniG16TSXS
 
-## This run (cycle 25)
-- New tokens discovered: 35
+## This run (cycle 26)
+- New tokens discovered: 39
 - REJECT-FOR-NOW TOXIC: volume below minimum
-- REJECT-FOR-NOW CHAROC: liquidity below minimum
-- WATCH Blep: score 69.1 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Duel: liquidity below minimum
-- REJECT MAXPAIN: liquidity down 43% from recent high
-- REJECT-FOR-NOW CHIMP: liquidity below minimum
-- REJECT-FOR-NOW GSW: liquidity below minimum
-- REJECT-FOR-NOW P=NIS: score 58.09 below 65
+- WATCH Blep: score 72.7 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW P=NIS: score 63.36 below 65
+- WATCH ACR: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT Quanticular: top 10 wallets hold 51.6%
+
+## Warnings
+- enrichment: goplus: too many requests
 
 Data: GeckoTerminal, DexScreener and GoPlus.
