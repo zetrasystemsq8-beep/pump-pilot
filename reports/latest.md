@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.116052 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.115807 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,20 +33,20 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 16 still being checked)
-- Datacat: score 68.8 - score 68.8 / confidence 0.85 not eligible - 7YcfGauQkQ3db9qeJAZ45tayRnV7PDGWTo4bUbQDTUyu
+## Watchlist (2 watched, 17 still being checked)
+- GrenCAT: score 79.14 - score 79.14 / confidence 0.85 not eligible - FVVB21VspaFVjPtTjPG6AVUwNCRJnocqo4aYA9rEq9Kj
+- Datacat: score 70.05 - score 70.05 / confidence 0.85 not eligible - 7YcfGauQkQ3db9qeJAZ45tayRnV7PDGWTo4bUbQDTUyu
 
-## This run (cycle 84)
-- New tokens discovered: 35
+## This run (cycle 85)
+- New tokens discovered: 26
 - REJECT-FOR-NOW ULTRA: volume below minimum
 - REJECT-FOR-NOW Dog Think: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW testicle: liquidity below minimum
 - REJECT-FOR-NOW Q R L: too few buyers
-- REJECT EET: liquidity down 100% from recent high
-- REJECT MEMESTONK: top 10 wallets hold 87.9%
-- WATCH Datacat: score 68.8 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +20.03% in 5m; already ran too far +153.88% in 1h
-- REJECT EET: top 10 wallets hold 98.4%
+- WATCH Datacat: score 70.05 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +167.59% in 1h
 - REJECT-FOR-NOW $ESATS: too few buyers
+- REJECT Open AI: top 10 wallets hold 91.1%
+- WATCH GrenCAT: score 79.14 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
