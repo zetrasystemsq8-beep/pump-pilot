@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.114699 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.114410 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,21 +33,19 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 16 still being checked)
-- P=NIS: score 77.98 - score 77.98 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
-- MEMESTONK: score 76.67 - score 76.67 / confidence 0.85 not eligible - 8LCU8wBn25M1g7hGs8pRTrrLoFuw2PXNjx659qJ6c37g
-- Democat: score 68.26 - score 68.26 / confidence 0.85 not eligible - GhG745MVwwtMkmmuJo4LHjY5SiPTv3cB4r3YsWUqz2kY
+## Watchlist (2 watched, 17 still being checked)
+- P=NIS: score 77.9 - score 77.9 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
+- Democat: score 68.22 - score 68.22 / confidence 0.85 not eligible - GhG745MVwwtMkmmuJo4LHjY5SiPTv3cB4r3YsWUqz2kY
 
-## This run (cycle 93)
-- New tokens discovered: 36
+## This run (cycle 94)
+- New tokens discovered: 32
 - REJECT-FOR-NOW testicle: liquidity below minimum
 - REJECT-FOR-NOW Q R L: volume below minimum
-- REJECT-FOR-NOW $ESATS: too few buyers
+- REJECT-FOR-NOW $ESATS: volume below minimum
 - REJECT-FOR-NOW SATINU: too few buyers
-- WATCH P=NIS: score 77.98 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT Capybara: top 10 wallets hold 87.3%
-- WATCH MEMESTONK: score 76.67 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW SOL2.0: score 49.7 below 65
-- WATCH Democat: score 68.26 / confidence 0.85 not eligible; required safety data unknown: top10Pct; falling now -20.79% in 5m
+- WATCH P=NIS: score 77.9 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT MEMESTONK: top 10 wallets hold 88.7%
+- REJECT-FOR-NOW SOL2.0: score 51.5 below 65
+- WATCH Democat: score 68.22 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
