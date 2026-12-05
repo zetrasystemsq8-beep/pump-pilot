@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.000000
 - Realised P/L after those fees: $0.000000
-- A real token account also needs about $0.114273 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.114127 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,11 +33,12 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 18 still being checked)
-- X Money: score 85 - required safety data unknown: top10Pct - 61DRkteEmdaYGGrnbhJE5ekLYzpzswduseoDa4juFEfz
+## Watchlist (2 watched, 18 still being checked)
+- X Money: score 79 - score 79 / confidence 0.85 not eligible - 61DRkteEmdaYGGrnbhJE5ekLYzpzswduseoDa4juFEfz
+- anon: score 74.08 - score 74.08 / confidence 0.85 not eligible - FqqBGF8uDVkHsHRRhgtWz5ivQtpACVx4NpMFkQKwVyoi
 
-## This run (cycle 41)
-- New tokens discovered: 38
+## This run (cycle 42)
+- New tokens discovered: 27
 - REJECT-FOR-NOW GNB: volume below minimum
 - REJECT-FOR-NOW $CIPHER: liquidity below minimum
 - REJECT-FOR-NOW DOOMER: volume below minimum
@@ -45,9 +46,9 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - REJECT-FOR-NOW $CCOW: liquidity below minimum
 - REJECT-FOR-NOW Dog Think: liquidity below minimum
 - REJECT-FOR-NOW $SLJK: liquidity below minimum
-- REJECT PQXM: liquidity down 48% from recent high
 - REJECT-FOR-NOW Wilson: liquidity below minimum
 - REJECT-FOR-NOW BetOnBlak: liquidity below minimum
-- WATCH X Money: required safety data unknown: top10Pct
+- WATCH X Money: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH anon: score 74.08 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
