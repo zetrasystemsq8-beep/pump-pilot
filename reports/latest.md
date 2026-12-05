@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.115409 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.115785 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -34,14 +34,17 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - none
 
 ## Watchlist (1 watched, 19 still being checked)
-- STEADY: score 78.84 - score 78.84 / confidence 0.85 not eligible - EpTkKQTS2wm6ZJoYzBebpqjkpeKeyG5F7mAjTJmKDKMW
+- STEADY: score 78.69 - score 78.69 / confidence 0.85 not eligible - EpTkKQTS2wm6ZJoYzBebpqjkpeKeyG5F7mAjTJmKDKMW
 
-## This run (cycle 66)
+## This run (cycle 67)
 - New tokens discovered: 35
 - REJECT-FOR-NOW $RENT: liquidity below minimum
-- WATCH STEADY: score 78.84 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH STEADY: score 78.69 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW MEAT: liquidity below minimum
-- REJECT-FOR-NOW P=NIS: score 60.37 below 65
+- REJECT-FOR-NOW P=NIS: score 64.31 below 65
 - REJECT-FOR-NOW Dog Think: liquidity below minimum
+- REJECT-FOR-NOW STENKS: liquidity below minimum
+- REJECT-FOR-NOW CLAUDIA: score 61.08 below 65
+- REJECT-FOR-NOW ULTRA: volume below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
