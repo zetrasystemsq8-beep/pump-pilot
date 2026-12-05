@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.000000
 - Realised P/L after those fees: $0.000000
-- A real token account also needs about $0.116154 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.116118 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,19 +33,22 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 16 still being checked)
+## Watchlist (3 watched, 12 still being checked)
 - ACR: score 79 - score 79 / confidence 0.85 not eligible - HP2fWBPPzzMFAoohuUi6Sx95bfYSELe7DimT1NuEdGkE
-- P=NIS: score 65.22 - score 65.22 / confidence 0.85 not eligible - BXpP545YTPz3V9hk8jHAM763H9QdZ3AaPTXw9yJuMf9L
+- JENSEN: score 70.82 - score 70.82 / confidence 0.85 not eligible - 6maor1cS8keLnEMYdMuGHgWPwkPm3W4ymZWwzCXKWskK
+- P=NIS: score 65.45 - score 65.45 / confidence 0.85 not eligible - BXpP545YTPz3V9hk8jHAM763H9QdZ3AaPTXw9yJuMf9L
 
-## This run (cycle 28)
-- New tokens discovered: 36
+## This run (cycle 29)
+- New tokens discovered: 33
 - REJECT-FOR-NOW TOXIC: volume below minimum
-- REJECT Blep: liquidity down 100% from recent high
-- WATCH P=NIS: score 65.22 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +24.40% in 5m; already ran too far +279.41% in 1h
+- WATCH P=NIS: score 65.45 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +318.84% in 1h
 - WATCH ACR: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT CLAUDIA: liquidity down 100% from recent high
-- REJECT-FOR-NOW Quanticula: score 62.39 below 65
-- REJECT-FOR-NOW zerq00: score 58.89 below 65
+- REJECT Quanticula: liquidity down 100% from recent high
+- REJECT zerq00: liquidity down 100% from recent high
 - REJECT-FOR-NOW GNB: too few buyers
+- WATCH JENSEN: score 70.82 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT goldinu: liquidity down 34% from recent high
+- REJECT QRL: top 10 wallets hold 82.9%
+- REJECT STABLES: liquidity down 44% from recent high
 
 Data: GeckoTerminal, DexScreener and GoPlus.
