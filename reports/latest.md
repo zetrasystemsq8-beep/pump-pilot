@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.114348 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.114714 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,20 +33,22 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 17 still being checked)
-- QRL: score 74.85 - score 74.85 / confidence 0.85 not eligible - 7vNm6kLkFXXQj9Eoj8cPMh6Rc7JWTmzJASWWXN6V5VCf
-- P=NIS: score 73 - score 73 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
+## Watchlist (2 watched, 15 still being checked)
+- QRL: score 75.36 - score 75.36 / confidence 0.85 not eligible - 7vNm6kLkFXXQj9Eoj8cPMh6Rc7JWTmzJASWWXN6V5VCf
+- P=NIS: score 72.97 - score 72.97 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
 
-## This run (cycle 96)
-- New tokens discovered: 36
+## This run (cycle 97)
+- New tokens discovered: 31
 - REJECT-FOR-NOW Q R L: volume below minimum
 - REJECT-FOR-NOW $ESATS: volume below minimum
-- REJECT-FOR-NOW SATINU: volume below minimum
-- WATCH P=NIS: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW SOL2.0: score 50.29 below 65
-- WATCH QRL: score 74.85 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +38.41% in 5m; price jumped since the last check
-- REJECT milky: top 10 wallets hold 83.0%
+- REJECT SATINU: liquidity down 93% from recent high
+- WATCH P=NIS: score 72.97 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW SOL2.0: score 52.33 below 65
+- WATCH QRL: score 75.36 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +155.14% in 1h
 - REJECT-FOR-NOW m pie: volume below minimum
 - REJECT-FOR-NOW ACR: too few buyers
+- REJECT-FOR-NOW $cheepe: liquidity below minimum
+- REJECT ACR: top 10 wallets hold 97.6%
+- REJECT FAG6900: top 10 wallets hold 83.6%
 
 Data: GeckoTerminal, DexScreener and GoPlus.
