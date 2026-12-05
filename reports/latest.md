@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.115231 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.115411 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,21 +33,19 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (0 watched, 17 still being checked)
+## Watchlist (0 watched, 18 still being checked)
 - empty
 
-## This run (cycle 59)
-- New tokens discovered: 28
-- REJECT-FOR-NOW DOOMER: volume below minimum
+## This run (cycle 60)
+- New tokens discovered: 35
 - REJECT-FOR-NOW $SLJK: liquidity below minimum
 - REJECT-FOR-NOW The call: liquidity below minimum
 - REJECT-FOR-NOW TYSON: volume below minimum
 - REJECT-FOR-NOW Dog Think: liquidity below minimum
 - REJECT-FOR-NOW ULTRA: liquidity below minimum
-- REJECT-FOR-NOW GTA 6: score 49.2 below 65
-- REJECT-FOR-NOW PQC: score 58.12 below 65
-- REJECT Jesus: top 10 wallets hold 58.0%
+- REJECT GTA 6: top 10 wallets hold 47.4%
+- REJECT PQC: liquidity down 100% from recent high
 - REJECT-FOR-NOW doobie: liquidity below minimum
-- REJECT Blep: top 10 wallets hold 86.1%
+- REJECT-FOR-NOW bgpa: liquidity below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
