@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.114448 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.114348 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,23 +33,20 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 15 still being checked)
-- QRL: score 72.78 - score 72.78 / confidence 0.85 not eligible - 7vNm6kLkFXXQj9Eoj8cPMh6Rc7JWTmzJASWWXN6V5VCf
-- P=NIS: score 71.66 - score 71.66 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
+## Watchlist (2 watched, 17 still being checked)
+- QRL: score 74.85 - score 74.85 / confidence 0.85 not eligible - 7vNm6kLkFXXQj9Eoj8cPMh6Rc7JWTmzJASWWXN6V5VCf
+- P=NIS: score 73 - score 73 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
 
-## This run (cycle 95)
-- New tokens discovered: 37
-- REJECT-FOR-NOW testicle: liquidity below minimum
+## This run (cycle 96)
+- New tokens discovered: 36
 - REJECT-FOR-NOW Q R L: volume below minimum
 - REJECT-FOR-NOW $ESATS: volume below minimum
 - REJECT-FOR-NOW SATINU: volume below minimum
-- WATCH P=NIS: score 71.66 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW SOL2.0: score 48.28 below 65
-- REJECT Democat: liquidity down 100% from recent high
-- WATCH QRL: score 72.78 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT PANIC: top 10 wallets hold 58.9%
-
-## Warnings
-- enrichment: goplus: too many requests
+- WATCH P=NIS: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW SOL2.0: score 50.29 below 65
+- WATCH QRL: score 74.85 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +38.41% in 5m; price jumped since the last check
+- REJECT milky: top 10 wallets hold 83.0%
+- REJECT-FOR-NOW m pie: volume below minimum
+- REJECT-FOR-NOW ACR: too few buyers
 
 Data: GeckoTerminal, DexScreener and GoPlus.
