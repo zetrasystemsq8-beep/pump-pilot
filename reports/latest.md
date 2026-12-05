@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.116897 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.117011 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,10 +33,10 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 18 still being checked)
-- EVAA: score 71.69 - score 71.69 / confidence 0.85 not eligible - 34h97MK1iSfsHeFCujd6kdoEXSbriXp6zP7T7Bdu8i4Z
+## Watchlist (0 watched, 19 still being checked)
+- empty
 
-## This run (cycle 77)
+## This run (cycle 78)
 - New tokens discovered: 31
 - REJECT-FOR-NOW Dog Think: liquidity below minimum
 - REJECT-FOR-NOW STENKS: liquidity below minimum
@@ -46,9 +46,9 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - REJECT-FOR-NOW testicle: liquidity below minimum
 - REJECT-FOR-NOW JSN: liquidity below minimum
 - REJECT-FOR-NOW Dog Think: liquidity below minimum
-- WATCH EVAA: score 71.69 / confidence 0.85 not eligible; required safety data unknown: top10Pct; falling now -26.60% in 5m
+- REJECT EVAA: top 10 wallets hold 78.9%
 - REJECT-FOR-NOW Dog Think: liquidity below minimum
 - REJECT-FOR-NOW Q R L: too few buyers
-- REJECT DAO: liquidity down 31% from recent high
+- REJECT-FOR-NOW QLOCK: score 55.97 below 65
 
 Data: GeckoTerminal, DexScreener and GoPlus.
