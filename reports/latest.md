@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.000000
 - Realised P/L after those fees: $0.000000
-- A real token account also needs about $0.116683 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.116358 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,17 +33,22 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 17 still being checked)
+## Watchlist (4 watched, 15 still being checked)
 - ACR: score 79 - score 79 / confidence 0.85 not eligible - HP2fWBPPzzMFAoohuUi6Sx95bfYSELe7DimT1NuEdGkE
-- Blep: score 72.7 - score 72.7 / confidence 0.85 not eligible - 3ztYpe5VAKo9qXmt66RKmTVukzCRycCPzMhniG16TSXS
+- Blep: score 75.27 - score 75.27 / confidence 0.85 not eligible - 3ztYpe5VAKo9qXmt66RKmTVukzCRycCPzMhniG16TSXS
+- CLAUDIA: score 67.14 - score 67.14 / confidence 0.85 not eligible - DKUoZSKwM4b5RXWaWKrYHb9hxt1WomZxFa87SWSuiNcu
+- P=NIS: score 65.66 - score 65.66 / confidence 0.85 not eligible - BXpP545YTPz3V9hk8jHAM763H9QdZ3AaPTXw9yJuMf9L
 
-## This run (cycle 26)
-- New tokens discovered: 39
+## This run (cycle 27)
+- New tokens discovered: 33
 - REJECT-FOR-NOW TOXIC: volume below minimum
-- WATCH Blep: score 72.7 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW P=NIS: score 63.36 below 65
+- WATCH Blep: score 75.27 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH P=NIS: score 65.66 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +205.91% in 1h
 - WATCH ACR: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT Quanticular: top 10 wallets hold 51.6%
+- WATCH CLAUDIA: score 67.14 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +167.06% in 1h
+- REJECT-FOR-NOW Quanticula: score 62.39 below 65
+- REJECT psyop: liquidity down 38% from recent high
+- REJECT-FOR-NOW GNB: too few buyers
 
 ## Warnings
 - enrichment: goplus: too many requests
