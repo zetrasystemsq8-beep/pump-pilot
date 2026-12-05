@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.115500 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.115633 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -36,9 +36,8 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Watchlist (0 watched, 20 still being checked)
 - empty
 
-## This run (cycle 56)
-- New tokens discovered: 34
-- REJECT-FOR-NOW $CIPHER: liquidity below minimum
+## This run (cycle 57)
+- New tokens discovered: 31
 - REJECT-FOR-NOW DOOMER: volume below minimum
 - REJECT-FOR-NOW Dog Think: liquidity below minimum
 - REJECT-FOR-NOW $SLJK: liquidity below minimum
@@ -46,6 +45,5 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - REJECT-FOR-NOW TYSON: too few buyers
 - REJECT-FOR-NOW Dog Think: liquidity below minimum
 - REJECT-FOR-NOW ULTRA: liquidity below minimum
-- REJECT-FOR-NOW JSN: liquidity below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
