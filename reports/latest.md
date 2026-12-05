@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.000000
 - Realised P/L after those fees: $0.000000
-- A real token account also needs about $0.114362 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.114664 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -34,21 +34,22 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - none
 
 ## Watchlist (2 watched, 16 still being checked)
-- VAULT: score 84.32 - required safety data unknown: top10Pct - CnkM4GrzG1PoNz4KmYdLUATxEVB6SHEjcVtsk6GsL7ae
-- QRL: score 77.18 - score 77.18 / confidence 0.85 not eligible - 629eg3AR2D6dttAuvstjo6JvoGpiffXJHXinm4qhgr6k
+- VAULT: score 84.97 - required safety data unknown: top10Pct - CnkM4GrzG1PoNz4KmYdLUATxEVB6SHEjcVtsk6GsL7ae
+- QRL: score 78.6 - score 78.6 / confidence 0.85 not eligible - 629eg3AR2D6dttAuvstjo6JvoGpiffXJHXinm4qhgr6k
 
-## This run (cycle 37)
-- New tokens discovered: 35
+## This run (cycle 38)
+- New tokens discovered: 37
 - REJECT-FOR-NOW TOXIC: volume below minimum
-- REJECT ACR: top 10 wallets hold 94.4%
 - REJECT-FOR-NOW GNB: volume below minimum
-- REJECT-FOR-NOW Jesus: score 42.55 below 65
+- REJECT-FOR-NOW Jesus: score 41.15 below 65
 - REJECT-FOR-NOW ch: liquidity below minimum
 - REJECT-FOR-NOW $CIPHER: liquidity below minimum
-- WATCH QRL: score 77.18 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +24.17% in 5m
+- WATCH QRL: score 78.6 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +21.08% in 5m; already ran too far +223.88% in 1h; price
 - WATCH VAULT: required safety data unknown: top10Pct
 - REJECT-FOR-NOW DOOMER: volume below minimum
-- REJECT Zazu: liquidity down 36% from recent high
 - REJECT-FOR-NOW Jesus: liquidity below minimum
+- REJECT-FOR-NOW $CCOW: liquidity below minimum
+- REJECT-FOR-NOW Dog Think: liquidity below minimum
+- REJECT LOR: creator holds 15.5%; top 10 wallets hold 83.8%
 
 Data: GeckoTerminal, DexScreener and GoPlus.
