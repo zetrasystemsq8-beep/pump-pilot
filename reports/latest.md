@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.116680 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.116052 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,22 +33,20 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 18 still being checked)
-- EET: score 79 - score 79 / confidence 0.85 not eligible - uFoU7LBB7fA6siLDNtXcMYZUSnkJNSuKdtSqWJXGgcu
-- MEMESTONK: score 73.25 - score 73.25 / confidence 0.85 not eligible - BWmLPxRZvfkFcHvd2rUiZBLHKE2dkx78d4WEQyg9m6Z3
+## Watchlist (1 watched, 16 still being checked)
+- Datacat: score 68.8 - score 68.8 / confidence 0.85 not eligible - 7YcfGauQkQ3db9qeJAZ45tayRnV7PDGWTo4bUbQDTUyu
 
-## This run (cycle 83)
+## This run (cycle 84)
 - New tokens discovered: 35
 - REJECT-FOR-NOW ULTRA: volume below minimum
 - REJECT-FOR-NOW Dog Think: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW testicle: liquidity below minimum
 - REJECT-FOR-NOW Q R L: too few buyers
-- WATCH EET: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH MEMESTONK: score 73.25 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Datacat: score 64.47 below 65
-
-## Warnings
-- enrichment: goplus: too many requests
+- REJECT EET: liquidity down 100% from recent high
+- REJECT MEMESTONK: top 10 wallets hold 87.9%
+- WATCH Datacat: score 68.8 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +20.03% in 5m; already ran too far +153.88% in 1h
+- REJECT EET: top 10 wallets hold 98.4%
+- REJECT-FOR-NOW $ESATS: too few buyers
 
 Data: GeckoTerminal, DexScreener and GoPlus.
