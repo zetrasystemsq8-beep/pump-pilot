@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.114410 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.114448 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,19 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 17 still being checked)
-- P=NIS: score 77.9 - score 77.9 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
-- Democat: score 68.22 - score 68.22 / confidence 0.85 not eligible - GhG745MVwwtMkmmuJo4LHjY5SiPTv3cB4r3YsWUqz2kY
+## Watchlist (2 watched, 15 still being checked)
+- QRL: score 72.78 - score 72.78 / confidence 0.85 not eligible - 7vNm6kLkFXXQj9Eoj8cPMh6Rc7JWTmzJASWWXN6V5VCf
+- P=NIS: score 71.66 - score 71.66 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
 
-## This run (cycle 94)
-- New tokens discovered: 32
+## This run (cycle 95)
+- New tokens discovered: 37
 - REJECT-FOR-NOW testicle: liquidity below minimum
 - REJECT-FOR-NOW Q R L: volume below minimum
 - REJECT-FOR-NOW $ESATS: volume below minimum
-- REJECT-FOR-NOW SATINU: too few buyers
-- WATCH P=NIS: score 77.9 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT MEMESTONK: top 10 wallets hold 88.7%
-- REJECT-FOR-NOW SOL2.0: score 51.5 below 65
-- WATCH Democat: score 68.22 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW SATINU: volume below minimum
+- WATCH P=NIS: score 71.66 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW SOL2.0: score 48.28 below 65
+- REJECT Democat: liquidity down 100% from recent high
+- WATCH QRL: score 72.78 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT PANIC: top 10 wallets hold 58.9%
+
+## Warnings
+- enrichment: goplus: too many requests
 
 Data: GeckoTerminal, DexScreener and GoPlus.
