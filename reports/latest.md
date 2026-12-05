@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.115785 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.116132 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,18 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 19 still being checked)
-- STEADY: score 78.69 - score 78.69 / confidence 0.85 not eligible - EpTkKQTS2wm6ZJoYzBebpqjkpeKeyG5F7mAjTJmKDKMW
+## Watchlist (4 watched, 15 still being checked)
+- STEADY: score 78.45 - score 78.45 / confidence 0.85 not eligible - EpTkKQTS2wm6ZJoYzBebpqjkpeKeyG5F7mAjTJmKDKMW
+- p=nis: score 74.63 - score 74.63 / confidence 0.85 not eligible - H33anEbB2V8gquDGbZmW5Tfnt2aD71JqFM69Zuonbt4G
+- CLAUDIA: score 67.57 - score 67.57 / confidence 0.85 not eligible - Br1LrxwfZATcYeCXufhPjds8GrjjC9EhZJutm25ptHDZ
+- P=NIS: score 66.26 - score 66.26 / confidence 0.85 not eligible - EurmEZCi5u2nZV558EsUc1hZT8MKzCCZqkC3apKWXaz9
 
-## This run (cycle 67)
-- New tokens discovered: 35
+## This run (cycle 68)
+- New tokens discovered: 37
 - REJECT-FOR-NOW $RENT: liquidity below minimum
-- WATCH STEADY: score 78.69 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH STEADY: score 78.45 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW MEAT: liquidity below minimum
-- REJECT-FOR-NOW P=NIS: score 64.31 below 65
+- WATCH P=NIS: score 66.26 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +394.45% in 1h
 - REJECT-FOR-NOW Dog Think: liquidity below minimum
 - REJECT-FOR-NOW STENKS: liquidity below minimum
-- REJECT-FOR-NOW CLAUDIA: score 61.08 below 65
+- WATCH CLAUDIA: score 67.57 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +31.87% in 5m; already ran too far +427.92% in 1h; pric
 - REJECT-FOR-NOW ULTRA: volume below minimum
+- REJECT AppleFork: top 10 wallets hold 46.3%
+- WATCH p=nis: score 74.63 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +23.26% in 5m
 
 Data: GeckoTerminal, DexScreener and GoPlus.
