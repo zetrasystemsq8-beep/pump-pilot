@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.114467 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.114805 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,23 +33,25 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 16 still being checked)
-- P=NIS: score 78.23 - score 78.23 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
-- Capybara: score 75.12 - score 75.12 / confidence 0.85 not eligible - 212bVh4BfyRey2euFDdzKdtG12gGUCMjQU8MX8fhPj8u
+## Watchlist (4 watched, 16 still being checked)
+- P=NIS: score 78.2 - score 78.2 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
+- Capybara: score 76.44 - score 76.44 / confidence 0.85 not eligible - 212bVh4BfyRey2euFDdzKdtG12gGUCMjQU8MX8fhPj8u
+- Otto: score 71.55 - score 71.55 / confidence 0.85 not eligible - 3uZ6TnNQNiXDZMnMzs55jvfWJsuoiDskHrJXHUfEhQ3E
+- MEMESTONK: score 68 - score 68 / confidence 0.85 not eligible - 8LCU8wBn25M1g7hGs8pRTrrLoFuw2PXNjx659qJ6c37g
 
-## This run (cycle 90)
-- New tokens discovered: 31
-- REJECT-FOR-NOW ULTRA: volume below minimum
+## This run (cycle 91)
+- New tokens discovered: 30
 - REJECT-FOR-NOW Dog Think: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW testicle: liquidity below minimum
 - REJECT-FOR-NOW Q R L: volume below minimum
 - REJECT-FOR-NOW $ESATS: too few buyers
 - REJECT-FOR-NOW SATINU: too few buyers
-- WATCH P=NIS: score 78.23 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Otto: score 62.2 below 65
-- REJECT Otto: liquidity down 90% from recent high
+- WATCH P=NIS: score 78.2 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH Otto: score 71.55 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +52.67% in 5m; already ran too far +830.64% in 1h; pric
 - REJECT-FOR-NOW OTTO: score 55.7 below 65
-- WATCH Capybara: score 75.12 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH Capybara: score 76.44 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH MEMESTONK: score 68 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW SOL2.0: liquidity below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
