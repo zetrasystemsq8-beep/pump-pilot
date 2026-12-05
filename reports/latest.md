@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.000000
 - Realised P/L after those fees: $0.000000
-- A real token account also needs about $0.114545 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.114362 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,23 +33,22 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 16 still being checked)
-- VAULT: score 84.04 - required safety data unknown: top10Pct - CnkM4GrzG1PoNz4KmYdLUATxEVB6SHEjcVtsk6GsL7ae
-- QRL: score 75.99 - score 75.99 / confidence 0.85 not eligible - 629eg3AR2D6dttAuvstjo6JvoGpiffXJHXinm4qhgr6k
-- ACR: score 73 - score 73 / confidence 0.85 not eligible - HP2fWBPPzzMFAoohuUi6Sx95bfYSELe7DimT1NuEdGkE
+## Watchlist (2 watched, 16 still being checked)
+- VAULT: score 84.32 - required safety data unknown: top10Pct - CnkM4GrzG1PoNz4KmYdLUATxEVB6SHEjcVtsk6GsL7ae
+- QRL: score 77.18 - score 77.18 / confidence 0.85 not eligible - 629eg3AR2D6dttAuvstjo6JvoGpiffXJHXinm4qhgr6k
 
-## This run (cycle 36)
-- New tokens discovered: 31
+## This run (cycle 37)
+- New tokens discovered: 35
 - REJECT-FOR-NOW TOXIC: volume below minimum
-- WATCH ACR: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT ACR: top 10 wallets hold 94.4%
 - REJECT-FOR-NOW GNB: volume below minimum
-- REJECT-FOR-NOW Jesus: score 49.21 below 65
-- REJECT-FOR-NOW M€SSi: liquidity below minimum
+- REJECT-FOR-NOW Jesus: score 42.55 below 65
 - REJECT-FOR-NOW ch: liquidity below minimum
 - REJECT-FOR-NOW $CIPHER: liquidity below minimum
-- REJECT GTA 6: liquidity down 89% from recent high
-- WATCH QRL: score 75.99 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +24.11% in 5m
+- WATCH QRL: score 77.18 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +24.17% in 5m
 - WATCH VAULT: required safety data unknown: top10Pct
 - REJECT-FOR-NOW DOOMER: volume below minimum
+- REJECT Zazu: liquidity down 36% from recent high
+- REJECT-FOR-NOW Jesus: liquidity below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
