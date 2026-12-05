@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.000000
 - Realised P/L after those fees: $0.000000
-- A real token account also needs about $0.115856 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.115169 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,19 +33,18 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 16 still being checked)
-- ACR: score 72.58 - score 72.58 / confidence 0.85 not eligible - HP2fWBPPzzMFAoohuUi6Sx95bfYSELe7DimT1NuEdGkE
+## Watchlist (1 watched, 19 still being checked)
+- ACR: score 73 - score 73 / confidence 0.85 not eligible - HP2fWBPPzzMFAoohuUi6Sx95bfYSELe7DimT1NuEdGkE
 
-## This run (cycle 34)
+## This run (cycle 35)
 - New tokens discovered: 36
 - REJECT-FOR-NOW TOXIC: volume below minimum
-- WATCH ACR: score 72.58 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH ACR: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW GNB: too few buyers
-- REJECT JENSEN: top 10 wallets hold 87.9%
-- REJECT-FOR-NOW Jesus: score 46.22 below 65
+- REJECT-FOR-NOW Jesus: score 47.89 below 65
 - REJECT-FOR-NOW M€SSi: liquidity below minimum
-- REJECT INO: liquidity down 51% from recent high
 - REJECT-FOR-NOW ch: liquidity below minimum
-- REJECT Blep: liquidity down 100% from recent high
+- REJECT-FOR-NOW $CIPHER: liquidity below minimum
+- REJECT-FOR-NOW GTA 6: score 40.99 below 65
 
 Data: GeckoTerminal, DexScreener and GoPlus.
