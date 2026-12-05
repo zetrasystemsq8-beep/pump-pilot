@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.115440 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.114736 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,11 +33,11 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 18 still being checked)
-- P=NIS: score 78.56 - score 78.56 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
+## Watchlist (1 watched, 19 still being checked)
+- P=NIS: score 78.4 - score 78.4 / confidence 0.85 not eligible - 5PT5YfqnaFcB7e1aRUH7PwEJcgSif2QBvr49CSTKYL5t
 
-## This run (cycle 88)
-- New tokens discovered: 36
+## This run (cycle 89)
+- New tokens discovered: 29
 - REJECT-FOR-NOW ULTRA: volume below minimum
 - REJECT-FOR-NOW Dog Think: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
@@ -45,7 +45,11 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - REJECT-FOR-NOW Q R L: volume below minimum
 - REJECT-FOR-NOW $ESATS: too few buyers
 - REJECT-FOR-NOW SATINU: too few buyers
-- WATCH P=NIS: score 78.56 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT WORTH: liquidity down 100% from recent high
+- WATCH P=NIS: score 78.4 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW Otto: score 64.76 below 65
+- REJECT-FOR-NOW Otto: score 58.36 below 65
+
+## Warnings
+- enrichment: goplus: too many requests
 
 Data: GeckoTerminal, DexScreener and GoPlus.
