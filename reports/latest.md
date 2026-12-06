@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.121810 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.121328 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -34,24 +34,25 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - none
 
 ## Watchlist (3 watched, 16 still being checked)
-- ACR: score 73.79 - score 73.79 / confidence 0.85 not eligible - ZsSX4cj4Kn47W9Wq6NiQ6PqvwMbQk8YhLDvYpREpump
 - ACR: score 73 - score 73 / confidence 0.85 not eligible - 83hMKNp6UVVmrpUDQhEq4bpSx4AtoQipPCNHSJuqiku
-- P=NIS: score 70.02 - score 70.02 / confidence 0.85 not eligible - FR17MSavg3rM1PN3xrP8afVxfq3ZfSNHKGLBQpWPx4Cr
+- P=NIS: score 70.59 - score 70.59 / confidence 0.85 not eligible - FR17MSavg3rM1PN3xrP8afVxfq3ZfSNHKGLBQpWPx4Cr
+- Jesus: score 65.56 - score 65.56 / confidence 0.85 not eligible - Gc5DtxMtSjq2R1VvWDdsE7WSZx2fiNsVP6GPCNjfVaZR
 
-## This run (cycle 136)
-- New tokens discovered: 36
+## This run (cycle 137)
+- New tokens discovered: 40
 - REJECT-FOR-NOW Chigger: volume below minimum
 - REJECT-FOR-NOW beast: volume below minimum
 - REJECT-FOR-NOW CHAROC: volume below minimum
-- REJECT-FOR-NOW CEX: too few buyers
-- REJECT-FOR-NOW Jesus: score 51.19 below 65
-- WATCH ACR: score 73.79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH P=NIS: score 70.02 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +267.00% in 1h; price jumped since the last check
+- REJECT-FOR-NOW CEX: volume below minimum
+- REJECT-FOR-NOW Jesus: score 45.27 below 65
+- REJECT-FOR-NOW ACR: score 55.99 below 65
+- WATCH P=NIS: score 70.59 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +325.06% in 1h
 - REJECT-FOR-NOW ACR: too few buyers
-- REJECT QRL: liquidity down 33% from recent high
-- REJECT-FOR-NOW CHUCHU: score 48.45 below 65
+- REJECT-FOR-NOW CHUCHU: score 48.46 below 65
 - WATCH ACR: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW QRL: volume below minimum
 - REJECT-FOR-NOW DOGE PAID: too few buyers
+- REJECT-FOR-NOW Q6900: score 63.21 below 65
+- WATCH Jesus: score 65.56 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
