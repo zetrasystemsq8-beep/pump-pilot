@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.120579 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120658 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,20 +33,17 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 15 still being checked)
-- MH370: score 81.89 - required safety data unknown: top10Pct - 3tGzFGaos4HEHj4uhapXaVhRdRcLPwgqyteVYtN2NPCE
-- Pinu: score 70.45 - score 70.45 / confidence 0.85 not eligible - HXiN78JebNEXw76idtyJRTh2sjw3cuaCZ1sp7wwifdMt
+## Watchlist (2 watched, 17 still being checked)
+- Pinu: score 75.63 - score 75.63 / confidence 0.85 not eligible - HXiN78JebNEXw76idtyJRTh2sjw3cuaCZ1sp7wwifdMt
+- P=NIS: score 65.53 - score 65.53 / confidence 0.85 not eligible - EtsfuMRCmqnuk6a3vboaK7NbmZWM4KYWTNkHmd3v8sqV
 
-## This run (cycle 203)
-- New tokens discovered: 37
-- REJECT MOTES: liquidity down 100% from recent high
+## This run (cycle 204)
+- New tokens discovered: 26
 - REJECT-FOR-NOW kittylick: volume below minimum
-- REJECT robot cat: top 10 wallets hold 74.1%
-- REJECT-FOR-NOW FEPE: score 63.98 below 65
-- WATCH MH370: required safety data unknown: top10Pct; already ran too far +184.50% in 1h
-- REJECT-FOR-NOW Jesus: score 43.2 below 65
-- WATCH Pinu: score 70.45 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +34.79% in 5m; already ran too far +278.31% in 1h; pric
-- REJECT 抗量子比特币: liquidity down 100% from recent high
-- REJECT-FOR-NOW P=NIS: score 62.22 below 65
+- REJECT-FOR-NOW FEPE: score 57.15 below 65
+- REJECT MH370: top 10 wallets hold 73.5%
+- REJECT-FOR-NOW Jesus: score 44.8 below 65
+- WATCH Pinu: score 75.63 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +56.89% in 5m; already ran too far +542.64% in 1h; pric
+- WATCH P=NIS: score 65.53 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +162.68% in 1h
 
 Data: GeckoTerminal, DexScreener and GoPlus.
