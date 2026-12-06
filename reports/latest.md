@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.121544 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.121524 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,30 +33,29 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (8 watched, 11 still being checked)
-- 🐸土豪蛙: score 80.3 - required safety data unknown: top10Pct - BxgdA91KFLsQLsh26uCZXEkom2rsCVdpAVBKM4eviTeQ
+## Watchlist (6 watched, 13 still being checked)
 - Jesus: score 79 - score 79 / confidence 0.85 not eligible - D5sfLLSS7vkZBi4iDnLDP9s1kVJj2foagK1beZuhSt4C
 - クマ: score 79 - score 79 / confidence 0.85 not eligible - QZ8p5Ef1bCfzxxnrDHDKwYwftfunC74hwJ2YurMonPj
-- ELFONT: score 78.82 - score 78.82 / confidence 0.85 not eligible - 12rdyDnQLtMpBBA4wZ3S8RTMynZpQHuYUW8Z3USP6kFQ
-- クマ: score 76.97 - score 76.97 / confidence 0.85 not eligible - 6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9
-- PMC: score 75.84 - score 75.84 / confidence 0.85 not eligible - GsvpMGzbi1HYsfFerGC2FUi1gV1emLhfCkWKSytKVCtU
-- SI: score 67 - score 67 / confidence 0.85 not eligible - 7cds3B2onDUWdLj417v2mu5aAN3kMfWVDUHznvNdPKC7
-- DOPAMEME: score 66.41 - score 66.41 / confidence 0.85 not eligible - 5iACbu7nhXQEQuRiBH9ykHYR8XPq4HGxe8qM25ur8Eu2
+- クマ: score 77.26 - score 77.26 / confidence 0.85 not eligible - 6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9
+- ELFONT: score 75.17 - score 75.17 / confidence 0.9625 not eligible - 12rdyDnQLtMpBBA4wZ3S8RTMynZpQHuYUW8Z3USP6kFQ
+- DOPAMEME: score 66.42 - score 66.42 / confidence 0.85 not eligible - 5iACbu7nhXQEQuRiBH9ykHYR8XPq4HGxe8qM25ur8Eu2
+- 🐸土豪蛙: score 65.66 - score 65.66 / confidence 0.85 not eligible - BxgdA91KFLsQLsh26uCZXEkom2rsCVdpAVBKM4eviTeQ
 
-## This run (cycle 223)
-- New tokens discovered: 35
-- WATCH ELFONT: score 78.82 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW SI: score 63.35 below 65
-- WATCH PMC: score 75.84 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH SI: score 67 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +326.75% in 1h
-- WATCH 🐸土豪蛙: required safety data unknown: top10Pct; already ran too far +247.90% in 1h
-- WATCH Jesus: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +1255.04% in 1h
+## This run (cycle 224)
+- New tokens discovered: 27
+- WATCH ELFONT: score 75.17 / confidence 0.9625 not eligible
+- REJECT-FOR-NOW SI: score 62.34 below 65
+- REJECT PMC: top 10 wallets hold 66.9%
+- REJECT-FOR-NOW SI: score 60.24 below 65
+- WATCH 🐸土豪蛙: score 65.66 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +243.70% in 1h
+- WATCH Jesus: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +616.18% in 1h
 - WATCH クマ: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW SI: score 57.93 below 65
-- WATCH クマ: score 76.97 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +218.01% in 1h
-- REJECT-FOR-NOW クマ: score 64.56 below 65
-- REJECT QAURA: liquidity down 100% from recent high
-- WATCH DOPAMEME: score 66.41 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW SI: score 58.68 below 65
+- WATCH クマ: score 77.26 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +240.57% in 1h
+- REJECT-FOR-NOW クマ: score 61.2 below 65
+- WATCH DOPAMEME: score 66.42 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW FACELESS: volume below minimum
+- REJECT-FOR-NOW $BWIZ: volume below minimum
 
 ## Warnings
 - enrichment: goplus: too many requests
