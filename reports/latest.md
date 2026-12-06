@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.122916 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.123149 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,26 +33,28 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (4 watched, 13 still being checked)
-- qPEPE: score 80.24 - required safety data unknown: top10Pct - de1hdYhFZuwtKdiyZCuT4twwmPQuBwS8fzfjvt7ivKu
-- Bugles Cat: score 79.05 - score 79.05 / confidence 0.85 not eligible - 4B8WLQs5K1R3jGAxm2JXtpAPpkqrAp6zLXsxrMHNgYUL
+## Watchlist (7 watched, 13 still being checked)
+- Colossus 2: score 85 - required safety data unknown: top10Pct - Fjd1n3bLDcw7MMf6QYK6qFx9tAYjZGS4YSH63kbpUfCs
+- qPEPE: score 79.93 - score 79.93 / confidence 0.85 not eligible - de1hdYhFZuwtKdiyZCuT4twwmPQuBwS8fzfjvt7ivKu
+- Bugles Cat: score 79.61 - score 79.61 / confidence 0.85 not eligible - 4B8WLQs5K1R3jGAxm2JXtpAPpkqrAp6zLXsxrMHNgYUL
 - ACR: score 79 - score 79 / confidence 0.85 not eligible - AAx74LqAkprpuHeKFr7pRLXHdxuzK7hA8qFNrDWNTY8
 - Higher: score 79 - score 79 / confidence 0.85 not eligible - Qo1oPixTpXNmuVdyqsv2vHKLfYDyXusXwN3wbpbHfez
+- KAONASHI: score 69.73 - score 69.73 / confidence 0.85 not eligible - 3p4caD8e58J22mspjKX564JtMiQgq7RUpY8FKEHF7d5L
+- Buffett: score 66.28 - score 66.28 / confidence 0.85 not eligible - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
 
-## This run (cycle 250)
-- New tokens discovered: 32
+## This run (cycle 251)
+- New tokens discovered: 39
 - REJECT-FOR-NOW PEDOGE: volume below minimum
 - REJECT-FOR-NOW sol: liquidity below minimum
 - REJECT-FOR-NOW SAH: volume below minimum
 - WATCH ACR: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Buffett: score 64.85 below 65
+- WATCH Buffett: score 66.28 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +694.35% in 1h
 - WATCH Higher: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT Colossus 2: liquidity down 100% from recent high
 - REJECT-FOR-NOW KIRBY: liquidity below minimum
-- REJECT ALM: liquidity down 100% from recent high
-- WATCH Bugles Cat: score 79.05 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT 黄仁勋: liquidity down 100% from recent high
-- WATCH qPEPE: required safety data unknown: top10Pct
+- WATCH Bugles Cat: score 79.61 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH qPEPE: score 79.93 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH Colossus 2: required safety data unknown: top10Pct
+- WATCH KAONASHI: score 69.73 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +150.51% in 1h
 
 ## Warnings
 - enrichment: goplus: too many requests
