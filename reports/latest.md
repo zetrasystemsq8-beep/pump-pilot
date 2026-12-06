@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.120658 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120840 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,17 +33,22 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 17 still being checked)
-- Pinu: score 75.63 - score 75.63 / confidence 0.85 not eligible - HXiN78JebNEXw76idtyJRTh2sjw3cuaCZ1sp7wwifdMt
-- P=NIS: score 65.53 - score 65.53 / confidence 0.85 not eligible - EtsfuMRCmqnuk6a3vboaK7NbmZWM4KYWTNkHmd3v8sqV
+## Watchlist (3 watched, 17 still being checked)
+- 🐸土豪蛙: score 78.7 - score 78.7 / confidence 0.85 not eligible - 5rSoYMNEkpyeSXgckkMb3ds4Rk9n26VN2vgRvy6Y14nk
+- Pinu: score 76.72 - score 76.72 / confidence 0.85 not eligible - HXiN78JebNEXw76idtyJRTh2sjw3cuaCZ1sp7wwifdMt
+- P=NIS: score 65.39 - score 65.39 / confidence 0.85 not eligible - EtsfuMRCmqnuk6a3vboaK7NbmZWM4KYWTNkHmd3v8sqV
 
-## This run (cycle 204)
-- New tokens discovered: 26
+## This run (cycle 205)
+- New tokens discovered: 33
 - REJECT-FOR-NOW kittylick: volume below minimum
-- REJECT-FOR-NOW FEPE: score 57.15 below 65
-- REJECT MH370: top 10 wallets hold 73.5%
-- REJECT-FOR-NOW Jesus: score 44.8 below 65
-- WATCH Pinu: score 75.63 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +56.89% in 5m; already ran too far +542.64% in 1h; pric
-- WATCH P=NIS: score 65.53 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +162.68% in 1h
+- REJECT-FOR-NOW FEPE: score 57.69 below 65
+- REJECT-FOR-NOW Jesus: score 45.54 below 65
+- WATCH Pinu: score 76.72 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +603.74% in 1h
+- WATCH P=NIS: score 65.39 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +178.04% in 1h
+- WATCH 🐸土豪蛙: score 78.7 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +32.69% in 5m; price jumped since the last check
+- REJECT-FOR-NOW ELFONT: score 62.24 below 65
+
+## Warnings
+- enrichment: goplus: too many requests
 
 Data: GeckoTerminal, DexScreener and GoPlus.
