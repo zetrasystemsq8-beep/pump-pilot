@@ -1,13 +1,47 @@
 import { summarise } from './portfolio.js';
 import { costsFor } from './config.js';
-import { usd, pct, cleanText, dayKey, sum } from './util.js';
+import { glossaryLines } from './glossary.js';
+import { evaluate } from './evaluation.js';
+import { plainUsd as money, pct, cleanText, cleanSentence, dayKey, sum } from './util.js';
+
+const WARNING_LIMIT = 15;
+
+/** What each decision is called in the report, and how important it is (lower shows first). */
+const LABELS = {
+  buy: ['BOUGHT (practice)', 0],
+  sell: ['SOLD (practice)', 0],
+  'buy-failed': ['BUY FAILED (practice)', 1],
+  'write-off': ['WRITTEN OFF', 1],
+  hold: ['HOLDING', 2],
+  watch: ['WATCHING', 3],
+  skip: ['NOT BOUGHT', 4],
+  'reject-for-now': ['SKIPPED FOR NOW', 5],
+  reject: ['REJECTED FOR GOOD', 6],
+};
+const label = (action) => LABELS[action] ?? [action.toUpperCase(), 9];
+
+/** Groups the many different reasons into a few easy headings. */
+const GROUPS = [
+  [/down \d+% from its recent high|\(liquidity\) fell/i, 'money drained out of the pool (liquidity)'],
+  [/too little money in the pool/i, 'too little money in the pool (liquidity)'],
+  [/too little trading/i, 'too little trading (volume)'],
+  [/too few different buyers/i, 'too few buyers'],
+  [/too new|waiting until/i, 'the coin is too new'],
+  [/quality score/i, 'quality score too low'],
+  [/wallets? holds?|creator still holds/i, 'a few wallets own too much'],
+  [/cannot see|no price|waiting for information|missing/i, 'information is missing'],
+];
+export function reasonGroup(reason) {
+  const text = String(reason ?? '');
+  return GROUPS.find(([pattern]) => pattern.test(text))?.[1] ?? 'other reasons';
+}
 
 function ranked(state, summary) {
   const all = [
-    ...state.positions.closed.map((p) => ({ symbol: p.symbol, returnPct: p.returnPct, label: 'closed' })),
+    ...state.positions.closed.map((p) => ({ symbol: p.symbol, returnPct: p.returnPct, label: 'sold' })),
     ...summary.open.map((p) => ({
       symbol: p.symbol,
-      label: 'open, not realised',
+      label: 'still held, not locked in',
       returnPct: p.initialCostUsd > 0
         ? ((p.realisedPnlUsd + p.valuation.unrealisedPnlUsd) / p.initialCostUsd) * 100
         : 0,
@@ -18,37 +52,167 @@ function ranked(state, summary) {
   return { best: show(all[0]), worst: show(all.at(-1)) };
 }
 
+const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+
+function duration(ms) {
+  const minutes = Math.max(0, Math.round(ms / 60000));
+  if (minutes < 90) return `${minutes} minutes`;
+  const hours = minutes / 60;
+  return hours < 48 ? `${hours.toFixed(1)} hours` : `${(hours / 24).toFixed(1)} days`;
+}
+
+/** Did this finished trade lose almost everything, for example because the pool was emptied? */
+const lostAlmostAll = (c) => c.returnPct <= -90
+  || (c.entryLiquidityUsd > 0 && c.lastLiquidityUsd !== null && c.lastLiquidityUsd <= c.entryLiquidityUsd * 0.1);
+
+const known = (v, format) => (v === null || v === undefined ? 'not enough data yet' : format(v));
+const ratio = (v) => v.toFixed(2);
+
+/** Cash plus what is tied up in coins must equal the start plus the locked-in result. */
+function booksCheck(state, s) {
+  const p = state.portfolio;
+  const tied = sum(state.positions.open, (x) => x.costBasisUsd + x.rentUsd);
+  const expected = p.initialBalanceUsd + p.realisedPnlUsd;
+  const actual = p.cashUsd + tied;
+  const ok = Math.abs(expected - actual) < 1e-6;
+  return `- Books check: start ${money(p.initialBalanceUsd)} plus locked-in result ${money(p.realisedPnlUsd)} should equal cash ${money(p.cashUsd)} plus ${money(tied)} still tied up in coins at their buy cost. ${ok ? 'It balances.' : 'IT DOES NOT BALANCE. Something is wrong, so please report this.'}`;
+}
+
+function scorecard(state, config) {
+  const { overall, byStrategy } = evaluate(state, config);
+  const m = overall.metrics;
+  const lines = [
+    '',
+    '## Scorecard: is the strategy any good?',
+    `**${overall.verdict}**`,
+    `- Net result after realistic costs: ${money(m.netPnlUsd)} over ${m.count} finished ${m.count === 1 ? 'trade' : 'trades'}`,
+    `- Win rate: ${known(m.winRatePct, (v) => `${v.toFixed(0)}%`)}`,
+    `- Profit factor: ${known(m.profitFactor, ratio)} (profit made for every $1 lost; it must be well above 1)`,
+    `- Average winning trade: ${known(m.averageWinUsd, money)}. Average losing trade: ${known(m.averageLossUsd, money)}`,
+    `- Expectancy (average result per trade): ${known(m.expectancyUsd, money)}${m.expectancyPct === null ? '' : ` (${pct(m.expectancyPct)} of the amount spent)`}`,
+    `- Cautious estimate of that average (95% sure it is at least this): ${known(m.lowerBoundPct, pct)}`,
+    `- Per-trade Sharpe-like ratio: ${known(m.sharpeLike, ratio)}`,
+    `- Biggest fall in value from finished trades: ${m.maxDrawdownPct.toFixed(1)}%`,
+    '- Checks that must all pass before the strategy counts as proven:',
+    ...overall.checks.map((c) => `  - ${c.ok ? 'passed' : 'not yet'}: ${c.name} (${c.detail})`),
+  ];
+  const names = Object.keys(byStrategy);
+  if (names.length > 1) {
+    lines.push('- Each strategy on its own:');
+    for (const name of names) {
+      const x = byStrategy[name].metrics;
+      lines.push(`  - ${name}: ${x.count} trades, net ${money(x.netPnlUsd)}, win rate ${known(x.winRatePct, (v) => `${v.toFixed(0)}%`)}`);
+    }
+  }
+  return lines;
+}
+
+function finishedTrades(state) {
+  const closed = [...state.positions.closed].sort((a, b) => b.closedAt - a.closedAt);
+  if (!closed.length) return [];
+  const lines = ['', '## Finished trades (newest first)'];
+  const wiped = closed.filter(lostAlmostAll).length;
+  lines.push(`- ${wiped} of ${closed.length} finished ${closed.length === 1 ? 'trade' : 'trades'} lost almost everything (the coin crashed or its pool was emptied).`);
+  for (const c of closed.slice(0, 15)) {
+    const peak = c.entryPriceUsd > 0 && c.peakPriceUsd > 0 ? (c.peakPriceUsd / c.entryPriceUsd - 1) * 100 : null;
+    const drained = c.entryLiquidityUsd > 0 && c.lastLiquidityUsd !== null && c.lastLiquidityUsd <= c.entryLiquidityUsd * 0.1;
+    lines.push(
+      `- ${cleanText(c.symbol, 16)}: bought with a quality score of ${c.entryScore}/100 and ${money(c.entryLiquidityUsd)} in the pool, held ${duration(c.closedAt - c.openedAt)}. `
+      + `Result ${pct(c.returnPct)} (${money(c.realisedPnlUsd)}). `
+      + `${peak === null ? '' : `Highest price reached: ${pct(peak)} against the buy price. `}`
+      + `${drained ? 'The pool was emptied. ' : ''}How it ended: ${cleanSentence(c.closeReason ?? 'unknown', 200)}`,
+    );
+  }
+  return lines;
+}
+
+/** A few sentences anyone can read without knowing trading words. */
+function inPlainWords(state, config, s, result) {
+  const p = state.portfolio;
+  const closed = state.positions.closed.length;
+  const change = (s.equityUsd / p.initialBalanceUsd - 1) * 100;
+  const lines = [
+    `- Your pretend money is **${money(s.equityUsd)}**. You started with ${money(p.initialBalanceUsd)}, so that is ${pct(change)}.`,
+    s.open.length
+      ? `- The bot is holding **${plural(s.open.length, 'coin')}** right now (see "Coins held" below).`
+      : '- The bot is **not holding any coins** right now.',
+  ];
+
+  if (!closed && !s.open.length && !p.totals.buys) {
+    lines.push('- It has **not bought anything yet**. That is normal. Most new coins fail the safety checks, and the bot is built to wait instead of forcing a trade.');
+  } else if (closed) {
+    lines.push(`- ${plural(closed, 'trade')} finished so far: **${s.wins} won, ${s.losses} lost**. Profit or loss locked in: ${money(s.realisedPnlUsd)}.`);
+  }
+
+  if (result) {
+    const count = (...actions) => result.decisions.filter((d) => actions.includes(d.action)).length;
+    const said = count('reject', 'reject-for-now', 'skip');
+    lines.push(
+      `- This run found **${plural(result.discovered, 'new coin')}** and made ${plural(result.decisions.length, 'decision')}: `
+      + `${count('buy')} bought, ${count('sell')} sold, ${count('watch')} on the watch list, ${said} said no.`,
+    );
+    const groups = new Map();
+    for (const d of result.decisions.filter((x) => ['reject', 'reject-for-now', 'skip'].includes(x.action))) {
+      const g = reasonGroup(d.reason);
+      groups.set(g, (groups.get(g) ?? 0) + 1);
+    }
+    const top = [...groups].sort((a, b) => b[1] - a[1]).slice(0, 3);
+    if (top.length) lines.push(`- The most common reasons for saying no: ${top.map(([g, n]) => `${g} (${n})`).join('; ')}.`);
+    const problems = new Set(result.errors).size;
+    lines.push(problems
+      ? `- **${plural(problems, 'problem')} reported this run** (see "Warnings"). The bot never buys when data is missing.`
+      : '- **No problems** were reported this run.');
+  }
+
+  lines.push(`- **${evaluate(state, config).overall.verdict}**`);
+  return lines;
+}
+
 export function buildReport(state, config, { title = 'PumpPilot report', result = null } = {}) {
   const s = summarise(state, config);
   const p = state.portfolio;
   const t = p.totals;
   const { best, worst } = ranked(state, s);
+  const reserve = Math.max(0, s.cashUsd - s.spendableCashUsd);
   const lines = [
     `# ${title}`,
     '',
-    'PAPER TRADING ONLY. Simulated fills can differ greatly from real execution.',
-    `Cost profile: ${config.costProfile} - ${costsFor(config).description}`,
+    '**PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.',
+    `Cost setting: **${config.costProfile}**. ${costsFor(config).description}`,
+    ...(p.lastRunAt ? [`Last run: ${new Date(p.lastRunAt).toISOString().slice(0, 16).replace('T', ' ')} UTC. The bot has run ${plural(p.cycle, 'time')} so far.`] : []),
     '',
-    '## Portfolio',
-    `- Starting balance: ${usd(p.initialBalanceUsd)}`,
-    `- Cash balance: ${usd(s.cashUsd)} (spendable ${usd(s.spendableCashUsd)})`,
-    `- Total value if sold now: ${usd(s.equityUsd)} (${pct((s.equityUsd / p.initialBalanceUsd - 1) * 100)})`,
-    `- Open positions: ${s.open.length}, closed: ${state.positions.closed.length}`,
-    `- Open value: ${usd(s.markValueUsd)} at market price, ${usd(s.liquidationValueUsd)} after exit costs`,
-    ...(s.rentLockedUsd ? [`- Rent deposits locked: ${usd(s.rentLockedUsd)}`] : []),
+    '## In plain words',
+    ...inPlainWords(state, config, s, result),
     '',
-    '## Results',
-    `- Realised P/L (net): ${usd(s.realisedPnlUsd)}`,
-    `- Realised price movement (gross, before costs): ${usd(s.grossRealisedPnlUsd)}`,
-    `- Unrealised P/L (not profit until sold): ${usd(s.unrealisedPnlUsd)}`,
-    `- Total costs: ${usd(s.totalCostsUsd)} (platform ${usd(t.platformFeesUsd)}, network ${usd(t.networkFeesUsd)}, slippage and impact ${usd(t.slippageCostUsd)})`,
-    `- Winning / losing trades: ${s.wins} / ${s.losses}, win rate ${s.winRatePct === null ? 'n/a' : `${s.winRatePct.toFixed(1)}%`}`,
-    `- Average closed return: ${pct(s.averageReturnPct)}`,
-    `- Maximum drawdown: ${p.maxDrawdownPct.toFixed(2)}%`,
-    `- Failed transactions: ${t.failedTransactions}`,
-    `- Best position: ${best}`,
-    `- Worst position: ${worst}`,
+    '## Your pretend money',
+    `- Started with: ${money(p.initialBalanceUsd)}`,
+    `- Total value if everything were sold now: ${money(s.equityUsd)} (${pct((s.equityUsd / p.initialBalanceUsd - 1) * 100)})`,
+    `- Cash: ${money(s.cashUsd)}. The bot may spend ${money(s.spendableCashUsd)} of it; ${money(reserve)} is kept back as a safety reserve.`,
+    `- Coins held: ${s.open.length}. Coins sold completely: ${state.positions.closed.length}.`,
+    booksCheck(state, s),
+    `- Value of the coins held: ${money(s.markValueUsd)} at today's prices, about ${money(s.liquidationValueUsd)} after the cost of selling.`,
+    ...(s.rentLockedUsd ? [`- Refundable deposits locked up: ${money(s.rentLockedUsd)}`] : []),
+    '',
+    '## How the trades went',
   ];
+
+  if (!state.positions.closed.length && !s.open.length) {
+    lines.push('- No trades yet.');
+  } else {
+    lines.push(
+      `- Profit or loss locked in (after costs): ${money(s.realisedPnlUsd)}`,
+      `- Profit or loss only on paper (coins not sold yet): ${money(s.unrealisedPnlUsd)}. This is not real profit until the coin is sold.`,
+      `- Costs paid so far: ${money(s.totalCostsUsd)} (platform fees ${money(t.platformFeesUsd)}, network fees ${money(t.networkFeesUsd)}, price slippage ${money(t.slippageCostUsd)})`,
+      `- Trades won / lost: ${s.wins} / ${s.losses}${s.winRatePct === null ? '' : ` (${s.winRatePct.toFixed(0)}% won)`}`,
+      `- Average result per finished trade: ${pct(s.averageReturnPct)}`,
+      `- Biggest fall from the highest value: ${p.maxDrawdownPct.toFixed(2)}%`,
+      `- Trades that failed to go through: ${t.failedTransactions}`,
+      `- Best coin: ${best}`,
+      `- Worst coin: ${worst}`,
+    );
+  }
+
+  lines.push(...scorecard(state, config), ...finishedTrades(state));
 
   const realistic = config.costProfiles.realistic;
   if (realistic && config.costProfile !== 'realistic') {
@@ -56,45 +220,51 @@ export function buildReport(state, config, { title = 'PumpPilot report', result 
     const rent = realistic.tokenAccountRentSol * sol;
     lines.push(
       '',
-      '## Reality check',
-      `- Priority fees under the realistic profile would add about ${usd(t.extraRealisticFeesUsd)}`,
-      `- Realised P/L after those fees: ${usd(s.realisedPnlUsd - t.extraRealisticFeesUsd)}`,
-      `- A real token account also needs about ${usd(rent)} refundable rent per open position (${usd(rent * s.open.length)} for the current positions)`,
+      '## If this were real money',
+      `- Real trades pay extra network fees. Here that would add about ${money(t.extraRealisticFeesUsd)}, leaving ${money(s.realisedPnlUsd - t.extraRealisticFeesUsd)} locked in.`,
+      `- Each coin also needs a refundable deposit of about ${money(rent)} on the real network. That is far more than the ${money(config.sizing.targetPositionUsd)} spent on one coin, which is why tiny real trades do not work.`,
     );
   }
 
   const a = p.allocation;
   lines.push(
     '',
-    '## Profit allocation (bookkeeping only)',
-    `- Reinvest: ${usd(a.reinvestUsd)}, protected reserve: ${usd(a.protectedReserveUsd)}, operating reserve: ${usd(a.operatingReserveUsd)}`,
+    '## How any profit would be split (bookkeeping only, no money moves)',
+    `- Reinvested: ${money(a.reinvestUsd)}. Protected reserve: ${money(a.protectedReserveUsd)}. Running costs: ${money(a.operatingReserveUsd)}.`,
     '',
-    '## Open positions',
+    '## Coins held right now',
   );
   if (!s.open.length) lines.push('- none');
   for (const o of s.open) {
-    lines.push(`- ${cleanText(o.symbol, 16)}: price ${pct(o.valuation.priceChangePct)}, cost ${usd(o.costBasisUsd)}, unrealised ${usd(o.valuation.unrealisedPnlUsd)}, score ${o.lastScore}${o.valuation.stale ? ' [NO DATA]' : ''}${o.pendingExit ? ' [exit pending]' : ''} - ${o.mint}`);
+    const flags = `${o.valuation.stale ? ' (price data missing)' : ''}${o.pendingExit ? ' (selling is being retried)' : ''}`;
+    lines.push(`- ${cleanText(o.symbol, 16)}: price ${pct(o.valuation.priceChangePct)} since the buy, spent ${money(o.costBasisUsd)}, paper profit or loss ${money(o.valuation.unrealisedPnlUsd)}, quality score ${o.lastScore}/100${flags} - ${o.mint}`);
   }
 
   const tokens = Object.values(state.watchlist.tokens);
   const watched = tokens.filter((x) => x.status === 'watch').sort((x, y) => y.lastScore - x.lastScore);
-  lines.push('', `## Watchlist (${watched.length} watched, ${tokens.length - watched.length} still being checked)`);
+  lines.push(
+    '',
+    '## Watch list',
+    `${plural(watched.length, 'coin')} on the watch list (passed the first checks, waiting for a good moment to buy). ${tokens.length - watched.length} more are still being checked.`,
+  );
   if (!watched.length) lines.push('- empty');
   for (const w of watched.slice(0, 15)) {
-    lines.push(`- ${cleanText(w.symbol, 16)}: score ${w.lastScore} - ${cleanText(w.lastReason, 120)} - ${w.mint}`);
+    lines.push(`- ${cleanText(w.symbol, 16)}: quality score ${w.lastScore}/100. Why not bought yet: ${cleanSentence(w.lastReason, 200)} - ${w.mint}`);
   }
 
   if (result) {
-    lines.push('', `## This run (cycle ${result.cycle})`, `- New tokens discovered: ${result.discovered}`);
-    for (const d of result.decisions.slice(0, 40)) {
-      lines.push(`- ${d.action.toUpperCase()} ${cleanText(d.symbol, 16)}: ${cleanText(d.reason, 160)}`);
+    const ordered = [...result.decisions].sort((x, y) => label(x.action)[1] - label(y.action)[1]);
+    lines.push('', `## What happened this run (run number ${result.cycle})`, `- New coins found: ${result.discovered}`);
+    for (const d of ordered.slice(0, 40)) {
+      lines.push(`- ${label(d.action)[0]} ${cleanText(d.symbol, 16)}: ${cleanSentence(d.reason, 260)}`);
     }
-    if (result.decisions.length > 40) lines.push(`- ...and ${result.decisions.length - 40} more decisions`);
+    if (ordered.length > 40) lines.push(`- ...and ${ordered.length - 40} more decisions`);
     if (result.errors.length) {
-      lines.push('', '## Warnings', ...[...new Set(result.errors)].slice(0, 15).map((e) => `- ${cleanText(e, 220)}`));
+      lines.push('', '## Warnings (problems the bot ran into)', ...[...new Set(result.errors)].slice(0, WARNING_LIMIT).map((e) => `- ${cleanSentence(e, 220)}`));
     }
   }
-  lines.push('', 'Data: GeckoTerminal, DexScreener and GoPlus.', '');
+
+  lines.push('', '## Words explained', ...glossaryLines(config), '', 'Data comes from GeckoTerminal, DexScreener and GoPlus.', '');
   return lines.join('\n');
 }
 
@@ -105,17 +275,17 @@ export function buildDailyReport(state, config, date) {
   const fees = sum(trades, (t) => (t.platformFeeUsd ?? 0) + (t.networkFeeUsd ?? 0));
   const s = summarise(state, config);
   return [
-    `# PumpPilot daily summary ${date} (UTC)`,
+    `# PumpPilot daily summary for ${date} (UTC)`,
     '',
-    `PAPER TRADING ONLY. Cost profile: ${config.costProfile}.`,
+    `PRACTICE ONLY (PAPER TRADING ONLY). Cost setting: ${config.costProfile}.`,
     '',
-    `- Tokens discovered: ${d.discovered}`,
-    `- Entries: ${d.entries}, positions closed: ${d.exits}`,
-    `- Realised P/L that day: ${usd(d.realisedPnlUsd)}`,
-    `- Fees that day: ${usd(fees)}`,
-    `- Value at start / end of day: ${usd(d.startEquityUsd)} / ${usd(d.endEquityUsd)}`,
-    `- Total realised P/L to date: ${usd(s.realisedPnlUsd)}`,
-    `- Warnings logged: ${d.errors}`,
+    `- New coins found: ${d.discovered}`,
+    `- Coins bought: ${d.entries}. Coins sold completely: ${d.exits}.`,
+    `- Profit or loss locked in that day: ${money(d.realisedPnlUsd)}`,
+    `- Fees that day: ${money(fees)}`,
+    `- Total value at the start and end of the day: ${money(d.startEquityUsd)} and ${money(d.endEquityUsd)}`,
+    `- Profit or loss locked in so far, in total: ${money(s.realisedPnlUsd)}`,
+    `- Problems logged: ${d.errors}`,
     '',
   ].join('\n');
 }
@@ -123,9 +293,9 @@ export function buildDailyReport(state, config, date) {
 export function shortSummary(state, config) {
   const s = summarise(state, config);
   return [
-    `Value ${usd(s.equityUsd)} | cash ${usd(s.cashUsd)}`,
-    `Open ${s.open.length} | closed ${state.positions.closed.length} | wins/losses ${s.wins}/${s.losses}`,
-    `Realised ${usd(s.realisedPnlUsd)} | unrealised ${usd(s.unrealisedPnlUsd)}`,
-    `Costs ${usd(s.totalCostsUsd)} | max drawdown ${state.portfolio.maxDrawdownPct.toFixed(2)}%`,
+    `Total value ${money(s.equityUsd)} | cash ${money(s.cashUsd)}`,
+    `Coins held ${s.open.length} | finished ${state.positions.closed.length} | won ${s.wins}, lost ${s.losses}`,
+    `Locked in ${money(s.realisedPnlUsd)} | on paper ${money(s.unrealisedPnlUsd)}`,
+    `Costs ${money(s.totalCostsUsd)} | biggest fall ${state.portfolio.maxDrawdownPct.toFixed(2)}%`,
   ].join('\n');
 }

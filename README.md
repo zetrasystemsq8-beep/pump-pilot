@@ -34,6 +34,39 @@ If the push is rejected with a message about the `workflow` scope, your GitHub t
 permission to edit workflow files (classic token: tick `workflow`; fine-grained token:
 "Workflows: read and write").
 
+## Reading the report (no trading knowledge needed)
+
+Every report now starts with **"In plain words"**: a few sentences on how much pretend money there is,
+what the bot did this run and why it said no. The last section, **"Words explained"**, defines every
+term in the report using the bot's real settings (the text lives in `src/glossary.js`).
+
+The reasons the bot gives for each decision are written in plain English too, for example
+`too little money in the pool (liquidity): $1,500, the bot needs at least $8,000`.
+Practice only: nothing here uses real money.
+
+**Missing holder data.** If the data provider has not listed a coin's biggest holders, the bot never treats that as safe.
+It asks again every `enrichment.retryIncompleteMinutes` (default 5), and the watch-list line says why the facts are missing.
+
+## Is the strategy any good? (the scorecard)
+
+Every report has a **Scorecard**. It judges finished trades only, after realistic costs (priority fees are
+subtracted even under the `lab` setting): net result, win rate, profit factor, average win and loss,
+expectancy, a cautious 95% estimate, a per-trade Sharpe-like ratio and the biggest fall.
+
+A strategy counts as proven only if **all** checks pass (settings under `evaluation`): at least 100 finished trades,
+a positive average after costs, a positive cautious estimate, profit factor of at least 1.3, the most recent 40%
+of trades also profitable, at least 3 of 4 consecutive time periods profitable, and a biggest fall under 20%.
+Until then the report says "Too early to judge" or "NOT PROVEN". Even a pass is not permission for real money.
+
+**Books check.** The report shows that cash plus the cost of coins still held equals the start plus the locked-in result.
+
+**Data log.** With `tracking.enabled` (default on) every run appends one short line per coin it saw, including every
+newly found coin that was rejected, to `data/tracelog/<day>.jsonl` on the `bot-state` branch (kept for `tracking.retainDays`
+days). Each line holds only what was known at that moment, so later strategy tests cannot look ahead. It is a few
+hundred KB per day. Strategy backtests on this log are the next step; none exist yet.
+
+**Maximum holding time.** Positions are now closed after `exit.maxHoldingHours` (default 24). Set it to `null` to turn that off.
+
 ## Read this first: costs decide everything at $0.01
 
 A $0.01 trade is smaller than the fixed costs of real Solana trading. There are two cost profiles:

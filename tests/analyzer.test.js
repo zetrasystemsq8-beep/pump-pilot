@@ -67,8 +67,8 @@ test('heavy selling and liquidity collapse are detected', () => {
 
 test('prefilter refuses missing or thin markets', () => {
   assert.equal(prefilter(pool('A', 'T'), config), null);
-  assert.match(prefilter(pool('A', 'T', { liquidityUsd: null }), config), /unavailable/);
-  assert.match(prefilter(pool('A', 'T', { liquidityUsd: 100 }), config), /minimum/);
+  assert.match(prefilter(pool('A', 'T', { liquidityUsd: null }), config), /cannot see/);
+  assert.match(prefilter(pool('A', 'T', { liquidityUsd: 100 }), config), /too little money in the pool/);
 });
 
 test('portfolio brakes stop new entries', () => {

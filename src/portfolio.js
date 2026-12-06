@@ -109,6 +109,7 @@ export function applyBuy(state, { id, snapshot, fill, analysis, reason, config, 
     lastPriceUsd: snapshot.priceUsd, lastLiquidityUsd: snapshot.liquidityUsd, peakPriceUsd: snapshot.priceUsd,
     lastScore: analysis.score, lastSeenAt: now, missedCycles: 0, lowScoreCycles: 0, unknownLiquidityCycles: 0,
     takeProfitDone: 0, momentumTrimmed: false, pendingExit: null,
+    strategy: 'baseline',
     security: null, history: [],
   };
   positions.open.push(position);

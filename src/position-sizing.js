@@ -13,9 +13,9 @@ export function sizePosition({ state, snapshot, analysis, equityUsd, config, sol
   const s = config.sizing;
   const sc = config.scoring;
   const { portfolio, positions } = state;
-  if (positions.open.length >= s.maxOpenPositions) return none('maximum open positions reached');
-  if (positions.open.some((p) => p.mint === snapshot.mint)) return none('position already open');
-  if (!s.allowReentry && positions.closed.some((p) => p.mint === snapshot.mint)) return none('token was traded before');
+  if (positions.open.length >= s.maxOpenPositions) return none(`already holding the maximum of ${s.maxOpenPositions} coins`);
+  if (positions.open.some((p) => p.mint === snapshot.mint)) return none('already holding this coin');
+  if (!s.allowReentry && positions.closed.some((p) => p.mint === snapshot.mint)) return none('this coin was traded before, and buying it again is switched off');
 
   const exposureCap = Math.min(s.maxDeployedUsd, (equityUsd * s.maxExposurePct) / 100);
   const exposureRoom = exposureCap - deployedUsd(positions);
@@ -36,14 +36,14 @@ export function sizePosition({ state, snapshot, analysis, equityUsd, config, sol
   size = Math.floor(size * 1e6) / 1e6;
 
   if (!(size >= s.minPositionUsd)) {
-    return none(`allowed size ${usd(Math.max(0, size))} is below the minimum ${usd(s.minPositionUsd)}`);
+    return none(`the amount the safety limits allow (${usd(Math.max(0, size))}) is below the minimum trade size (${usd(s.minPositionUsd)})`);
   }
   const costPct = estimateRoundTripCostPct(size, snapshot, config, solPriceUsd);
   const limit = costsFor(config).maxRoundTripCostPct;
-  if (costPct > limit) return none(`round-trip cost ${costPct.toFixed(1)}% exceeds the ${limit}% limit`);
+  if (costPct > limit) return none(`round-trip cost (fees plus price slippage for buying and then selling) would be ${costPct.toFixed(1)}%, above the ${limit}% limit`);
   const firstTarget = config.exit.takeProfitLevels[0]?.gainPct ?? config.exit.fullTakeProfitPct;
   if (firstTarget !== null && firstTarget !== undefined && costPct >= firstTarget) {
-    return none('round-trip cost is not smaller than the first profit target');
+    return none('round-trip cost (fees plus price slippage) would eat the whole first profit target');
   }
   return { sizeUsd: round(size), roundTripCostPct: costPct, reason: 'ok' };
 }

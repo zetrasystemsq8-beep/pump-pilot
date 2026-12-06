@@ -27,7 +27,7 @@ test('very risky tokens fall below the minimum and are skipped', () => {
 
 test('no duplicates and no re-entry', () => {
   const { state } = openPosition(config);
-  assert.match(size({ state, snapshot: pool('A', 'TEST') }).reason, /already open/);
+  assert.match(size({ state, snapshot: pool('A', 'TEST') }).reason, /already holding this/);
   state.positions.closed.push(state.positions.open.pop());
   assert.match(size({ state, snapshot: pool('A', 'TEST') }).reason, /traded before/);
 });
@@ -36,7 +36,7 @@ test('position count, exposure and reserves are respected', () => {
   assert.match(sizePosition({
     state: newState(config, START), snapshot: pool('B', 'N'), analysis: { score: 90, riskScore: 0, confidence: 1 },
     equityUsd: 1, config: testConfig((c) => { c.sizing.maxOpenPositions = 0; }), solPriceUsd: 80,
-  }).reason, /maximum open/);
+  }).reason, /maximum of/);
   const { state } = openPosition(config);
   state.positions.open[0].costBasisUsd = 0.099;
   assert.equal(size({ state }).sizeUsd, 0);

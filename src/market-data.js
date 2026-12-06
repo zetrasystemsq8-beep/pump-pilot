@@ -92,9 +92,13 @@ export async function fetchEnrichment({ requests, sources, config, now, errors }
 
   for (const request of requests) {
     const { current } = request;
-    const fresh = current && now - current.fetchedAt < e.ttlMinutes * 60000;
+    const young = current && now - current.fetchedAt < e.ttlMinutes * 60000;
+    // Missing facts are asked for again after a few minutes: new coins often get listed later.
+    const retryDue = young && incomplete(current) && !alreadyUnsafe(current)
+      && now - current.fetchedAt >= e.retryIncompleteMinutes * 60000;
+    const fresh = young && !retryDue;
     if (fresh && (!incomplete(current) || alreadyUnsafe(current))) continue;
-    let data = null;
+    let data = retryDue ? current : null;
     if (!fresh) {
       for (const provider of primary) {
         if (!incomplete(data)) break;
@@ -116,10 +120,11 @@ export async function fetchEnrichment({ requests, sources, config, now, errors }
 /** Fill gaps from a second source. When both disagree on a danger signal, keep the worse one. */
 export function mergeSecurity(primary, secondary) {
   if (!primary) return secondary;
-  const merged = { ...primary, source: `${primary.source}+${secondary.source}` };
+  const merged = { ...primary, source: `${primary.source}+${secondary.source}`, fetchedAt: Math.max(primary.fetchedAt ?? 0, secondary.fetchedAt ?? 0) };
   for (const key of ['top10Pct', 'largestHolderPct', 'creatorPct', 'creator', 'holderCount', 'insidersDetected']) {
     merged[key] ??= secondary[key];
   }
+  merged.holderGap = merged.top10Pct === null ? primary.holderGap ?? secondary.holderGap ?? null : null;
   for (const key of ['mintAuthority', 'freezeAuthority', 'rugged']) {
     merged[key] = primary[key] === true || secondary[key] === true ? true : primary[key] ?? secondary[key];
   }

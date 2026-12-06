@@ -13,6 +13,7 @@ import { loadState, saveState, withLock, writeFileAtomic, recordSnapshots, State
 import { buildReport, buildDailyReport, shortSummary } from './reporter.js';
 import { createTelegram, buildNotifications } from './telegram.js';
 import { replay, parseFrames } from './replay.js';
+import { appendTrace } from './tracelog.js';
 import { sampleFrames, sampleConfig } from '../samples/scenario.js';
 import { sleep, dayKey } from './util.js';
 
@@ -58,6 +59,7 @@ export async function runOnce({ config, dir = dataDir(), sources, telegram, now 
     await writeFileAtomic(join(reports, 'latest.md'), report);
     await writeFileAtomic(join(reports, `daily-${dayKey(now)}.md`), buildDailyReport(state, config, dayKey(now)));
     if (config.recording.enabled) await recordSnapshots(dir, result.frame, config.recording.retainDays);
+    if (config.tracking.enabled) await appendTrace(dir, result.frame, config.tracking.retainDays).catch((e) => log(`Could not write the data log: ${e.message}`));
     log(report);
     if (!sources && process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, report);
     await (telegram ?? createTelegram(config)).send(messages);
@@ -83,7 +85,7 @@ export async function doctor(config, log = console.log, sources = liveSources(co
     }
   };
   let sample = null;
-  await check('GeckoTerminal new pools', true, async () => {
+  await check('Finding new coins (GeckoTerminal)', true, async () => {
     const pools = await sources.gecko.newPools(1);
     const pump = pools.filter((p) => config.discovery.dexIds.includes(p.dex));
     const dexes = [...new Set(pools.map((p) => p.dex))].join(', ');
@@ -99,32 +101,32 @@ export async function doctor(config, log = console.log, sources = liveSources(co
     return `usable fields: ${known.join(', ')}`;
   };
   if (config.enrichment.useGoPlus) {
-    await check('GoPlus security (established token)', true, security(sources.goplus, REFERENCE_MINT));
+    await check('Safety data for a well-known coin (GoPlus)', true, security(sources.goplus, REFERENCE_MINT));
   }
   if (config.enrichment.useRugCheck) {
-    await check('RugCheck (established token)', false, security(sources.rug, REFERENCE_MINT));
+    await check('Safety data for a well-known coin (RugCheck)', false, security(sources.rug, REFERENCE_MINT));
   }
   if (sample) {
-    await check('GeckoTerminal pool refresh', true, async () => {
+    await check('Refreshing a coin\'s price (GeckoTerminal)', true, async () => {
       const [p] = await sources.gecko.pools([sample.poolAddress]);
       if (!p) throw new Error('pool not returned');
       return `${p.symbol} price ${p.priceUsd}, liquidity ${p.liquidityUsd}, 1h buyers ${p.txns.h1.buyers}`;
     });
     if (config.enrichment.useGoPlus) {
       // Very new tokens may not be indexed yet, so this one is only a warning.
-      await check('GoPlus security (new token)', false, security(sources.goplus, sample.mint, [sample.poolAddress]));
+      await check('Safety data for a brand-new coin (GoPlus)', false, security(sources.goplus, sample.mint, [sample.poolAddress]));
     }
-    await check('GeckoTerminal token info', false, async () => {
+    await check('Extra coin details (GeckoTerminal)', false, async () => {
       const s = await sources.gecko.tokenInfo(sample.mint);
       return `top10 ${s.top10Pct}, creator ${s.creatorPct}`;
     });
-    await check('DexScreener fallback', false, async () => {
+    await check('Backup price source (DexScreener)', false, async () => {
       const pairs = await sources.dex.pairsForMints([sample.mint]);
       if (!pairs.length) throw new Error('no pairs for the sample token');
       return `${pairs.length} pair(s), dex ids: ${[...new Set(pairs.map((p) => p.dex))].join(', ')}`;
     });
   }
-  log(ok ? '\nRequired data sources are working.' : '\nA required data source failed. The bot will not trade on missing data.');
+  log(ok ? '\nGOOD: every data source the bot needs is working.' : '\nPROBLEM: a data source the bot needs is not working. The bot will not trade on missing data.');
   return ok;
 }
 

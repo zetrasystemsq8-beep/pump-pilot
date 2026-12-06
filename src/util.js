@@ -38,11 +38,30 @@ export function cleanText(value, max = 40) {
     .slice(0, max);
 }
 
+/** Like cleanText, but keeps round brackets so the bot's own explanations stay readable. */
+export function cleanSentence(value, max = 240) {
+  if (typeof value !== 'string') return '';
+  return value
+    .replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2066-\u2069]/g, '')
+    .replace(/[`|<>[\]*_#\\]/g, '')
+    .replace(/:\/\//g, ' ')
+    .trim()
+    .slice(0, max);
+}
+
 const ADDRESS = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
 export const isAddress = (v) => typeof v === 'string' && ADDRESS.test(v);
 
 export const dayKey = (ms) => new Date(ms).toISOString().slice(0, 10);
 export const usd = (v) => (isNum(v) ? `${v < 0 ? '-' : ''}$${Math.abs(v).toFixed(6)}` : 'n/a');
+/** Money for people: $1.00, $0.0123, $12,345. */
+export const plainUsd = (v) => {
+  if (!isNum(v)) return 'n/a';
+  const sign = v < 0 ? '-' : '';
+  const a = Math.abs(v);
+  if (a >= 1000) return `${sign}$${Math.round(a).toLocaleString('en-US')}`;
+  return `${sign}$${a.toFixed(a >= 1 ? 2 : 4)}`;
+};
 export const pct = (v) => (isNum(v) ? `${v >= 0 ? '+' : ''}${v.toFixed(2)}%` : 'n/a');
 export const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 

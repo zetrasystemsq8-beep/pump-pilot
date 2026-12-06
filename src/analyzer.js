@@ -1,4 +1,4 @@
-import { isNum, scale, clamp, round } from './util.js';
+import { isNum, scale, clamp, round, plainUsd } from './util.js';
 import { assessRisk } from './risk-manager.js';
 
 /**
@@ -86,12 +86,12 @@ export function analyzeToken({ snapshot, security = null, history = [], config }
 /** Cheap check that avoids spending API budget on obviously unsuitable tokens. */
 export function prefilter(snapshot, config) {
   const s = config.scoring;
-  if (!isNum(snapshot.priceUsd)) return 'price unavailable';
-  if (!isNum(snapshot.liquidityUsd)) return 'liquidity unavailable';
-  if (snapshot.liquidityUsd < s.minLiquidityUsd) return 'liquidity below minimum';
-  if (!isNum(snapshot.volume?.h1)) return 'volume unavailable';
-  if (snapshot.volume.h1 < s.minVolumeH1Usd) return 'volume below minimum';
+  if (!isNum(snapshot.priceUsd)) return 'no price available yet';
+  if (!isNum(snapshot.liquidityUsd)) return "cannot see how much money is in the coin's pool (liquidity)";
+  if (snapshot.liquidityUsd < s.minLiquidityUsd) return `too little money in the pool (liquidity): ${plainUsd(snapshot.liquidityUsd)}, the bot needs at least ${plainUsd(s.minLiquidityUsd)}`;
+  if (!isNum(snapshot.volume?.h1)) return 'cannot see how much of the coin was traded in the last hour (volume)';
+  if (snapshot.volume.h1 < s.minVolumeH1Usd) return `too little trading in the last hour (volume): ${plainUsd(snapshot.volume.h1)}, the bot needs at least ${plainUsd(s.minVolumeH1Usd)}`;
   const buyers = snapshot.txns?.h1?.buyers;
-  if (isNum(buyers) && buyers < s.minBuyersH1) return 'too few buyers';
+  if (isNum(buyers) && buyers < s.minBuyersH1) return `too few different buyers in the last hour: ${buyers}, the bot needs at least ${s.minBuyersH1}`;
   return null;
 }

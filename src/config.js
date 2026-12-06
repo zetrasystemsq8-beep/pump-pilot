@@ -40,7 +40,7 @@ const SCHEMA = {
   enrichment: {
     useGoPlus: bool, useRugCheck: bool, useGeckoTokenInfo: bool,
     maxGoPlusPerCycle: int(0, 100), maxRugCheckPerCycle: int(0, 100),
-    maxGeckoInfoPerCycle: int(0, 20), ttlMinutes: n(1), maxAgeForEntryMinutes: n(1),
+    maxGeckoInfoPerCycle: int(0, 20), ttlMinutes: n(1), maxAgeForEntryMinutes: n(1), retryIncompleteMinutes: n(1),
   },
   scoring: {
     weights: {
@@ -96,6 +96,12 @@ const SCHEMA = {
     },
   },
   recording: { enabled: bool, retainDays: int(1, 365) },
+  tracking: { enabled: bool, retainDays: int(1, 365) },
+  evaluation: {
+    minTrades: int(10, 100000), minLaterTrades: int(1, 100000), minProfitFactor: n(1),
+    maxDrawdownPct: n(1, 100), outOfSampleFraction: n(0.1, 0.9),
+    walkForwardWindows: int(2, 20), minPositiveWindows: int(1, 20),
+  },
 };
 
 function check(value, rule, path, errors) {

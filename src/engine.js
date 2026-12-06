@@ -34,7 +34,7 @@ function track(state, pool, now) {
   state.watchlist.tokens[pool.mint] = {
     mint: pool.mint, symbol: pool.symbol, name: pool.name, poolAddress: pool.poolAddress, dex: pool.dex,
     createdAt: pool.createdAt, addedAt: now, status: 'pending', evaluations: 0, missed: 0, failedBuys: 0,
-    liquidityUsd: pool.liquidityUsd, lastScore: null, lastReason: 'newly discovered', security: null, history: [],
+    liquidityUsd: pool.liquidityUsd, lastScore: null, lastReason: 'just found', security: null, history: [],
   };
 }
 
@@ -141,13 +141,13 @@ export async function runCycle({ state, sources, config, now }) {
       if (position.missedCycles >= config.exit.staleAfterMissedCycles
         && now - position.lastSeenAt >= config.exit.writeOffAfterMissedHours * 3600000) {
         writeOff(state, { id: `c${cycle}-writeoff-${position.mint}`, position, reason: 'no market data for too long', config, now });
-        event('positionClosed', `Written off ${position.symbol}: no market data. Result ${usd(position.realisedPnlUsd)}`);
-        note(position, 'write-off', 'market data gone');
+        event('positionClosed', `Written off ${position.symbol}: no price data for too long, so it counts as lost. Result ${usd(position.realisedPnlUsd)}`);
+        note(position, 'write-off', 'price data has been missing for too long');
       } else {
         if (position.missedCycles === config.exit.staleAfterMissedCycles) {
-          errors.push(`no market data for open position ${position.symbol}; it is now valued at zero`);
+          errors.push(`no price data for ${position.symbol}, a coin being held; it is now counted as worth zero until data returns`);
         }
-        note(position, 'hold', 'no market data: cannot trade');
+        note(position, 'hold', 'no price data this run, so nothing can be done');
       }
       continue;
     }
@@ -206,7 +206,7 @@ export async function runCycle({ state, sources, config, now }) {
     };
 
     if (!isNum(entry.createdAt) || now - entry.createdAt < config.scoring.minAgeMinutes * 60000) {
-      entry.lastReason = 'too young';
+      entry.lastReason = `too new: waiting until it is ${config.scoring.minAgeMinutes} minutes old`;
       remember(null);
       continue;
     }
@@ -224,24 +224,24 @@ export async function runCycle({ state, sources, config, now }) {
       continue;
     }
     if (!entry.security) {
-      entry.lastReason = 'waiting for holder and creator data';
+      entry.lastReason = 'waiting for information on who owns the coin and who created it';
       remember(null);
       continue;
     }
     entry.lastScore = analysis.score;
     if (analysis.verdict === 'reject') {
       remember(analysis.score);
-      setBack(`score ${analysis.score} below ${config.scoring.watchScore}`);
+      setBack(`quality score ${analysis.score}/100 is below the ${config.scoring.watchScore} needed to be watched`);
       continue;
     }
-    if (entry.status !== 'watch') event('tokenWatched', `Watching ${entry.symbol}: score ${analysis.score}, confidence ${Math.round(analysis.confidence * 100)}%`);
+    if (entry.status !== 'watch') event('tokenWatched', `Watching ${entry.symbol}: quality score ${analysis.score}/100, ${Math.round(analysis.confidence * 100)}% of the data visible`);
     entry.status = 'watch';
     entry.evaluations = 0;
     const blockers = entryBlockers({ entry, snapshot, analysis, config, now });
     entry.lastReason = blockers[0] ?? 'entry candidate';
     remember(analysis.score);
     if (blockers.length) note(entry, 'watch', blockers.join('; '));
-    else if (entry.failedBuys >= MAX_FAILED_BUYS) note(entry, 'watch', 'too many failed buy attempts');
+    else if (entry.failedBuys >= MAX_FAILED_BUYS) note(entry, 'watch', 'practice buys keep failing for this coin');
     else candidates.push({ entry, snapshot, analysis });
   }
 
@@ -256,7 +256,7 @@ export async function runCycle({ state, sources, config, now }) {
       continue;
     }
     if (opened >= config.sizing.maxNewPositionsPerCycle) {
-      note(entry, 'watch', 'per-run entry limit reached');
+      note(entry, 'watch', 'already bought the maximum number of coins for one run');
       continue;
     }
     const sizing = sizePosition({ state, snapshot, analysis, equityUsd: equity, config, solPriceUsd: sol });
@@ -267,7 +267,7 @@ export async function runCycle({ state, sources, config, now }) {
     }
     const id = `c${cycle}-buy-${entry.mint}`;
     const fill = simulateBuy({ snapshot, notionalUsd: sizing.sizeUsd, config, solPriceUsd: sol, tradeId: id });
-    const reason = `score ${analysis.score}, estimated round-trip cost ${sizing.roundTripCostPct.toFixed(1)}%`;
+    const reason = `quality score ${analysis.score}/100; buying and selling is expected to cost about ${sizing.roundTripCostPct.toFixed(1)}% in fees and slippage`;
     if (!fill.ok) {
       entry.failedBuys += 1;
       applyFailure(state, { id, side: 'buy', snapshot, fill, reason, config, now });
@@ -315,7 +315,7 @@ function executeExit({ state, position, snapshot, decision, config, now, cycle, 
   if (repeat) {
     if (now - position.unsellableSince >= config.exit.writeOffAfterMissedHours * 3600000) {
       writeOff(state, { id, position, reason: `unable to sell for too long: ${fill.reason}`, config, now });
-      event('positionClosed', `Written off ${position.symbol}: could not be sold. Result ${usd(position.realisedPnlUsd)}`);
+      event('positionClosed', `Written off ${position.symbol}: it could not be sold for too long, so it counts as lost. Result ${usd(position.realisedPnlUsd)}`);
     }
     return;
   }
@@ -326,7 +326,7 @@ function executeExit({ state, position, snapshot, decision, config, now, cycle, 
   if (!fill.ok) {
     if (fill.reason.startsWith('proceeds')) {
       writeOff(state, { id, position, reason: `${decision.reason}; remaining value below the network fee`, config, now });
-      event('positionClosed', `Written off ${position.symbol}: worth less than the fee. Result ${usd(position.realisedPnlUsd)}`);
+      event('positionClosed', `Written off ${position.symbol}: what is left is worth less than the fee to sell it. Result ${usd(position.realisedPnlUsd)}`);
       return;
     }
     if (decision.protective) position.pendingExit = { code: decision.code, reason: decision.reason };

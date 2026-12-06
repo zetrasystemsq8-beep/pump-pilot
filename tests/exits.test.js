@@ -12,9 +12,12 @@ const decide = (multiple, { over = {}, position: change = {}, cfg = config, secu
   return evaluateExit({ position, snapshot, analysis, config: cfg, now });
 };
 
-test('healthy position is held, even after days', () => {
+test('a healthy position is held, but not for longer than the maximum holding period', () => {
   assert.equal(decide(1.1).action, 'hold');
-  assert.equal(decide(1.1, { now: START + 10 * 86400000 }).action, 'hold');
+  assert.equal(decide(1.1, { now: START + 23 * 3600000 }).action, 'hold');
+  assert.equal(decide(1.1, { now: START + 25 * 3600000 }).code, 'max-holding', 'the default limit is 24 hours');
+  const unlimited = testConfig((c) => { c.exit.maxHoldingHours = null; });
+  assert.equal(decide(1.1, { cfg: unlimited, now: START + 10 * 86400000 }).action, 'hold');
 });
 
 test('stop-loss', () => {
@@ -68,11 +71,11 @@ test('entry needs observation, fresh safety data and calm momentum', () => {
   const history = [{ time: START - 600000, priceUsd: 0.0001, liquidityUsd: 45000, poolAddress: snapshot.poolAddress }];
   const check = (over = {}) => entryBlockers({ entry: { security: safeSecurity(), history }, snapshot, analysis, config, now: START, ...over });
   assert.deepEqual(check(), []);
-  assert.ok(check({ entry: { security: safeSecurity(), history: [] } }).includes('still observing'));
-  assert.match(check({ entry: { security: null, history } }).join(), /unavailable/);
-  assert.match(check({ entry: { security: safeSecurity({ fetchedAt: START - 3600000 * 5 }), history } }).join(), /stale/);
-  assert.match(check({ entry: { security: safeSecurity({ creatorPct: null }), history } }).join(), /creatorPct/);
-  assert.match(check({ snapshot: pool('A', 'T', { priceChange: { m5: 80, h1: 400 } }) }).join(), /chasing/);
+  assert.match(check({ entry: { security: safeSecurity(), history: [] } }).join(), /still observing/);
+  assert.match(check({ entry: { security: null, history } }).join(), /no information/);
+  assert.match(check({ entry: { security: safeSecurity({ fetchedAt: START - 3600000 * 5 }), history } }).join(), /too old/);
+  assert.match(check({ entry: { security: safeSecurity({ creatorPct: null }), history } }).join(), /creator/);
+  assert.match(check({ snapshot: pool('A', 'T', { priceChange: { m5: 80, h1: 400 } }) }).join(), /does not chase/);
   assert.match(check({ snapshot: pool('A', 'T', { priceUsd: 0.0002 }) }).join(), /jumped/);
 });
 

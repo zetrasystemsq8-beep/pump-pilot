@@ -43,8 +43,11 @@ export function parseTokenSecurity(body, mint, { poolAddresses = [], now = Date.
   let cluster = null;
   let byOwner = null;
   let smallestListed = null;
+  // Why the holder numbers are missing, so a report can say it instead of just "unknown".
+  let holderGap = null;
   const listed = Array.isArray(r.holders) ? r.holders : [];
-  if (listed.length) {
+  if (!listed.length) holderGap = 'no-holder-list';
+  else {
     const supply = num(r.total_supply);
     const all = listed.map((h) => ({ owner: h?.account || h?.token_account, tokenAccount: h?.token_account, share: holderShare(h, supply) }));
     if (all.every((h) => h.owner && h.share !== null)) {
@@ -62,6 +65,9 @@ export function parseTokenSecurity(body, mint, { poolAddresses = [], now = Date.
       top10Pct = Math.min(100, sum(shares.slice(0, 10)) + unseen);
       largestHolderPct = shares[0] ?? unseen;
       cluster = similarCluster(shares);
+    } else {
+      const unreadable = listed.some((h, i) => !all[i].owner || (all[i].share === null && (num(h?.balance) === null || num(h?.percent) === null)));
+      holderGap = unreadable ? 'unreadable' : 'disagree';
     }
   }
 
@@ -91,6 +97,7 @@ export function parseTokenSecurity(body, mint, { poolAddresses = [], now = Date.
     source: 'goplus',
     fetchedAt: now,
     top10Pct,
+    holderGap: top10Pct === null ? holderGap ?? 'unreadable' : null,
     largestHolderPct,
     creatorPct,
     creator,

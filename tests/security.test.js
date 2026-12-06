@@ -135,3 +135,42 @@ test('GoPlus data without a creator share leads to a buy once GeckoTerminal supp
   }
   assert.equal(state.positions.open.length, 1);
 });
+
+test('a missing holder list is explained, not just called unknown', () => {
+  const none = edit((r) => { r.holders = []; });
+  assert.equal(none.top10Pct, null);
+  assert.equal(none.holderGap, 'no-holder-list');
+  const clash = edit((r) => { r.holders[0].percent = '0.001'; });
+  assert.equal(clash.holderGap, 'disagree');
+  const unreadable = edit((r) => { delete r.holders[0].balance; delete r.holders[0].percent; });
+  assert.equal(unreadable.holderGap, 'unreadable');
+  assert.equal(parseTokenSecurity(bonk, mint).holderGap, null);
+});
+
+test('the buy blocker says why the top-10 share is unknown', async () => {
+  const { entryBlockers } = await import('../src/decision-engine.js');
+  const config = testConfig();
+  const snapshot = pool('A', 'WHY', { observedAt: START, createdAt: START - 60 * 60000 });
+  const entry = { security: safeSecurity({ top10Pct: null, holderGap: 'no-holder-list', fetchedAt: START }), history: [] };
+  const analysis = { verdict: 'eligible', score: 90, confidence: 1, ageHours: 1 };
+  const text = entryBlockers({ entry, snapshot, analysis, config, now: START }).join(' | ');
+  assert.match(text, /top 10 wallets \(the data provider has not published/);
+});
+
+test('missing facts are asked for again after a few minutes, not after half an hour', async () => {
+  let asked = 0;
+  const sources = {
+    goplus: { report: async () => { asked += 1; return safeSecurity({ source: 'goplus', top10Pct: 20, fetchedAt: START + 6 * 60000 }); } },
+    gecko: { tokenInfo: async () => assert.fail('GoPlus answered, so GeckoTerminal is not needed') },
+  };
+  const config = testConfig();
+  const current = safeSecurity({ source: 'goplus', top10Pct: null, holderGap: 'no-holder-list', fetchedAt: START });
+  const early = await fetchEnrichment({ requests: [request(current)], sources: { ...sources, gecko: { tokenInfo: async () => null } }, config, now: START + 60000, errors: [] });
+  assert.equal(asked, 0, 'too soon to ask again');
+  assert.equal(early.get(address('A'))?.top10Pct ?? null, null);
+  const later = await fetchEnrichment({ requests: [request(current)], sources, config, now: START + 6 * 60000, errors: [] });
+  assert.equal(asked, 1);
+  assert.equal(later.get(address('A')).top10Pct, 20);
+  assert.equal(later.get(address('A')).holderGap, null);
+  assert.equal(later.get(address('A')).fetchedAt, START + 6 * 60000);
+});
