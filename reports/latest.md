@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.120535 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120495 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,24 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 16 still being checked)
-- ACR: score 79 - score 79 / confidence 0.85 not eligible - 4ypWyqDsS4oc8QAv5xo8MSj5mx18PGUVLvffpy8C4QCt
-- MEMESTONK: score 79 - score 79 / confidence 0.85 not eligible - 6J6LyP2QQ7v3SmaacmMSD2XNQHX4aqzpDEsPLWgWdp14
-- ACR: score 73.28 - score 73.28 / confidence 0.85 not eligible - ZsSX4cj4Kn47W9Wq6NiQ6PqvwMbQk8YhLDvYpREpump
+## Watchlist (2 watched, 17 still being checked)
+- MEMESTONK: score 79.09 - score 79.09 / confidence 0.85 not eligible - 6J6LyP2QQ7v3SmaacmMSD2XNQHX4aqzpDEsPLWgWdp14
+- ACR: score 73.36 - score 73.36 / confidence 0.85 not eligible - ZsSX4cj4Kn47W9Wq6NiQ6PqvwMbQk8YhLDvYpREpump
 
-## This run (cycle 127)
-- New tokens discovered: 38
+## This run (cycle 128)
+- New tokens discovered: 39
 - REJECT-FOR-NOW Chigger: volume below minimum
 - REJECT-FOR-NOW lambo: liquidity below minimum
 - REJECT-FOR-NOW cap: liquidity below minimum
 - REJECT-FOR-NOW beast: volume below minimum
-- WATCH ACR: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT ACR: top 10 wallets hold 96.6%
 - REJECT-FOR-NOW SANITARY: liquidity below minimum
 - REJECT-FOR-NOW CHAROC: volume below minimum
-- REJECT Satoshi: liquidity down 100% from recent high
-- WATCH MEMESTONK: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH MEMESTONK: score 79.09 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW CEX: too few buyers
-- REJECT-FOR-NOW Jesus: score 41.83 below 65
-- WATCH ACR: score 73.28 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW Jesus: score 42.85 below 65
+- WATCH ACR: score 73.36 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW TOOTHPASTE: liquidity below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
