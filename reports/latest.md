@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.120942 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.121291 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,25 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 17 still being checked)
-- Jesus: score 70.31 - score 70.31 / confidence 0.85 not eligible - Gc5DtxMtSjq2R1VvWDdsE7WSZx2fiNsVP6GPCNjfVaZR
+## Watchlist (1 watched, 16 still being checked)
+- Jesus: score 70.96 - score 70.96 / confidence 0.85 not eligible - Gc5DtxMtSjq2R1VvWDdsE7WSZx2fiNsVP6GPCNjfVaZR
 
-## This run (cycle 143)
-- New tokens discovered: 34
+## This run (cycle 144)
+- New tokens discovered: 36
 - REJECT-FOR-NOW CHAROC: volume below minimum
-- REJECT-FOR-NOW ACR: score 46.29 below 65
 - REJECT-FOR-NOW ACR: volume below minimum
-- REJECT-FOR-NOW CHUCHU: score 40.83 below 65
-- REJECT ACR: liquidity down 100% from recent high
+- REJECT-FOR-NOW ACR: volume below minimum
+- REJECT-FOR-NOW CHUCHU: score 52.48 below 65
 - REJECT-FOR-NOW QRL: volume below minimum
 - REJECT-FOR-NOW DOGE PAID: too few buyers
-- REJECT-FOR-NOW Q6900: score 63.14 below 65
-- WATCH Jesus: score 70.31 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +190.18% in 1h
-- REJECT-FOR-NOW Drone: score 54.04 below 65
-- REJECT-FOR-NOW MrBeast: score 58.23 below 65
-- REJECT PIG-1: liquidity down 100% from recent high
-- REJECT-FOR-NOW Qbag: score 36 below 65
-- REJECT-FOR-NOW ANTS: too few buyers
+- REJECT-FOR-NOW Q6900: score 63.19 below 65
+- WATCH Jesus: score 70.96 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +258.16% in 1h
+- REJECT Drone: liquidity down 100% from recent high
+- REJECT-FOR-NOW MrBeast: score 58.2 below 65
+- REJECT-FOR-NOW Qbag: score 37.79 below 65
+- REJECT ANTS: liquidity down 100% from recent high
 - REJECT-FOR-NOW JTTW: volume below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
