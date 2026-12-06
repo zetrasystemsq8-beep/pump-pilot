@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.122189 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.122671 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,28 +33,29 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (6 watched, 14 still being checked)
-- クマ: score 81.04 - required safety data unknown: top10Pct - 6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9
-- QAURA: score 79 - score 79 / confidence 0.85 not eligible - 71YVMnoMZYuQtRkTr88VR6mrmnQPkw3d7z3DREDr4nhV
-- ELFONT: score 74.37 - score 74.37 / confidence 0.9625 not eligible - 12rdyDnQLtMpBBA4wZ3S8RTMynZpQHuYUW8Z3USP6kFQ
+## Watchlist (8 watched, 12 still being checked)
+- Colossus 2: score 85 - required safety data unknown: top10Pct - 5xiCdtMVp8VCAPeXP6dgHZrzg5s3Ck8xrWGMUHJfAgdy
+- クマ: score 85 - required safety data unknown: top10Pct - HAw2FEpWLreGTZV3EZ7JvCouienZvSbo7XZPVFoce8e
+- クマ: score 80.82 - required safety data unknown: top10Pct - 6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9
 - クマ: score 73 - score 73 / confidence 0.85 not eligible - QZ8p5Ef1bCfzxxnrDHDKwYwftfunC74hwJ2YurMonPj
-- 黄仁勋: score 70.19 - score 70.19 / confidence 0.85 not eligible - 8yg7P9wEV6am9xQpXKfsxhVymkkAtFkBCbJyUcRszreG
-- DOPAMEME: score 66.43 - score 66.43 / confidence 0.85 not eligible - 5iACbu7nhXQEQuRiBH9ykHYR8XPq4HGxe8qM25ur8Eu2
+- QAURA: score 73 - score 73 / confidence 0.85 not eligible - 71YVMnoMZYuQtRkTr88VR6mrmnQPkw3d7z3DREDr4nhV
+- 黄仁勋: score 71.54 - score 71.54 / confidence 0.85 not eligible - 8yg7P9wEV6am9xQpXKfsxhVymkkAtFkBCbJyUcRszreG
+- DOPAMEME: score 66.51 - score 66.51 / confidence 0.85 not eligible - 5iACbu7nhXQEQuRiBH9ykHYR8XPq4HGxe8qM25ur8Eu2
+- クマ: score 66.44 - score 66.44 / confidence 0.85 not eligible - C9cpchGAjYEqvfqw4MkU7BHLM7MVheT5zrG1772dPxT
 
-## This run (cycle 226)
-- New tokens discovered: 38
-- WATCH ELFONT: score 74.37 / confidence 0.9625 not eligible
-- REJECT-FOR-NOW SI: too few buyers
+## This run (cycle 227)
+- New tokens discovered: 36
+- REJECT-FOR-NOW ELFONT: volume below minimum
+- REJECT-FOR-NOW SI: volume below minimum
 - WATCH クマ: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH クマ: required safety data unknown: top10Pct; already ran too far +185.79% in 1h
-- REJECT-FOR-NOW クマ: score 62.8 below 65
-- WATCH DOPAMEME: score 66.43 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH クマ: required safety data unknown: top10Pct; already ran too far +205.89% in 1h
+- WATCH クマ: score 66.44 / confidence 0.85 not eligible; required safety data unknown: top10Pct; price jumped since the last check
+- WATCH DOPAMEME: score 66.51 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW FACELESS: volume below minimum
 - REJECT-FOR-NOW $BWIZ: volume below minimum
-- WATCH QAURA: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH 黄仁勋: score 70.19 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-
-## Warnings
-- enrichment: goplus: too many requests
+- WATCH QAURA: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH 黄仁勋: score 71.54 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH Colossus 2: required safety data unknown: top10Pct
+- WATCH クマ: required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
