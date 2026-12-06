@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.122225 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.122236 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,29 +33,26 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (6 watched, 11 still being checked)
-- Bugles Cat: score 81.52 - required safety data unknown: top10Pct - HifvzNcsCxkxYC3N8brtPNksi41LWDmra5y1Hg1XowLQ
+## Watchlist (6 watched, 14 still being checked)
+- Bugles Cat: score 81.45 - required safety data unknown: top10Pct - HifvzNcsCxkxYC3N8brtPNksi41LWDmra5y1Hg1XowLQ
 - クマ: score 79 - score 79 / confidence 0.85 not eligible - HAw2FEpWLreGTZV3EZ7JvCouienZvSbo7XZPVFoce8e
 - クマ: score 79 - score 79 / confidence 0.85 not eligible - EUhia1F6KwAeCLJqpmUjCt42CeGtz6fsvsfGAunATic
 - MOTES: score 79 - score 79 / confidence 0.85 not eligible - A9DsPRu4gTULUPzVqNiZT84LEHUER4nXJpgoyTn9iMZY
-- QAURA: score 72.97 - score 72.97 / confidence 0.85 not eligible - 71YVMnoMZYuQtRkTr88VR6mrmnQPkw3d7z3DREDr4nhV
-- G20USA: score 71.76 - score 71.76 / confidence 0.85 not eligible - F7aZRJHDhexcnbYUZFYxh7ZF695tTZczZds4S3RAEMHy
+- QAURA: score 72.95 - score 72.95 / confidence 0.85 not eligible - 71YVMnoMZYuQtRkTr88VR6mrmnQPkw3d7z3DREDr4nhV
+- G20USA: score 72.05 - score 72.05 / confidence 0.85 not eligible - F7aZRJHDhexcnbYUZFYxh7ZF695tTZczZds4S3RAEMHy
 
-## This run (cycle 233)
-- New tokens discovered: 29
+## This run (cycle 234)
+- New tokens discovered: 10
 - REJECT-FOR-NOW ELFONT: volume below minimum
-- REJECT-FOR-NOW SI: volume below minimum
 - REJECT-FOR-NOW DOPAMEME: volume below minimum
 - REJECT-FOR-NOW FACELESS: volume below minimum
 - REJECT-FOR-NOW $BWIZ: volume below minimum
-- WATCH QAURA: score 72.97 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT 黄仁勋: liquidity down 100% from recent high
+- WATCH QAURA: score 72.95 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - WATCH クマ: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH Bugles Cat: required safety data unknown: top10Pct; already ran too far +199.13% in 1h
+- WATCH Bugles Cat: required safety data unknown: top10Pct; already ran too far +202.06% in 1h
 - WATCH クマ: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - WATCH MOTES: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT 英伟达: liquidity down 100% from recent high
-- WATCH G20USA: score 71.76 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH G20USA: score 72.05 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW chartup: volume below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
