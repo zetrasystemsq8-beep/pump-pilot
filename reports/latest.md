@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.117295 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.117463 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,21 +33,20 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (0 watched, 20 still being checked)
-- empty
+## Watchlist (1 watched, 18 still being checked)
+- CALLING: score 79 - score 79 / confidence 0.85 not eligible - 14q2V6izt5rAExmh6nRPQUWEyf8MLAYbvWsezESm3YvZ
 
-## This run (cycle 110)
+## This run (cycle 111)
 - New tokens discovered: 35
 - REJECT-FOR-NOW m pie: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW $cheepe: liquidity below minimum
 - REJECT-FOR-NOW PSY: volume below minimum
 - REJECT-FOR-NOW PI: liquidity below minimum
-- REJECT-FOR-NOW Cornell: liquidity below minimum
-- REJECT-FOR-NOW $CRYPE: liquidity below minimum
-- REJECT-FOR-NOW Manedithy: liquidity below minimum
-- REJECT-FOR-NOW ZCAT: liquidity below minimum
 - REJECT-FOR-NOW $SANTA: liquidity below minimum
 - REJECT-FOR-NOW wind: liquidity below minimum
+- REJECT-FOR-NOW P=NIS: score 63.81 below 65
+- REJECT CALLING: liquidity down 100% from recent high
+- WATCH CALLING: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
