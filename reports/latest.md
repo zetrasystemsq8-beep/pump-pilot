@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.059896
 - Realised P/L after those fees: -$0.072971
-- A real token account also needs about $0.125519 refundable rent per open position ($0.251037 for the current positions)
+- A real token account also needs about $0.125583 refundable rent per open position ($0.251167 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -34,27 +34,27 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - Buffett: price -97.82%, cost $0.002028, unrealised -$0.002028, score 29.88 [exit pending] - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
 - クマ: price +60.08%, cost $0.004598, unrealised -$0.004598, score 19.76 [exit pending] - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
 
-## Watchlist (4 watched, 13 still being checked)
+## Watchlist (4 watched, 12 still being checked)
 - SI: score 85 - required safety data unknown: top10Pct - 3jDFnXYgUmirmezBGvioWCtUX8UuafqeQrUVoy4SG4f5
-- Musk: score 82.02 - required safety data unknown: top10Pct - As6AFuTwfU6DYpBdnPzUa4mFFxbg4VmdZAaibggykxhQ
+- Musk: score 81.6 - required safety data unknown: top10Pct - As6AFuTwfU6DYpBdnPzUa4mFFxbg4VmdZAaibggykxhQ
 - QRL: score 73 - score 73 / confidence 0.85 not eligible - BA5ojS3LpcVsM2EBNJk2bdGtbcuD88pKbyT6kypQgJUC
-- Hare: score 73 - score 73 / confidence 0.85 not eligible - Fk8X6nQKMvS3Ljw1RWKVdbiRLfxZ3Cmb9rh2qtGhYUbt
+- Clavicular: score 70.17 - score 70.17 / confidence 0.85 not eligible - 6cDH1hpMAnoB8U69aVhnsQ9Dj49L8CoFK2qau59R5RPc
 
-## This run (cycle 336)
+## This run (cycle 337)
 - New tokens discovered: 36
 - SELL Buffett: stop-loss at -99.98%
 - SELL クマ: liquidity fell 100%
 - WATCH QRL: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH Hare: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT Hare: liquidity down 100% from recent high
 - WATCH SI: required safety data unknown: top10Pct
-- REJECT-FOR-NOW QTC: score 53.17 below 65
-- REJECT-FOR-NOW P=NIS: score 59.55 below 65
-- WATCH Musk: required safety data unknown: top10Pct; spiking, not chasing +25.52% in 5m; already ran too far +179.31% in 1h
-- REJECT SpaceX: liquidity down 88% from recent high
-- REJECT-FOR-NOW CAT: score 63.67 below 65
-- REJECT CAT: top 10 wallets hold 100.0%; one wallet holds 99.5%; liquidity down 42% from recent high
-- REJECT PQB: liquidity down 36% from recent high
+- REJECT-FOR-NOW QTC: score 55.79 below 65
+- REJECT-FOR-NOW P=NIS: score 59.71 below 65
+- WATCH Musk: required safety data unknown: top10Pct; already ran too far +196.08% in 1h; price jumped since the last check
+- REJECT CAT: liquidity down 100% from recent high
+- WATCH Clavicular: score 70.17 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +347.93% in 1h
 - REJECT-FOR-NOW Saskia: volume below minimum
+- REJECT Clavicular: liquidity down 100% from recent high
+- REJECT attentionho: top 10 wallets hold 47.3%
 
 ## Warnings
 - enrichment: goplus: too many requests
