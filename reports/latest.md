@@ -25,33 +25,30 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.059896
 - Realised P/L after those fees: -$0.072971
-- A real token account also needs about $0.126154 refundable rent per open position ($0.252308 for the current positions)
+- A real token account also needs about $0.126028 refundable rent per open position ($0.252055 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
 
 ## Open positions
-- Buffett: price -97.82%, cost $0.002028, unrealised -$0.002028, score 29.85 [exit pending] - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
-- クマ: price +60.08%, cost $0.004598, unrealised -$0.004598, score 19.74 [exit pending] - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
+- Buffett: price -97.82%, cost $0.002028, unrealised -$0.002028, score 29.84 [exit pending] - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
+- クマ: price +60.08%, cost $0.004598, unrealised -$0.004598, score 19.73 [exit pending] - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
 
 ## Watchlist (1 watched, 17 still being checked)
-- Clavicular: score 66.83 - score 66.83 / confidence 0.85 not eligible - hGpuA2SUdW5ric3stbGPBKC7354hAkFP8ruZipjgAic
+- GAYTES: score 79 - score 79 / confidence 0.85 not eligible - C6nBhDj9DjexUm8q9Jy49EcKbRsATt5jSM7X6FUmYg7g
 
-## This run (cycle 340)
-- New tokens discovered: 23
+## This run (cycle 341)
+- New tokens discovered: 34
 - SELL Buffett: stop-loss at -99.98%
 - SELL クマ: liquidity fell 100%
-- REJECT QRL: top 10 wallets hold 92.6%
 - REJECT-FOR-NOW SI: score 54.54 below 65
-- REJECT-FOR-NOW QTC: score 58.53 below 65
-- REJECT Clavicular: top 10 wallets hold 85.2%
+- REJECT-FOR-NOW QTC: score 51.01 below 65
 - REJECT-FOR-NOW Saskia: volume below minimum
-- WATCH Clavicular: score 66.83 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +724.81% in 1h
+- REJECT Clavicular: top 10 wallets hold 96.9%
 - REJECT-FOR-NOW YELLOWS: volume below minimum
-- REJECT-FOR-NOW Clavicular: score 52.88 below 65
-- REJECT-FOR-NOW Tolean: liquidity below minimum
-
-## Warnings
-- enrichment: goplus: too many requests
+- REJECT-FOR-NOW Clavicular: score 52.85 below 65
+- REJECT Tolean: liquidity down 49% from recent high
+- WATCH GAYTES: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW DERP: liquidity below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
