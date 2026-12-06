@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.120692 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120973 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,28 +33,27 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (6 watched, 13 still being checked)
-- Pikachu: score 80.93 - required safety data unknown: top10Pct - 2S6MYmaUx6CZmgUWh26Ciuwo8J2LFfx4aPpZxsJSrW5Q
-- robot cat: score 80.19 - required safety data unknown: top10Pct - 14qAxqzXKKR7ykd7vdU8sLydotnrePgyttpPSJYsxd4R
-- 🐸土豪蛙: score 79 - score 79 / confidence 0.85 not eligible - 4gbGAX4AM1sHF35FT9XvH4RafXe25o67hBs6acGnWu1a
-- Democat: score 75.45 - score 75.45 / confidence 0.85 not eligible - CfD2x4F4eidus84aNaHQek8tJHyZwEJPeZeXVQV6ghFb
-- SCUM: score 74.4 - score 74.4 / confidence 0.9625 not eligible - 7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq
+## Watchlist (5 watched, 13 still being checked)
+- Pikachu: score 81.44 - required safety data unknown: top10Pct - 2S6MYmaUx6CZmgUWh26Ciuwo8J2LFfx4aPpZxsJSrW5Q
+- robot cat: score 81.24 - required safety data unknown: top10Pct - 14qAxqzXKKR7ykd7vdU8sLydotnrePgyttpPSJYsxd4R
+- MH370: score 80.51 - required safety data unknown: top10Pct - 3tGzFGaos4HEHj4uhapXaVhRdRcLPwgqyteVYtN2NPCE
+- Democat: score 76.21 - score 76.21 / confidence 0.85 not eligible - CfD2x4F4eidus84aNaHQek8tJHyZwEJPeZeXVQV6ghFb
 - Tesla: score 73 - score 73 / confidence 0.85 not eligible - 6fdHxcEGqbAcMYYUkAWfsEWMbhAerQYytdu8dDDdKzT
 
-## This run (cycle 197)
-- New tokens discovered: 36
+## This run (cycle 198)
+- New tokens discovered: 31
 - REJECT-FOR-NOW Pikachu: volume below minimum
 - REJECT-FOR-NOW MOTES: score 57.15 below 65
-- WATCH 🐸土豪蛙: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +347.00% in 1h
-- WATCH Pikachu: required safety data unknown: top10Pct; already ran too far +172.19% in 1h
-- REJECT-FOR-NOW STONK: score 62.51 below 65
-- WATCH SCUM: score 74.4 / confidence 0.9625 not eligible
-- WATCH Democat: score 75.45 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +182.30% in 1h
-- REJECT SCUM: liquidity down 39% from recent high
+- REJECT 🐸土豪蛙: top 10 wallets hold 69.2%
+- WATCH Pikachu: required safety data unknown: top10Pct; already ran too far +171.86% in 1h
+- REJECT-FOR-NOW STONK: score 63.59 below 65
+- REJECT SCUM: liquidity down 48% from recent high
+- WATCH Democat: score 76.21 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +198.12% in 1h
 - REJECT-FOR-NOW kittylick: volume below minimum
 - WATCH Tesla: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - WATCH robot cat: required safety data unknown: top10Pct
-- REJECT-FOR-NOW FEPE: score 59.65 below 65
+- REJECT-FOR-NOW FEPE: score 62.17 below 65
+- WATCH MH370: required safety data unknown: top10Pct
 
 ## Warnings
 - enrichment: goplus: too many requests
