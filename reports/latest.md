@@ -25,41 +25,35 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.059896
 - Realised P/L after those fees: -$0.072971
-- A real token account also needs about $0.126426 refundable rent per open position ($0.252853 for the current positions)
+- A real token account also needs about $0.126186 refundable rent per open position ($0.252372 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
 
 ## Open positions
-- Buffett: price -97.82%, cost $0.002028, unrealised -$0.002028, score 30.06 [exit pending] - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
-- クマ: price +60.08%, cost $0.004598, unrealised -$0.004598, score 57.71 [exit pending] - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
+- Buffett: price -97.82%, cost $0.002028, unrealised -$0.002028, score 30.05 [exit pending] - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
+- クマ: price +60.08%, cost $0.004598, unrealised -$0.004598, score 56.75 [exit pending] - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
 
-## Watchlist (8 watched, 12 still being checked)
-- Suzy: score 80.41 - required safety data unknown: top10Pct - AL4VhNHt4gkCWnaTY5ERASgTLiK2GaDgtTANg8XYb1X6
-- Democat: score 79.67 - score 79.67 / confidence 0.85 not eligible - 6dUMPvX1zjYB3gjTAxsysVNAy4MRMpNVmU5mNAxpoSYo
+## Watchlist (5 watched, 12 still being checked)
+- Nasduck: score 80.45 - required safety data unknown: top10Pct - 92cwxmpFornLpSSRF193HnaeGgJmNRCajAhrWFuACyWB
 - MOTES: score 79 - score 79 / confidence 0.85 not eligible - 9VFmC2fSTduTWjgBiudAmBdkBWRMQKmNP4a74EFx7BT9
 - ACR: score 79 - score 79 / confidence 0.85 not eligible - RCfdXQsoEiqiAEzZMTndfSPZRZ7ErpQxDav3BrXEwbn
-- Nasduck: score 78.51 - score 78.51 / confidence 0.85 not eligible - 92cwxmpFornLpSSRF193HnaeGgJmNRCajAhrWFuACyWB
-- PMC: score 76.36 - score 76.36 / confidence 0.85 not eligible - 7KgxCSJQkyRyxDYrsAmXGVqvDvyFyxj33PUxB1Vgqam4
-- miao: score 75.16 - score 75.16 / confidence 0.85 not eligible - zCN7AhfJUkGZbsFCjqFk3LZedVYXa4azjHggLnPt25U
-- RABBIT: score 67.43 - score 67.43 / confidence 0.85 not eligible - 9x132veg4JJpgAbxPSdjeo4Hv7PJKhSAw8wBsgx9gZXn
+- miao: score 75.07 - score 75.07 / confidence 0.85 not eligible - zCN7AhfJUkGZbsFCjqFk3LZedVYXa4azjHggLnPt25U
+- RABBIT: score 67.39 - score 67.39 / confidence 0.85 not eligible - 9x132veg4JJpgAbxPSdjeo4Hv7PJKhSAw8wBsgx9gZXn
 
-## This run (cycle 316)
-- New tokens discovered: 32
+## This run (cycle 317)
+- New tokens discovered: 33
 - SELL Buffett: stop-loss at -99.98%
 - SELL クマ: liquidity fell 100%
 - REJECT-FOR-NOW BIBI: liquidity below minimum
 - REJECT-FOR-NOW Clavicular: volume below minimum
-- WATCH PMC: score 76.36 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH miao: score 75.16 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +235.19% in 1h
-- WATCH Suzy: required safety data unknown: top10Pct; already ran too far +243.72% in 1h
-- WATCH Democat: score 79.67 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT PMC: creator holds 58.7%; top 10 wallets hold 71.4%
+- WATCH miao: score 75.07 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +238.78% in 1h
+- REJECT Suzy: top 10 wallets hold 64.5%
+- REJECT Democat: liquidity down 100% from recent high
 - WATCH MOTES: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - WATCH ACR: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH Nasduck: score 78.51 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH RABBIT: score 67.43 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-
-## Warnings
-- enrichment: goplus: too many requests
+- WATCH Nasduck: required safety data unknown: top10Pct
+- WATCH RABBIT: score 67.39 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
