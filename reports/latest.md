@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.120769 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120908 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,32 +33,30 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (9 watched, 9 still being checked)
+## Watchlist (8 watched, 12 still being checked)
 - PMC: score 81.36 - required safety data unknown: top10Pct - GsvpMGzbi1HYsfFerGC2FUi1gV1emLhfCkWKSytKVCtU
 - 🐸土豪蛙: score 79 - score 79 / confidence 0.85 not eligible - BxgdA91KFLsQLsh26uCZXEkom2rsCVdpAVBKM4eviTeQ
 - クマ: score 79 - score 79 / confidence 0.85 not eligible - QZ8p5Ef1bCfzxxnrDHDKwYwftfunC74hwJ2YurMonPj
-- クマ: score 75.39 - score 75.39 / confidence 0.85 not eligible - 6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9
-- Jesus: score 73.13 - score 73.13 / confidence 0.85 not eligible - D5sfLLSS7vkZBi4iDnLDP9s1kVJj2foagK1beZuhSt4C
+- Jesus: score 75.61 - score 75.61 / confidence 0.85 not eligible - D5sfLLSS7vkZBi4iDnLDP9s1kVJj2foagK1beZuhSt4C
+- クマ: score 75.37 - score 75.37 / confidence 0.85 not eligible - 6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9
 - ELFONT: score 73 - score 73 / confidence 0.85 not eligible - 12rdyDnQLtMpBBA4wZ3S8RTMynZpQHuYUW8Z3USP6kFQ
-- SI: score 67.72 - score 67.72 / confidence 0.85 not eligible - 7dVFmZCaE2SqmD4dMP5XaF3R5uQfjrK8hL45uDJuyzVV
-- クマ: score 66.31 - score 66.31 / confidence 0.85 not eligible - EUCUzbZ8sjh8MogixpmotwcKAcRab8wqA2KNb1vo2SnS
-- クマ: score 65.78 - score 65.78 / confidence 0.85 not eligible - C9cpchGAjYEqvfqw4MkU7BHLM7MVheT5zrG1772dPxT
+- クマ: score 65.74 - score 65.74 / confidence 0.85 not eligible - EUCUzbZ8sjh8MogixpmotwcKAcRab8wqA2KNb1vo2SnS
+- SI: score 65.47 - score 65.47 / confidence 0.85 not eligible - 7cds3B2onDUWdLj417v2mu5aAN3kMfWVDUHznvNdPKC7
 
-## This run (cycle 219)
-- New tokens discovered: 35
+## This run (cycle 220)
+- New tokens discovered: 18
 - WATCH ELFONT: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW SI: score 57.69 below 65
+- REJECT-FOR-NOW SI: score 57.71 below 65
 - WATCH PMC: required safety data unknown: top10Pct; already ran too far +205.63% in 1h
-- REJECT-FOR-NOW SI: score 64.75 below 65
-- WATCH 🐸土豪蛙: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +350.65% in 1h
-- WATCH Jesus: score 73.13 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +30.39% in 5m; already ran too far +1925.41% in 1h; pri
+- WATCH SI: score 65.47 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +531.22% in 1h
+- WATCH 🐸土豪蛙: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +386.44% in 1h
+- WATCH Jesus: score 75.61 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +21.20% in 5m; already ran too far +2353.01% in 1h
 - WATCH クマ: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH SI: score 67.72 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +77.73% in 5m; already ran too far +758.17% in 1h; pric
-- WATCH クマ: score 75.39 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT G20USA: liquidity down 32% from recent high
-- WATCH クマ: score 66.31 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +41.02% in 5m; already ran too far +287.44% in 1h; pric
-- WATCH クマ: score 65.78 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +56.62% in 5m; already ran too far +508.87% in 1h; pric
-- REJECT PICOLAS: creator holds 85.8%
+- REJECT-FOR-NOW SI: score 58.77 below 65
+- WATCH クマ: score 75.37 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH クマ: score 65.74 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +63.97% in 5m; already ran too far +534.78% in 1h; pric
+- REJECT-FOR-NOW クマ: score 64.17 below 65
+- REJECT-FOR-NOW SI: score 61.04 below 65
 
 ## Warnings
 - enrichment: goplus: too many requests
