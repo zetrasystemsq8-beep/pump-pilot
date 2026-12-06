@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.117089 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.116932 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,20 +33,28 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 18 still being checked)
+## Watchlist (2 watched, 17 still being checked)
 - MOTES: score 85 - required safety data unknown: top10Pct - 6iyQq3gWCYKdPM42r3hV35r2XjFjhK6p21HZ2rey7kpi
-- MEMESTONK: score 76.58 - score 76.58 / confidence 0.85 not eligible - MCruKSGKrSZ3YbPBKaNBS2YUzrKRj9jvCsynsEwkpRK
+- MEMESTONK: score 77.57 - score 77.57 / confidence 0.85 not eligible - MCruKSGKrSZ3YbPBKaNBS2YUzrKRj9jvCsynsEwkpRK
 
-## This run (cycle 114)
-- New tokens discovered: 37
+## This run (cycle 115)
+- New tokens discovered: 35
 - REJECT-FOR-NOW m pie: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW $cheepe: liquidity below minimum
 - REJECT-FOR-NOW PSY: volume below minimum
 - REJECT-FOR-NOW PI: liquidity below minimum
 - REJECT-FOR-NOW $SANTA: liquidity below minimum
-- WATCH MEMESTONK: score 76.58 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH MEMESTONK: score 77.57 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - WATCH MOTES: required safety data unknown: top10Pct
 - REJECT-FOR-NOW Chigger: volume below minimum
+- REJECT-FOR-NOW AI: score 59.8 below 65
+- REJECT-FOR-NOW lambo: liquidity below minimum
+- REJECT-FOR-NOW Satoshi: score 58.63 below 65
+- REJECT-FOR-NOW cap: liquidity below minimum
+- REJECT guy: liquidity down 41% from recent high
+
+## Warnings
+- enrichment: goplus: too many requests
 
 Data: GeckoTerminal, DexScreener and GoPlus.
