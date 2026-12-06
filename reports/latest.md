@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.120590 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120242 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,12 +33,12 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 16 still being checked)
-- $SUSDUCK: score 81.63 - required safety data unknown: top10Pct - 2wS1i1VYQ3ZQEz49TRRqQET93e7yZKippWYh8jVWSPhh
-- MEMESTONK: score 79.43 - score 79.43 / confidence 0.85 not eligible - 9jdBW8BKABLNycAkmRsvzL7YzTMPYurCydQ3DPbiQKNG
-- P=NIS: score 69.87 - score 69.87 / confidence 0.85 not eligible - 5dgP1oENohucGND3HCZUany3xoUKdj7nodUb7zd8CkYg
+## Watchlist (3 watched, 17 still being checked)
+- $SUSDUCK: score 80.36 - required safety data unknown: top10Pct - 2wS1i1VYQ3ZQEz49TRRqQET93e7yZKippWYh8jVWSPhh
+- MEMESTONK: score 79.71 - score 79.71 / confidence 0.85 not eligible - 9jdBW8BKABLNycAkmRsvzL7YzTMPYurCydQ3DPbiQKNG
+- P=NIS: score 69.91 - score 69.91 / confidence 0.85 not eligible - 5dgP1oENohucGND3HCZUany3xoUKdj7nodUb7zd8CkYg
 
-## This run (cycle 152)
+## This run (cycle 153)
 - New tokens discovered: 35
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
@@ -46,14 +46,18 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - REJECT-FOR-NOW QRL: volume below minimum
 - REJECT-FOR-NOW DOGE PAID: volume below minimum
 - REJECT-FOR-NOW Q6900: volume below minimum
-- REJECT-FOR-NOW Qbag: score 39.19 below 65
+- REJECT-FOR-NOW Qbag: score 39.78 below 65
 - REJECT-FOR-NOW JTTW: volume below minimum
-- WATCH $SUSDUCK: required safety data unknown: top10Pct; already ran too far +194.84% in 1h
-- WATCH P=NIS: score 69.87 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +268.53% in 1h
-- WATCH MEMESTONK: score 79.43 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW FIGHT: score 55.53 below 65
+- WATCH $SUSDUCK: required safety data unknown: top10Pct; already ran too far +245.54% in 1h
+- WATCH P=NIS: score 69.91 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +270.91% in 1h
+- WATCH MEMESTONK: score 79.71 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW FIGHT: score 58.36 below 65
 - REJECT-FOR-NOW $Pussy: volume below minimum
-- REJECT CALL: liquidity down 100% from recent high
-- REJECT-FOR-NOW CAT: score 61.24 below 65
+- REJECT-FOR-NOW CAT: score 60.64 below 65
+- REJECT-FOR-NOW Datacat: score 56.95 below 65
+- REJECT-FOR-NOW Jesus: score 60.71 below 65
+
+## Warnings
+- enrichment: goplus: too many requests
 
 Data: GeckoTerminal, DexScreener and GoPlus.
