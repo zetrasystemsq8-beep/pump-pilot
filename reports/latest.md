@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.122522 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.123024 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,23 +33,24 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (5 watched, 15 still being checked)
-- ACR: score 84.74 - required safety data unknown: top10Pct - AAx74LqAkprpuHeKFr7pRLXHdxuzK7hA8qFNrDWNTY8
-- 英伟达: score 81.54 - required safety data unknown: top10Pct - Gc6JLTQRnRqPNSMQmyypDLumfrgxHeEYSLsNaixhvTNB
+## Watchlist (5 watched, 14 still being checked)
+- ACR: score 85 - required safety data unknown: top10Pct - AAx74LqAkprpuHeKFr7pRLXHdxuzK7hA8qFNrDWNTY8
+- 英伟达: score 82.62 - required safety data unknown: top10Pct - Gc6JLTQRnRqPNSMQmyypDLumfrgxHeEYSLsNaixhvTNB
 - HIGH: score 79 - score 79 / confidence 0.85 not eligible - GTjndasP2zBWvhNTYFYihHYe4VJEUfUWxqdGq9YGYt8
-- QRL: score 72.6 - score 72.6 / confidence 0.85 not eligible - BZg2E3UuTMJr2yJJzVqYjdfW8nDmx85CQBb7MYLaxaiJ
-- Suzy: score 65.34 - score 65.34 / confidence 0.85 not eligible - 9Znmo42NMndCotb8ai5vRaQaN1DDJREnDaJcVHzDUzL3
+- QRL: score 75.31 - score 75.31 / confidence 0.85 not eligible - BZg2E3UuTMJr2yJJzVqYjdfW8nDmx85CQBb7MYLaxaiJ
+- Suzy: score 65.31 - score 65.31 / confidence 0.85 not eligible - 9Znmo42NMndCotb8ai5vRaQaN1DDJREnDaJcVHzDUzL3
 
-## This run (cycle 243)
-- New tokens discovered: 20
+## This run (cycle 244)
+- New tokens discovered: 28
 - WATCH 英伟达: required safety data unknown: top10Pct
-- WATCH QRL: score 72.6 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +28.92% in 5m; already ran too far +1702.41% in 1h; pric
+- WATCH QRL: score 75.31 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +26.77% in 5m; already ran too far +2191.87% in 1h; pri
 - WATCH HIGH: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW PEDOGE: volume below minimum
 - REJECT-FOR-NOW sol: liquidity below minimum
-- WATCH Suzy: score 65.34 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +28.52% in 5m; price jumped since the last check
+- WATCH Suzy: score 65.31 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +171.96% in 1h
 - REJECT-FOR-NOW SAH: volume below minimum
 - WATCH ACR: required safety data unknown: top10Pct
-- REJECT-FOR-NOW Buffett: score 57.36 below 65
+- REJECT-FOR-NOW Buffett: score 60.22 below 65
+- REJECT Warren: liquidity down 91% from recent high
 
 Data: GeckoTerminal, DexScreener and GoPlus.
