@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.120365 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120405 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,29 +33,29 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (6 watched, 11 still being checked)
-- Qbag: score 85 - required safety data unknown: top10Pct - PujXQ7mMGzo7T7jeV6HrqAbH6AFpd3ts11SJZtNNxkn
-- MEMESTONK: score 83.59 - required safety data unknown: top10Pct - 9jdBW8BKABLNycAkmRsvzL7YzTMPYurCydQ3DPbiQKNG
+## Watchlist (7 watched, 13 still being checked)
 - CAT: score 79 - score 79 / confidence 0.85 not eligible - 5byTz2MCY3qG7oX3gRbit3J2QkDWCjEFJcnYHQ8y73Ef
-- Datacat: score 79 - score 79 / confidence 0.85 not eligible - 86k2yfhXgGELd8YhzweE6RGGBNfrzffZQUTMU7mS6qWF
 - ALM: score 79 - score 79 / confidence 0.85 not eligible - FX9vHZGHhawvV78tNay9hiWgrbvAK8A1MtFQ1Spbm9R
-- P=NIS: score 71.74 - score 71.74 / confidence 0.85 not eligible - 5dgP1oENohucGND3HCZUany3xoUKdj7nodUb7zd8CkYg
+- Qbag: score 79 - score 79 / confidence 0.85 not eligible - PujXQ7mMGzo7T7jeV6HrqAbH6AFpd3ts11SJZtNNxkn
+- MEMESTONK: score 77.98 - score 77.98 / confidence 0.85 not eligible - 9jdBW8BKABLNycAkmRsvzL7YzTMPYurCydQ3DPbiQKNG
+- Datacat: score 73 - score 73 / confidence 0.85 not eligible - 86k2yfhXgGELd8YhzweE6RGGBNfrzffZQUTMU7mS6qWF
+- P=NIS: score 72.55 - score 72.55 / confidence 0.85 not eligible - 5dgP1oENohucGND3HCZUany3xoUKdj7nodUb7zd8CkYg
+- PQSB: score 68.08 - score 68.08 / confidence 0.85 not eligible - EHamp6PxMuFY3CvBpADzDkGGp5mm3VzNvfsUhjmStkyh
 
-## This run (cycle 160)
-- New tokens discovered: 36
-- REJECT-FOR-NOW ACR: volume below minimum
-- REJECT-FOR-NOW Q6900: volume below minimum
+## This run (cycle 161)
+- New tokens discovered: 27
 - REJECT-FOR-NOW JTTW: volume below minimum
-- WATCH P=NIS: score 71.74 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +223.61% in 1h
-- WATCH MEMESTONK: required safety data unknown: top10Pct
+- WATCH P=NIS: score 72.55 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +210.72% in 1h
+- WATCH MEMESTONK: score 77.98 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW $Pussy: volume below minimum
-- WATCH CAT: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +1360.43% in 1h
-- WATCH Datacat: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +24.61% in 5m; already ran too far +3566.71% in 1h; price 
-- REJECT-FOR-NOW COPYCAT: score 62.97 below 65
+- WATCH CAT: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +1308.31% in 1h
+- WATCH Datacat: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +3926.54% in 1h
+- REJECT-FOR-NOW COPYCAT: score 63.92 below 65
 - WATCH ALM: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW ACR: too few buyers
-- WATCH Qbag: required safety data unknown: top10Pct
-- REJECT CLDREPLAY: top 10 wallets hold 90.3%
+- WATCH Qbag: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW NOAF: too few buyers
+- WATCH PQSB: score 68.08 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 
 ## Warnings
 - enrichment: goplus: too many requests
