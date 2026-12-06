@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.117241 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.116988 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,17 +33,20 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 19 still being checked)
-- Quantum AI: score 71.56 - score 71.56 / confidence 0.85 not eligible - 5waoNJxQbAgVxj4M7qbqsUPNTj7aLBKWxjkKbgWbj1Ye
+## Watchlist (0 watched, 17 still being checked)
+- empty
 
-## This run (cycle 108)
-- New tokens discovered: 36
+## This run (cycle 109)
+- New tokens discovered: 25
 - REJECT-FOR-NOW m pie: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW $cheepe: liquidity below minimum
 - REJECT-FOR-NOW PSY: volume below minimum
 - REJECT-FOR-NOW PI: liquidity below minimum
-- WATCH Quantum AI: score 71.56 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT Quantum AI: top 10 wallets hold 90.6%
 - REJECT-FOR-NOW Cornell: liquidity below minimum
+- REJECT PERPQ: top 10 wallets hold 56.2%
+- REJECT-FOR-NOW $CRYPE: liquidity below minimum
+- REJECT Perpq: liquidity down 36% from recent high
 
 Data: GeckoTerminal, DexScreener and GoPlus.
