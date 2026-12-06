@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.120149 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.119840 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,21 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 18 still being checked)
-- 🐸土豪蛙: score 79.31 - score 79.31 / confidence 0.85 not eligible - H6HWmPj2UxpoiSLknPDfTicfp6ZXxXJueUYRy8CZoQub
+## Watchlist (2 watched, 17 still being checked)
+- 🐸土豪蛙: score 80.8 - required safety data unknown: top10Pct - H6HWmPj2UxpoiSLknPDfTicfp6ZXxXJueUYRy8CZoQub
 - QST: score 79 - score 79 / confidence 0.85 not eligible - 4BiynWDeDTs64jAAy5MBBGdnLHdkuQUG3Abe4vpyMqBV
 
-## This run (cycle 169)
+## This run (cycle 170)
 - New tokens discovered: 38
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW NOAF: too few buyers
 - REJECT-FOR-NOW DAFISH: too few buyers
 - WATCH QST: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Pinu: score 61.24 below 65
-- REJECT-FOR-NOW PINU: score 60.58 below 65
-- REJECT-FOR-NOW BPCATE: volume below minimum
+- REJECT-FOR-NOW Pinu: score 53.57 below 65
+- REJECT-FOR-NOW PINU: score 62.28 below 65
+- REJECT BPCATE: liquidity down 33% from recent high
 - REJECT-FOR-NOW PINU: score 58.5 below 65
-- WATCH 🐸土豪蛙: score 79.31 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH 🐸土豪蛙: required safety data unknown: top10Pct
 - REJECT-FOR-NOW van gogh: volume below minimum
+- REJECT-FOR-NOW ALM: score 61.22 below 65
+- REJECT-FOR-NOW 英伟达: score 59.88 below 65
 
 Data: GeckoTerminal, DexScreener and GoPlus.
