@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.119840 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.119985 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,23 +33,24 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 17 still being checked)
-- 🐸土豪蛙: score 80.8 - required safety data unknown: top10Pct - H6HWmPj2UxpoiSLknPDfTicfp6ZXxXJueUYRy8CZoQub
+## Watchlist (3 watched, 15 still being checked)
+- 🐸土豪蛙: score 82.34 - required safety data unknown: top10Pct - H6HWmPj2UxpoiSLknPDfTicfp6ZXxXJueUYRy8CZoQub
 - QST: score 79 - score 79 / confidence 0.85 not eligible - 4BiynWDeDTs64jAAy5MBBGdnLHdkuQUG3Abe4vpyMqBV
+- robot cat: score 78.61 - score 78.61 / confidence 0.85 not eligible - HGetWu96ZwQnGv6Q3Vm7mLdkkk39YXdAtM3iDKfkqZHy
 
-## This run (cycle 170)
-- New tokens discovered: 38
+## This run (cycle 171)
+- New tokens discovered: 37
 - REJECT-FOR-NOW ACR: volume below minimum
-- REJECT-FOR-NOW NOAF: too few buyers
+- REJECT-FOR-NOW NOAF: volume below minimum
 - REJECT-FOR-NOW DAFISH: too few buyers
 - WATCH QST: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Pinu: score 53.57 below 65
-- REJECT-FOR-NOW PINU: score 62.28 below 65
-- REJECT BPCATE: liquidity down 33% from recent high
-- REJECT-FOR-NOW PINU: score 58.5 below 65
-- WATCH 🐸土豪蛙: required safety data unknown: top10Pct
+- REJECT-FOR-NOW Pinu: score 55.57 below 65
+- REJECT-FOR-NOW PINU: score 63.1 below 65
+- REJECT PINU: liquidity down 100% from recent high
+- WATCH 🐸土豪蛙: required safety data unknown: top10Pct; spiking, not chasing +31.02% in 5m; already ran too far +164.66% in 1h; price jumped since the last check
 - REJECT-FOR-NOW van gogh: volume below minimum
-- REJECT-FOR-NOW ALM: score 61.22 below 65
-- REJECT-FOR-NOW 英伟达: score 59.88 below 65
+- REJECT-FOR-NOW ALM: score 61.24 below 65
+- REJECT 英伟达: liquidity down 100% from recent high
+- WATCH robot cat: score 78.61 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +28.01% in 5m; price jumped since the last check
 
 Data: GeckoTerminal, DexScreener and GoPlus.
