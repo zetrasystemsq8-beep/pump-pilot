@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.122943 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.122626 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,22 +33,20 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 15 still being checked)
-- 英伟达: score 82.76 - required safety data unknown: top10Pct - Gc6JLTQRnRqPNSMQmyypDLumfrgxHeEYSLsNaixhvTNB
-- QRL: score 79 - score 79 / confidence 0.85 not eligible - BZg2E3UuTMJr2yJJzVqYjdfW8nDmx85CQBb7MYLaxaiJ
+## Watchlist (2 watched, 15 still being checked)
+- Higher: score 85 - required safety data unknown: top10Pct - Qo1oPixTpXNmuVdyqsv2vHKLfYDyXusXwN3wbpbHfez
 - ACR: score 79 - score 79 / confidence 0.85 not eligible - AAx74LqAkprpuHeKFr7pRLXHdxuzK7hA8qFNrDWNTY8
 
-## This run (cycle 246)
-- New tokens discovered: 31
-- WATCH 英伟达: required safety data unknown: top10Pct
-- WATCH QRL: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; falling now -99.99% in 5m; weak 1h trend -99.75%
+## This run (cycle 247)
+- New tokens discovered: 23
+- REJECT 英伟达: liquidity down 100% from recent high
+- REJECT QRL: liquidity down 100% from recent high
 - REJECT-FOR-NOW PEDOGE: volume below minimum
 - REJECT-FOR-NOW sol: liquidity below minimum
-- REJECT-FOR-NOW Suzy: score 64.87 below 65
+- REJECT Suzy: liquidity down 100% from recent high
 - REJECT-FOR-NOW SAH: volume below minimum
 - WATCH ACR: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Buffett: score 61.36 below 65
-- REJECT QRL: liquidity down 88% from recent high
-- REJECT Wilbur: top 10 wallets hold 100.0%; one wallet holds 100.0%
+- REJECT-FOR-NOW Buffett: score 63.22 below 65
+- WATCH Higher: required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
