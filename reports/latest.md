@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.122521 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.122391 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,19 +33,19 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (4 watched, 15 still being checked)
-- 英伟达: score 79.81 - score 79.81 / confidence 0.85 not eligible - Gc6JLTQRnRqPNSMQmyypDLumfrgxHeEYSLsNaixhvTNB
+## Watchlist (3 watched, 15 still being checked)
+- 英伟达: score 80.62 - required safety data unknown: top10Pct - Gc6JLTQRnRqPNSMQmyypDLumfrgxHeEYSLsNaixhvTNB
 - Bugles Cat: score 79 - score 79 / confidence 0.85 not eligible - HifvzNcsCxkxYC3N8brtPNksi41LWDmra5y1Hg1XowLQ
-- クマ: score 73 - score 73 / confidence 0.85 not eligible - HAw2FEpWLreGTZV3EZ7JvCouienZvSbo7XZPVFoce8e
-- G20USA: score 70.12 - score 70.12 / confidence 0.775 not eligible - F7aZRJHDhexcnbYUZFYxh7ZF695tTZczZds4S3RAEMHy
+- G20USA: score 78.64 - score 78.64 / confidence 0.85 not eligible - F7aZRJHDhexcnbYUZFYxh7ZF695tTZczZds4S3RAEMHy
 
-## This run (cycle 239)
-- New tokens discovered: 35
-- WATCH クマ: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH Bugles Cat: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +315.07% in 1h
-- REJECT MOTES: creator holds 18.4%
-- WATCH G20USA: score 70.12 / confidence 0.775 not eligible; required safety data unknown: top10Pct, creatorPct; already ran too far +232.57% in 1h
-- WATCH 英伟达: score 79.81 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW OTTO: score 58.09 below 65
+## This run (cycle 240)
+- New tokens discovered: 33
+- REJECT クマ: liquidity down 100% from recent high
+- WATCH Bugles Cat: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +299.90% in 1h
+- WATCH G20USA: score 78.64 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +33.88% in 5m; already ran too far +439.78% in 1h; pric
+- WATCH 英伟达: required safety data unknown: top10Pct
+- REJECT OTTO: liquidity down 100% from recent high
+- REJECT-FOR-NOW WILBUR: liquidity below minimum
+- REJECT-FOR-NOW QRL: score 61.53 below 65
 
 Data: GeckoTerminal, DexScreener and GoPlus.
