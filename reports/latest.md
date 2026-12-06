@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.120317 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120247 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,27 +33,29 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (4 watched, 14 still being checked)
-- 🐸土豪蛙: score 80.68 - required safety data unknown: top10Pct - 4gbGAX4AM1sHF35FT9XvH4RafXe25o67hBs6acGnWu1a
-- Pikachu: score 76.29 - score 76.29 / confidence 0.85 not eligible - 2S6MYmaUx6CZmgUWh26Ciuwo8J2LFfx4aPpZxsJSrW5Q
+## Watchlist (6 watched, 11 still being checked)
+- 🐸土豪蛙: score 80.37 - required safety data unknown: top10Pct - 4gbGAX4AM1sHF35FT9XvH4RafXe25o67hBs6acGnWu1a
+- SCUM: score 77.63 - score 77.63 / confidence 0.9625 not eligible - 7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq
+- Pikachu: score 77.5 - score 77.5 / confidence 0.85 not eligible - 2S6MYmaUx6CZmgUWh26Ciuwo8J2LFfx4aPpZxsJSrW5Q
 - Pinu: score 73 - score 73 / confidence 0.85 not eligible - KVXpx4dYgze34DaBj592oZo7N4kGVm8bidZPMW6wT55
-- MOTES: score 72.78 - score 72.78 / confidence 0.85 not eligible - 8EWCRBDKH15c7D2rWWvK9sSztHQ7PXYWEixkuzH6K8ei
+- MOTES: score 72.5 - score 72.5 / confidence 0.85 not eligible - 8EWCRBDKH15c7D2rWWvK9sSztHQ7PXYWEixkuzH6K8ei
+- Democat: score 72.47 - score 72.47 / confidence 0.85 not eligible - CfD2x4F4eidus84aNaHQek8tJHyZwEJPeZeXVQV6ghFb
 
-## This run (cycle 193)
-- New tokens discovered: 37
-- SELL Datacat: stop-loss at -33.52%
-- REJECT-FOR-NOW ALM: volume below minimum
+## This run (cycle 194)
+- New tokens discovered: 38
 - REJECT-FOR-NOW DOOROC: volume below minimum
 - REJECT-FOR-NOW Pikachu: volume below minimum
-- WATCH MOTES: score 72.78 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT FYRO: top 10 wallets hold 96.8%
-- WATCH Pinu: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH 🐸土豪蛙: required safety data unknown: top10Pct; already ran too far +232.99% in 1h
-- REJECT-FOR-NOW ZEPE: score 64.02 below 65
-- WATCH Pikachu: score 76.29 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW STONK: score 59.14 below 65
-- REJECT-FOR-NOW Blep: score 56.64 below 65
-- REJECT-FOR-NOW SCUM: score 62.36 below 65
+- WATCH MOTES: score 72.5 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH Pinu: score 73 / confidence 0.85 not eligible; holder and creator data is stale
+- WATCH 🐸土豪蛙: required safety data unknown: top10Pct; already ran too far +245.16% in 1h
+- REJECT ZEPE: liquidity down 100% from recent high
+- WATCH Pikachu: score 77.5 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW STONK: score 60.76 below 65
+- REJECT-FOR-NOW Blep: score 59.46 below 65
+- REJECT SCUM: liquidity down 100% from recent high
+- REJECT CATE: liquidity down 100% from recent high
+- WATCH SCUM: score 77.63 / confidence 0.9625 not eligible
+- WATCH Democat: score 72.47 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +27.17% in 5m; price jumped since the last check
 
 ## Warnings
 - enrichment: goplus: too many requests
