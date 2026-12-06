@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.115997 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.115928 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,19 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (0 watched, 18 still being checked)
-- empty
+## Watchlist (1 watched, 17 still being checked)
+- Quantum AI: score 72.44 - score 72.44 / confidence 0.85 not eligible - 24zmmy9f7uTxgy2SKLtWXzNVSHjXSLGa9FBFqt2M6wch
 
-## This run (cycle 102)
-- New tokens discovered: 38
+## This run (cycle 103)
+- New tokens discovered: 35
 - REJECT-FOR-NOW $ESATS: volume below minimum
-- REJECT SOL2.0: top 10 wallets hold 62.2%
 - REJECT-FOR-NOW m pie: volume below minimum
 - REJECT-FOR-NOW ACR: too few buyers
 - REJECT-FOR-NOW $cheepe: liquidity below minimum
-- REJECT Datacat: top 10 wallets hold 69.8%
 - REJECT-FOR-NOW PSY: volume below minimum
-- REJECT-FOR-NOW Kibo: score 58.23 below 65
-- REJECT-FOR-NOW milky: score 57.55 below 65
+- REJECT-FOR-NOW Kibo: score 60.04 below 65
+- REJECT-FOR-NOW milky: score 51.53 below 65
+- WATCH Quantum AI: score 72.44 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +46.52% in 5m; price jumped since the last check
+- REJECT 蚁巢: top 10 wallets hold 94.5%
+- REJECT Foxtail: liquidity down 100% from recent high
+
+## Warnings
+- enrichment: goplus: too many requests
 
 Data: GeckoTerminal, DexScreener and GoPlus.
