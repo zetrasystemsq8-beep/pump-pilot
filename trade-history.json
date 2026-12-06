@@ -264,6 +264,38 @@
    "networkFeeUsd": 0.0003067191,
    "slippageCostUsd": 0.0002828838,
    "score": 90.05
+  },
+  {
+   "id": "c389-sell-HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn",
+   "time": 1796600711246,
+   "side": "write-off",
+   "status": "filled",
+   "mint": "HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn",
+   "symbol": "クマ",
+   "reason": "unable to sell for too long: insufficient liquidity to sell",
+   "realisedPnlUsd": -0.0045977154,
+   "closed": true
+  },
+  {
+   "id": "c389-sell-Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
+   "time": 1796600711246,
+   "side": "sell",
+   "status": "filled",
+   "mint": "Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump",
+   "symbol": "WBTC",
+   "reason": "stop-loss: the price fell 26.6% below the buy price",
+   "quantity": 22.940772636562393,
+   "midPriceUsd": 0.0003138266991695211,
+   "fillPriceUsd": 0.0003084164245387471,
+   "proceedsUsd": 0.0066819804,
+   "costBasisUsd": 0.0105238566,
+   "grossPnlUsd": -0.0026086892,
+   "realisedPnlUsd": -0.0038418762,
+   "platformFeeUsd": 0.0000884414,
+   "networkFeeUsd": 0.0003048893,
+   "slippageCostUsd": 0.0001241159,
+   "partialFill": false,
+   "closed": true
   }
  ]
 }
