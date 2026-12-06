@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.119883 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.119734 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,22 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 15 still being checked)
-- P=NIS: score 76.39 - score 76.39 / confidence 0.85 not eligible - 5dgP1oENohucGND3HCZUany3xoUKdj7nodUb7zd8CkYg
+## Watchlist (4 watched, 16 still being checked)
+- QST: score 78.12 - score 78.12 / confidence 0.85 not eligible - 4BiynWDeDTs64jAAy5MBBGdnLHdkuQUG3Abe4vpyMqBV
+- P=NIS: score 76.12 - score 76.12 / confidence 0.85 not eligible - 5dgP1oENohucGND3HCZUany3xoUKdj7nodUb7zd8CkYg
 - ALM: score 73 - score 73 / confidence 0.85 not eligible - FX9vHZGHhawvV78tNay9hiWgrbvAK8A1MtFQ1Spbm9R
-- CAT: score 65.95 - score 65.95 / confidence 0.85 not eligible - 5byTz2MCY3qG7oX3gRbit3J2QkDWCjEFJcnYHQ8y73Ef
+- CAT: score 65.85 - score 65.85 / confidence 0.85 not eligible - 5byTz2MCY3qG7oX3gRbit3J2QkDWCjEFJcnYHQ8y73Ef
 
-## This run (cycle 164)
-- New tokens discovered: 34
+## This run (cycle 165)
+- New tokens discovered: 35
 - REJECT-FOR-NOW JTTW: volume below minimum
-- WATCH P=NIS: score 76.39 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +155.03% in 1h
+- WATCH P=NIS: score 76.12 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +165.89% in 1h
 - REJECT-FOR-NOW $Pussy: volume below minimum
-- WATCH CAT: score 65.95 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +619.83% in 1h
-- REJECT Datacat: liquidity down 100% from recent high
-- REJECT COPYCAT: liquidity down 100% from recent high
+- WATCH CAT: score 65.85 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +463.18% in 1h
 - WATCH ALM: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW ACR: too few buyers
 - REJECT-FOR-NOW NOAF: too few buyers
-- REJECT-FOR-NOW Jesus: score 39.54 below 65
+- REJECT-FOR-NOW Jesus: score 40.91 below 65
+- REJECT-FOR-NOW DAFISH: too few buyers
+- WATCH QST: score 78.12 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
