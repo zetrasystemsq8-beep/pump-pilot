@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.116452 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.116766 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -36,16 +36,14 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Watchlist (0 watched, 18 still being checked)
 - empty
 
-## This run (cycle 106)
-- New tokens discovered: 35
+## This run (cycle 107)
+- New tokens discovered: 38
 - REJECT-FOR-NOW $ESATS: volume below minimum
 - REJECT-FOR-NOW m pie: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW $cheepe: liquidity below minimum
 - REJECT-FOR-NOW PSY: volume below minimum
-- REJECT Blep: top 10 wallets hold 66.3%
-- REJECT-FOR-NOW timmy: liquidity below minimum
 - REJECT-FOR-NOW PI: liquidity below minimum
-- REJECT QRL: top 10 wallets hold 96.5%
+- REJECT MSTR: liquidity down 47% from recent high
 
 Data: GeckoTerminal, DexScreener and GoPlus.
