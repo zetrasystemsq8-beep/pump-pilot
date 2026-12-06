@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.122626 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.122618 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,20 +33,21 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (2 watched, 15 still being checked)
-- Higher: score 85 - required safety data unknown: top10Pct - Qo1oPixTpXNmuVdyqsv2vHKLfYDyXusXwN3wbpbHfez
+## Watchlist (3 watched, 16 still being checked)
+- Colossus 2: score 85 - required safety data unknown: top10Pct - B4e5HsXoFPRFx84PSVU3ZqJoX2niC9VD8wgXa5YVAVV2
 - ACR: score 79 - score 79 / confidence 0.85 not eligible - AAx74LqAkprpuHeKFr7pRLXHdxuzK7hA8qFNrDWNTY8
+- Higher: score 79 - score 79 / confidence 0.85 not eligible - Qo1oPixTpXNmuVdyqsv2vHKLfYDyXusXwN3wbpbHfez
 
-## This run (cycle 247)
-- New tokens discovered: 23
-- REJECT 英伟达: liquidity down 100% from recent high
-- REJECT QRL: liquidity down 100% from recent high
+## This run (cycle 248)
+- New tokens discovered: 37
 - REJECT-FOR-NOW PEDOGE: volume below minimum
 - REJECT-FOR-NOW sol: liquidity below minimum
-- REJECT Suzy: liquidity down 100% from recent high
 - REJECT-FOR-NOW SAH: volume below minimum
 - WATCH ACR: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Buffett: score 63.22 below 65
-- WATCH Higher: required safety data unknown: top10Pct
+- REJECT-FOR-NOW Buffett: score 63.92 below 65
+- WATCH Higher: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH Colossus 2: required safety data unknown: top10Pct
+- REJECT-FOR-NOW KIRBY: liquidity below minimum
+- REJECT THANOS: liquidity down 30% from recent high
 
 Data: GeckoTerminal, DexScreener and GoPlus.
