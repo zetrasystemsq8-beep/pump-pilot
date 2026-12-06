@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.120434 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120588 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,29 +33,27 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (6 watched, 12 still being checked)
-- 🐸土豪蛙: score 79.26 - score 79.26 / confidence 0.85 not eligible - 4gbGAX4AM1sHF35FT9XvH4RafXe25o67hBs6acGnWu1a
-- Pikachu: score 78.88 - score 78.88 / confidence 0.85 not eligible - 2S6MYmaUx6CZmgUWh26Ciuwo8J2LFfx4aPpZxsJSrW5Q
-- SCUM: score 76.28 - score 76.28 / confidence 0.9625 not eligible - 7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq
-- Democat: score 73.63 - score 73.63 / confidence 0.85 not eligible - CfD2x4F4eidus84aNaHQek8tJHyZwEJPeZeXVQV6ghFb
-- Pinu: score 73 - score 73 / confidence 0.85 not eligible - KVXpx4dYgze34DaBj592oZo7N4kGVm8bidZPMW6wT55
-- SCUM: score 67.26 - score 67.26 / confidence 0.85 not eligible - J1BGHCVTMA6cs2onxDjuQ4XLdWAMyrPzHF3PLgDWxrWf
+## Watchlist (5 watched, 13 still being checked)
+- Tesla: score 85 - required safety data unknown: top10Pct - 6fdHxcEGqbAcMYYUkAWfsEWMbhAerQYytdu8dDDdKzT
+- Pikachu: score 79.76 - score 79.76 / confidence 0.85 not eligible - 2S6MYmaUx6CZmgUWh26Ciuwo8J2LFfx4aPpZxsJSrW5Q
+- 🐸土豪蛙: score 79 - score 79 / confidence 0.85 not eligible - 4gbGAX4AM1sHF35FT9XvH4RafXe25o67hBs6acGnWu1a
+- Democat: score 74.7 - score 74.7 / confidence 0.85 not eligible - CfD2x4F4eidus84aNaHQek8tJHyZwEJPeZeXVQV6ghFb
+- SCUM: score 68.66 - score 68.66 / confidence 0.9625 not eligible - 7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq
 
-## This run (cycle 195)
-- New tokens discovered: 38
-- REJECT-FOR-NOW DOOROC: volume below minimum
+## This run (cycle 196)
+- New tokens discovered: 34
 - REJECT-FOR-NOW Pikachu: volume below minimum
-- REJECT-FOR-NOW MOTES: score 57.14 below 65
-- WATCH Pinu: score 73 / confidence 0.85 not eligible; holder and creator data is stale
-- WATCH 🐸土豪蛙: score 79.26 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +289.41% in 1h
-- WATCH Pikachu: score 78.88 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW STONK: score 61.6 below 65
-- REJECT Blep: liquidity down 100% from recent high
-- WATCH SCUM: score 76.28 / confidence 0.9625 not eligible; falling now -7.97% in 5m
-- WATCH Democat: score 73.63 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW spatials: score 62.73 below 65
-- WATCH SCUM: score 67.26 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +248.81% in 1h
+- REJECT-FOR-NOW MOTES: score 57.15 below 65
+- REJECT Pinu: top 10 wallets hold 96.3%
+- WATCH 🐸土豪蛙: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +320.80% in 1h
+- WATCH Pikachu: score 79.76 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW STONK: score 62.21 below 65
+- WATCH SCUM: score 68.66 / confidence 0.9625 not eligible; falling now -24.19% in 5m; weak 1h trend -12.37%
+- WATCH Democat: score 74.7 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +164.60% in 1h
+- REJECT spatials: liquidity down 31% from recent high
+- REJECT-FOR-NOW SCUM: score 62.42 below 65
 - REJECT-FOR-NOW kittylick: volume below minimum
+- WATCH Tesla: required safety data unknown: top10Pct
 
 ## Warnings
 - enrichment: goplus: too many requests
