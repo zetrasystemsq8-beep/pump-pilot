@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.122283 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.121981 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,37 +33,34 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (10 watched, 9 still being checked)
-- MOTES: score 85 - required safety data unknown: top10Pct - A9DsPRu4gTULUPzVqNiZT84LEHUER4nXJpgoyTn9iMZY
-- Bugles Cat: score 81.92 - required safety data unknown: top10Pct - HifvzNcsCxkxYC3N8brtPNksi41LWDmra5y1Hg1XowLQ
-- クマ: score 81.21 - required safety data unknown: top10Pct - 6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9
+## Watchlist (9 watched, 8 still being checked)
+- Bugles Cat: score 82.43 - required safety data unknown: top10Pct - HifvzNcsCxkxYC3N8brtPNksi41LWDmra5y1Hg1XowLQ
 - クマ: score 79 - score 79 / confidence 0.85 not eligible - HAw2FEpWLreGTZV3EZ7JvCouienZvSbo7XZPVFoce8e
 - クマ: score 79 - score 79 / confidence 0.85 not eligible - EUhia1F6KwAeCLJqpmUjCt42CeGtz6fsvsfGAunATic
-- Colossus 2: score 78.87 - score 78.87 / confidence 0.85 not eligible - 5xiCdtMVp8VCAPeXP6dgHZrzg5s3Ck8xrWGMUHJfAgdy
-- 黄仁勋: score 75.59 - score 75.59 / confidence 0.85 not eligible - 8yg7P9wEV6am9xQpXKfsxhVymkkAtFkBCbJyUcRszreG
-- 英伟达: score 74.96 - score 74.96 / confidence 0.85 not eligible - BJgmLnzzGpibAfsWiskF7tWqmk3SmdbHeBUiiCiwjoz4
+- MOTES: score 79 - score 79 / confidence 0.85 not eligible - A9DsPRu4gTULUPzVqNiZT84LEHUER4nXJpgoyTn9iMZY
+- 黄仁勋: score 76.86 - score 76.86 / confidence 0.85 not eligible - 8yg7P9wEV6am9xQpXKfsxhVymkkAtFkBCbJyUcRszreG
+- 英伟达: score 75.32 - score 75.32 / confidence 0.85 not eligible - BJgmLnzzGpibAfsWiskF7tWqmk3SmdbHeBUiiCiwjoz4
 - QAURA: score 73 - score 73 / confidence 0.85 not eligible - 71YVMnoMZYuQtRkTr88VR6mrmnQPkw3d7z3DREDr4nhV
-- DOPAMEME: score 66.55 - score 66.55 / confidence 0.85 not eligible - 5iACbu7nhXQEQuRiBH9ykHYR8XPq4HGxe8qM25ur8Eu2
+- G20USA: score 70.81 - score 70.81 / confidence 0.85 not eligible - F7aZRJHDhexcnbYUZFYxh7ZF695tTZczZds4S3RAEMHy
+- DOPAMEME: score 66.06 - score 66.06 / confidence 0.85 not eligible - 5iACbu7nhXQEQuRiBH9ykHYR8XPq4HGxe8qM25ur8Eu2
 
-## This run (cycle 230)
-- New tokens discovered: 35
+## This run (cycle 231)
+- New tokens discovered: 34
 - REJECT-FOR-NOW ELFONT: volume below minimum
 - REJECT-FOR-NOW SI: volume below minimum
-- REJECT クマ: top 10 wallets hold 98.1%
-- WATCH クマ: required safety data unknown: top10Pct; already ran too far +195.50% in 1h
-- WATCH DOPAMEME: score 66.55 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT クマ: top 10 wallets hold 60.8%
+- WATCH DOPAMEME: score 66.06 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW FACELESS: volume below minimum
 - REJECT-FOR-NOW $BWIZ: volume below minimum
 - WATCH QAURA: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH 黄仁勋: score 75.59 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +34.21% in 5m; already ran too far +157.91% in 1h; pric
-- WATCH Colossus 2: score 78.87 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH 黄仁勋: score 76.86 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +23.70% in 5m; already ran too far +219.04% in 1h
+- REJECT Colossus 2: liquidity down 100% from recent high
 - WATCH クマ: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - WATCH Bugles Cat: required safety data unknown: top10Pct
 - WATCH クマ: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH MOTES: required safety data unknown: top10Pct
-- WATCH 英伟达: score 74.96 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-
-## Warnings
-- enrichment: goplus: too many requests
+- WATCH MOTES: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH 英伟达: score 75.32 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT Metaoff: liquidity down 100% from recent high
+- WATCH G20USA: score 70.81 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
