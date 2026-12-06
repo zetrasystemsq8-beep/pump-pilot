@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.119658 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120081 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,38 +33,36 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (10 watched, 9 still being checked)
+## Watchlist (9 watched, 10 still being checked)
 - MOTES: score 85 - required safety data unknown: top10Pct - 8EWCRBDKH15c7D2rWWvK9sSztHQ7PXYWEixkuzH6K8ei
-- Capybara: score 81.73 - required safety data unknown: top10Pct - 53t8D5pEueKHrqgcmXC78veLmMLcm3ZJfpjLLEKNkaM1
-- 🐸土豪蛙: score 79 - score 79 / confidence 0.85 not eligible - H6HWmPj2UxpoiSLknPDfTicfp6ZXxXJueUYRy8CZoQub
+- Capybara: score 82.27 - required safety data unknown: top10Pct - 53t8D5pEueKHrqgcmXC78veLmMLcm3ZJfpjLLEKNkaM1
 - robot cat: score 79 - score 79 / confidence 0.85 not eligible - HGetWu96ZwQnGv6Q3Vm7mLdkkk39YXdAtM3iDKfkqZHy
 - QTC: score 79 - score 79 / confidence 0.85 not eligible - 5jEgv8XqfcgsY7a4iCbiExXbEptsB4MS9bMGVo7ECvJj
 - Pinu: score 79 - score 79 / confidence 0.85 not eligible - BibN8cNNVikeiR9BKF9Rw3gxyUWT9nBxBvyUBDCvzmi
-- Quantum AI: score 78.2 - score 78.2 / confidence 0.85 not eligible - 5GSFpRB4uwEcp19j2AVBrxLNCEAq6VL9rwkzzbVXM3g
-- Pikachu: score 77.16 - score 77.16 / confidence 0.85 not eligible - DdC5FMJT4p4BxEaLGd7Y1nkkpeaQsBS1Wgsf8ZuAVCrs
-- Datacat: score 73.49 - score 73.49 / confidence 0.85 not eligible - GZd6MeXKCLdV15yfgzfNN6wtLiz7THX9z2UJLAgxtXN4
-- QST: score 71.65 - score 71.65 / confidence 0.85 not eligible - 4BiynWDeDTs64jAAy5MBBGdnLHdkuQUG3Abe4vpyMqBV
+- Quantum AI: score 78.99 - score 78.99 / confidence 0.85 not eligible - 5GSFpRB4uwEcp19j2AVBrxLNCEAq6VL9rwkzzbVXM3g
+- Pikachu: score 77.46 - score 77.46 / confidence 0.85 not eligible - DdC5FMJT4p4BxEaLGd7Y1nkkpeaQsBS1Wgsf8ZuAVCrs
+- Datacat: score 75.82 - score 75.82 / confidence 0.85 not eligible - GZd6MeXKCLdV15yfgzfNN6wtLiz7THX9z2UJLAgxtXN4
+- QST: score 71.58 - score 71.58 / confidence 0.85 not eligible - 4BiynWDeDTs64jAAy5MBBGdnLHdkuQUG3Abe4vpyMqBV
 
-## This run (cycle 179)
-- New tokens discovered: 31
+## This run (cycle 180)
+- New tokens discovered: 33
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW NOAF: volume below minimum
 - REJECT-FOR-NOW DAFISH: volume below minimum
-- WATCH QST: score 71.65 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Pinu: score 51.36 below 65
-- WATCH 🐸土豪蛙: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +310.77% in 1h
-- REJECT-FOR-NOW ALM: score 59.84 below 65
-- WATCH robot cat: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +345.43% in 1h
+- WATCH QST: score 71.58 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW Pinu: score 58.42 below 65
+- REJECT 🐸土豪蛙: liquidity down 100% from recent high
+- REJECT-FOR-NOW ALM: volume below minimum
+- WATCH robot cat: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +352.82% in 1h
 - REJECT-FOR-NOW DOOROC: volume below minimum
-- WATCH Capybara: required safety data unknown: top10Pct
-- WATCH Quantum AI: score 78.2 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +20.88% in 5m; already ran too far +210.27% in 1h; price
-- WATCH Datacat: score 73.49 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +25.23% in 5m; already ran too far +1940.37% in 1h; pri
+- WATCH Capybara: required safety data unknown: top10Pct; already ran too far +157.67% in 1h
+- WATCH Quantum AI: score 78.99 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +21.72% in 5m; already ran too far +277.65% in 1h
+- WATCH Datacat: score 75.82 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +21.39% in 5m; already ran too far +2376.76% in 1h
 - REJECT-FOR-NOW Pikachu: score 52.39 below 65
 - WATCH QTC: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - WATCH Pinu: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH Pikachu: score 77.16 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +42.17% in 5m; price jumped since the last check
+- WATCH Pikachu: score 77.46 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - WATCH MOTES: required safety data unknown: top10Pct
-- REJECT TRADER: liquidity down 100% from recent high
 
 ## Warnings
 - enrichment: goplus: too many requests
