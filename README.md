@@ -249,7 +249,8 @@ sale happens at the price then observed.
 - Platform and network fees are charged. Some transactions fail (5%) and still pay the network fee.
 - Large sales fill partially; low liquidity or missing data blocks the sale.
 - A position with no data for several runs is valued at **zero**. After `writeOffAfterMissedHours`
-  without data or without being able to sell, it is written off as a loss.
+  without data it is written off as a loss. A position that cannot be sold (for example an emptied pool) is written
+  off after `writeOffUnsellableAfterHours` (default 6), so it counts in the scorecard instead of sitting there.
 - Randomness is seeded, so the same inputs give the same results.
 
 ### Accounting

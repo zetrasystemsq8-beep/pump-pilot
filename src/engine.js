@@ -49,7 +49,11 @@ export async function runCycle({ state, sources, config, now }) {
   const errors = [];
   const decisions = [];
   const event = (type, text) => events.push({ type, text });
-  const note = (token, action, reason) => decisions.push({ mint: token.mint, symbol: token.symbol, action, reason });
+  const note = (token, action, reason) => {
+    const decision = { mint: token.mint, symbol: token.symbol, action, reason };
+    decisions.push(decision);
+    return decision;
+  };
   const { portfolio, positions, watchlist, seen } = state;
 
   portfolio.cycle += 1;
@@ -169,12 +173,20 @@ export async function runCycle({ state, sources, config, now }) {
     position.lowScoreCycles = trusted && analysis.score < config.exit.scoreExitBelow ? position.lowScoreCycles + 1 : trusted ? 0 : position.lowScoreCycles;
     position.unknownLiquidityCycles = isNum(snapshot.liquidityUsd) ? 0 : position.unknownLiquidityCycles + 1;
     position.history = [...position.history, observation(snapshot, analysis.score)].slice(-HISTORY);
-    note(position, decision.action, decision.reason);
+    const logged = note(position, decision.action, decision.reason);
     if (decision.action !== 'sell') {
       delete position.unsellableSince;
       continue;
     }
-    executeExit({ state, position, snapshot, decision, config, now, cycle, sol, event });
+    // The decision says what the bot wants to do. The outcome says what actually happened.
+    const result = executeExit({ state, position, snapshot, decision, config, now, cycle, sol, event });
+    if (result.outcome === 'failed') {
+      logged.action = 'sell-failed';
+      logged.reason = `${decision.reason}. The practice sale could not go through (${result.why}), so the bot keeps trying`;
+    } else if (result.outcome === 'written-off') {
+      logged.action = 'write-off';
+      logged.reason = `${decision.reason}. It could not be sold, so it now counts as a total loss`;
+    }
   }
 
   // 5. Tracked and watched tokens
@@ -313,11 +325,12 @@ function executeExit({ state, position, snapshot, decision, config, now, cycle, 
   // An attempt that was never submitted and repeats an earlier failure is not recorded again.
   const repeat = !fill.ok && fill.networkFeeUsd === 0 && position.unsellableSince !== undefined;
   if (repeat) {
-    if (now - position.unsellableSince >= config.exit.writeOffAfterMissedHours * 3600000) {
+    if (now - position.unsellableSince >= config.exit.writeOffUnsellableAfterHours * 3600000) {
       writeOff(state, { id, position, reason: `unable to sell for too long: ${fill.reason}`, config, now });
       event('positionClosed', `Written off ${position.symbol}: it could not be sold for too long, so it counts as lost. Result ${usd(position.realisedPnlUsd)}`);
+      return { outcome: 'written-off' };
     }
-    return;
+    return { outcome: 'failed', why: fill.reason };
   }
   const alert = decision.code === 'stop-loss' || decision.code === 'trailing-stop' ? 'stopLoss'
     : decision.code === 'take-profit' ? 'takeProfit' : null;
@@ -327,14 +340,14 @@ function executeExit({ state, position, snapshot, decision, config, now, cycle, 
     if (fill.reason.startsWith('proceeds')) {
       writeOff(state, { id, position, reason: `${decision.reason}; remaining value below the network fee`, config, now });
       event('positionClosed', `Written off ${position.symbol}: what is left is worth less than the fee to sell it. Result ${usd(position.realisedPnlUsd)}`);
-      return;
+      return { outcome: 'written-off' };
     }
     if (decision.protective) position.pendingExit = { code: decision.code, reason: decision.reason };
     if (fill.networkFeeUsd === 0) position.unsellableSince ??= now;
     else delete position.unsellableSince;
     applyFailure(state, { id, side: 'sell', position, snapshot, fill, reason: decision.reason, config, now });
     event('sell', `SELL FAILED (paper) ${position.symbol}: ${fill.reason}. Will re-check next run.`);
-    return;
+    return { outcome: 'failed', why: fill.reason };
   }
 
   delete position.unsellableSince;
@@ -348,4 +361,5 @@ function executeExit({ state, position, snapshot, decision, config, now, cycle, 
     if (decision.protective && fill.partialFill) position.pendingExit = { code: decision.code, reason: decision.reason };
   }
   event('sell', `SELL (paper) ${position.symbol}: ${fill.partialFill ? 'partial fill, ' : ''}received ${usd(fill.proceedsUsd)}, net ${usd(trade.realisedPnlUsd)}. ${decision.reason}`);
+  return { outcome: 'sold' };
 }

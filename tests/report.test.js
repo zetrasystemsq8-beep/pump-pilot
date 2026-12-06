@@ -60,3 +60,14 @@ test('finished trades are listed with how each one ended', async () => {
   assert.match(text, /How it ended: /);
   assert.doesNotMatch(text, /undefined|NaN/);
 });
+
+test('a sale that could not go through is labelled as such, and the fee impact is explained', async () => {
+  const { config, state } = await run();
+  const text = buildReport(state, config, {
+    result: { cycle: 9, discovered: 1, errors: [], decisions: [{ action: 'sell-failed', symbol: 'DEAD', reason: 'stop-loss. The practice sale could not go through (no liquidity), so the bot keeps trying' }] },
+  });
+  assert.match(text, /COULD NOT SELL \(practice\) DEAD/);
+  assert.doesNotMatch(text, /SOLD \(practice\) DEAD/);
+  assert.match(text, /1 could not be sold/);
+  assert.match(text, /before the extra fees a real wallet would pay/);
+});

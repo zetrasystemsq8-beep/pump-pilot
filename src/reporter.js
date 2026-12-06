@@ -10,6 +10,7 @@ const WARNING_LIMIT = 15;
 const LABELS = {
   buy: ['BOUGHT (practice)', 0],
   sell: ['SOLD (practice)', 0],
+  'sell-failed': ['COULD NOT SELL (practice)', 1],
   'buy-failed': ['BUY FAILED (practice)', 1],
   'write-off': ['WRITTEN OFF', 1],
   hold: ['HOLDING', 2],
@@ -86,6 +87,7 @@ function scorecard(state, config) {
     '## Scorecard: is the strategy any good?',
     `**${overall.verdict}**`,
     `- Net result after realistic costs: ${money(m.netPnlUsd)} over ${m.count} finished ${m.count === 1 ? 'trade' : 'trades'}`,
+    `- The same trades before the extra fees a real wallet would pay: ${money(overall.rawNetPnlUsd)}. Those extra fees alone cost ${money(overall.rawNetPnlUsd - m.netPnlUsd)}, which is why trades this small could never work with real money.`,
     `- Win rate: ${known(m.winRatePct, (v) => `${v.toFixed(0)}%`)}`,
     `- Profit factor: ${known(m.profitFactor, ratio)} (profit made for every $1 lost; it must be well above 1)`,
     `- Average winning trade: ${known(m.averageWinUsd, money)}. Average losing trade: ${known(m.averageLossUsd, money)}`,
@@ -149,7 +151,7 @@ function inPlainWords(state, config, s, result) {
     const said = count('reject', 'reject-for-now', 'skip');
     lines.push(
       `- This run found **${plural(result.discovered, 'new coin')}** and made ${plural(result.decisions.length, 'decision')}: `
-      + `${count('buy')} bought, ${count('sell')} sold, ${count('watch')} on the watch list, ${said} said no.`,
+      + `${count('buy')} bought, ${count('sell')} sold${count('sell-failed') ? `, ${count('sell-failed')} could not be sold (nobody will buy them)` : ''}, ${count('watch')} on the watch list, ${said} said no.`,
     );
     const groups = new Map();
     for (const d of result.decisions.filter((x) => ['reject', 'reject-for-now', 'skip'].includes(x.action))) {

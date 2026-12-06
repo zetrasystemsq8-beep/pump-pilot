@@ -138,10 +138,15 @@ test('an unsellable position is recorded once, then written off', async () => {
     return { ...base, time, pools: base.pools.map((p) => ({ ...p, liquidityUsd: 50 })), security: {} };
   };
   const step = async (time) => runCycle({ state, sources: frameSources(() => drained(time)), config, now: time });
-  for (let i = 2; i < 6; i += 1) await step(START + i * STEP);
+  const seen = [];
+  for (let i = 2; i < 6; i += 1) seen.push(...(await step(START + i * STEP)).decisions.map((d) => d.action));
+  assert.ok(seen.includes('sell-failed'), 'a sale that cannot go through must not be reported as a sale');
+  assert.ok(!seen.includes('sell'));
   assert.equal(state.history.trades.filter((t) => t.status === 'failed').length, 3);
   assert.equal(state.portfolio.equityUsd, state.portfolio.cashUsd);
-  await step(START + 80 * 3600000);
-  assert.equal(state.positions.open.length, 0);
+  assert.ok(state.positions.open.length > 0, 'still open before the waiting time is over');
+  const final = await step(START + 8 * 3600000);
+  assert.equal(state.positions.open.length, 0, 'written off after 6 hours, not 72');
+  assert.ok(final.decisions.some((d) => d.action === 'write-off'));
   checkInvariant(state);
 });

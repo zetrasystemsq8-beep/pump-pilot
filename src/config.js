@@ -80,7 +80,7 @@ const SCHEMA = {
     sellBuyRatioExit: n(0.1), minTxnsForSellPressure: n(0), momentumDropH1Pct: n(0.1, 100),
     momentumSellFraction: n(0, 1), maxHoldingHours: nullable(n(0.1)),
     unknownLiquidityExitCycles: int(1, 1000), staleAfterMissedCycles: int(1, 1000),
-    writeOffAfterMissedHours: n(1),
+    writeOffAfterMissedHours: n(1), writeOffUnsellableAfterHours: n(1),
   },
   profitAllocation: { reinvestPct: n(0, 100), protectedReservePct: n(0, 100), operatingReservePct: n(0, 100) },
   http: {

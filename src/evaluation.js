@@ -36,7 +36,7 @@ export function finishedTrades(state, config) {
       const pnlUsd = p.realisedPnlUsd - (fills.get(p.mint) ?? 0) * extraPerTransaction;
       return {
         symbol: p.symbol, strategy: p.strategy ?? 'baseline', closedAt: p.closedAt,
-        pnlUsd, returnPct: (pnlUsd / p.initialCostUsd) * 100,
+        pnlUsd, rawPnlUsd: p.realisedPnlUsd, returnPct: (pnlUsd / p.initialCostUsd) * 100,
       };
     });
 }
@@ -129,7 +129,8 @@ export function promotionGate(trades, config) {
   } else {
     verdict = 'Passes the paper-trading checks. That is still not proof of future profit and not permission for real money: practice trades cannot show how real orders would fill.';
   }
-  return { passed, verdict, checks, metrics, later: lateMetrics, windows };
+  const rawNetPnlUsd = sum(trades, (t) => t.rawPnlUsd ?? t.pnlUsd);
+  return { passed, verdict, checks, metrics, later: lateMetrics, windows, rawNetPnlUsd };
 }
 
 /** Overall result plus a result for each strategy by name. */
