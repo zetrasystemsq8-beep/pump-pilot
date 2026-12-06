@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.116433 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.116452 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,19 +33,19 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 18 still being checked)
-- Blep: score 65.88 - score 65.88 / confidence 0.85 not eligible - AhCumpxb5D4prdNZ2vFdRdQ7g9NZxabWiLgbTBa1jE1B
+## Watchlist (0 watched, 18 still being checked)
+- empty
 
-## This run (cycle 105)
-- New tokens discovered: 36
+## This run (cycle 106)
+- New tokens discovered: 35
 - REJECT-FOR-NOW $ESATS: volume below minimum
 - REJECT-FOR-NOW m pie: volume below minimum
-- REJECT-FOR-NOW ACR: too few buyers
+- REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW $cheepe: liquidity below minimum
 - REJECT-FOR-NOW PSY: volume below minimum
-- REJECT milky: top 10 wallets hold 89.1%
-- WATCH Blep: score 65.88 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +176.64% in 1h
+- REJECT Blep: top 10 wallets hold 66.3%
 - REJECT-FOR-NOW timmy: liquidity below minimum
-- REJECT-FOR-NOW MERT: liquidity below minimum
+- REJECT-FOR-NOW PI: liquidity below minimum
+- REJECT QRL: top 10 wallets hold 96.5%
 
 Data: GeckoTerminal, DexScreener and GoPlus.
