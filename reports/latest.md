@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.120793 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120763 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,28 +33,28 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 15 still being checked)
-- MEMESTONK: score 80.59 - required safety data unknown: top10Pct - 9jdBW8BKABLNycAkmRsvzL7YzTMPYurCydQ3DPbiQKNG
-- $SUSDUCK: score 79.41 - score 79.41 / confidence 0.85 not eligible - 2wS1i1VYQ3ZQEz49TRRqQET93e7yZKippWYh8jVWSPhh
-- P=NIS: score 69.99 - score 69.99 / confidence 0.85 not eligible - 5dgP1oENohucGND3HCZUany3xoUKdj7nodUb7zd8CkYg
+## Watchlist (5 watched, 14 still being checked)
+- MEMESTONK: score 80.62 - required safety data unknown: top10Pct - 9jdBW8BKABLNycAkmRsvzL7YzTMPYurCydQ3DPbiQKNG
+- $SUSDUCK: score 79 - score 79 / confidence 0.85 not eligible - 2wS1i1VYQ3ZQEz49TRRqQET93e7yZKippWYh8jVWSPhh
+- P=NIS: score 70.94 - score 70.94 / confidence 0.85 not eligible - 5dgP1oENohucGND3HCZUany3xoUKdj7nodUb7zd8CkYg
+- Datacat: score 67.08 - score 67.08 / confidence 0.85 not eligible - 86k2yfhXgGELd8YhzweE6RGGBNfrzffZQUTMU7mS6qWF
+- CAT: score 65.3 - score 65.3 / confidence 0.85 not eligible - 5byTz2MCY3qG7oX3gRbit3J2QkDWCjEFJcnYHQ8y73Ef
 
-## This run (cycle 154)
-- New tokens discovered: 29
-- REJECT-FOR-NOW ACR: volume below minimum
+## This run (cycle 155)
+- New tokens discovered: 31
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW CHUCHU: volume below minimum
 - REJECT-FOR-NOW QRL: volume below minimum
 - REJECT-FOR-NOW DOGE PAID: volume below minimum
 - REJECT-FOR-NOW Q6900: volume below minimum
-- REJECT-FOR-NOW Qbag: score 41.25 below 65
+- REJECT-FOR-NOW Qbag: score 42.35 below 65
 - REJECT-FOR-NOW JTTW: volume below minimum
-- WATCH $SUSDUCK: score 79.41 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +283.75% in 1h
-- WATCH P=NIS: score 69.99 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +296.42% in 1h
+- WATCH $SUSDUCK: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +320.40% in 1h
+- WATCH P=NIS: score 70.94 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +348.50% in 1h
 - WATCH MEMESTONK: required safety data unknown: top10Pct
-- REJECT-FOR-NOW FIGHT: score 58.61 below 65
+- REJECT-FOR-NOW FIGHT: score 58.42 below 65
 - REJECT-FOR-NOW $Pussy: volume below minimum
-- REJECT-FOR-NOW CAT: score 62.97 below 65
-- REJECT-FOR-NOW Datacat: score 64.84 below 65
-- REJECT Jesus: liquidity down 100% from recent high
+- WATCH CAT: score 65.3 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +27.52% in 5m; already ran too far +559.13% in 1h; price
+- WATCH Datacat: score 67.08 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +39.29% in 5m; already ran too far +939.44% in 1h; pric
 
 Data: GeckoTerminal, DexScreener and GoPlus.
