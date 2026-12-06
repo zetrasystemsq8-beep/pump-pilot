@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.120842 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120722 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,26 +33,27 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (4 watched, 16 still being checked)
-- P=NIS: score 75.12 - score 75.12 / confidence 0.85 not eligible - FR17MSavg3rM1PN3xrP8afVxfq3ZfSNHKGLBQpWPx4Cr
+## Watchlist (3 watched, 15 still being checked)
 - ACR: score 73 - score 73 / confidence 0.85 not eligible - 83hMKNp6UVVmrpUDQhEq4bpSx4AtoQipPCNHSJuqiku
 - Jesus: score 70.42 - score 70.42 / confidence 0.85 not eligible - Gc5DtxMtSjq2R1VvWDdsE7WSZx2fiNsVP6GPCNjfVaZR
-- PIG-1: score 68.78 - score 68.78 / confidence 0.85 not eligible - Edn3DddncrScVTqGioUWzDGNPT3BbrXEB8wbqCdCML9s
+- PIG-1: score 69.03 - score 69.03 / confidence 0.85 not eligible - Edn3DddncrScVTqGioUWzDGNPT3BbrXEB8wbqCdCML9s
 
-## This run (cycle 141)
-- New tokens discovered: 25
+## This run (cycle 142)
+- New tokens discovered: 34
 - REJECT-FOR-NOW CHAROC: volume below minimum
 - REJECT-FOR-NOW ACR: score 46.29 below 65
-- WATCH P=NIS: score 75.12 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +344.93% in 1h
+- REJECT P=NIS: liquidity down 100% from recent high
 - REJECT-FOR-NOW ACR: volume below minimum
-- REJECT-FOR-NOW CHUCHU: score 40.94 below 65
+- REJECT-FOR-NOW CHUCHU: score 40.83 below 65
 - WATCH ACR: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW QRL: volume below minimum
 - REJECT-FOR-NOW DOGE PAID: too few buyers
-- REJECT-FOR-NOW Q6900: score 63.18 below 65
-- WATCH Jesus: score 70.42 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Drone: score 60.09 below 65
-- REJECT-FOR-NOW MrBeast: score 58.97 below 65
-- WATCH PIG-1: score 68.78 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW Q6900: score 63.14 below 65
+- WATCH Jesus: score 70.42 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +154.02% in 1h
+- REJECT-FOR-NOW Drone: score 59.85 below 65
+- REJECT-FOR-NOW MrBeast: score 61.42 below 65
+- WATCH PIG-1: score 69.03 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW Qbag: score 34.59 below 65
+- REJECT MEMESTONK: liquidity down 100% from recent high
 
 Data: GeckoTerminal, DexScreener and GoPlus.
