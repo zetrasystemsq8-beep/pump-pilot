@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-06 23:50 UTC. The bot has run 390 times so far.
+Last run: 2026-12-06 23:55 UTC. The bot has run 391 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9765**. You started with $1.00, so that is -2.35%.
 - The bot is **not holding any coins** right now.
 - 6 trades finished so far: **1 won, 5 lost**. Profit or loss locked in: -$0.0235.
-- This run found **40 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); money drained out of the pool (liquidity) (3); too little trading (volume) (1).
+- This run found **23 new coins** and made 9 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (1); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,14 +34,14 @@ Last run: 2026-12-06 23:50 UTC. The bot has run 390 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.0970 over 6 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0235. Those extra fees alone cost $0.0735, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.0971 over 6 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0235. Those extra fees alone cost $0.0736, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0162 (-175.35% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -189.49%
-- Per-trade Sharpe-like ratio: -9.92
+- Expectancy (average result per trade): -$0.0162 (-175.50% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -189.68%
+- Per-trade Sharpe-like ratio: -9.91
 - Biggest fall in value from finished trades: 9.7%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (6 of the 100 needed)
@@ -63,7 +63,7 @@ Last run: 2026-12-06 23:50 UTC. The bot has run 390 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.0721, leaving -$0.0957 locked in.
-- Each coin also needs a refundable deposit of about $0.1249 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1251 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -72,24 +72,21 @@ Last run: 2026-12-06 23:50 UTC. The bot has run 390 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- Cockroach: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 13WJYzw7pPnLYwyNDU8RXH2oPjP1EdFj58rdqC4XXmv7
-- IRL: quality score 71.46/100. Why not bought yet: quality score 71.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9GCVNzP6NiCLaeUa2GXMW5MNo3rsTLeTEie6wcfJS7HH
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- IRL: quality score 71.89/100. Why not bought yet: quality score 71.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9GCVNzP6NiCLaeUa2GXMW5MNo3rsTLeTEie6wcfJS7HH
+- TESLA: quality score 67.24/100. Why not bought yet: quality score 67.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FiYvcUhaXRXL2N36ieTLniSsUjKThNRYF6U3p8Yknfn
 
-## What happened this run (run number 390)
-- New coins found: 40
-- WATCHING Cockroach: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING IRL: quality score 71.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+## What happened this run (run number 391)
+- New coins found: 23
+- WATCHING TESLA: quality score 67.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+95.32
+- WATCHING IRL: quality score 71.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW PIKA: too little money in the pool (liquidity): $4,772, the bot needs at least $8,000
 - SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $6,420, the bot needs at least $8,000
 - SKIPPED FOR NOW クマ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW TESLA: quality score 61.61/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $4,714, the bot needs at least $8,000
-- SKIPPED FOR NOW PIXELBOTS: too little money in the pool (liquidity): $2,588, the bot needs at least $8,000
-- SKIPPED FOR NOW Drug: too little money in the pool (liquidity): $4,921, the bot needs at least $8,000
-- REJECTED FOR GOOD Suki: money in the pool (liquidity) is down 89% from its recent high
-- REJECTED FOR GOOD ECSTASY: money in the pool (liquidity) is down 33% from its recent high
-- REJECTED FOR GOOD IME: money in the pool (liquidity) is down 34% from its recent high
+- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $4,742, the bot needs at least $8,000
+- SKIPPED FOR NOW WALLY: too little money in the pool (liquidity): $2,485, the bot needs at least $8,000
+- REJECTED FOR GOOD Cockroach: 10 wallets hold 95.8% of all coins (limit 45%)
+- REJECTED FOR GOOD Drug: money in the pool (liquidity) is down 56% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
