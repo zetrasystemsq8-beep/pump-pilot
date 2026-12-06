@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.125615 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.126105 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,22 +33,18 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 13 still being checked)
-- qPEPE: score 79 - score 79 / confidence 0.85 not eligible - de1hdYhFZuwtKdiyZCuT4twwmPQuBwS8fzfjvt7ivKu
-- Blip: score 72.88 - score 72.88 / confidence 0.85 not eligible - 2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump
-- Buffett: score 70.21 - score 70.21 / confidence 0.85 not eligible - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
+## Watchlist (3 watched, 17 still being checked)
+- qPEPE: score 80.72 - required safety data unknown: top10Pct - de1hdYhFZuwtKdiyZCuT4twwmPQuBwS8fzfjvt7ivKu
+- Blip: score 74.74 - score 74.74 / confidence 0.85 not eligible - 2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump
+- Buffett: score 70.97 - score 70.97 / confidence 0.85 not eligible - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
 
-## This run (cycle 259)
-- New tokens discovered: 30
+## This run (cycle 260)
+- New tokens discovered: 37
 - REJECT-FOR-NOW SAH: volume below minimum
-- REJECT ACR: liquidity down 100% from recent high
-- WATCH Buffett: score 70.21 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH qPEPE: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +21.68% in 5m; already ran too far +329.77% in 1h
-- REJECT Colossus 2: liquidity down 100% from recent high
-- REJECT QROLL: liquidity down 31% from recent high
-- REJECT-FOR-NOW Coin: score 57.06 below 65
-- WATCH Blip: score 72.88 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +31.68% in 5m; already ran too far +265.57% in 1h; pric
-- REJECT SATOSHI: liquidity down 100% from recent high
-- REJECT-FOR-NOW MRV: score 53.06 below 65
+- WATCH Buffett: score 70.97 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH qPEPE: required safety data unknown: top10Pct; already ran too far +231.12% in 1h
+- REJECT-FOR-NOW Coin: score 60.57 below 65
+- WATCH Blip: score 74.74 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +26.35% in 5m; already ran too far +365.52% in 1h
+- REJECT-FOR-NOW MRV: score 55.98 below 65
 
 Data: GeckoTerminal, DexScreener and GoPlus.
