@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.121534 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.122189 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,26 +33,28 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (5 watched, 11 still being checked)
-- クマ: score 78.88 - score 78.88 / confidence 0.85 not eligible - 6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9
+## Watchlist (6 watched, 14 still being checked)
+- クマ: score 81.04 - required safety data unknown: top10Pct - 6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9
+- QAURA: score 79 - score 79 / confidence 0.85 not eligible - 71YVMnoMZYuQtRkTr88VR6mrmnQPkw3d7z3DREDr4nhV
 - ELFONT: score 74.37 - score 74.37 / confidence 0.9625 not eligible - 12rdyDnQLtMpBBA4wZ3S8RTMynZpQHuYUW8Z3USP6kFQ
 - クマ: score 73 - score 73 / confidence 0.85 not eligible - QZ8p5Ef1bCfzxxnrDHDKwYwftfunC74hwJ2YurMonPj
+- 黄仁勋: score 70.19 - score 70.19 / confidence 0.85 not eligible - 8yg7P9wEV6am9xQpXKfsxhVymkkAtFkBCbJyUcRszreG
 - DOPAMEME: score 66.43 - score 66.43 / confidence 0.85 not eligible - 5iACbu7nhXQEQuRiBH9ykHYR8XPq4HGxe8qM25ur8Eu2
-- クマ: score 65.02 - score 65.02 / confidence 0.85 not eligible - C9cpchGAjYEqvfqw4MkU7BHLM7MVheT5zrG1772dPxT
 
-## This run (cycle 225)
-- New tokens discovered: 36
+## This run (cycle 226)
+- New tokens discovered: 38
 - WATCH ELFONT: score 74.37 / confidence 0.9625 not eligible
 - REJECT-FOR-NOW SI: too few buyers
-- REJECT SI: liquidity down 100% from recent high
-- REJECT 🐸土豪蛙: top 10 wallets hold 50.1%
-- REJECT Jesus: liquidity down 52% from recent high
 - WATCH クマ: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT SI: liquidity down 100% from recent high
-- WATCH クマ: score 78.88 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +201.11% in 1h
-- WATCH クマ: score 65.02 / confidence 0.85 not eligible; required safety data unknown: top10Pct; falling now -10.64% in 5m; sellers currently dominate
+- WATCH クマ: required safety data unknown: top10Pct; already ran too far +185.79% in 1h
+- REJECT-FOR-NOW クマ: score 62.8 below 65
 - WATCH DOPAMEME: score 66.43 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW FACELESS: volume below minimum
 - REJECT-FOR-NOW $BWIZ: volume below minimum
+- WATCH QAURA: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH 黄仁勋: score 70.19 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+
+## Warnings
+- enrichment: goplus: too many requests
 
 Data: GeckoTerminal, DexScreener and GoPlus.
