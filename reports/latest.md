@@ -33,23 +33,27 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 17 still being checked)
-- $SUSDUCK: score 80.71 - required safety data unknown: top10Pct - 2wS1i1VYQ3ZQEz49TRRqQET93e7yZKippWYh8jVWSPhh
-- MEMESTONK: score 78.16 - score 78.16 / confidence 0.85 not eligible - 9jdBW8BKABLNycAkmRsvzL7YzTMPYurCydQ3DPbiQKNG
-- P=NIS: score 69.87 - score 69.87 / confidence 0.85 not eligible - 5dgP1oENohucGND3HCZUany3xoUKdj7nodUb7zd8CkYg
+## Watchlist (4 watched, 16 still being checked)
+- $SUSDUCK: score 82.15 - required safety data unknown: top10Pct - 2wS1i1VYQ3ZQEz49TRRqQET93e7yZKippWYh8jVWSPhh
+- MEMESTONK: score 78.95 - score 78.95 / confidence 0.85 not eligible - 9jdBW8BKABLNycAkmRsvzL7YzTMPYurCydQ3DPbiQKNG
+- P=NIS: score 69.8 - score 69.8 / confidence 0.85 not eligible - 5dgP1oENohucGND3HCZUany3xoUKdj7nodUb7zd8CkYg
+- CALL: score 69.78 - score 69.78 / confidence 0.85 not eligible - DzF9PXeTxR2JZt2vcoiRUxwP9CSDzYYF9FYUVSmijSvk
 
-## This run (cycle 150)
-- New tokens discovered: 36
+## This run (cycle 151)
+- New tokens discovered: 37
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW CHUCHU: volume below minimum
 - REJECT-FOR-NOW QRL: volume below minimum
 - REJECT-FOR-NOW DOGE PAID: volume below minimum
 - REJECT-FOR-NOW Q6900: volume below minimum
-- REJECT-FOR-NOW Qbag: score 38.1 below 65
+- REJECT-FOR-NOW Qbag: score 38.82 below 65
 - REJECT-FOR-NOW JTTW: volume below minimum
-- WATCH $SUSDUCK: required safety data unknown: top10Pct
-- WATCH P=NIS: score 69.87 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +183.38% in 1h
-- WATCH MEMESTONK: score 78.16 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- WATCH $SUSDUCK: required safety data unknown: top10Pct; already ran too far +161.55% in 1h
+- WATCH P=NIS: score 69.8 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +213.41% in 1h
+- WATCH MEMESTONK: score 78.95 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW FIGHT: score 51.24 below 65
+- REJECT-FOR-NOW $Pussy: volume below minimum
+- WATCH CALL: score 69.78 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +27.66% in 5m; already ran too far +156.04% in 1h
 
 Data: GeckoTerminal, DexScreener and GoPlus.
