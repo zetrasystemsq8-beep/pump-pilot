@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.120840 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120795 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,22 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 17 still being checked)
-- 🐸土豪蛙: score 78.7 - score 78.7 / confidence 0.85 not eligible - 5rSoYMNEkpyeSXgckkMb3ds4Rk9n26VN2vgRvy6Y14nk
-- Pinu: score 76.72 - score 76.72 / confidence 0.85 not eligible - HXiN78JebNEXw76idtyJRTh2sjw3cuaCZ1sp7wwifdMt
-- P=NIS: score 65.39 - score 65.39 / confidence 0.85 not eligible - EtsfuMRCmqnuk6a3vboaK7NbmZWM4KYWTNkHmd3v8sqV
+## Watchlist (4 watched, 15 still being checked)
+- 🐸土豪蛙: score 80.83 - required safety data unknown: top10Pct - 5rSoYMNEkpyeSXgckkMb3ds4Rk9n26VN2vgRvy6Y14nk
+- Pinu: score 76.98 - score 76.98 / confidence 0.85 not eligible - HXiN78JebNEXw76idtyJRTh2sjw3cuaCZ1sp7wwifdMt
+- ELFONT: score 67.45 - score 67.45 / confidence 0.85 not eligible - C21SMq9C5bArfw1BcKbdam2vNFJESUcEraxqtwmLW7YA
+- P=NIS: score 65.32 - score 65.32 / confidence 0.85 not eligible - EtsfuMRCmqnuk6a3vboaK7NbmZWM4KYWTNkHmd3v8sqV
 
-## This run (cycle 205)
-- New tokens discovered: 33
+## This run (cycle 206)
+- New tokens discovered: 31
 - REJECT-FOR-NOW kittylick: volume below minimum
-- REJECT-FOR-NOW FEPE: score 57.69 below 65
-- REJECT-FOR-NOW Jesus: score 45.54 below 65
-- WATCH Pinu: score 76.72 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +603.74% in 1h
-- WATCH P=NIS: score 65.39 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +178.04% in 1h
-- WATCH 🐸土豪蛙: score 78.7 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +32.69% in 5m; price jumped since the last check
-- REJECT-FOR-NOW ELFONT: score 62.24 below 65
-
-## Warnings
-- enrichment: goplus: too many requests
+- REJECT-FOR-NOW FEPE: score 57.97 below 65
+- REJECT-FOR-NOW Jesus: score 46.79 below 65
+- WATCH Pinu: score 76.98 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +608.83% in 1h
+- WATCH P=NIS: score 65.32 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +208.40% in 1h
+- WATCH 🐸土豪蛙: required safety data unknown: top10Pct
+- REJECT-FOR-NOW ELFONT: score 62.53 below 65
+- REJECT GTA 6: liquidity down 89% from recent high
+- WATCH ELFONT: score 67.45 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW 狼笑了: score 55.67 below 65
 
 Data: GeckoTerminal, DexScreener and GoPlus.
