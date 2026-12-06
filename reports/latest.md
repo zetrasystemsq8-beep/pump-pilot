@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.120505 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120579 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,22 +33,20 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 15 still being checked)
-- MH370: score 82.27 - required safety data unknown: top10Pct - 3tGzFGaos4HEHj4uhapXaVhRdRcLPwgqyteVYtN2NPCE
-- robot cat: score 80.22 - required safety data unknown: top10Pct - 14qAxqzXKKR7ykd7vdU8sLydotnrePgyttpPSJYsxd4R
-- Pinu: score 69.99 - score 69.99 / confidence 0.85 not eligible - HXiN78JebNEXw76idtyJRTh2sjw3cuaCZ1sp7wwifdMt
+## Watchlist (2 watched, 15 still being checked)
+- MH370: score 81.89 - required safety data unknown: top10Pct - 3tGzFGaos4HEHj4uhapXaVhRdRcLPwgqyteVYtN2NPCE
+- Pinu: score 70.45 - score 70.45 / confidence 0.85 not eligible - HXiN78JebNEXw76idtyJRTh2sjw3cuaCZ1sp7wwifdMt
 
-## This run (cycle 202)
-- New tokens discovered: 16
-- REJECT-FOR-NOW MOTES: score 49.46 below 65
+## This run (cycle 203)
+- New tokens discovered: 37
+- REJECT MOTES: liquidity down 100% from recent high
 - REJECT-FOR-NOW kittylick: volume below minimum
-- REJECT Tesla: top 10 wallets hold 97.7%
-- WATCH robot cat: required safety data unknown: top10Pct; already ran too far +251.05% in 1h
-- REJECT-FOR-NOW FEPE: score 63.38 below 65
-- WATCH MH370: required safety data unknown: top10Pct; falling now -6.46% in 5m; already ran too far +169.35% in 1h
-- REJECT-FOR-NOW BLEP: liquidity below minimum
-- REJECT-FOR-NOW Jesus: score 42.2 below 65
-- REJECT QUAGBOB: liquidity down 100% from recent high
-- WATCH Pinu: score 69.99 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +181.66% in 1h
+- REJECT robot cat: top 10 wallets hold 74.1%
+- REJECT-FOR-NOW FEPE: score 63.98 below 65
+- WATCH MH370: required safety data unknown: top10Pct; already ran too far +184.50% in 1h
+- REJECT-FOR-NOW Jesus: score 43.2 below 65
+- WATCH Pinu: score 70.45 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +34.79% in 5m; already ran too far +278.31% in 1h; pric
+- REJECT 抗量子比特币: liquidity down 100% from recent high
+- REJECT-FOR-NOW P=NIS: score 62.22 below 65
 
 Data: GeckoTerminal, DexScreener and GoPlus.
