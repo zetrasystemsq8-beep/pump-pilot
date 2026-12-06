@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.120747 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120643 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,23 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (4 watched, 14 still being checked)
-- MH370: score 82.3 - required safety data unknown: top10Pct - 3tGzFGaos4HEHj4uhapXaVhRdRcLPwgqyteVYtN2NPCE
-- robot cat: score 81.2 - required safety data unknown: top10Pct - 14qAxqzXKKR7ykd7vdU8sLydotnrePgyttpPSJYsxd4R
-- 𝕏Money: score 78.79 - score 78.79 / confidence 0.85 not eligible - 2ULYzL8op3qMZ6cKDLaNweM1W3AksCUGYvFS2xNEusHi
+## Watchlist (3 watched, 15 still being checked)
+- MH370: score 81.99 - required safety data unknown: top10Pct - 3tGzFGaos4HEHj4uhapXaVhRdRcLPwgqyteVYtN2NPCE
+- robot cat: score 80.66 - required safety data unknown: top10Pct - 14qAxqzXKKR7ykd7vdU8sLydotnrePgyttpPSJYsxd4R
 - Tesla: score 73 - score 73 / confidence 0.85 not eligible - 6fdHxcEGqbAcMYYUkAWfsEWMbhAerQYytdu8dDDdKzT
 
-## This run (cycle 200)
-- New tokens discovered: 24
-- REJECT-FOR-NOW Pikachu: volume below minimum
+## This run (cycle 201)
+- New tokens discovered: 34
 - REJECT-FOR-NOW MOTES: score 49.56 below 65
-- REJECT STONK: top 10 wallets hold 49.1%
 - REJECT-FOR-NOW kittylick: volume below minimum
 - WATCH Tesla: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH robot cat: required safety data unknown: top10Pct; already ran too far +211.86% in 1h
-- REJECT-FOR-NOW FEPE: score 62.54 below 65
-- WATCH MH370: required safety data unknown: top10Pct; already ran too far +168.12% in 1h
+- WATCH robot cat: required safety data unknown: top10Pct; already ran too far +233.72% in 1h
+- REJECT-FOR-NOW FEPE: score 62.64 below 65
+- WATCH MH370: required safety data unknown: top10Pct; already ran too far +180.42% in 1h
 - REJECT-FOR-NOW BLEP: liquidity below minimum
-- WATCH 𝕏Money: score 78.79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT 𝕏Money: liquidity down 100% from recent high
+- REJECT-FOR-NOW Jesus: score 40.44 below 65
+- REJECT wifmas: liquidity down 59% from recent high
+- REJECT-FOR-NOW QUAGBOB: score 57.47 below 65
 
 Data: GeckoTerminal, DexScreener and GoPlus.
