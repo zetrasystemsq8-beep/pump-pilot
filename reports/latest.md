@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.118617 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.118285 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,11 +33,11 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 19 still being checked)
-- fomo: score 72.92 - score 72.92 / confidence 0.85 not eligible - 7VSKYKb23vTjUzMCFk4W2crE214cnGWuj7TNEfsshHys
+## Watchlist (1 watched, 17 still being checked)
+- fomo: score 70.51 - score 70.51 / confidence 0.85 not eligible - 7VSKYKb23vTjUzMCFk4W2crE214cnGWuj7TNEfsshHys
 
-## This run (cycle 118)
-- New tokens discovered: 35
+## This run (cycle 119)
+- New tokens discovered: 31
 - REJECT-FOR-NOW m pie: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW $cheepe: liquidity below minimum
@@ -45,8 +45,8 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - REJECT-FOR-NOW PI: liquidity below minimum
 - REJECT-FOR-NOW Chigger: volume below minimum
 - REJECT-FOR-NOW lambo: liquidity below minimum
-- REJECT-FOR-NOW Satoshi: score 64.29 below 65
+- REJECT-FOR-NOW Satoshi: score 64.2 below 65
 - REJECT-FOR-NOW cap: liquidity below minimum
-- WATCH fomo: score 72.92 / confidence 0.85 not eligible; required safety data unknown: top10Pct; falling now -17.43% in 5m; already ran too far +738.92% in 1h
+- WATCH fomo: score 70.51 / confidence 0.85 not eligible; required safety data unknown: top10Pct; falling now -26.39% in 5m; already ran too far +1028.73% in 1h; price jumped
 
 Data: GeckoTerminal, DexScreener and GoPlus.
