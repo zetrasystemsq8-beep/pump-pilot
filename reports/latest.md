@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.115560 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.115997 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,20 +33,19 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 18 still being checked)
-- Datacat: score 69.95 - score 69.95 / confidence 0.85 not eligible - DsBNiaDg341ceaKqn2Kx7skkhbp9TVZ7zgmrazakrV9p
+## Watchlist (0 watched, 18 still being checked)
+- empty
 
-## This run (cycle 101)
-- New tokens discovered: 39
+## This run (cycle 102)
+- New tokens discovered: 38
 - REJECT-FOR-NOW $ESATS: volume below minimum
-- REJECT-FOR-NOW SOL2.0: score 46.08 below 65
+- REJECT SOL2.0: top 10 wallets hold 62.2%
 - REJECT-FOR-NOW m pie: volume below minimum
 - REJECT-FOR-NOW ACR: too few buyers
 - REJECT-FOR-NOW $cheepe: liquidity below minimum
-- WATCH Datacat: score 69.95 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT Datacat: top 10 wallets hold 69.8%
 - REJECT-FOR-NOW PSY: volume below minimum
-- REJECT-FOR-NOW Kibo: score 55.79 below 65
-- REJECT JACKY: top 10 wallets hold 51.8%
-- REJECT-FOR-NOW milky: score 60.97 below 65
+- REJECT-FOR-NOW Kibo: score 58.23 below 65
+- REJECT-FOR-NOW milky: score 57.55 below 65
 
 Data: GeckoTerminal, DexScreener and GoPlus.
