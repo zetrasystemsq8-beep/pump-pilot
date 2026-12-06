@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.120222 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.120149 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,21 +33,21 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (1 watched, 16 still being checked)
+## Watchlist (2 watched, 18 still being checked)
+- 🐸土豪蛙: score 79.31 - score 79.31 / confidence 0.85 not eligible - H6HWmPj2UxpoiSLknPDfTicfp6ZXxXJueUYRy8CZoQub
 - QST: score 79 - score 79 / confidence 0.85 not eligible - 4BiynWDeDTs64jAAy5MBBGdnLHdkuQUG3Abe4vpyMqBV
 
-## This run (cycle 168)
+## This run (cycle 169)
 - New tokens discovered: 38
-- REJECT P=NIS: top 10 wallets hold 47.4%
-- REJECT CAT: liquidity down 33% from recent high
-- REJECT ALM: liquidity down 100% from recent high
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW NOAF: too few buyers
 - REJECT-FOR-NOW DAFISH: too few buyers
 - WATCH QST: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Pinu: score 63.22 below 65
-- REJECT-FOR-NOW PINU: score 61.86 below 65
+- REJECT-FOR-NOW Pinu: score 61.24 below 65
+- REJECT-FOR-NOW PINU: score 60.58 below 65
 - REJECT-FOR-NOW BPCATE: volume below minimum
-- REJECT-FOR-NOW PINU: score 58.31 below 65
+- REJECT-FOR-NOW PINU: score 58.5 below 65
+- WATCH 🐸土豪蛙: score 79.31 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW van gogh: volume below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
