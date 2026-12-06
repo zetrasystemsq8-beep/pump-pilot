@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-06 21:10 UTC. The bot has run 358 times so far.
+Last run: 2026-12-06 21:15 UTC. The bot has run 359 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9803**. You started with $1.00, so that is -1.97%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 3 trades finished so far: **0 won, 3 lost**. Profit or loss locked in: -$0.0131.
-- This run found **35 new coins** and made 15 decisions: 0 bought, 2 sold, 0 on the watch list, 13 said no.
-- The most common reasons for saying no: too little trading (volume) (6); quality score too low (3); a few wallets own too much (2).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **38 new coins** and made 14 decisions: 0 bought, 2 sold, 0 on the watch list, 12 said no.
+- The most common reasons for saying no: too little trading (volume) (6); too little money in the pool (liquidity) (3); a few wallets own too much (2).
+- **No problems** were reported this run.
 - **Too early to judge: 3 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -34,13 +34,13 @@ Last run: 2026-12-06 21:10 UTC. The bot has run 358 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 3 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.0491 over 3 finished trades
+- Net result after realistic costs: -$0.0490 over 3 finished trades
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0164 (-175.95% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -179.65%
-- Per-trade Sharpe-like ratio: -53.83
+- Average winning trade: not enough data yet. Average losing trade: -$0.0163
+- Expectancy (average result per trade): -$0.0163 (-175.66% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -179.27%
+- Per-trade Sharpe-like ratio: -55.16
 - Biggest fall in value from finished trades: 4.9%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (3 of the 100 needed)
@@ -59,39 +59,35 @@ Last run: 2026-12-06 21:10 UTC. The bot has run 358 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.0599, leaving -$0.0730 locked in.
-- Each coin also needs a refundable deposit of about $0.1265 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1262 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- Buffett: price -97.82% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 29.68/100 (selling is being retried) - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
-- クマ: price +60.08% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 19.55/100 (selling is being retried) - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
+- Buffett: price -97.82% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 29.67/100 (selling is being retried) - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
+- クマ: price +60.08% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 19.54/100 (selling is being retried) - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - empty
 
-## What happened this run (run number 358)
-- New coins found: 35
+## What happened this run (run number 359)
+- New coins found: 38
 - SOLD (practice) Buffett: stop-loss at -99.98%
 - SOLD (practice) クマ: liquidity fell 100%
-- SKIPPED FOR NOW SI: quality score 54.55/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW Saskia: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW YELLOWS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW maxxxing: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Hedhog: too little trading in the last hour (volume): $122.45, the bot needs at least $2,000
 - SKIPPED FOR NOW PIHAO: too little trading in the last hour (volume): $111.91, the bot needs at least $2,000
-- SKIPPED FOR NOW DOOM: quality score 64.14/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Clavicular: quality score 60.66/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PQB: too little money in the pool (liquidity): $4,715, the bot needs at least $8,000
+- SKIPPED FOR NOW PQB: too little money in the pool (liquidity): $4,703, the bot needs at least $8,000
 - SKIPPED FOR NOW Slingoor: too little trading in the last hour (volume): $334.96, the bot needs at least $2,000
-- REJECTED FOR GOOD PQC: 10 wallets hold 56.7% of all coins (limit 45%)
-- REJECTED FOR GOOD USAID: 10 wallets hold 95.8% of all coins (limit 45%)
-- REJECTED FOR GOOD MINT: money in the pool (liquidity) is down 100% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW microsoft: too little money in the pool (liquidity): $6,850, the bot needs at least $8,000
+- SKIPPED FOR NOW PEPP: too little money in the pool (liquidity): $4,449, the bot needs at least $8,000
+- REJECTED FOR GOOD SI: 10 wallets hold 79.2% of all coins (limit 45%)
+- REJECTED FOR GOOD DOOM: money in the pool (liquidity) is down 34% from its recent high
+- REJECTED FOR GOOD Clavicular: 10 wallets hold 62.6% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
