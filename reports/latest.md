@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.120047 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.119826 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -34,29 +34,26 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 - none
 
 ## Watchlist (5 watched, 15 still being checked)
-- 🐸土豪蛙: score 81.84 - required safety data unknown: top10Pct - H6HWmPj2UxpoiSLknPDfTicfp6ZXxXJueUYRy8CZoQub
-- robot cat: score 81.39 - required safety data unknown: top10Pct - HGetWu96ZwQnGv6Q3Vm7mLdkkk39YXdAtM3iDKfkqZHy
-- Capybara: score 79.09 - score 79.09 / confidence 0.85 not eligible - 53t8D5pEueKHrqgcmXC78veLmMLcm3ZJfpjLLEKNkaM1
+- robot cat: score 81.72 - required safety data unknown: top10Pct - HGetWu96ZwQnGv6Q3Vm7mLdkkk39YXdAtM3iDKfkqZHy
+- 🐸土豪蛙: score 80.3 - required safety data unknown: top10Pct - H6HWmPj2UxpoiSLknPDfTicfp6ZXxXJueUYRy8CZoQub
+- Capybara: score 80.25 - required safety data unknown: top10Pct - 53t8D5pEueKHrqgcmXC78veLmMLcm3ZJfpjLLEKNkaM1
+- Quantum AI: score 73.93 - score 73.93 / confidence 0.85 not eligible - 5GSFpRB4uwEcp19j2AVBrxLNCEAq6VL9rwkzzbVXM3g
 - QST: score 73 - score 73 / confidence 0.85 not eligible - 4BiynWDeDTs64jAAy5MBBGdnLHdkuQUG3Abe4vpyMqBV
-- Quantum AI: score 72.96 - score 72.96 / confidence 0.85 not eligible - 5GSFpRB4uwEcp19j2AVBrxLNCEAq6VL9rwkzzbVXM3g
 
-## This run (cycle 173)
-- New tokens discovered: 34
+## This run (cycle 174)
+- New tokens discovered: 37
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW NOAF: volume below minimum
 - REJECT-FOR-NOW DAFISH: too few buyers
 - WATCH QST: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT-FOR-NOW Pinu: score 54.22 below 65
-- REJECT-FOR-NOW PINU: score 63.44 below 65
-- WATCH 🐸土豪蛙: required safety data unknown: top10Pct; already ran too far +186.44% in 1h
+- REJECT-FOR-NOW Pinu: score 52.23 below 65
+- REJECT-FOR-NOW PINU: score 56.97 below 65
+- WATCH 🐸土豪蛙: required safety data unknown: top10Pct; spiking, not chasing +21.08% in 5m; already ran too far +248.16% in 1h
 - REJECT-FOR-NOW van gogh: volume below minimum
-- REJECT-FOR-NOW ALM: score 61.19 below 65
-- WATCH robot cat: required safety data unknown: top10Pct; already ran too far +152.27% in 1h
+- REJECT-FOR-NOW ALM: score 61.2 below 65
+- WATCH robot cat: required safety data unknown: top10Pct; already ran too far +191.18% in 1h
 - REJECT-FOR-NOW DOOROC: volume below minimum
-- WATCH Capybara: score 79.09 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH Quantum AI: score 72.96 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-
-## Warnings
-- enrichment: goplus: too many requests
+- WATCH Capybara: required safety data unknown: top10Pct
+- WATCH Quantum AI: score 73.93 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 
 Data: GeckoTerminal, DexScreener and GoPlus.
