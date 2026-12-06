@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.005599
 - Realised P/L after those fees: -$0.014153
-- A real token account also needs about $0.121295 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.121256 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,22 +33,21 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (0 watched, 17 still being checked)
-- empty
+## Watchlist (1 watched, 18 still being checked)
+- $SUSDUCK: score 73.3 - score 73.3 / confidence 0.85 not eligible - 2wS1i1VYQ3ZQEz49TRRqQET93e7yZKippWYh8jVWSPhh
 
-## This run (cycle 147)
-- New tokens discovered: 34
+## This run (cycle 148)
+- New tokens discovered: 37
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW ACR: volume below minimum
 - REJECT-FOR-NOW CHUCHU: volume below minimum
 - REJECT-FOR-NOW QRL: volume below minimum
 - REJECT-FOR-NOW DOGE PAID: volume below minimum
 - REJECT-FOR-NOW Q6900: score 63.11 below 65
-- REJECT-FOR-NOW Qbag: score 34.97 below 65
+- REJECT-FOR-NOW Qbag: score 36.1 below 65
 - REJECT-FOR-NOW JTTW: volume below minimum
-- REJECT Satoshi: liquidity down 100% from recent high
-- REJECT TEST: liquidity down 100% from recent high
-- REJECT-FOR-NOW $SUSDUCK: score 62.52 below 65
-- REJECT RETARD: liquidity down 100% from recent high
+- WATCH $SUSDUCK: score 73.3 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT-FOR-NOW P=NIS: score 62.5 below 65
+- REJECT TENDIES: liquidity down 100% from recent high
 
 Data: GeckoTerminal, DexScreener and GoPlus.
