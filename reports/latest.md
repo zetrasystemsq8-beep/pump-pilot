@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.017315
 - Realised P/L after those fees: -$0.031438
-- A real token account also needs about $0.119709 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.119877 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,27 +33,25 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (6 watched, 14 still being checked)
-- FYRO: score 85 - required safety data unknown: top10Pct - ELddyat9BXsBMaAKTnge7JNuTjyCttLbGJ9HEpZegVVw
-- Datacat: score 80.51 - falling now -24.43% in 5m - GZd6MeXKCLdV15yfgzfNN6wtLiz7THX9z2UJLAgxtXN4
+## Watchlist (5 watched, 13 still being checked)
+- Datacat: score 84 - falling now -26.20% in 5m - GZd6MeXKCLdV15yfgzfNN6wtLiz7THX9z2UJLAgxtXN4
+- 🐸土豪蛙: score 80.5 - required safety data unknown: top10Pct - 4gbGAX4AM1sHF35FT9XvH4RafXe25o67hBs6acGnWu1a
+- FYRO: score 79 - score 79 / confidence 0.85 not eligible - ELddyat9BXsBMaAKTnge7JNuTjyCttLbGJ9HEpZegVVw
 - Pinu: score 79 - score 79 / confidence 0.85 not eligible - KVXpx4dYgze34DaBj592oZo7N4kGVm8bidZPMW6wT55
-- ALM: score 74.19 - score 74.19 / confidence 0.85 not eligible - 4cZ6Cvgearcv85hxCu6eCrGrrfNm2SNiTDDAHyPNEm3N
-- Quantum AI: score 73.31 - score 73.31 / confidence 0.85 not eligible - ECxRVeC4mxm9TQHqAqx4mqZUWqGQbZt3qWuiJ7iseE6X
 - MOTES: score 73 - score 73 / confidence 0.85 not eligible - 8EWCRBDKH15c7D2rWWvK9sSztHQ7PXYWEixkuzH6K8ei
 
-## This run (cycle 189)
-- New tokens discovered: 23
+## This run (cycle 190)
+- New tokens discovered: 34
 - REJECT-FOR-NOW ALM: volume below minimum
 - REJECT-FOR-NOW DOOROC: volume below minimum
-- WATCH Datacat: falling now -24.43% in 5m; already ran too far +272.17% in 1h; sellers currently dominate
+- WATCH Datacat: falling now -26.20% in 5m; sellers currently dominate
 - REJECT-FOR-NOW Pikachu: volume below minimum
 - WATCH MOTES: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH FYRO: required safety data unknown: top10Pct
+- WATCH FYRO: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - WATCH Pinu: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH Quantum AI: score 73.31 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH ALM: score 74.19 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-
-## Warnings
-- enrichment: goplus: too many requests
+- REJECT Quantum AI: liquidity down 52% from recent high
+- REJECT ALM: liquidity down 100% from recent high
+- WATCH 🐸土豪蛙: required safety data unknown: top10Pct; spiking, not chasing +29.28% in 5m; price jumped since the last check
+- REJECT-FOR-NOW USAID: liquidity below minimum
 
 Data: GeckoTerminal, DexScreener and GoPlus.
