@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796591116301,
+ "updatedAt": 1796591412113,
  "settings": {
   "initialBalanceUsd": 1,
   "seed": "pumppilot",
@@ -55,6 +55,7 @@
    "maxRugCheckPerCycle": 12,
    "maxGeckoInfoPerCycle": 2,
    "ttlMinutes": 30,
+   "retryIncompleteMinutes": 5,
    "maxAgeForEntryMinutes": 45
   },
   "scoring": {
@@ -160,7 +161,7 @@
    "minTxnsForSellPressure": 20,
    "momentumDropH1Pct": 20,
    "momentumSellFraction": 0.5,
-   "maxHoldingHours": null,
+   "maxHoldingHours": 24,
    "unknownLiquidityExitCycles": 3,
    "staleAfterMissedCycles": 3,
    "writeOffAfterMissedHours": 72
@@ -220,6 +221,19 @@
   "recording": {
    "enabled": false,
    "retainDays": 7
+  },
+  "tracking": {
+   "enabled": true,
+   "retainDays": 10
+  },
+  "evaluation": {
+   "minTrades": 100,
+   "minLaterTrades": 30,
+   "minProfitFactor": 1.3,
+   "maxDrawdownPct": 20,
+   "outOfSampleFraction": 0.4,
+   "walkForwardWindows": 4,
+   "minPositiveWindows": 3
   }
  }
 }

@@ -1,56 +1,126 @@
 # PumpPilot report
 
-PAPER TRADING ONLY. Simulated fills can differ greatly from real execution.
-Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
+**PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
+Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
+Last run: 2026-12-06 21:10 UTC. The bot has run 358 times so far.
 
-## Portfolio
-- Starting balance: $1.000000
-- Cash balance: $0.980298 (spendable $0.480298)
-- Total value if sold now: $0.980298 (-1.97%)
-- Open positions: 2, closed: 3
-- Open value: $0.006939 at market price, $0.000000 after exit costs
+## In plain words
+- Your pretend money is **$0.9803**. You started with $1.00, so that is -1.97%.
+- The bot is holding **2 coins** right now (see "Coins held" below).
+- 3 trades finished so far: **0 won, 3 lost**. Profit or loss locked in: -$0.0131.
+- This run found **35 new coins** and made 15 decisions: 0 bought, 2 sold, 0 on the watch list, 13 said no.
+- The most common reasons for saying no: too little trading (volume) (6); quality score too low (3); a few wallets own too much (2).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- **Too early to judge: 3 finished trades so far, and at least 100 are needed before the results mean anything.**
 
-## Results
-- Realised P/L (net): -$0.013076
-- Realised price movement (gross, before costs): -$0.008151
-- Unrealised P/L (not profit until sold): -$0.006626
-- Total costs: $0.005345 (platform $0.000881, network $0.002995, slippage and impact $0.001469)
-- Winning / losing trades: 0 / 3, win rate 0.0%
-- Average closed return: -65.87%
-- Maximum drawdown: 2.07%
-- Failed transactions: 2
-- Best position: Buffett +19.61% (open, not realised)
-- Worst position: A=NUS -100.00% (closed)
+## Your pretend money
+- Started with: $1.00
+- Total value if everything were sold now: $0.9803 (-1.97%)
+- Cash: $0.9803. The bot may spend $0.4803 of it; $0.5000 is kept back as a safety reserve.
+- Coins held: 2. Coins sold completely: 3.
+- Books check: start $1.00 plus locked-in result -$0.0131 should equal cash $0.9803 plus $0.0066 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0069 at today's prices, about $0.0000 after the cost of selling.
 
-## Reality check
-- Priority fees under the realistic profile would add about $0.059896
-- Realised P/L after those fees: -$0.072971
-- A real token account also needs about $0.126775 refundable rent per open position ($0.253549 for the current positions)
+## How the trades went
+- Profit or loss locked in (after costs): -$0.0131
+- Profit or loss only on paper (coins not sold yet): -$0.0066. This is not real profit until the coin is sold.
+- Costs paid so far: $0.0053 (platform fees $0.0009, network fees $0.0030, price slippage $0.0015)
+- Trades won / lost: 0 / 3 (0% won)
+- Average result per finished trade: -65.87%
+- Biggest fall from the highest value: 2.07%
+- Trades that failed to go through: 2
+- Best coin: Buffett +19.61% (still held, not locked in)
+- Worst coin: A=NUS -100.00% (sold)
 
-## Profit allocation (bookkeeping only)
-- Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
+## Scorecard: is the strategy any good?
+**Too early to judge: 3 finished trades so far, and at least 100 are needed before the results mean anything.**
+- Net result after realistic costs: -$0.0491 over 3 finished trades
+- Win rate: 0%
+- Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
+- Average winning trade: not enough data yet. Average losing trade: -$0.0164
+- Expectancy (average result per trade): -$0.0164 (-175.95% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -179.65%
+- Per-trade Sharpe-like ratio: -53.83
+- Biggest fall in value from finished trades: 4.9%
+- Checks that must all pass before the strategy counts as proven:
+  - not yet: enough finished trades (3 of the 100 needed)
+  - not yet: average trade makes money after costs (average result per trade is above zero)
+  - not yet: still positive in a bad-luck case (the cautious (95%) estimate of the average is above zero)
+  - not yet: wins outweigh losses (profit factor at least 1.3)
+  - not yet: the later trades also make money (the most recent 40% of trades (at least 30) are profitable)
+  - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
+  - passed: losses stay small (the biggest fall stays under 20%)
 
-## Open positions
-- Buffett: price -97.82%, cost $0.002028, unrealised -$0.002028, score 29.69 [exit pending] - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
-- クマ: price +60.08%, cost $0.004598, unrealised -$0.004598, score 19.56 [exit pending] - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
+## Finished trades (newest first)
+- 1 of 3 finished trades lost almost everything (the coin crashed or its pool was emptied).
+- Datacat: bought with a quality score of 84.54/100 and $44,726 in the pool, held 10 minutes. Result -42.97% (-$0.0039). Highest price reached: +9.19% against the buy price. How it ended: stop-loss at -33.52%
+- Pinu: bought with a quality score of 88.5/100 and $32,716 in the pool, held 20 minutes. Result -54.63% (-$0.0056). Highest price reached: +0.00% against the buy price. How it ended: stop-loss at -46.46%
+- A=NUS: bought with a quality score of 81.89/100 and $33,142 in the pool, held 15 minutes. Result -100.00% (-$0.0086). Highest price reached: +26.74% against the buy price. How it ended: stop-loss at -98.80%; remaining value below the network fee
 
-## Watchlist (2 watched, 18 still being checked)
-- PQC: score 75.45 - score 75.45 / confidence 0.85 not eligible - 44H1Y1otZ3r68utTjx7gEVjSh6DTGRBzq3y2AT3mxhav
-- DOOM: score 65.13 - score 65.13 / confidence 0.9625 not eligible - ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump
+## If this were real money
+- Real trades pay extra network fees. Here that would add about $0.0599, leaving -$0.0730 locked in.
+- Each coin also needs a refundable deposit of about $0.1265 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
-## This run (cycle 357)
-- New tokens discovered: 21
-- SELL Buffett: stop-loss at -99.98%
-- SELL クマ: liquidity fell 100%
-- REJECT-FOR-NOW SI: score 54.55 below 65
-- REJECT-FOR-NOW Saskia: volume below minimum
-- REJECT-FOR-NOW YELLOWS: volume below minimum
-- REJECT-FOR-NOW maxxxing: volume below minimum
-- REJECT-FOR-NOW Hedhog: volume below minimum
-- WATCH PQC: score 75.45 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +284.86% in 1h
-- REJECT-FOR-NOW USAID: score 63.27 below 65
-- REJECT-FOR-NOW PIHAO: volume below minimum
-- WATCH DOOM: score 65.13 / confidence 0.9625 not eligible; falling now -16.37% in 5m
-- REJECT-FOR-NOW Clavicular: score 57.95 below 65
+## How any profit would be split (bookkeeping only, no money moves)
+- Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
-Data: GeckoTerminal, DexScreener and GoPlus.
+## Coins held right now
+- Buffett: price -97.82% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 29.68/100 (selling is being retried) - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
+- クマ: price +60.08% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 19.55/100 (selling is being retried) - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
+
+## Watch list
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- empty
+
+## What happened this run (run number 358)
+- New coins found: 35
+- SOLD (practice) Buffett: stop-loss at -99.98%
+- SOLD (practice) クマ: liquidity fell 100%
+- SKIPPED FOR NOW SI: quality score 54.55/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Saskia: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW YELLOWS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW maxxxing: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW Hedhog: too little trading in the last hour (volume): $122.45, the bot needs at least $2,000
+- SKIPPED FOR NOW PIHAO: too little trading in the last hour (volume): $111.91, the bot needs at least $2,000
+- SKIPPED FOR NOW DOOM: quality score 64.14/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Clavicular: quality score 60.66/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PQB: too little money in the pool (liquidity): $4,715, the bot needs at least $8,000
+- SKIPPED FOR NOW Slingoor: too little trading in the last hour (volume): $334.96, the bot needs at least $2,000
+- REJECTED FOR GOOD PQC: 10 wallets hold 56.7% of all coins (limit 45%)
+- REJECTED FOR GOOD USAID: 10 wallets hold 95.8% of all coins (limit 45%)
+- REJECTED FOR GOOD MINT: money in the pool (liquidity) is down 100% from its recent high
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
+
+## Words explained
+- **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
+- **Pump.fun coin:** A new coin that anyone can create. Many lose almost all their value quickly, which is why the bot says no to most of them.
+- **Pool / liquidity:** The money sitting in a coin's trading pool. It is what lets people buy and sell. If it is small or draining away, selling gets hard or impossible, like a shop with an empty till.
+- **Volume:** The total value of coins traded in the last hour. Low volume means few people care about the coin.
+- **Buyers:** How many different wallets bought in the last hour.
+- **Holders, top-10 and creator share:** Who owns the coins. If a few wallets (or the creator) own most of them, they can sell everything at once and crash the price.
+- **Mint authority:** The power to create more of a coin. If someone still has it, they can flood the market and make your coins worth less.
+- **Freeze authority:** The power to freeze other people's coins so they cannot be sold. A coin where this is switched on is rejected.
+- **Quality score:** A mark out of 100 for how safe and active a coin looks. 80+ can be bought, 65 to 79 goes on the watch list, below 65 is rejected.
+- **Data visible (confidence):** How much of the information the bot could actually see. A missing fact earns zero points and is never treated as "safe". A buy needs at least 85% visible.
+- **Skipped for now:** The coin failed a check today, but it may be looked at again on a later run.
+- **Rejected:** The coin showed a serious warning sign and is dropped for good.
+- **Watch list:** Coins that passed the first checks. The bot waits for a calm moment to buy.
+- **Stop-loss:** A safety exit. If a coin falls 25% below the buy price, the bot sells everything to stop the loss growing.
+- **Take-profit:** Selling part of a winner to lock in the gain: 50% of what is left at +50%, then 50% of what is left at +150%, and everything at +400%.
+- **Trailing stop:** After a coin has risen 30%, the bot sells if it then falls 25% from its highest point.
+- **Slippage:** The price getting worse because your own buy or sell moves it. It is bigger for small, thin coins.
+- **Fees and round-trip cost:** What buying and then selling costs in fees and slippage. If the cost is too close to the possible profit, the bot will not trade.
+- **Realised and unrealised:** Realised profit or loss is locked in because the coin was sold. Unrealised is only on paper until the coin is sold, and can vanish.
+- **Drawdown:** How far the total value has dropped from its highest point. If it falls too far, the bot pauses new buying.
+- **Cost profile:** "lab" is a flattering test with only the basic network fee. "realistic" adds the extra fees and the refundable deposit a real wallet would pay. With a tiny pretend $1, real fees would swallow most of any profit.
+- **Win rate:** The share of finished trades that made money. A high win rate alone means little if the losses are bigger than the wins.
+- **Profit factor:** Money won divided by money lost. Below 1 means the strategy loses overall. The checks ask for a clear margin above 1.
+- **Expectancy:** The average result of one trade after all costs. If it is below zero, trading more only loses more.
+- **Later trades (out-of-sample):** The most recent trades are checked separately. A strategy that only worked at the start is not trusted.
+- **Sharpe-like ratio:** Average result divided by how much results bounce around. Higher is steadier. It is a per-trade measure, not a yearly Sharpe ratio.
+- **Books check:** Proof the pretend accounts add up: cash plus the cost of coins still held equals the start plus the locked-in result.
+- **Position size:** How much is spent on one coin: about $0.01, never more than $0.02, and never more than $0.10 across all coins at once.
+
+Data comes from GeckoTerminal, DexScreener and GoPlus.
