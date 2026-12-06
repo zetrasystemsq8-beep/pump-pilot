@@ -25,32 +25,29 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.059896
 - Realised P/L after those fees: -$0.072971
-- A real token account also needs about $0.126200 refundable rent per open position ($0.252399 for the current positions)
+- A real token account also needs about $0.126662 refundable rent per open position ($0.253323 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
 
 ## Open positions
-- Buffett: price -97.82%, cost $0.002028, unrealised -$0.002028, score 29.83 [exit pending] - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
-- クマ: price +60.08%, cost $0.004598, unrealised -$0.004598, score 19.72 [exit pending] - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
+- Buffett: price -97.82%, cost $0.002028, unrealised -$0.002028, score 29.82 [exit pending] - 37Ua5h5hMjTjHydj9VG83mYMphSnXcfqWr1B86QVrHyM
+- クマ: price +60.08%, cost $0.004598, unrealised -$0.004598, score 19.71 [exit pending] - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
 
-## Watchlist (1 watched, 16 still being checked)
+## Watchlist (1 watched, 18 still being checked)
 - GAYTES: score 79 - score 79 / confidence 0.85 not eligible - C6nBhDj9DjexUm8q9Jy49EcKbRsATt5jSM7X6FUmYg7g
 
-## This run (cycle 342)
-- New tokens discovered: 32
+## This run (cycle 343)
+- New tokens discovered: 38
 - SELL Buffett: stop-loss at -99.98%
 - SELL クマ: liquidity fell 100%
 - REJECT-FOR-NOW SI: score 54.53 below 65
-- REJECT QTC: liquidity down 93% from recent high
 - REJECT-FOR-NOW Saskia: volume below minimum
 - REJECT-FOR-NOW YELLOWS: volume below minimum
-- REJECT-FOR-NOW Clavicular: score 52.85 below 65
+- REJECT Clavicular: top 10 wallets hold 90.3%
 - WATCH GAYTES: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW DERP: liquidity below minimum
 - REJECT-FOR-NOW PQC: liquidity below minimum
-- REJECT MARBLE: creator holds 81.2%
-- REJECT MSFT: liquidity down 100% from recent high
 - REJECT-FOR-NOW SCUM: score 49.92 below 65
 - REJECT-FOR-NOW PQC: liquidity below minimum
 
