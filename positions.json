@@ -19,17 +19,20 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0.0036192999,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.00023325411038885126,
-   "lastLiquidityUsd": 61330.8548,
+   "lastPriceUsd": 1.4307123171951098e-8,
+   "lastLiquidityUsd": 20.17,
    "peakPriceUsd": 0.00023325411038885126,
-   "lastScore": 86.21,
-   "lastSeenAt": 1796571913825,
+   "lastScore": 55.24,
+   "lastSeenAt": 1796572217467,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 2,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "stop-loss",
+    "reason": "stop-loss at -99.98%"
+   },
    "security": {
     "source": "goplus+geckoterminal-info",
     "fetchedAt": 1796570712002,
@@ -46,13 +49,6 @@
     "similarHolderCluster": null
    },
    "history": [
-    {
-     "time": 1796565012243,
-     "poolAddress": "FFaruauja4QsB7VryDS3S7kk8vqLshzT7nnQHtpF66rX",
-     "priceUsd": 0.00010323498375161876,
-     "liquidityUsd": 39997.8085,
-     "score": 83.23
-    },
     {
      "time": 1796565310245,
      "poolAddress": "FFaruauja4QsB7VryDS3S7kk8vqLshzT7nnQHtpF66rX",
@@ -213,8 +209,16 @@
      "priceUsd": 0.00023325411038885126,
      "liquidityUsd": 61330.8548,
      "score": 86.21
+    },
+    {
+     "time": 1796572218045,
+     "poolAddress": "FFaruauja4QsB7VryDS3S7kk8vqLshzT7nnQHtpF66rX",
+     "priceUsd": 1.4307123171951098e-8,
+     "liquidityUsd": 20.17,
+     "score": 55.24
     }
-   ]
+   ],
+   "unsellableSince": 1796572217467
   },
   {
    "id": "c289-buy-HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn",
@@ -235,11 +239,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.00007238589811174289,
-   "lastLiquidityUsd": 54710.5728,
-   "peakPriceUsd": 0.00007238589811174289,
-   "lastScore": 86.39,
-   "lastSeenAt": 1796571913825,
+   "lastPriceUsd": 0.00007352141725502189,
+   "lastLiquidityUsd": 54650.4543,
+   "peakPriceUsd": 0.00007352141725502189,
+   "lastScore": 86.56,
+   "lastSeenAt": 1796572217467,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -262,13 +266,6 @@
     "similarHolderCluster": null
    },
    "history": [
-    {
-     "time": 1796565012243,
-     "poolAddress": "BkCrqzDNqcrzSYejgCiZAJQcpHENUoPS77qLWCcpvbq4",
-     "priceUsd": 0.000020177359894872564,
-     "liquidityUsd": 27860.4017,
-     "score": null
-    },
     {
      "time": 1796565310245,
      "poolAddress": "BkCrqzDNqcrzSYejgCiZAJQcpHENUoPS77qLWCcpvbq4",
@@ -429,6 +426,13 @@
      "priceUsd": 0.00007238589811174289,
      "liquidityUsd": 54710.5728,
      "score": 86.39
+    },
+    {
+     "time": 1796572218045,
+     "poolAddress": "BkCrqzDNqcrzSYejgCiZAJQcpHENUoPS77qLWCcpvbq4",
+     "priceUsd": 0.00007352141725502189,
+     "liquidityUsd": 54650.4543,
+     "score": 86.56
     }
    ]
   }
