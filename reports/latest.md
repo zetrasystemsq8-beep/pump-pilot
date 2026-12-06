@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-06 22:25 UTC. The bot has run 373 times so far.
+Last run: 2026-12-06 22:30 UTC. The bot has run 374 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9803**. You started with $1.00, so that is -1.97%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 4 trades finished so far: **1 won, 3 lost**. Profit or loss locked in: -$0.0151.
-- This run found **33 new coins** and made 11 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 9 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (3); a few wallets own too much (1).
-- **No problems** were reported this run.
+- This run found **38 new coins** and made 11 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 8 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (3).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 4 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -67,25 +67,29 @@ Last run: 2026-12-06 22:25 UTC. The bot has run 373 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- クマ: price +60.08% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 19.42/100 (selling is being retried) - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
+- クマ: price +60.08% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 19.41/100 (selling is being retried) - HJCbNhhBosnFAfWko6DU3jVC7qDpHeSchr5xLrPoGNLn
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
 - WBTC: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump
+- Cockroach: quality score 70.69/100. Why not bought yet: quality score 70.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2to4RPJ8vK8Hgdv7BzKL11JT84MpoKJgKZXU4xUFw2pt
 
-## What happened this run (run number 373)
-- New coins found: 33
+## What happened this run (run number 374)
+- New coins found: 38
 - COULD NOT SELL (practice) クマ: liquidity fell 100%. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - WATCHING WBTC: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Cockroach: quality score 70.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW Hedhog: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW PIHAO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW PQB: too little money in the pool (liquidity): $4,654, the bot needs at least $8,000
+- SKIPPED FOR NOW PQB: too little money in the pool (liquidity): $4,646, the bot needs at least $8,000
 - SKIPPED FOR NOW Slingoor: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW PEPP: too little money in the pool (liquidity): $4,412, the bot needs at least $8,000
 - SKIPPED FOR NOW T: too little money in the pool (liquidity): $4,578, the bot needs at least $8,000
 - SKIPPED FOR NOW BP: too little money in the pool (liquidity): $6,376, the bot needs at least $8,000
-- SKIPPED FOR NOW PIKA: too little money in the pool (liquidity): $4,796, the bot needs at least $8,000
-- REJECTED FOR GOOD QRL: 10 wallets hold 73.5% of all coins (limit 45%)
+- SKIPPED FOR NOW PIKA: too little money in the pool (liquidity): $4,789, the bot needs at least $8,000
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
