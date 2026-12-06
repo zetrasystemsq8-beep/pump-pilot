@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.017315
 - Realised P/L after those fees: -$0.031438
-- A real token account also needs about $0.119324 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.119181 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,27 +33,24 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (6 watched, 13 still being checked)
+## Watchlist (4 watched, 12 still being checked)
 - FYRO: score 85 - required safety data unknown: top10Pct - ELddyat9BXsBMaAKTnge7JNuTjyCttLbGJ9HEpZegVVw
 - Datacat: score 79.82 - score 79.82 / confidence 0.9625 not eligible - GZd6MeXKCLdV15yfgzfNN6wtLiz7THX9z2UJLAgxtXN4
-- QTC: score 79 - score 79 / confidence 0.85 not eligible - 5jEgv8XqfcgsY7a4iCbiExXbEptsB4MS9bMGVo7ECvJj
-- Pikachu: score 79 - score 79 / confidence 0.85 not eligible - DdC5FMJT4p4BxEaLGd7Y1nkkpeaQsBS1Wgsf8ZuAVCrs
 - Pinu: score 79 - score 79 / confidence 0.85 not eligible - KVXpx4dYgze34DaBj592oZo7N4kGVm8bidZPMW6wT55
-- MOTES: score 72.86 - score 72.86 / confidence 0.85 not eligible - 8EWCRBDKH15c7D2rWWvK9sSztHQ7PXYWEixkuzH6K8ei
+- MOTES: score 73 - score 73 / confidence 0.85 not eligible - 8EWCRBDKH15c7D2rWWvK9sSztHQ7PXYWEixkuzH6K8ei
 
-## This run (cycle 187)
-- New tokens discovered: 37
-- SELL Pinu: stop-loss at -46.46%
+## This run (cycle 188)
+- New tokens discovered: 32
 - REJECT-FOR-NOW DAFISH: volume below minimum
 - REJECT-FOR-NOW ALM: volume below minimum
 - REJECT-FOR-NOW DOOROC: volume below minimum
-- WATCH Datacat: score 79.82 / confidence 0.9625 not eligible; already ran too far +735.19% in 1h
+- WATCH Datacat: score 79.82 / confidence 0.9625 not eligible; already ran too far +590.63% in 1h
 - REJECT-FOR-NOW Pikachu: volume below minimum
-- WATCH QTC: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- WATCH Pikachu: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct; already ran too far +570.33% in 1h
-- WATCH MOTES: score 72.86 / confidence 0.85 not eligible; required safety data unknown: top10Pct
+- REJECT QTC: top 10 wallets hold 94.9%
+- REJECT Pikachu: liquidity down 100% from recent high
+- WATCH MOTES: score 73 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - WATCH FYRO: required safety data unknown: top10Pct
 - WATCH Pinu: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
-- REJECT CATE: liquidity down 100% from recent high
+- REJECT STONK: liquidity down 100% from recent high
 
 Data: GeckoTerminal, DexScreener and GoPlus.
