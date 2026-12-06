@@ -25,7 +25,7 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Reality check
 - Priority fees under the realistic profile would add about $0.029087
 - Realised P/L after those fees: -$0.047129
-- A real token account also needs about $0.122929 refundable rent per open position ($0.000000 for the current positions)
+- A real token account also needs about $0.122522 refundable rent per open position ($0.000000 for the current positions)
 
 ## Profit allocation (bookkeeping only)
 - Reinvest: $0.000000, protected reserve: $0.000000, operating reserve: $0.000000
@@ -33,21 +33,23 @@ Cost profile: lab - HYPOTHETICAL: base network fee only. No priority fee and no 
 ## Open positions
 - none
 
-## Watchlist (3 watched, 16 still being checked)
-- 英伟达: score 81.65 - required safety data unknown: top10Pct - Gc6JLTQRnRqPNSMQmyypDLumfrgxHeEYSLsNaixhvTNB
+## Watchlist (5 watched, 15 still being checked)
+- ACR: score 84.74 - required safety data unknown: top10Pct - AAx74LqAkprpuHeKFr7pRLXHdxuzK7hA8qFNrDWNTY8
+- 英伟达: score 81.54 - required safety data unknown: top10Pct - Gc6JLTQRnRqPNSMQmyypDLumfrgxHeEYSLsNaixhvTNB
 - HIGH: score 79 - score 79 / confidence 0.85 not eligible - GTjndasP2zBWvhNTYFYihHYe4VJEUfUWxqdGq9YGYt8
-- QRL: score 68.35 - score 68.35 / confidence 0.85 not eligible - BZg2E3UuTMJr2yJJzVqYjdfW8nDmx85CQBb7MYLaxaiJ
+- QRL: score 72.6 - score 72.6 / confidence 0.85 not eligible - BZg2E3UuTMJr2yJJzVqYjdfW8nDmx85CQBb7MYLaxaiJ
+- Suzy: score 65.34 - score 65.34 / confidence 0.85 not eligible - 9Znmo42NMndCotb8ai5vRaQaN1DDJREnDaJcVHzDUzL3
 
-## This run (cycle 242)
-- New tokens discovered: 35
-- REJECT G20USA: liquidity down 100% from recent high
+## This run (cycle 243)
+- New tokens discovered: 20
 - WATCH 英伟达: required safety data unknown: top10Pct
-- REJECT-FOR-NOW WILBUR: liquidity below minimum
-- WATCH QRL: score 68.35 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +40.31% in 5m; already ran too far +1157.61% in 1h; pri
+- WATCH QRL: score 72.6 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +28.92% in 5m; already ran too far +1702.41% in 1h; pric
 - WATCH HIGH: score 79 / confidence 0.85 not eligible; required safety data unknown: top10Pct
 - REJECT-FOR-NOW PEDOGE: volume below minimum
 - REJECT-FOR-NOW sol: liquidity below minimum
-- REJECT-FOR-NOW Suzy: score 61.88 below 65
+- WATCH Suzy: score 65.34 / confidence 0.85 not eligible; required safety data unknown: top10Pct; spiking, not chasing +28.52% in 5m; price jumped since the last check
 - REJECT-FOR-NOW SAH: volume below minimum
+- WATCH ACR: required safety data unknown: top10Pct
+- REJECT-FOR-NOW Buffett: score 57.36 below 65
 
 Data: GeckoTerminal, DexScreener and GoPlus.
