@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 07:50 UTC. The bot has run 487 times so far.
+Last run: 2026-12-07 07:55 UTC. The bot has run 488 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9665**. You started with $1.00, so that is -3.35%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 8 trades finished so far: **1 won, 7 lost**. Profit or loss locked in: -$0.0327.
-- This run found **35 new coins** and made 9 decisions: 0 bought, 0 sold, 4 on the watch list, 4 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (3); too little trading (volume) (1).
+- This run found **23 new coins** and made 8 decisions: 0 bought, 0 sold, 5 on the watch list, 2 said no.
+- The most common reasons for saying no: too little trading (volume) (1); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,14 +34,14 @@ Last run: 2026-12-07 07:50 UTC. The bot has run 487 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1315 over 8 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0327. Those extra fees alone cost $0.0989, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1317 over 8 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0327. Those extra fees alone cost $0.0990, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0164 (-180.74% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -193.05%
-- Per-trade Sharpe-like ratio: -10.18
+- Average winning trade: not enough data yet. Average losing trade: -$0.0165
+- Expectancy (average result per trade): -$0.0165 (-180.91% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -193.25%
+- Per-trade Sharpe-like ratio: -10.16
 - Biggest fall in value from finished trades: 13.2%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (8 of the 100 needed)
@@ -65,31 +65,31 @@ Last run: 2026-12-07 07:50 UTC. The bot has run 487 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1031, leaving -$0.1358 locked in.
-- Each coin also needs a refundable deposit of about $0.1260 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1262 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PumpFrog: price +4.59% since the buy, spent $0.0099, paper profit or loss -$0.0008, quality score 88.58/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- PumpFrog: price +4.14% since the buy, spent $0.0099, paper profit or loss -$0.0008, quality score 88.52/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- AMC: quality score 80.78/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7eLbnyHa1WK7NgYWiYaRBShwQr4sjaLr1x7mpitdpQR3
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- AMC: quality score 81.04/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7eLbnyHa1WK7NgYWiYaRBShwQr4sjaLr1x7mpitdpQR3
 - 龙井: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - D1o5EiKrXYkEwLA1VgKLm2cBFeKbeJ34n4MpoLDuaYZ
-- MINT: quality score 74.97/100. Why not bought yet: quality score 74.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BRqsyTYx6nEyNhRkNv1DBfb8ZQ4tQLHa8Z19vG4pz73N
-- 龙井: quality score 66.9/100. Why not bought yet: quality score 66.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HmJN6yXgy246u8aEeQ6wbrJ1Pn7LdAtvn6vPcEk4eQ5G
+- QRL: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BwNHaRayn2cQ5L3bb8okcjkFUoNnuKdbSdS4noox1CsR
+- JENSEN: quality score 78.78/100. Why not bought yet: quality score 78.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DkneHt8CBm3zzhb8Q6GQHWbhsp7TKaYJngKstyUkX1NF
+- MINT: quality score 76.39/100. Why not bought yet: quality score 76.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BRqsyTYx6nEyNhRkNv1DBfb8ZQ4tQLHa8Z19vG4pz73N
 
-## What happened this run (run number 487)
-- New coins found: 35
-- HOLDING PumpFrog: keeping it: +4.59% since the buy, quality score 88.58/100
+## What happened this run (run number 488)
+- New coins found: 23
+- HOLDING PumpFrog: keeping it: +4.14% since the buy, quality score 88.52/100
 - WATCHING 龙井: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 龙井: quality score 66.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.86%
 - WATCHING AMC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING MINT: quality score 74.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+28.60
-- SKIPPED FOR NOW thanos: too little trading in the last hour (volume): $1,687, the bot needs at least $2,000
-- REJECTED FOR GOOD SPCX: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD KANLEOD: money in the pool (liquidity) is down 100% from its recent high
+- WATCHING MINT: quality score 76.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.33
+- WATCHING QRL: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING JENSEN: quality score 78.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW thanos: too little trading in the last hour (volume): $896.77, the bot needs at least $2,000
 - REJECTED FOR GOOD 龙井: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
