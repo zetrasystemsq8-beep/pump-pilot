@@ -2,20 +2,20 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 23:23 UTC. The bot has run 671 times so far.
+Last run: 2026-12-07 23:25 UTC. The bot has run 672 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9789**. You started with $1.00, so that is -2.11%.
+- Your pretend money is **$0.9790**. You started with $1.00, so that is -2.10%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 9 trades finished so far: **2 won, 7 lost**. Profit or loss locked in: -$0.0260.
-- This run found **37 new coins** and made 16 decisions: 0 bought, 0 sold, 9 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (2); quality score too low (2); too little money in the pool (liquidity) (1).
+- This run found **35 new coins** and made 15 decisions: 0 bought, 0 sold, 8 on the watch list, 5 said no.
+- The most common reasons for saying no: quality score too low (2); too little trading (volume) (1); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 9 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9789 (-2.11%)
+- Total value if everything were sold now: $0.9790 (-2.10%)
 - Cash: $0.9672. The bot may spend $0.4672 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 9.
 - Books check: start $1.00 plus locked-in result -$0.0260 should equal cash $0.9672 plus $0.0069 still tied up in coins at their buy cost. It balances.
@@ -29,7 +29,7 @@ Last run: 2026-12-07 23:23 UTC. The bot has run 671 times so far.
 - Average result per finished trade: -37.45%
 - Biggest fall from the highest value: 3.48%
 - Trades that failed to go through: 2
-- Best coin: Blip +79.02% (still held, not locked in)
+- Best coin: Blip +79.60% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
@@ -39,10 +39,10 @@ Last run: 2026-12-07 23:23 UTC. The bot has run 671 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-174.87% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -185.27%
+- Expectancy (average result per trade): -$0.0161 (-174.84% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -185.23%
 - Per-trade Sharpe-like ratio: -10.99
-- Biggest fall in value from finished trades: 14.5%
+- Biggest fall in value from finished trades: 14.4%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (9 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,39 +72,37 @@ Last run: 2026-12-07 23:23 UTC. The bot has run 671 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +69.12% since the buy, spent $0.0049, paper profit or loss $0.0023, quality score 89.59/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- Blip: price +169.65% since the buy, spent $0.0020, paper profit or loss $0.0025, quality score 91.78/100 - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+- MEMESTONK: price +69.09% since the buy, spent $0.0049, paper profit or loss $0.0023, quality score 89.49/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price +172.22% since the buy, spent $0.0020, paper profit or loss $0.0026, quality score 91.98/100 - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
 
 ## Watch list
-9 coins on the watch list (passed the first checks, waiting for a good moment to buy). 10 more are still being checked.
-- Washington: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - JpJTht84U7DKeZUkdC6ghJDZmwX1HKrTQCUYze7kbwp
-- Xmas Cat: quality score 81.92/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 27FwHGMNvi1W6J3np5s7nWFwnwQAp5eSWZ5rte5G1Mws
-- Christmas: quality score 80.76/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - BGNg5fxmmJmg9UM41FDK8YPE7SxBdixQTaafk6uqP3nV
-- Democat: quality score 80.21/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 2tT7QYh8d2GRhD9dBfJVFGpkFrDbGM5ur28PT8ARr3kz
-- AXOLOTL: quality score 75.62/100. Why not bought yet: quality score 75.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump
-- AXOLOTL: quality score 73.79/100. Why not bought yet: quality score 73.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GHfT71H1V9qxsRf6K3htV6McHUN2fbaSMxga7eFonc35
-- GOV WASTE: quality score 72.66/100. Why not bought yet: quality score 72.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F9ADG75g2nAtaX9jzqmqpbM2jbAgJAa7oGkGFYAktzE7
-- PJ.2.1: quality score 72.19/100. Why not bought yet: quality score 72.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump
-- MAXIMUS: quality score 66.77/100. Why not bought yet: quality score 66.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5WRiJsjATymUwqUTtCdVXK1p53QP734B8XbF3NGsyoTP
+8 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
+- Xmas Cat: quality score 81.94/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 27FwHGMNvi1W6J3np5s7nWFwnwQAp5eSWZ5rte5G1Mws
+- Christmas: quality score 81.16/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - BGNg5fxmmJmg9UM41FDK8YPE7SxBdixQTaafk6uqP3nV
+- Washington: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - JpJTht84U7DKeZUkdC6ghJDZmwX1HKrTQCUYze7kbwp
+- AXOLOTL: quality score 75.19/100. Why not bought yet: quality score 75.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump
+- AXOLOTL: quality score 74.38/100. Why not bought yet: quality score 74.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GHfT71H1V9qxsRf6K3htV6McHUN2fbaSMxga7eFonc35
+- GOV WASTE: quality score 72.63/100. Why not bought yet: quality score 72.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F9ADG75g2nAtaX9jzqmqpbM2jbAgJAa7oGkGFYAktzE7
+- PJ.2.1: quality score 71.62/100. Why not bought yet: quality score 71.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump
+- MAXIMUS: quality score 66.75/100. Why not bought yet: quality score 66.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5WRiJsjATymUwqUTtCdVXK1p53QP734B8XbF3NGsyoTP
 
-## What happened this run (run number 671)
-- New coins found: 37
-- HOLDING MEMESTONK: keeping it: +69.12% since the buy, quality score 89.59/100
-- HOLDING Blip: keeping it: +169.65% since the buy, quality score 91.78/100
-- WATCHING AXOLOTL: quality score 75.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); the information on who owns the coin is too old; price is falling right now (-16.37% in the last 5 minutes)
-- WATCHING PJ.2.1: quality score 72.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-17.63% in the last 5 minutes)
-- WATCHING Democat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+212.49%), so it is probably too late
-- WATCHING MAXIMUS: quality score 66.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING GOV WASTE: quality score 72.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 672)
+- New coins found: 35
+- HOLDING MEMESTONK: keeping it: +69.09% since the buy, quality score 89.49/100
+- HOLDING Blip: keeping it: +172.22% since the buy, quality score 91.98/100
+- WATCHING AXOLOTL: quality score 75.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%)
+- WATCHING PJ.2.1: quality score 71.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+197.33%), so it is probably too late
+- WATCHING MAXIMUS: quality score 66.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING GOV WASTE: quality score 72.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING Christmas: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING AXOLOTL: quality score 73.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING AXOLOTL: quality score 74.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.05
 - WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Washington: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW HDG: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- WATCHING Washington: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW nex: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW ai: quality score 45.15/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW washington: quality score 48.98/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Washington: too little money in the pool (liquidity): $6,087, the bot needs at least $8,000
+- SKIPPED FOR NOW ai: quality score 45.04/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW washington: quality score 48.97/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Washington: too little money in the pool (liquidity): $6,078, the bot needs at least $8,000
+- REJECTED FOR GOOD Democat: 10 wallets hold 85.9% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
