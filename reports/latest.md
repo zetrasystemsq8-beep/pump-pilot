@@ -2,20 +2,20 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 20:25 UTC. The bot has run 635 times so far.
+Last run: 2026-12-07 20:30 UTC. The bot has run 636 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9792**. You started with $1.00, so that is -2.08%.
+- Your pretend money is **$0.9791**. You started with $1.00, so that is -2.09%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 9 trades finished so far: **2 won, 7 lost**. Profit or loss locked in: -$0.0260.
-- This run found **32 new coins** and made 15 decisions: 0 bought, 0 sold, 4 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (2); money drained out of the pool (liquidity) (1).
+- This run found **33 new coins** and made 17 decisions: 0 bought, 0 sold, 5 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (5); money drained out of the pool (liquidity) (4); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 9 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9792 (-2.08%)
+- Total value if everything were sold now: $0.9791 (-2.09%)
 - Cash: $0.9672. The bot may spend $0.4672 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 9.
 - Books check: start $1.00 plus locked-in result -$0.0260 should equal cash $0.9672 plus $0.0069 still tied up in coins at their buy cost. It balances.
@@ -29,19 +29,19 @@ Last run: 2026-12-07 20:25 UTC. The bot has run 635 times so far.
 - Average result per finished trade: -37.45%
 - Biggest fall from the highest value: 3.48%
 - Trades that failed to go through: 2
-- Best coin: Blip +78.35% (still held, not locked in)
+- Best coin: Blip +78.26% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 9 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1447 over 9 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0312. Those extra fees alone cost $0.1135, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1445 over 9 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0312. Those extra fees alone cost $0.1133, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-175.11% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -185.54%
-- Per-trade Sharpe-like ratio: -10.98
+- Expectancy (average result per trade): -$0.0161 (-174.89% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -185.29%
+- Per-trade Sharpe-like ratio: -10.99
 - Biggest fall in value from finished trades: 14.5%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (9 of the 100 needed)
@@ -66,39 +66,42 @@ Last run: 2026-12-07 20:25 UTC. The bot has run 635 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1455, leaving -$0.1715 locked in.
-- Each coin also needs a refundable deposit of about $0.1218 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1216 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +76.09% since the buy, spent $0.0049, paper profit or loss $0.0026, quality score 84.52/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- Blip: price +166.72% since the buy, spent $0.0020, paper profit or loss $0.0025, quality score 93.83/100 - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+- MEMESTONK: price +75.83% since the buy, spent $0.0049, paper profit or loss $0.0026, quality score 84.66/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price +166.32% since the buy, spent $0.0020, paper profit or loss $0.0025, quality score 93.86/100 - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- MIM: quality score 84.25/100. Why not bought yet: price already rose a lot in the last hour (+557.33%), so it is probably too late - DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
+- MIM: quality score 84.68/100. Why not bought yet: price is falling right now (-7.91% in the last 5 minutes) - DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump
 - UBF: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Bx3WdeiH77gxaXtLtUoaFDEDHfooEmKQHefHTohdiSm
-- STARKD: quality score 74.69/100. Why not bought yet: quality score 74.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E2sZcUAntNFScAchy8SqZr2VHfDxCX1TkgdEfhoAG5Dj
-- MINT: quality score 68.49/100. Why not bought yet: quality score 68.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fi3jGxprU5cENULYJLYjpa4paFBpAY2qw6N2dLsBGAa2
+- STARKD: quality score 74.36/100. Why not bought yet: quality score 74.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E2sZcUAntNFScAchy8SqZr2VHfDxCX1TkgdEfhoAG5Dj
+- Capi: quality score 72.78/100. Why not bought yet: quality score 72.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 93q4p8dn6zwtteFTQwb7JKVTxgzg58pNfjUuSNgGb6uH
+- MINT: quality score 70.08/100. Why not bought yet: quality score 70.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fi3jGxprU5cENULYJLYjpa4paFBpAY2qw6N2dLsBGAa2
 
-## What happened this run (run number 635)
-- New coins found: 32
-- HOLDING MEMESTONK: keeping it: +76.09% since the buy, quality score 84.52/100
-- HOLDING Blip: keeping it: +166.72% since the buy, quality score 93.83/100
-- WATCHING MIM: price already rose a lot in the last hour (+557.33%), so it is probably too late
+## What happened this run (run number 636)
+- New coins found: 33
+- HOLDING MEMESTONK: keeping it: +75.83% since the buy, quality score 84.66/100
+- HOLDING Blip: keeping it: +166.32% since the buy, quality score 93.86/100
+- WATCHING MIM: price is falling right now (-7.91% in the last 5 minutes); price already rose a lot in the last hour (+282.66%), so it is probably too late
 - WATCHING UBF: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING STARKD: quality score 74.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING MINT: quality score 68.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+28.05
+- WATCHING STARKD: quality score 74.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING MINT: quality score 70.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Capi: quality score 72.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
 - SKIPPED FOR NOW DOF: too little trading in the last hour (volume): $0.0036, the bot needs at least $2,000
 - SKIPPED FOR NOW bamboza: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SATINU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW cap: too little money in the pool (liquidity): $7,116, the bot needs at least $8,000
 - SKIPPED FOR NOW SAVPIR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW 1BTC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SMOL: quality score 63.41/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW CAPI: quality score 63.41/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD PQC: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD SMOL: money in the pool (liquidity) is down 47% from its recent high
+- REJECTED FOR GOOD CAPI: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD TINO: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD CAPI: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
