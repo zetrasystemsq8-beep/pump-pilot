@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 00:20 UTC. The bot has run 396 times so far.
+Last run: 2026-12-07 00:25 UTC. The bot has run 397 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9765**. You started with $1.00, so that is -2.35%.
 - The bot is **not holding any coins** right now.
 - 6 trades finished so far: **1 won, 5 lost**. Profit or loss locked in: -$0.0235.
-- This run found **31 new coins** and made 7 decisions: 0 bought, 0 sold, 2 on the watch list, 5 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (2); too little money in the pool (liquidity) (1); too little trading (volume) (1).
+- This run found **35 new coins** and made 5 decisions: 0 bought, 0 sold, 3 on the watch list, 2 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (1); too little trading (volume) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,9 +39,9 @@ Last run: 2026-12-07 00:20 UTC. The bot has run 396 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0162 (-175.67% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -189.89%
-- Per-trade Sharpe-like ratio: -9.89
+- Expectancy (average result per trade): -$0.0162 (-175.71% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -189.94%
+- Per-trade Sharpe-like ratio: -9.88
 - Biggest fall in value from finished trades: 9.7%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (6 of the 100 needed)
@@ -72,19 +72,18 @@ Last run: 2026-12-07 00:20 UTC. The bot has run 396 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- QBTC: quality score 84.97/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GZQxDXvJn3QAkfe86D4K32z5ZBNycB6p5qCDgrUqnKKL
-- LAURA: quality score 78.97/100. Why not bought yet: quality score 78.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GtqiyfddaRcBEmnfyBjxoJfiMkrQuqU8qoCPsnXLao2Z
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- QBTC: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GZQxDXvJn3QAkfe86D4K32z5ZBNycB6p5qCDgrUqnKKL
+- USAID: quality score 79.82/100. Why not bought yet: quality score 79.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E18CKRcKHZkA8Bwuw3UC8xBsSFSeUc22P8Rnx4bMe8Z2
+- LAURA: quality score 78.92/100. Why not bought yet: quality score 78.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GtqiyfddaRcBEmnfyBjxoJfiMkrQuqU8qoCPsnXLao2Z
 
-## What happened this run (run number 396)
-- New coins found: 31
+## What happened this run (run number 397)
+- New coins found: 35
 - WATCHING QBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING LAURA: quality score 78.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING LAURA: quality score 78.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING USAID: quality score 79.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $6,459, the bot needs at least $8,000
 - SKIPPED FOR NOW クマ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- REJECTED FOR GOOD SAT: money in the pool (liquidity) is down 41% from its recent high
-- REJECTED FOR GOOD Tempura: 10 wallets hold 46.4% of all coins (limit 45%)
-- REJECTED FOR GOOD Suki: money in the pool (liquidity) is down 89% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
