@@ -2,46 +2,46 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 06:40 UTC. The bot has run 473 times so far.
+Last run: 2026-12-07 06:45 UTC. The bot has run 474 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9695**. You started with $1.00, so that is -3.05%.
-- The bot is holding **1 coin** right now (see "Coins held" below).
+- Your pretend money is **$0.9686**. You started with $1.00, so that is -3.14%.
+- The bot is holding **2 coins** right now (see "Coins held" below).
 - 7 trades finished so far: **1 won, 6 lost**. Profit or loss locked in: -$0.0292.
-- This run found **32 new coins** and made 12 decisions: 0 bought, 1 sold, 4 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too little money in the pool (liquidity) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **29 new coins** and made 11 decisions: 1 bought, 0 sold, 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); money drained out of the pool (liquidity) (1).
+- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 7 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9695 (-3.05%)
-- Cash: $0.9609. The bot may spend $0.4609 of it; $0.5000 is kept back as a safety reserve.
-- Coins held: 1. Coins sold completely: 7.
-- Books check: start $1.00 plus locked-in result -$0.0292 should equal cash $0.9609 plus $0.0099 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0093 at today's prices, about $0.0087 after the cost of selling.
+- Total value if everything were sold now: $0.9686 (-3.14%)
+- Cash: $0.9531. The bot may spend $0.4531 of it; $0.5000 is kept back as a safety reserve.
+- Coins held: 2. Coins sold completely: 7.
+- Books check: start $1.00 plus locked-in result -$0.0292 should equal cash $0.9531 plus $0.0177 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0167 at today's prices, about $0.0155 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0292
-- Profit or loss only on paper (coins not sold yet): -$0.0012. This is not real profit until the coin is sold.
-- Costs paid so far: $0.0081 (platform fees $0.0014, network fees $0.0045, price slippage $0.0022)
+- Profit or loss only on paper (coins not sold yet): -$0.0021. This is not real profit until the coin is sold.
+- Costs paid so far: $0.0087 (platform fees $0.0015, network fees $0.0048, price slippage $0.0024)
 - Trades won / lost: 1 / 6 (14% won)
 - Average result per finished trade: -44.01%
-- Biggest fall from the highest value: 3.14%
+- Biggest fall from the highest value: 3.24%
 - Trades that failed to go through: 2
 - Best coin: Buffett +19.61% (sold)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 7 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1162 over 7 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0292. Those extra fees alone cost $0.0870, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1163 over 7 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0292. Those extra fees alone cost $0.0871, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0166
-- Expectancy (average result per trade): -$0.0166 (-178.41% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -190.96%
-- Per-trade Sharpe-like ratio: -10.54
+- Expectancy (average result per trade): -$0.0166 (-178.52% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -191.09%
+- Per-trade Sharpe-like ratio: -10.52
 - Biggest fall in value from finished trades: 11.6%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (7 of the 100 needed)
@@ -63,38 +63,38 @@ Last run: 2026-12-07 06:40 UTC. The bot has run 473 times so far.
 - A=NUS: bought with a quality score of 81.89/100 and $33,142 in the pool, held 15 minutes. Result -100.00% (-$0.0086). Highest price reached: +26.74% against the buy price. How it ended: stop-loss at -98.80%; remaining value below the network fee
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.0907, leaving -$0.1199 locked in.
-- Each coin also needs a refundable deposit of about $0.1267 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Real trades pay extra network fees. Here that would add about $0.0969, leaving -$0.1261 locked in.
+- Each coin also needs a refundable deposit of about $0.1268 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PumpFrog: price -0.17% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 85.7/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- PumpFrog: price +2.00% since the buy, spent $0.0099, paper profit or loss -$0.0010, quality score 67.08/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- FISHBILL: price +0.00% since the buy, spent $0.0078, paper profit or loss -$0.0011, quality score 81.29/100 - 9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- NVIDIA: quality score 78.7/100. Why not bought yet: quality score 78.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DWt2BeNXPsSH9T7sC9oixd95NenGHohaDeEzhxp1mhTA
-- SNOWMOON: quality score 77/100. Why not bought yet: quality score 77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DKvWLATovHcpWdwhsqkzqk5izKSJqWEjJBnHp6mseyBs
-- FISHBILL: quality score 75.07/100. Why not bought yet: quality score 75.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- Yule Cat: quality score 82.78/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FQKZPQC19NSZu6Qqk6BfHPqpVR7pEdekQuAJmAArYutd
+- NVIDIA: quality score 80.39/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DWt2BeNXPsSH9T7sC9oixd95NenGHohaDeEzhxp1mhTA
 - MEME: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9AhX6reQVVGkc547DKzD7SfgA1UfFcJjH9nWLJdwTLw
 
-## What happened this run (run number 473)
-- New coins found: 32
-- SOLD (practice) Next: stop-loss: the price fell 50.9% below the buy price
-- HOLDING PumpFrog: keeping it: -0.17% since the buy, quality score 85.7/100
-- WATCHING FISHBILL: quality score 75.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-21.18% in the last 5 minutes)
-- WATCHING SNOWMOON: quality score 77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+33.33% i
+## What happened this run (run number 474)
+- New coins found: 29
+- BOUGHT (practice) FISHBILL: quality score 81.29/100; buying and selling is expected to cost about 14.9% in fees and slippage
+- HOLDING PumpFrog: keeping it: +2.00% since the buy, quality score 67.08/100
 - WATCHING MEME: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING NVIDIA: quality score 78.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING NVIDIA: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Yule Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW UP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW UP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW LAURA: quality score 58.46/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LAURA: quality score 58.54/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW uinhim: too little trading in the last hour (volume): $89.85, the bot needs at least $2,000
-- SKIPPED FOR NOW UVRE: too little money in the pool (liquidity): $5,524, the bot needs at least $8,000
-- SKIPPED FOR NOW ZHDUN: quality score 60.09/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ZHDUN: quality score 60.27/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD SNOWMOON: money in the pool (liquidity) is down 94% from its recent high
 
 ## Warnings (problems the bot ran into)
+- enrichment: geckoterminal: HTTP 429
 - enrichment: goplus: too many requests
 
 ## Words explained
