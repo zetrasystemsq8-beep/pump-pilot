@@ -2,28 +2,28 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 08:15 UTC. The bot has run 492 times so far.
+Last run: 2026-12-07 08:20 UTC. The bot has run 493 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9663**. You started with $1.00, so that is -3.37%.
+- Your pretend money is **$0.9666**. You started with $1.00, so that is -3.34%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 8 trades finished so far: **1 won, 7 lost**. Profit or loss locked in: -$0.0327.
-- This run found **35 new coins** and made 17 decisions: 0 bought, 0 sold, 12 on the watch list, 4 said no.
-- The most common reasons for saying no: too little trading (volume) (2); money drained out of the pool (liquidity) (1); too few buyers (1).
+- This run found **35 new coins** and made 18 decisions: 0 bought, 0 sold, 13 on the watch list, 4 said no.
+- The most common reasons for saying no: too little trading (volume) (2); too few buyers (1); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9663 (-3.37%)
+- Total value if everything were sold now: $0.9666 (-3.34%)
 - Cash: $0.9574. The bot may spend $0.4574 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 8.
 - Books check: start $1.00 plus locked-in result -$0.0327 should equal cash $0.9574 plus $0.0099 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0095 at today's prices, about $0.0089 after the cost of selling.
+- Value of the coins held: $0.0097 at today's prices, about $0.0091 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0327
-- Profit or loss only on paper (coins not sold yet): -$0.0010. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0008. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0092 (platform fees $0.0015, network fees $0.0052, price slippage $0.0025)
 - Trades won / lost: 1 / 7 (13% won)
 - Average result per finished trade: -44.02%
@@ -34,14 +34,14 @@ Last run: 2026-12-07 08:15 UTC. The bot has run 492 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1325 over 8 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0327. Those extra fees alone cost $0.0998, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1324 over 8 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0327. Those extra fees alone cost $0.0997, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0166
-- Expectancy (average result per trade): -$0.0166 (-182.03% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -194.56%
-- Per-trade Sharpe-like ratio: -10.07
+- Expectancy (average result per trade): -$0.0166 (-181.93% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -194.45%
+- Per-trade Sharpe-like ratio: -10.08
 - Biggest fall in value from finished trades: 13.2%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (8 of the 100 needed)
@@ -65,48 +65,50 @@ Last run: 2026-12-07 08:15 UTC. The bot has run 492 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1031, leaving -$0.1358 locked in.
-- Each coin also needs a refundable deposit of about $0.1272 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1271 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PumpFrog: price +2.57% since the buy, spent $0.0099, paper profit or loss -$0.0010, quality score 88.38/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- PumpFrog: price +4.90% since the buy, spent $0.0099, paper profit or loss -$0.0008, quality score 90.39/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
 
 ## Watch list
-12 coins on the watch list (passed the first checks, waiting for a good moment to buy). 7 more are still being checked.
+13 coins on the watch list (passed the first checks, waiting for a good moment to buy). 7 more are still being checked.
 - LCAI: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FC4DhtiFHJvz3uB2j26C6AoYuRpfnJNBMb8vqXD3HprB
-- BTC: quality score 83.06/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8yNGjtgjkqB8LvikjuibcsNj4Eb43Xu3HGrYuQwUk9jE
-- AMC: quality score 82.57/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7eLbnyHa1WK7NgYWiYaRBShwQr4sjaLr1x7mpitdpQR3
-- 龙井: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - D1o5EiKrXYkEwLA1VgKLm2cBFeKbeJ34n4MpoLDuaYZ
+- BTC: quality score 82.87/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8yNGjtgjkqB8LvikjuibcsNj4Eb43Xu3HGrYuQwUk9jE
+- AMC: quality score 82.49/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7eLbnyHa1WK7NgYWiYaRBShwQr4sjaLr1x7mpitdpQR3
 - QBTC: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Hg2hJ9BpTwfMpULyKvwkZnrG1HRj8KJ9kaApc8eyyCb
-- LCAI: quality score 78.92/100. Why not bought yet: quality score 78.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6krpxnko2QSe7ynyH57WiJe1kZt1aTY3U8UnLYnEWxsY
-- QRL: quality score 78.91/100. Why not bought yet: quality score 78.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BwNHaRayn2cQ5L3bb8okcjkFUoNnuKdbSdS4noox1CsR
-- Blip: quality score 78.8/100. Why not bought yet: quality score 78.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2GSyGDZs7eJXootnVqC8whYDYsEnaFmYdD41VyHVGmiF
-- SNOWMOON: quality score 77.56/100. Why not bought yet: quality score 77.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Cj9i2mQuFeBsWgSjKVJZaxUnydmE9GcDebPS89H3deCr
-- MINT: quality score 77.15/100. Why not bought yet: quality score 77.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BRqsyTYx6nEyNhRkNv1DBfb8ZQ4tQLHa8Z19vG4pz73N
-- 面面: quality score 76.19/100. Why not bought yet: quality score 76.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6xQJ7t81AJsXxXoCJ3pSzH5pazZqxkhS5jwwYSa5x3Dq
-- HERMES: quality score 72.12/100. Why not bought yet: quality score 72.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fi4HXaSc6hCDQJspM5a6ARrHRbk3sprKicHbtcSjTyVL
+- Blip: quality score 78.67/100. Why not bought yet: quality score 78.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2GSyGDZs7eJXootnVqC8whYDYsEnaFmYdD41VyHVGmiF
+- SNOWMOON: quality score 77.78/100. Why not bought yet: quality score 77.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Cj9i2mQuFeBsWgSjKVJZaxUnydmE9GcDebPS89H3deCr
+- MINT: quality score 77.35/100. Why not bought yet: quality score 77.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BRqsyTYx6nEyNhRkNv1DBfb8ZQ4tQLHa8Z19vG4pz73N
+- 面面: quality score 77.04/100. Why not bought yet: quality score 77.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6xQJ7t81AJsXxXoCJ3pSzH5pazZqxkhS5jwwYSa5x3Dq
+- HERMES: quality score 73.45/100. Why not bought yet: quality score 73.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fi4HXaSc6hCDQJspM5a6ARrHRbk3sprKicHbtcSjTyVL
+- 龙井: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - D1o5EiKrXYkEwLA1VgKLm2cBFeKbeJ34n4MpoLDuaYZ
+- QRL: quality score 72.9/100. Why not bought yet: quality score 72.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BwNHaRayn2cQ5L3bb8okcjkFUoNnuKdbSdS4noox1CsR
+- LCAI: quality score 72.83/100. Why not bought yet: quality score 72.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6krpxnko2QSe7ynyH57WiJe1kZt1aTY3U8UnLYnEWxsY
+- 面面: quality score 66.56/100. Why not bought yet: quality score 66.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3UUUmsfX7FPWTtVW8AQ1QVvuPUuKyzS755DL6VFRLR7R
 
-## What happened this run (run number 492)
+## What happened this run (run number 493)
 - New coins found: 35
-- HOLDING PumpFrog: keeping it: +2.57% since the buy, quality score 88.38/100
-- WATCHING 龙井: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING AMC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+157.06%), so it is probably too late
-- WATCHING MINT: quality score 77.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING QRL: quality score 78.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Blip: quality score 78.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING SNOWMOON: quality score 77.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- HOLDING PumpFrog: keeping it: +4.90% since the buy, quality score 90.39/100
+- WATCHING 龙井: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); the information on who owns the coin is too old
+- WATCHING AMC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+160.38%), so it is probably too late
+- WATCHING MINT: quality score 77.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING QRL: quality score 72.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Blip: quality score 78.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING SNOWMOON: quality score 77.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+28.56
 - WATCHING LCAI: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING QBTC: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING LCAI: quality score 78.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 面面: quality score 76.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+44.52
-- WATCHING HERMES: quality score 72.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING BTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+41.11% in 5 minutes), and the bot does not chase sudden jumps; price jumped since the last check
+- WATCHING LCAI: quality score 72.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 面面: quality score 77.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING HERMES: quality score 73.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING BTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 面面: quality score 66.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+28.23
 - SKIPPED FOR NOW thanos: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GIGACAT: too few different buyers in the last hour: 19, the bot needs at least 20
 - SKIPPED FOR NOW NOCOINER: too little trading in the last hour (volume): $396.77, the bot needs at least $2,000
-- REJECTED FOR GOOD JENSEN: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW Warren: quality score 52.19/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
