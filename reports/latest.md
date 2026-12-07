@@ -2,34 +2,34 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 10:15 UTC. The bot has run 517 times so far.
+Last run: 2026-12-07 10:20 UTC. The bot has run 518 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9701**. You started with $1.00, so that is -2.99%.
+- Your pretend money is **$0.9703**. You started with $1.00, so that is -2.97%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 8 trades finished so far: **1 won, 7 lost**. Profit or loss locked in: -$0.0309.
-- This run found **40 new coins** and made 12 decisions: 0 bought, 0 sold, 7 on the watch list, 4 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (2); too little trading (volume) (1); quality score too low (1).
+- This run found **28 new coins** and made 10 decisions: 0 bought, 0 sold, 7 on the watch list, 2 said no.
+- The most common reasons for saying no: too little trading (volume) (1); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9701 (-2.99%)
+- Total value if everything were sold now: $0.9703 (-2.97%)
 - Cash: $0.9642. The bot may spend $0.4642 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 8.
 - Books check: start $1.00 plus locked-in result -$0.0309 should equal cash $0.9642 plus $0.0049 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0064 at today's prices, about $0.0059 after the cost of selling.
+- Value of the coins held: $0.0066 at today's prices, about $0.0061 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0309
-- Profit or loss only on paper (coins not sold yet): $0.0010. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0012. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0097 (platform fees $0.0016, network fees $0.0055, price slippage $0.0026)
 - Trades won / lost: 1 / 7 (13% won)
 - Average result per finished trade: -44.02%
 - Biggest fall from the highest value: 3.48%
 - Trades that failed to go through: 2
-- Best coin: PumpFrog +28.22% (still held, not locked in)
+- Best coin: PumpFrog +30.20% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
@@ -71,32 +71,30 @@ Last run: 2026-12-07 10:15 UTC. The bot has run 517 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PumpFrog: price +38.70% since the buy, spent $0.0049, paper profit or loss $0.0010, quality score 89.78/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- PumpFrog: price +43.04% since the buy, spent $0.0049, paper profit or loss $0.0012, quality score 89.79/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
-- Jacky: quality score 82.52/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8NLbNHyMtjtCWd5kebuB6rab711KdzHauzzdANXWw45q
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- Jacky: quality score 82.65/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8NLbNHyMtjtCWd5kebuB6rab711KdzHauzzdANXWw45q
 - TESLASI: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2goU2WFBJ5WjKv5gPjMDMQzvz3nkkERS5ZPaKZmcr1ug
-- Roth: quality score 78.51/100. Why not bought yet: quality score 78.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2n25sz1WRX675RkT1PV597AtAXN7S8XPAuR9cvW5kj2Q
-- AMC: quality score 78.1/100. Why not bought yet: quality score 78.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CjvyJtG2cr5ku7vdcoqowSmdHVudSsi4eiSEBCgvAyov
-- ELSA: quality score 77.74/100. Why not bought yet: quality score 77.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ESErY96ecyd7segEnG3aTDiyLAUjwdGNBbw53DkUkgxE
-- Gold: quality score 66.08/100. Why not bought yet: quality score 66.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GT73SZYB7zemwtn2tvNSFtKnL3G1zQFyHaHH4HWXed3E
-- Buffett: quality score 65.96/100. Why not bought yet: quality score 65.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HNE4Ma9rSRpa35fudokAWwgVVN1Br8cP3Sa3EL5Su6be
+- Roth: quality score 78.08/100. Why not bought yet: quality score 78.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2n25sz1WRX675RkT1PV597AtAXN7S8XPAuR9cvW5kj2Q
+- ELSA: quality score 77.91/100. Why not bought yet: quality score 77.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ESErY96ecyd7segEnG3aTDiyLAUjwdGNBbw53DkUkgxE
+- AMC: quality score 77.84/100. Why not bought yet: quality score 77.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CjvyJtG2cr5ku7vdcoqowSmdHVudSsi4eiSEBCgvAyov
+- Gold: quality score 66.8/100. Why not bought yet: quality score 66.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GT73SZYB7zemwtn2tvNSFtKnL3G1zQFyHaHH4HWXed3E
+- Buffett: quality score 66.48/100. Why not bought yet: quality score 66.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HNE4Ma9rSRpa35fudokAWwgVVN1Br8cP3Sa3EL5Su6be
 
-## What happened this run (run number 517)
-- New coins found: 40
-- HOLDING PumpFrog: keeping it: +38.70% since the buy, quality score 89.78/100
-- WATCHING ELSA: quality score 77.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.18
-- WATCHING Gold: quality score 66.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Buffett: quality score 65.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 518)
+- New coins found: 28
+- HOLDING PumpFrog: keeping it: +43.04% since the buy, quality score 89.79/100
+- WATCHING ELSA: quality score 77.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Gold: quality score 66.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING Buffett: quality score 66.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING TESLASI: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING AMC: quality score 78.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Jacky: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Roth: quality score 78.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+33.61
+- WATCHING AMC: quality score 77.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Jacky: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+153.85%), so it is probably too late
+- WATCHING Roth: quality score 78.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW PUMPFROG: too little trading in the last hour (volume): $11.46, the bot needs at least $2,000
 - SKIPPED FOR NOW ONE: quality score 57.48/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD LAURA: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD ACR: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
