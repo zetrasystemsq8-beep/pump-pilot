@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 13:40 UTC. The bot has run 558 times so far.
+Last run: 2026-12-07 13:45 UTC. The bot has run 559 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9704**. You started with $1.00, so that is -2.96%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 8 trades finished so far: **1 won, 7 lost**. Profit or loss locked in: -$0.0309.
-- This run found **34 new coins** and made 10 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (2); too little money in the pool (liquidity) (2); too few buyers (1).
+- This run found **28 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (3); too few buyers (1).
 - **No problems** were reported this run.
 - **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -23,25 +23,25 @@ Last run: 2026-12-07 13:40 UTC. The bot has run 558 times so far.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0309
-- Profit or loss only on paper (coins not sold yet): $0.0012. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0013. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0097 (platform fees $0.0016, network fees $0.0055, price slippage $0.0026)
 - Trades won / lost: 1 / 7 (13% won)
 - Average result per finished trade: -44.02%
 - Biggest fall from the highest value: 3.48%
 - Trades that failed to go through: 2
-- Best coin: PumpFrog +30.76% (still held, not locked in)
+- Best coin: PumpFrog +31.25% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1302 over 8 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0327. Those extra fees alone cost $0.0976, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1305 over 8 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0327. Those extra fees alone cost $0.0978, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0163 (-178.95% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -190.95%
-- Per-trade Sharpe-like ratio: -10.33
+- Expectancy (average result per trade): -$0.0163 (-179.29% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -191.35%
+- Per-trade Sharpe-like ratio: -10.30
 - Biggest fall in value from finished trades: 13.0%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (8 of the 100 needed)
@@ -65,32 +65,34 @@ Last run: 2026-12-07 13:40 UTC. The bot has run 558 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1094, leaving -$0.1402 locked in.
-- Each coin also needs a refundable deposit of about $0.1243 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1247 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PumpFrog: price +44.07% since the buy, spent $0.0049, paper profit or loss $0.0012, quality score 86.68/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- PumpFrog: price +45.17% since the buy, spent $0.0049, paper profit or loss $0.0013, quality score 86.79/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
 
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- USAID: quality score 79.67/100. Why not bought yet: quality score 79.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GhzQDj2JXPn3Yp29b3YaRLUF4Z6PjPaZ9mENkHZ4htUY
+- USAID: quality score 81.54/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GhzQDj2JXPn3Yp29b3YaRLUF4Z6PjPaZ9mENkHZ4htUY
 - UBF: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - JdiJr3f7C3HrpsE1XCyQs1gTWVbuLUFkHHSH94t8SB8
-- QRL: quality score 75.31/100. Why not bought yet: quality score 75.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AoCdEPJX9EGytPDjreHyqA6doL4bToerZrsuru1nwnZF
+- QRL: quality score 75.7/100. Why not bought yet: quality score 75.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AoCdEPJX9EGytPDjreHyqA6doL4bToerZrsuru1nwnZF
 
-## What happened this run (run number 558)
-- New coins found: 34
-- HOLDING PumpFrog: keeping it: +44.07% since the buy, quality score 86.68/100
+## What happened this run (run number 559)
+- New coins found: 28
+- HOLDING PumpFrog: keeping it: +45.17% since the buy, quality score 86.79/100
 - WATCHING UBF: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING USAID: quality score 79.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING QRL: quality score 75.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+31.83
+- WATCHING USAID: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.40% in 5 minutes), and the bot does not chase sudden jumps
+- WATCHING QRL: quality score 75.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+34.47%
 - SKIPPED FOR NOW AOF: too little trading in the last hour (volume): $0.0038, the bot needs at least $2,000
 - SKIPPED FOR NOW ACR: too few different buyers in the last hour: 12, the bot needs at least 20
-- SKIPPED FOR NOW VANTYX: quality score 42.89/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW bun: too little money in the pool (liquidity): $6,406, the bot needs at least $8,000
+- SKIPPED FOR NOW VANTYX: quality score 42.86/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW bun: too little money in the pool (liquidity): $7,462, the bot needs at least $8,000
 - SKIPPED FOR NOW Block: too little trading in the last hour (volume): $1,470, the bot needs at least $2,000
-- SKIPPED FOR NOW SatCAT: too little money in the pool (liquidity): $2,933, the bot needs at least $8,000
+- SKIPPED FOR NOW $dog: too little trading in the last hour (volume): $369.02, the bot needs at least $2,000
+- SKIPPED FOR NOW 7GACHA: too little money in the pool (liquidity): $4,442, the bot needs at least $8,000
+- SKIPPED FOR NOW MINT: too little money in the pool (liquidity): $7,487, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
