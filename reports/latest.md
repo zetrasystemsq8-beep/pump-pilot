@@ -2,34 +2,34 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 15:30 UTC. The bot has run 580 times so far.
+Last run: 2026-12-07 15:35 UTC. The bot has run 581 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9707**. You started with $1.00, so that is -2.93%.
+- Your pretend money is **$0.9710**. You started with $1.00, so that is -2.90%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 8 trades finished so far: **1 won, 7 lost**. Profit or loss locked in: -$0.0309.
-- This run found **39 new coins** and made 15 decisions: 0 bought, 0 sold, 4 on the watch list, 10 said no.
-- The most common reasons for saying no: too little trading (volume) (4); money drained out of the pool (liquidity) (3); too little money in the pool (liquidity) (2).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **10 new coins** and made 15 decisions: 0 bought, 0 sold, 3 on the watch list, 11 said no.
+- The most common reasons for saying no: information is missing (5); quality score too low (3); too little money in the pool (liquidity) (2).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9707 (-2.93%)
+- Total value if everything were sold now: $0.9710 (-2.90%)
 - Cash: $0.9642. The bot may spend $0.4642 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 8.
 - Books check: start $1.00 plus locked-in result -$0.0309 should equal cash $0.9642 plus $0.0049 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0070 at today's prices, about $0.0065 after the cost of selling.
+- Value of the coins held: $0.0074 at today's prices, about $0.0069 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0309
-- Profit or loss only on paper (coins not sold yet): $0.0016. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0019. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0097 (platform fees $0.0016, network fees $0.0055, price slippage $0.0026)
 - Trades won / lost: 1 / 7 (13% won)
 - Average result per finished trade: -44.02%
 - Biggest fall from the highest value: 3.48%
 - Trades that failed to go through: 2
-- Best coin: PumpFrog +34.03% (still held, not locked in)
+- Best coin: PumpFrog +37.70% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
@@ -71,34 +71,36 @@ Last run: 2026-12-07 15:30 UTC. The bot has run 580 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PumpFrog: price +51.27% since the buy, spent $0.0049, paper profit or loss $0.0016, quality score 87.85/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- PumpFrog: price +59.35% since the buy, spent $0.0049, paper profit or loss $0.0019, quality score 83.52/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- BITCOINER: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GvgLKFAXEYxifqGHnnP2g8k78w4VRHKT3oyGnStWkns
-- FMUSK: quality score 78.92/100. Why not bought yet: quality score 78.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3NoGp3gc6cCtE4VX3bosfekCuoUaRmDTRyjmGpsfheTY
-- USAID: quality score 75.96/100. Why not bought yet: quality score 75.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Q1pfWMAydWwz1VZE8ZNGkfrq1ws8ZURMxEjEWRG38fP
-- MHM: quality score 70.24/100. Why not bought yet: quality score 70.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - U5pXY35WU1cZvsUXpnr8nGMDeii5vpfpPCYSb6upump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- FMUSK: quality score 68.41/100. Why not bought yet: quality score 68.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 3NoGp3gc6cCtE4VX3bosfekCuoUaRmDTRyjmGpsfheTY
+- UBF: quality score 68.4/100. Why not bought yet: quality score 68.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - JdiJr3f7C3HrpsE1XCyQs1gTWVbuLUFkHHSH94t8SB8
+- BITCOINER: quality score 68.35/100. Why not bought yet: quality score 68.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - GvgLKFAXEYxifqGHnnP2g8k78w4VRHKT3oyGnStWkns
 
-## What happened this run (run number 580)
-- New coins found: 39
-- HOLDING PumpFrog: keeping it: +51.27% since the buy, quality score 87.85/100
-- WATCHING USAID: quality score 75.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING BITCOINER: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING MHM: quality score 70.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING FMUSK: quality score 78.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+46.37
-- SKIPPED FOR NOW UBF: quality score 63.37/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Block: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SCHRÖDERS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW STENKS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW lptp: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW RICK: too little money in the pool (liquidity): $5,605, the bot needs at least $8,000
-- SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $6,009, the bot needs at least $8,000
-- REJECTED FOR GOOD UBF: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD GEMMA: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD SATINU: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 581)
+- New coins found: 10
+- HOLDING PumpFrog: keeping it: +59.35% since the buy, quality score 83.52/100
+- WATCHING UBF: quality score 68.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); the information on who owns the coin is too old
+- WATCHING BITCOINER: quality score 68.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING FMUSK: quality score 68.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.97
+- SKIPPED FOR NOW Block: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW STENKS: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW lptp: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW RICK: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW MONY: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW MHM: quality score 59.19/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW POPPY: quality score 45.12/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW COGE: quality score 36.87/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PANORA: too little money in the pool (liquidity): $1,730, the bot needs at least $8,000
+- SKIPPED FOR NOW Pseudonymous: too little money in the pool (liquidity): $2,152, the bot needs at least $8,000
+- REJECTED FOR GOOD USAID: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
 - enrichment: goplus: too many requests
 
 ## Words explained
