@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 03:20 UTC. The bot has run 433 times so far.
+Last run: 2026-12-07 03:25 UTC. The bot has run 434 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9765**. You started with $1.00, so that is -2.35%.
 - The bot is **not holding any coins** right now.
 - 6 trades finished so far: **1 won, 5 lost**. Profit or loss locked in: -$0.0235.
-- This run found **35 new coins** and made 11 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
-- The most common reasons for saying no: quality score too low (4); too little trading (volume) (3); too little money in the pool (liquidity) (1).
+- This run found **34 new coins** and made 11 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (3); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,8 +39,8 @@ Last run: 2026-12-07 03:20 UTC. The bot has run 433 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0162 (-176.12% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -190.45%
+- Expectancy (average result per trade): -$0.0162 (-176.10% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -190.42%
 - Per-trade Sharpe-like ratio: -9.84
 - Biggest fall in value from finished trades: 9.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,23 +72,23 @@ Last run: 2026-12-07 03:20 UTC. The bot has run 433 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - QBTC: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FgfJudkg9oJJLxCN2Pu4jBvbBk9ndQcTxJuLrJ61NoX
-- MINT: quality score 76.91/100. Why not bought yet: quality score 76.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - D4AKHutjBpTiFo2Q9hpjLZECrjK538n1mkA8KBvDkn3y
+- Satoshi: quality score 66.88/100. Why not bought yet: quality score 66.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - aPYjGJWmsx4XxRkPqQCadb9BFQN7x5W3REGEfP6gvTB
 
-## What happened this run (run number 433)
-- New coins found: 35
+## What happened this run (run number 434)
+- New coins found: 34
 - WATCHING QBTC: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING MINT: quality score 76.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.18
+- WATCHING Satoshi: quality score 66.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW GROKTIMUS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $doobie: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Minevra: too little money in the pool (liquidity): $5,772, the bot needs at least $8,000
-- SKIPPED FOR NOW B00B5: quality score 64.58/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW BITCOINER: quality score 59.87/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW B00B5: quality score 61/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BITCOINER: quality score 61.53/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW TN: quality score 57.95/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW sol: too little trading in the last hour (volume): $615.92, the bot needs at least $2,000
-- SKIPPED FOR NOW Satoshi: quality score 62.34/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Adamtoshi: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD MINT: money in the pool (liquidity) is down 35% from its recent high
+- REJECTED FOR GOOD FAUCAT: the creator still holds 15.7% of all coins (limit 10%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
