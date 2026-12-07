@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 00:15 UTC. The bot has run 395 times so far.
+Last run: 2026-12-07 00:20 UTC. The bot has run 396 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9765**. You started with $1.00, so that is -2.35%.
 - The bot is **not holding any coins** right now.
 - 6 trades finished so far: **1 won, 5 lost**. Profit or loss locked in: -$0.0235.
-- This run found **31 new coins** and made 5 decisions: 0 bought, 0 sold, 1 on the watch list, 4 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (2); too little trading (volume) (1); a few wallets own too much (1).
+- This run found **31 new coins** and made 7 decisions: 0 bought, 0 sold, 2 on the watch list, 5 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (2); too little money in the pool (liquidity) (1); too little trading (volume) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -72,16 +72,19 @@ Last run: 2026-12-07 00:15 UTC. The bot has run 395 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- QBTC: quality score 84.49/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GZQxDXvJn3QAkfe86D4K32z5ZBNycB6p5qCDgrUqnKKL
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- QBTC: quality score 84.97/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GZQxDXvJn3QAkfe86D4K32z5ZBNycB6p5qCDgrUqnKKL
+- LAURA: quality score 78.97/100. Why not bought yet: quality score 78.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GtqiyfddaRcBEmnfyBjxoJfiMkrQuqU8qoCPsnXLao2Z
 
-## What happened this run (run number 395)
+## What happened this run (run number 396)
 - New coins found: 31
 - WATCHING QBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING LAURA: quality score 78.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $6,459, the bot needs at least $8,000
 - SKIPPED FOR NOW クマ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SAT: too little money in the pool (liquidity): $5,488, the bot needs at least $8,000
-- REJECTED FOR GOOD ECSTASY: 10 wallets hold 91.5% of all coins (limit 45%)
+- REJECTED FOR GOOD SAT: money in the pool (liquidity) is down 41% from its recent high
+- REJECTED FOR GOOD Tempura: 10 wallets hold 46.4% of all coins (limit 45%)
+- REJECTED FOR GOOD Suki: money in the pool (liquidity) is down 89% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
