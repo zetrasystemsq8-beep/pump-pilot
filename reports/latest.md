@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 04:05 UTC. The bot has run 442 times so far.
+Last run: 2026-12-07 04:10 UTC. The bot has run 443 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9765**. You started with $1.00, so that is -2.35%.
 - The bot is **not holding any coins** right now.
 - 6 trades finished so far: **1 won, 5 lost**. Profit or loss locked in: -$0.0235.
-- This run found **35 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
-- The most common reasons for saying no: quality score too low (4); too little trading (volume) (3); too little money in the pool (liquidity) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **15 new coins** and made 14 decisions: 0 bought, 0 sold, 1 on the watch list, 13 said no.
+- The most common reasons for saying no: quality score too low (4); money drained out of the pool (liquidity) (3); information is missing (3).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -72,26 +72,30 @@ Last run: 2026-12-07 04:05 UTC. The bot has run 442 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Huang: quality score 77.31/100. Why not bought yet: quality score 77.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AnTdUBCkV4NBvokoZodrC1DLELw6xjxpKB2CU3dt8Sic
-- 0xB00B5: quality score 66.99/100. Why not bought yet: quality score 66.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4oVCUxsQ1Ms3e3fSirkCwqNKMmvHzP7ATEsgEfuqQ2s6
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Huang: quality score 68.31/100. Why not bought yet: quality score 68.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - AnTdUBCkV4NBvokoZodrC1DLELw6xjxpKB2CU3dt8Sic
 
-## What happened this run (run number 442)
-- New coins found: 35
-- WATCHING 0xB00B5: quality score 66.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Huang: quality score 77.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW Minevra: too little money in the pool (liquidity): $5,748, the bot needs at least $8,000
-- SKIPPED FOR NOW QBTC: quality score 63.44/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW BITCOINER: quality score 55.8/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW sol: too little trading in the last hour (volume): $8.69, the bot needs at least $2,000
-- SKIPPED FOR NOW y: too little trading in the last hour (volume): $1,819, the bot needs at least $2,000
-- SKIPPED FOR NOW THEROOM: too little trading in the last hour (volume): $78.54, the bot needs at least $2,000
-- SKIPPED FOR NOW FISHBILL: quality score 59.76/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Prian: quality score 32.76/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW NOAF: too few different buyers in the last hour: 11, the bot needs at least 20
-- REJECTED FOR GOOD SAT: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 443)
+- New coins found: 15
+- WATCHING Huang: quality score 68.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW sol: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW y: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW THEROOM: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW FISHBILL: quality score 55.36/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Prian: quality score 34.18/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NOAF: quality score 61/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Roth: quality score 55.6/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ADAMTOSHI: too little money in the pool (liquidity): $3,254, the bot needs at least $8,000
+- SKIPPED FOR NOW B00B5: too little money in the pool (liquidity): $3,073, the bot needs at least $8,000
+- SKIPPED FOR NOW TTP: too little money in the pool (liquidity): $3,253, the bot needs at least $8,000
+- REJECTED FOR GOOD QBTC: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD 0xB00B5: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD Cupsea: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
 - enrichment: goplus: too many requests
 
 ## Words explained
