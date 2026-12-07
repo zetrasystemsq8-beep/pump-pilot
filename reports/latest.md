@@ -2,45 +2,45 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 13:05 UTC. The bot has run 551 times so far.
+Last run: 2026-12-07 13:10 UTC. The bot has run 552 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9706**. You started with $1.00, so that is -2.94%.
+- Your pretend money is **$0.9708**. You started with $1.00, so that is -2.92%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 8 trades finished so far: **1 won, 7 lost**. Profit or loss locked in: -$0.0309.
-- This run found **32 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 5 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (3); too little trading (volume) (2).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **22 new coins** and made 9 decisions: 0 bought, 0 sold, 4 on the watch list, 4 said no.
+- The most common reasons for saying no: too little trading (volume) (2); a few wallets own too much (1); money drained out of the pool (liquidity) (1).
+- **No problems** were reported this run.
 - **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9706 (-2.94%)
+- Total value if everything were sold now: $0.9708 (-2.92%)
 - Cash: $0.9642. The bot may spend $0.4642 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 8.
 - Books check: start $1.00 plus locked-in result -$0.0309 should equal cash $0.9642 plus $0.0049 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0069 at today's prices, about $0.0064 after the cost of selling.
+- Value of the coins held: $0.0072 at today's prices, about $0.0066 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0309
-- Profit or loss only on paper (coins not sold yet): $0.0015. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0017. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0097 (platform fees $0.0016, network fees $0.0055, price slippage $0.0026)
 - Trades won / lost: 1 / 7 (13% won)
 - Average result per finished trade: -44.02%
 - Biggest fall from the highest value: 3.48%
 - Trades that failed to go through: 2
-- Best coin: PumpFrog +33.01% (still held, not locked in)
+- Best coin: PumpFrog +35.24% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1312 over 8 finished trades
+- Net result after realistic costs: -$0.1313 over 8 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.0327. Those extra fees alone cost $0.0986, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0164 (-180.32% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -192.55%
+- Expectancy (average result per trade): -$0.0164 (-180.39% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -192.63%
 - Per-trade Sharpe-like ratio: -10.21
 - Biggest fall in value from finished trades: 13.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -65,40 +65,32 @@ Last run: 2026-12-07 13:05 UTC. The bot has run 551 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1094, leaving -$0.1402 locked in.
-- Each coin also needs a refundable deposit of about $0.1256 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1257 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PumpFrog: price +49.08% since the buy, spent $0.0049, paper profit or loss $0.0015, quality score 87/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- PumpFrog: price +53.98% since the buy, spent $0.0049, paper profit or loss $0.0017, quality score 87.96/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
-- GYAT: quality score 82.63/100. Why not bought yet: price already rose a lot in the last hour (+378.31%), so it is probably too late - 91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump
-- Bobo: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3nBPJCPHV52Ut549nYDACo2Dc53M6SiMEYBLRJfSmkdd
-- MEMESTONK: quality score 77.33/100. Why not bought yet: quality score 77.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2eJYbNNfdt9ynhT3AYCtyDCfciDb6CbwQXMAWutaqV3A
-- QRL: quality score 74.6/100. Why not bought yet: quality score 74.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Aoz91E2t9rDFNH7dp1dhKtBjtTCy7ym8EZ11BxiJJ1aV
-- ACR: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - C2emSMfY3S7ejmMfvZiroWzA64b1pBBBkpTzrxKCL4PH
-- Ollie: quality score 72.73/100. Why not bought yet: quality score 72.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - R1fBhZhWrAcNkUDSUYLTpmTcGyYrSRngMwBiYqL9qYW
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- GYAT: quality score 84.25/100. Why not bought yet: price is spiking (+24.07% in 5 minutes), and the bot does not chase sudden jumps - 91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump
+- QRL: quality score 74.81/100. Why not bought yet: quality score 74.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Aoz91E2t9rDFNH7dp1dhKtBjtTCy7ym8EZ11BxiJJ1aV
+- Ollie: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - R1fBhZhWrAcNkUDSUYLTpmTcGyYrSRngMwBiYqL9qYW
+- ACR: quality score 72.93/100. Why not bought yet: quality score 72.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - C2emSMfY3S7ejmMfvZiroWzA64b1pBBBkpTzrxKCL4PH
 
-## What happened this run (run number 551)
-- New coins found: 32
-- HOLDING PumpFrog: keeping it: +49.08% since the buy, quality score 87/100
-- WATCHING GYAT: price already rose a lot in the last hour (+378.31%), so it is probably too late
-- WATCHING ACR: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING MEMESTONK: quality score 77.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Bobo: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+1123482.
-- WATCHING Ollie: quality score 72.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING QRL: quality score 74.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+48.09%
+## What happened this run (run number 552)
+- New coins found: 22
+- HOLDING PumpFrog: keeping it: +53.98% since the buy, quality score 87.96/100
+- WATCHING GYAT: price is spiking (+24.07% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+793.63%), so it is probably too late
+- WATCHING ACR: quality score 72.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Ollie: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING QRL: quality score 74.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW Democat: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW AOF: too little trading in the last hour (volume): $12.45, the bot needs at least $2,000
-- REJECTED FOR GOOD ALM: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD WOJAKIFY: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD WOJAKIFY: money in the pool (liquidity) is down 54% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW AOF: too little trading in the last hour (volume): $9.31, the bot needs at least $2,000
+- REJECTED FOR GOOD MEMESTONK: 10 wallets hold 68.4% of all coins (limit 45%)
+- REJECTED FOR GOOD Bobo: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
