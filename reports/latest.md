@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 01:30 UTC. The bot has run 411 times so far.
+Last run: 2026-12-07 01:35 UTC. The bot has run 412 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9765**. You started with $1.00, so that is -2.35%.
 - The bot is **not holding any coins** right now.
 - 6 trades finished so far: **1 won, 5 lost**. Profit or loss locked in: -$0.0235.
-- This run found **35 new coins** and made 8 decisions: 0 bought, 0 sold, 3 on the watch list, 5 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (2); too little trading (volume) (1); quality score too low (1).
-- **No problems** were reported this run.
+- This run found **38 new coins** and made 10 decisions: 0 bought, 0 sold, 5 on the watch list, 5 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -34,15 +34,15 @@ Last run: 2026-12-07 01:30 UTC. The bot has run 411 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.0964 over 6 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0235. Those extra fees alone cost $0.0728, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.0965 over 6 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0235. Those extra fees alone cost $0.0730, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-174.14% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -187.99%
-- Per-trade Sharpe-like ratio: -10.06
-- Biggest fall in value from finished trades: 9.6%
+- Expectancy (average result per trade): -$0.0161 (-174.36% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -188.26%
+- Per-trade Sharpe-like ratio: -10.04
+- Biggest fall in value from finished trades: 9.7%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (6 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -63,7 +63,7 @@ Last run: 2026-12-07 01:30 UTC. The bot has run 411 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.0721, leaving -$0.0957 locked in.
-- Each coin also needs a refundable deposit of about $0.1238 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1240 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -72,21 +72,28 @@ Last run: 2026-12-07 01:30 UTC. The bot has run 411 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- QC: quality score 81.21/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7wTYEER2kfmz1sBug86HTZvKkXnAvfwb1dYMSukDgGZo
-- BITCOINER: quality score 67.28/100. Why not bought yet: quality score 67.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4zWU3bjJ7myK78kJAqNYFsCoAXFiGywgEK6wfpDoa9KA
-- VIND: quality score 67.12/100. Why not bought yet: quality score 67.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 235TkxdFcrZAkBMxsbZu7APvCDeYGuC9CDTyZmJ6rja1
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- QC: quality score 82.03/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7wTYEER2kfmz1sBug86HTZvKkXnAvfwb1dYMSukDgGZo
+- G20USA: quality score 73.97/100. Why not bought yet: quality score 73.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3cQNoZLYqQ6fFN7kMGpw3K8p4Kmo9mWguCa7oRtkJh1e
+- BITCOINER: quality score 72.13/100. Why not bought yet: quality score 72.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4ZuAdr4MhGH16ejMXjCqKUWnmPAiaMd6kd3aEmi9TkrX
+- VIND: quality score 69.07/100. Why not bought yet: quality score 69.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 235TkxdFcrZAkBMxsbZu7APvCDeYGuC9CDTyZmJ6rja1
+- BITCOINER: quality score 66.62/100. Why not bought yet: quality score 66.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4zWU3bjJ7myK78kJAqNYFsCoAXFiGywgEK6wfpDoa9KA
 
-## What happened this run (run number 411)
-- New coins found: 35
-- WATCHING VIND: quality score 67.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING QC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.90% in 5 minutes), and the bot does not chase sudden jumps
-- WATCHING BITCOINER: quality score 67.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+102.8
+## What happened this run (run number 412)
+- New coins found: 38
+- WATCHING VIND: quality score 69.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.76
+- WATCHING QC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING BITCOINER: quality score 66.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING BITCOINER: quality score 72.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING G20USA: quality score 73.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.78
 - SKIPPED FOR NOW UWN: too little trading in the last hour (volume): $581.97, the bot needs at least $2,000
-- SKIPPED FOR NOW UWN: too little money in the pool (liquidity): $7,832, the bot needs at least $8,000
-- SKIPPED FOR NOW USDC: quality score 55.27/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW btcchan: too little money in the pool (liquidity): $4,025, the bot needs at least $8,000
-- REJECTED FOR GOOD BITCOINER: money in the pool (liquidity) is down 38% from its recent high
+- SKIPPED FOR NOW UWN: too little money in the pool (liquidity): $7,861, the bot needs at least $8,000
+- SKIPPED FOR NOW btcchan: too little money in the pool (liquidity): $3,263, the bot needs at least $8,000
+- SKIPPED FOR NOW digg: too little money in the pool (liquidity): $5,340, the bot needs at least $8,000
+- REJECTED FOR GOOD USDC: money in the pool (liquidity) is down 100% from its recent high
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
