@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 00:10 UTC. The bot has run 394 times so far.
+Last run: 2026-12-07 00:15 UTC. The bot has run 395 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9765**. You started with $1.00, so that is -2.35%.
 - The bot is **not holding any coins** right now.
 - 6 trades finished so far: **1 won, 5 lost**. Profit or loss locked in: -$0.0235.
-- This run found **39 new coins** and made 6 decisions: 0 bought, 0 sold, 0 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (1); quality score too low (1).
+- This run found **31 new coins** and made 5 decisions: 0 bought, 0 sold, 1 on the watch list, 4 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (2); too little trading (volume) (1); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,8 +39,8 @@ Last run: 2026-12-07 00:10 UTC. The bot has run 394 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0162 (-175.65% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -189.86%
+- Expectancy (average result per trade): -$0.0162 (-175.67% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -189.89%
 - Per-trade Sharpe-like ratio: -9.89
 - Biggest fall in value from finished trades: 9.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,17 +72,16 @@ Last run: 2026-12-07 00:10 UTC. The bot has run 394 times so far.
 - none
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- empty
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- QBTC: quality score 84.49/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GZQxDXvJn3QAkfe86D4K32z5ZBNycB6p5qCDgrUqnKKL
 
-## What happened this run (run number 394)
-- New coins found: 39
+## What happened this run (run number 395)
+- New coins found: 31
+- WATCHING QBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $6,459, the bot needs at least $8,000
 - SKIPPED FOR NOW クマ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $4,748, the bot needs at least $8,000
-- SKIPPED FOR NOW RAGOPA: too little money in the pool (liquidity): $5,011, the bot needs at least $8,000
-- SKIPPED FOR NOW ECSTASY: quality score 63.99/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD SXB: money in the pool (liquidity) is down 34% from its recent high
+- SKIPPED FOR NOW SAT: too little money in the pool (liquidity): $5,488, the bot needs at least $8,000
+- REJECTED FOR GOOD ECSTASY: 10 wallets hold 91.5% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
