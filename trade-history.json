@@ -538,6 +538,37 @@
    "slippageCostUsd": 0.0001191287,
    "partialFill": false,
    "closed": false
+  },
+  {
+   "id": "c677-sell-5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU",
+   "time": 1796687418677,
+   "side": "sell",
+   "status": "failed",
+   "mint": "5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU",
+   "symbol": "MEMESTONK",
+   "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "failure": "insufficient liquidity to sell",
+   "networkFeeUsd": 0,
+   "realisedPnlUsd": 0
+  },
+  {
+   "id": "c677-buy-H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump",
+   "time": 1796687418677,
+   "side": "buy",
+   "status": "filled",
+   "mint": "H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump",
+   "symbol": "PJ.2.1",
+   "reason": "quality score 80.85/100; buying and selling is expected to cost about 14.7% in fees and slippage",
+   "quantity": 79.4792460353376,
+   "midPriceUsd": 0.0000889078631473178,
+   "fillPriceUsd": 0.00009076583334462626,
+   "notionalUsd": 0.007214,
+   "cashOutUsd": 0.0076014604,
+   "rentUsd": 0,
+   "platformFeeUsd": 0.000090175,
+   "networkFeeUsd": 0.0002972854,
+   "slippageCostUsd": 0.0001476701,
+   "score": 80.85
   }
  ]
 }
