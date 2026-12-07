@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 02:30 UTC. The bot has run 423 times so far.
+Last run: 2026-12-07 02:35 UTC. The bot has run 424 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9765**. You started with $1.00, so that is -2.35%.
 - The bot is **not holding any coins** right now.
 - 6 trades finished so far: **1 won, 5 lost**. Profit or loss locked in: -$0.0235.
-- This run found **38 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (3); quality score too low (2).
+- This run found **39 new coins** and made 15 decisions: 0 bought, 0 sold, 5 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (3); money drained out of the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,14 +34,14 @@ Last run: 2026-12-07 02:30 UTC. The bot has run 423 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 6 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.0977 over 6 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0235. Those extra fees alone cost $0.0742, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.0975 over 6 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0235. Those extra fees alone cost $0.0740, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0163 (-176.57% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -191.00%
-- Per-trade Sharpe-like ratio: -9.79
+- Expectancy (average result per trade): -$0.0163 (-176.22% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -190.56%
+- Per-trade Sharpe-like ratio: -9.83
 - Biggest fall in value from finished trades: 9.8%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (6 of the 100 needed)
@@ -63,7 +63,7 @@ Last run: 2026-12-07 02:30 UTC. The bot has run 423 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.0721, leaving -$0.0957 locked in.
-- Each coin also needs a refundable deposit of about $0.1260 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1257 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -72,25 +72,30 @@ Last run: 2026-12-07 02:30 UTC. The bot has run 423 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- QBTC: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FgfJudkg9oJJLxCN2Pu4jBvbBk9ndQcTxJuLrJ61NoX
-- Xmas Cat: quality score 82.07/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9czpwbB1RVGjnwV9xUG9np3xa6RaRZiAeuT8v2bMi4pj
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- BITCOINER: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9SE3zySaPayMUotrAehbq1kbNhFPinpGTzP9Nnka3mo
+- Xmas Cat: quality score 81.33/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9czpwbB1RVGjnwV9xUG9np3xa6RaRZiAeuT8v2bMi4pj
 - LAURA: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E5nk6uz7njTb7R5zssr4fvKryDhMaZde66CPDFSdQ84k
+- QBTC: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FgfJudkg9oJJLxCN2Pu4jBvbBk9ndQcTxJuLrJ61NoX
+- B00B5: quality score 68.37/100. Why not bought yet: quality score 68.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EmAw6WigCXRL8fL46YLBAZ1EVeoa1LEZPEpbPTP26nsQ
 
-## What happened this run (run number 423)
-- New coins found: 38
+## What happened this run (run number 424)
+- New coins found: 39
 - WATCHING LAURA: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+177.19%), so it is probably too late; price jumped since the last check
-- WATCHING QBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+207.00%), so it is probably too late
+- WATCHING QBTC: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING B00B5: quality score 68.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+53.27
+- WATCHING BITCOINER: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW UWN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW UWN: too little money in the pool (liquidity): $7,965, the bot needs at least $8,000
-- SKIPPED FOR NOW BITCOINER: quality score 49.6/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW UWN: too little money in the pool (liquidity): $7,970, the bot needs at least $8,000
 - SKIPPED FOR NOW GROKTIMUS: too little trading in the last hour (volume): $501.15, the bot needs at least $2,000
 - SKIPPED FOR NOW $doobie: too little trading in the last hour (volume): $373.04, the bot needs at least $2,000
 - SKIPPED FOR NOW Minevra: too little money in the pool (liquidity): $5,775, the bot needs at least $8,000
-- SKIPPED FOR NOW GTA6: quality score 62.84/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW GTA6: quality score 62.77/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW LP: too little money in the pool (liquidity): $4,485, the bot needs at least $8,000
-- REJECTED FOR GOOD BITCOINER: money in the pool (liquidity) is down 33% from its recent high
+- SKIPPED FOR NOW PIKA: too little money in the pool (liquidity): $4,352, the bot needs at least $8,000
+- REJECTED FOR GOOD BITCOINER: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD abc: money in the pool (liquidity) is down 45% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
