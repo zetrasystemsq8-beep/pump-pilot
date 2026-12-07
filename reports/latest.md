@@ -2,46 +2,46 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 16:55 UTC. The bot has run 597 times so far.
+Last run: 2026-12-07 17:00 UTC. The bot has run 598 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9698**. You started with $1.00, so that is -3.02%.
-- The bot is holding **1 coin** right now (see "Coins held" below).
+- Your pretend money is **$0.9684**. You started with $1.00, so that is -3.16%.
+- The bot is holding **2 coins** right now (see "Coins held" below).
 - 8 trades finished so far: **1 won, 7 lost**. Profit or loss locked in: -$0.0309.
-- This run found **34 new coins** and made 13 decisions: 0 bought, 0 sold, 5 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too little money in the pool (liquidity) (1).
+- This run found **26 new coins** and made 13 decisions: 1 bought, 0 sold, 3 on the watch list, 8 said no.
+- The most common reasons for saying no: quality score too low (4); too little trading (volume) (2); too little money in the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9698 (-3.02%)
-- Cash: $0.9642. The bot may spend $0.4642 of it; $0.5000 is kept back as a safety reserve.
-- Coins held: 1. Coins sold completely: 8.
-- Books check: start $1.00 plus locked-in result -$0.0309 should equal cash $0.9642 plus $0.0049 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0061 at today's prices, about $0.0056 after the cost of selling.
+- Total value if everything were sold now: $0.9684 (-3.16%)
+- Cash: $0.9543. The bot may spend $0.4543 of it; $0.5000 is kept back as a safety reserve.
+- Coins held: 2. Coins sold completely: 8.
+- Books check: start $1.00 plus locked-in result -$0.0309 should equal cash $0.9543 plus $0.0148 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0152 at today's prices, about $0.0141 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0309
-- Profit or loss only on paper (coins not sold yet): $0.0007. This is not real profit until the coin is sold.
-- Costs paid so far: $0.0097 (platform fees $0.0016, network fees $0.0055, price slippage $0.0026)
+- Profit or loss only on paper (coins not sold yet): -$0.0007. This is not real profit until the coin is sold.
+- Costs paid so far: $0.0104 (platform fees $0.0017, network fees $0.0058, price slippage $0.0029)
 - Trades won / lost: 1 / 7 (13% won)
 - Average result per finished trade: -44.02%
 - Biggest fall from the highest value: 3.48%
 - Trades that failed to go through: 2
-- Best coin: PumpFrog +25.18% (still held, not locked in)
+- Best coin: PumpFrog +23.85% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 8 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1290 over 8 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0327. Those extra fees alone cost $0.0963, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1289 over 8 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0327. Those extra fees alone cost $0.0962, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-177.24% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -188.97%
-- Per-trade Sharpe-like ratio: -10.47
+- Expectancy (average result per trade): -$0.0161 (-177.04% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -188.73%
+- Per-trade Sharpe-like ratio: -10.49
 - Biggest fall in value from finished trades: 12.9%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (8 of the 100 needed)
@@ -64,38 +64,37 @@ Last run: 2026-12-07 16:55 UTC. The bot has run 597 times so far.
 - A=NUS: bought with a quality score of 81.89/100 and $33,142 in the pool, held 15 minutes. Result -100.00% (-$0.0086). Highest price reached: +26.74% against the buy price. How it ended: stop-loss at -98.80%; remaining value below the network fee
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.1094, leaving -$0.1402 locked in.
-- Each coin also needs a refundable deposit of about $0.1228 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Real trades pay extra network fees. Here that would add about $0.1154, leaving -$0.1462 locked in.
+- Each coin also needs a refundable deposit of about $0.1226 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PumpFrog: price +31.72% since the buy, spent $0.0049, paper profit or loss $0.0007, quality score 81.37/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- PumpFrog: price +28.79% since the buy, spent $0.0049, paper profit or loss $0.0005, quality score 80.74/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- MEMESTONK: price +0.00% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 87.92/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- Poppy: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7YF2KFDGmDAXPRHs1dgXkiGcwG1X5UK4PT5X83m8Nv1z
-- MEMESTONK: quality score 80.96/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- CASH: quality score 77.79/100. Why not bought yet: quality score 77.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FDvxs3Tx1e2nm64eaaPDiQtePCX3ThKc4SD5JwivgfXx
-- POPPY: quality score 73.92/100. Why not bought yet: quality score 73.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 67nG1q1k4BKRLgKiVsouXkFYuStDXtuMaAG7CBUeN3tn
-- POPPY: quality score 69.24/100. Why not bought yet: quality score 69.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - MgUvm2pSDH5Wpq3kpsatnkx3g3QGepEd84t6YGgijqt
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Poppy: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7YF2KFDGmDAXPRHs1dgXkiGcwG1X5UK4PT5X83m8Nv1z
+- CASH: quality score 78.45/100. Why not bought yet: quality score 78.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FDvxs3Tx1e2nm64eaaPDiQtePCX3ThKc4SD5JwivgfXx
+- POPPY: quality score 73.94/100. Why not bought yet: quality score 73.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 67nG1q1k4BKRLgKiVsouXkFYuStDXtuMaAG7CBUeN3tn
 
-## What happened this run (run number 597)
-- New coins found: 34
-- HOLDING PumpFrog: keeping it: +31.72% since the buy, quality score 81.37/100
-- WATCHING MEMESTONK: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING POPPY: quality score 69.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING CASH: quality score 77.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING POPPY: quality score 73.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Poppy: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW SCHRÖDERS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+## What happened this run (run number 598)
+- New coins found: 26
+- BOUGHT (practice) MEMESTONK: quality score 87.92/100; buying and selling is expected to cost about 12.9% in fees and slippage
+- HOLDING PumpFrog: keeping it: +28.79% since the buy, quality score 80.74/100
+- WATCHING CASH: quality score 78.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING POPPY: quality score 73.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Poppy: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW POPPY: quality score 63.71/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW 34%: too little trading in the last hour (volume): $178.66, the bot needs at least $2,000
 - SKIPPED FOR NOW ARK: too little trading in the last hour (volume): $43.07, the bot needs at least $2,000
-- SKIPPED FOR NOW ElonBTC: too little money in the pool (liquidity): $4,755, the bot needs at least $8,000
-- SKIPPED FOR NOW KIMIKO: quality score 63.95/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Blip: quality score 53.53/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD SAT: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW ElonBTC: too little money in the pool (liquidity): $4,751, the bot needs at least $8,000
+- SKIPPED FOR NOW KIMIKO: quality score 63.94/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Blip: quality score 59.07/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 大A: quality score 59.77/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TW: too little money in the pool (liquidity): $4,473, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
