@@ -2,28 +2,28 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 17:10 UTC. The bot has run 600 times so far.
+Last run: 2026-12-07 17:15 UTC. The bot has run 601 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9690**. You started with $1.00, so that is -3.10%.
+- Your pretend money is **$0.9698**. You started with $1.00, so that is -3.02%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 9 trades finished so far: **2 won, 7 lost**. Profit or loss locked in: -$0.0312.
-- This run found **32 new coins** and made 14 decisions: 0 bought, 1 sold, 2 on the watch list, 10 said no.
-- The most common reasons for saying no: quality score too low (4); too little trading (volume) (3); too little money in the pool (liquidity) (2).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **19 new coins** and made 11 decisions: 0 bought, 0 sold, 1 on the watch list, 9 said no.
+- The most common reasons for saying no: information is missing (5); quality score too low (2); too little trading (volume) (1).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 9 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9690 (-3.10%)
+- Total value if everything were sold now: $0.9698 (-3.02%)
 - Cash: $0.9589. The bot may spend $0.4589 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 9.
 - Books check: start $1.00 plus locked-in result -$0.0312 should equal cash $0.9589 plus $0.0099 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0107 at today's prices, about $0.0101 after the cost of selling.
+- Value of the coins held: $0.0115 at today's prices, about $0.0108 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0312
-- Profit or loss only on paper (coins not sold yet): $0.0002. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0010. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0109 (platform fees $0.0018, network fees $0.0061, price slippage $0.0030)
 - Trades won / lost: 2 / 7 (22% won)
 - Average result per finished trade: -37.45%
@@ -39,8 +39,8 @@ Last run: 2026-12-07 17:10 UTC. The bot has run 600 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0162 (-176.59% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -187.19%
+- Expectancy (average result per trade): -$0.0162 (-176.61% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -187.21%
 - Per-trade Sharpe-like ratio: -10.88
 - Biggest fall in value from finished trades: 14.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -66,37 +66,37 @@ Last run: 2026-12-07 17:10 UTC. The bot has run 600 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1214, leaving -$0.1526 locked in.
-- Each coin also needs a refundable deposit of about $0.1231 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1232 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +16.30% since the buy, spent $0.0099, paper profit or loss $0.0002, quality score 88.96/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- MEMESTONK: price +24.72% since the buy, spent $0.0099, paper profit or loss $0.0010, quality score 78.35/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
 
 ## Watch list
 2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
 - Poppy: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7YF2KFDGmDAXPRHs1dgXkiGcwG1X5UK4PT5X83m8Nv1z
-- POPPY: quality score 72.24/100. Why not bought yet: quality score 72.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 67nG1q1k4BKRLgKiVsouXkFYuStDXtuMaAG7CBUeN3tn
+- POPPY: quality score 69.22/100. Why not bought yet: quality score 69.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 67nG1q1k4BKRLgKiVsouXkFYuStDXtuMaAG7CBUeN3tn
 
-## What happened this run (run number 600)
-- New coins found: 32
-- SOLD (practice) PumpFrog: trailing stop: the price fell 30.8% from its highest point since the buy
-- HOLDING MEMESTONK: keeping it: +16.30% since the buy, quality score 88.96/100
-- WATCHING POPPY: quality score 72.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Poppy: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW POPPY: quality score 57.11/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 34%: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW ARK: too little trading in the last hour (volume): $46.82, the bot needs at least $2,000
-- SKIPPED FOR NOW ElonBTC: too little money in the pool (liquidity): $4,731, the bot needs at least $8,000
-- SKIPPED FOR NOW KIMIKO: quality score 63.89/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Blip: quality score 62.5/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 大A: quality score 62.98/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW TW: too little money in the pool (liquidity): $4,456, the bot needs at least $8,000
-- SKIPPED FOR NOW fuckit: too little trading in the last hour (volume): $1,029, the bot needs at least $2,000
-- REJECTED FOR GOOD CASH: 10 wallets hold 73.2% of all coins (limit 45%)
+## What happened this run (run number 601)
+- New coins found: 19
+- HOLDING MEMESTONK: keeping it: +24.72% since the buy, quality score 78.35/100
+- WATCHING POPPY: quality score 69.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW 34%: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW ARK: too little trading in the last hour (volume): $46.79, the bot needs at least $2,000
+- SKIPPED FOR NOW ElonBTC: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Blip: quality score 53.2/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 大A: quality score 52.14/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TW: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW fuckit: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW MONY: cannot see how much money is in the coin's pool (liquidity)
+- REJECTED FOR GOOD KIMIKO: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
 - enrichment: goplus: too many requests
 
 ## Words explained
