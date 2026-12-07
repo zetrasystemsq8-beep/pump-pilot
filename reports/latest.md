@@ -2,46 +2,46 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 22:40 UTC. The bot has run 662 times so far.
+Last run: 2026-12-07 22:45 UTC. The bot has run 663 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9787**. You started with $1.00, so that is -2.13%.
+- Your pretend money is **$0.9786**. You started with $1.00, so that is -2.14%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 9 trades finished so far: **2 won, 7 lost**. Profit or loss locked in: -$0.0260.
-- This run found **29 new coins** and made 12 decisions: 0 bought, 0 sold, 1 on the watch list, 9 said no.
+- This run found **28 new coins** and made 12 decisions: 0 bought, 0 sold, 1 on the watch list, 9 said no.
 - The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); a few wallets own too much (1).
-- **No problems** were reported this run.
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 9 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9787 (-2.13%)
+- Total value if everything were sold now: $0.9786 (-2.14%)
 - Cash: $0.9672. The bot may spend $0.4672 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 9.
 - Books check: start $1.00 plus locked-in result -$0.0260 should equal cash $0.9672 plus $0.0069 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0126 at today's prices, about $0.0116 after the cost of selling.
+- Value of the coins held: $0.0124 at today's prices, about $0.0114 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0260
-- Profit or loss only on paper (coins not sold yet): $0.0047. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0045. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0128 (platform fees $0.0021, network fees $0.0073, price slippage $0.0034)
 - Trades won / lost: 2 / 7 (22% won)
 - Average result per finished trade: -37.45%
 - Biggest fall from the highest value: 3.48%
 - Trades that failed to go through: 2
-- Best coin: Blip +79.11% (still held, not locked in)
+- Best coin: Blip +78.17% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 9 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1440 over 9 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0312. Those extra fees alone cost $0.1128, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1444 over 9 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0312. Those extra fees alone cost $0.1133, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-174.21% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.53%
-- Per-trade Sharpe-like ratio: -11.03
+- Expectancy (average result per trade): -$0.0160 (-174.80% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -185.19%
+- Per-trade Sharpe-like ratio: -10.99
 - Biggest fall in value from finished trades: 14.4%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (9 of the 100 needed)
@@ -66,33 +66,36 @@ Last run: 2026-12-07 22:40 UTC. The bot has run 662 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1455, leaving -$0.1715 locked in.
-- Each coin also needs a refundable deposit of about $0.1210 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1216 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +64.46% since the buy, spent $0.0049, paper profit or loss $0.0021, quality score 89.13/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- Blip: price +169.97% since the buy, spent $0.0020, paper profit or loss $0.0025, quality score 92.34/100 - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+- MEMESTONK: price +62.75% since the buy, spent $0.0049, paper profit or loss $0.0020, quality score 89.4/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price +165.89% since the buy, spent $0.0020, paper profit or loss $0.0025, quality score 91.7/100 - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
 
 ## Watch list
 1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- AXOLOTL: quality score 66.18/100. Why not bought yet: quality score 66.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump
+- AXOLOTL: quality score 65.83/100. Why not bought yet: quality score 65.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump
 
-## What happened this run (run number 662)
-- New coins found: 29
-- HOLDING MEMESTONK: keeping it: +64.46% since the buy, quality score 89.13/100
-- HOLDING Blip: keeping it: +169.97% since the buy, quality score 92.34/100
-- WATCHING AXOLOTL: quality score 66.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-8.95% in the last 5 minutes); price already rose a lot in the last hour (+164.94%), so it is probably too late
+## What happened this run (run number 663)
+- New coins found: 28
+- HOLDING MEMESTONK: keeping it: +62.75% since the buy, quality score 89.4/100
+- HOLDING Blip: keeping it: +165.89% since the buy, quality score 91.7/100
+- WATCHING AXOLOTL: quality score 65.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+31.59% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+245.24%), so it is probably too late
 - SKIPPED FOR NOW HENRY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW OTTER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HDG: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Sailor: too little money in the pool (liquidity): $7,837, the bot needs at least $8,000
 - SKIPPED FOR NOW nex: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW HENRY: too little money in the pool (liquidity): $7,721, the bot needs at least $8,000
+- SKIPPED FOR NOW HENRY: too little money in the pool (liquidity): $7,728, the bot needs at least $8,000
 - SKIPPED FOR NOW OT: too little money in the pool (liquidity): $4,991, the bot needs at least $8,000
+- SKIPPED FOR NOW PERIJOVE: too little money in the pool (liquidity): $6,685, the bot needs at least $8,000
 - SKIPPED FOR NOW ai: quality score 45.15/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD SOLANA: 10 wallets hold 93.2% of all coins (limit 45%)
+- REJECTED FOR GOOD Sailor: 10 wallets hold 72.4% of all coins (limit 45%)
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
