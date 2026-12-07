@@ -2,20 +2,20 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 22:10 UTC. The bot has run 656 times so far.
+Last run: 2026-12-07 22:15 UTC. The bot has run 657 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9787**. You started with $1.00, so that is -2.13%.
+- Your pretend money is **$0.9788**. You started with $1.00, so that is -2.12%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 9 trades finished so far: **2 won, 7 lost**. Profit or loss locked in: -$0.0260.
-- This run found **34 new coins** and made 14 decisions: 0 bought, 0 sold, 4 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2); quality score too low (2).
+- This run found **34 new coins** and made 16 decisions: 0 bought, 0 sold, 6 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 9 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9787 (-2.13%)
+- Total value if everything were sold now: $0.9788 (-2.12%)
 - Cash: $0.9672. The bot may spend $0.4672 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 9.
 - Books check: start $1.00 plus locked-in result -$0.0260 should equal cash $0.9672 plus $0.0069 still tied up in coins at their buy cost. It balances.
@@ -29,19 +29,19 @@ Last run: 2026-12-07 22:10 UTC. The bot has run 656 times so far.
 - Average result per finished trade: -37.45%
 - Biggest fall from the highest value: 3.48%
 - Trades that failed to go through: 2
-- Best coin: Blip +76.56% (still held, not locked in)
+- Best coin: Blip +78.22% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 9 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1442 over 9 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0312. Those extra fees alone cost $0.1130, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1440 over 9 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0312. Those extra fees alone cost $0.1128, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-174.50% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.85%
-- Per-trade Sharpe-like ratio: -11.01
+- Expectancy (average result per trade): -$0.0160 (-174.27% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -184.60%
+- Per-trade Sharpe-like ratio: -11.03
 - Biggest fall in value from finished trades: 14.4%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (9 of the 100 needed)
@@ -66,38 +66,42 @@ Last run: 2026-12-07 22:10 UTC. The bot has run 656 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1455, leaving -$0.1715 locked in.
-- Each coin also needs a refundable deposit of about $0.1213 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1211 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +68.97% since the buy, spent $0.0049, paper profit or loss $0.0023, quality score 91.32/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- Blip: price +158.77% since the buy, spent $0.0020, paper profit or loss $0.0023, quality score 92.71/100 - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+- MEMESTONK: price +66.98% since the buy, spent $0.0049, paper profit or loss $0.0022, quality score 90.98/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price +166.06% since the buy, spent $0.0020, paper profit or loss $0.0025, quality score 92.35/100 - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Christmas: quality score 80.53/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GXghnTUgjZtKUEGWxGRi44WNqZDjmqjYH3ymfMXUWTTt
-- DATALOOM: quality score 78.75/100. Why not bought yet: quality score 78.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BMejmhkvfxgmci9Pe71gtKrEW3fXazBo8QVKLYq7Go5c
-- SANTAHAT: quality score 77.28/100. Why not bought yet: quality score 77.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J3WwbR2G2rFGDBivXZZbbMK2D4FKKUT9dVTB1i3NnpBx
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- Christmas: quality score 80.98/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GXghnTUgjZtKUEGWxGRi44WNqZDjmqjYH3ymfMXUWTTt
+- DATALOOM: quality score 79.12/100. Why not bought yet: quality score 79.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BMejmhkvfxgmci9Pe71gtKrEW3fXazBo8QVKLYq7Go5c
+- QC: quality score 79.04/100. Why not bought yet: quality score 79.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7d85QEiRSWhABAZRMhD8UW1PnmdMLGCcwhAHEenckLmF
+- SANTAHAT: quality score 77.7/100. Why not bought yet: quality score 77.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J3WwbR2G2rFGDBivXZZbbMK2D4FKKUT9dVTB1i3NnpBx
 - MIAOMIAO: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - RUnvsHSyuodvoqGdPhDYd6rnVFiryjrxgzsUNjWvhAp
+- AXOLOTL: quality score 65.32/100. Why not bought yet: quality score 65.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump
 
-## What happened this run (run number 656)
+## What happened this run (run number 657)
 - New coins found: 34
-- HOLDING MEMESTONK: keeping it: +68.97% since the buy, quality score 91.32/100
-- HOLDING Blip: keeping it: +158.77% since the buy, quality score 92.71/100
+- HOLDING MEMESTONK: keeping it: +66.98% since the buy, quality score 90.98/100
+- HOLDING Blip: keeping it: +166.06% since the buy, quality score 92.35/100
 - WATCHING MIAOMIAO: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING DATALOOM: quality score 78.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING DATALOOM: quality score 79.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING Christmas: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING SANTAHAT: quality score 77.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW HANS: too little money in the pool (liquidity): $6,981, the bot needs at least $8,000
-- SKIPPED FOR NOW HENRY: too little trading in the last hour (volume): $0.0012, the bot needs at least $2,000
+- WATCHING AXOLOTL: quality score 65.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+166.7
+- WATCHING SANTAHAT: quality score 77.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING QC: quality score 79.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW HANS: too little money in the pool (liquidity): $6,960, the bot needs at least $8,000
+- SKIPPED FOR NOW HENRY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW OTTER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW HDG: too little trading in the last hour (volume): $389.33, the bot needs at least $2,000
-- SKIPPED FOR NOW Sailor: quality score 61.35/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW HDG: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW Sailor: quality score 61.5/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW nex: too little trading in the last hour (volume): $369.03, the bot needs at least $2,000
-- SKIPPED FOR NOW AXOLOTL: quality score 63.88/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW HENRY: too little money in the pool (liquidity): $7,726, the bot needs at least $8,000
+- SKIPPED FOR NOW HENRY: too little money in the pool (liquidity): $7,719, the bot needs at least $8,000
+- REJECTED FOR GOOD ZAP: 10 wallets hold 54.5% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
