@@ -2,47 +2,47 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 18:05 UTC. The bot has run 611 times so far.
+Last run: 2026-12-07 18:10 UTC. The bot has run 612 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9726**. You started with $1.00, so that is -2.74%.
-- The bot is holding **1 coin** right now (see "Coins held" below).
+- Your pretend money is **$0.9715**. You started with $1.00, so that is -2.85%.
+- The bot is holding **2 coins** right now (see "Coins held" below).
 - 9 trades finished so far: **2 won, 7 lost**. Profit or loss locked in: -$0.0296.
-- This run found **37 new coins** and made 8 decisions: 0 bought, 0 sold, 2 on the watch list, 5 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (2).
-- **No problems** were reported this run.
+- This run found **34 new coins** and made 8 decisions: 1 bought, 0 sold, 1 on the watch list, 5 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); money drained out of the pool (liquidity) (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 9 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9726 (-2.74%)
-- Cash: $0.9655. The bot may spend $0.4655 of it; $0.5000 is kept back as a safety reserve.
-- Coins held: 1. Coins sold completely: 9.
-- Books check: start $1.00 plus locked-in result -$0.0296 should equal cash $0.9655 plus $0.0049 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0077 at today's prices, about $0.0071 after the cost of selling.
+- Total value if everything were sold now: $0.9715 (-2.85%)
+- Cash: $0.9576. The bot may spend $0.4576 of it; $0.5000 is kept back as a safety reserve.
+- Coins held: 2. Coins sold completely: 9.
+- Books check: start $1.00 plus locked-in result -$0.0296 should equal cash $0.9576 plus $0.0128 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0150 at today's prices, about $0.0139 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0296
-- Profit or loss only on paper (coins not sold yet): $0.0022. This is not real profit until the coin is sold.
-- Costs paid so far: $0.0114 (platform fees $0.0019, network fees $0.0064, price slippage $0.0031)
+- Profit or loss only on paper (coins not sold yet): $0.0011. This is not real profit until the coin is sold.
+- Costs paid so far: $0.0119 (platform fees $0.0020, network fees $0.0067, price slippage $0.0032)
 - Trades won / lost: 2 / 7 (22% won)
 - Average result per finished trade: -37.45%
 - Biggest fall from the highest value: 3.48%
 - Trades that failed to go through: 2
-- Best coin: MEMESTONK +38.06% (still held, not locked in)
+- Best coin: MEMESTONK +37.54% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 9 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1455 over 9 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0312. Those extra fees alone cost $0.1143, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1462 over 9 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0312. Those extra fees alone cost $0.1150, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0162 (-176.03% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.57%
-- Per-trade Sharpe-like ratio: -10.92
-- Biggest fall in value from finished trades: 14.5%
+- Expectancy (average result per trade): -$0.0162 (-176.89% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -187.53%
+- Per-trade Sharpe-like ratio: -10.87
+- Biggest fall in value from finished trades: 14.6%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (9 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -65,30 +65,33 @@ Last run: 2026-12-07 18:05 UTC. The bot has run 611 times so far.
 - A=NUS: bought with a quality score of 81.89/100 and $33,142 in the pool, held 15 minutes. Result -100.00% (-$0.0086). Highest price reached: +26.74% against the buy price. How it ended: stop-loss at -98.80%; remaining value below the network fee
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.1275, leaving -$0.1571 locked in.
-- Each coin also needs a refundable deposit of about $0.1226 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Real trades pay extra network fees. Here that would add about $0.1335, leaving -$0.1631 locked in.
+- Each coin also needs a refundable deposit of about $0.1234 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +66.05% since the buy, spent $0.0049, paper profit or loss $0.0022, quality score 92.48/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- MEMESTONK: price +64.93% since the buy, spent $0.0049, paper profit or loss $0.0021, quality score 92.51/100 - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price +0.00% since the buy, spent $0.0078, paper profit or loss -$0.0010, quality score 81.03/100 - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- QC: quality score 81.07/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5aJVv4gZ5Y4RPr5hiWaBSrdwUSpVJM4ZhUuM3XWNCA7a
-- Blip: quality score 79.83/100. Why not bought yet: quality score 79.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- QC: quality score 80.84/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5aJVv4gZ5Y4RPr5hiWaBSrdwUSpVJM4ZhUuM3XWNCA7a
 
-## What happened this run (run number 611)
-- New coins found: 37
-- HOLDING MEMESTONK: keeping it: +66.05% since the buy, quality score 92.48/100
-- WATCHING Blip: quality score 79.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+164.38%), so it is probably too late
-- WATCHING QC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+193.91%), so it is probably too late
+## What happened this run (run number 612)
+- New coins found: 34
+- BOUGHT (practice) Blip: quality score 81.03/100; buying and selling is expected to cost about 14.6% in fees and slippage
+- HOLDING MEMESTONK: keeping it: +64.93% since the buy, quality score 92.51/100
+- WATCHING QC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+224.36%), so it is probably too late
 - SKIPPED FOR NOW NK2: too little money in the pool (liquidity): $3,175, the bot needs at least $8,000
 - SKIPPED FOR NOW DS: too little money in the pool (liquidity): $3,294, the bot needs at least $8,000
-- SKIPPED FOR NOW DAVG: too little money in the pool (liquidity): $4,261, the bot needs at least $8,000
-- REJECTED FOR GOOD GFT: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD SPIDER-PIG: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW DAVG: too little money in the pool (liquidity): $4,739, the bot needs at least $8,000
+- SKIPPED FOR NOW CZ: too little money in the pool (liquidity): $3,179, the bot needs at least $8,000
+- REJECTED FOR GOOD SSTR: money in the pool (liquidity) is down 100% from its recent high
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
