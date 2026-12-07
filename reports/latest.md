@@ -2,28 +2,28 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-07 06:55 UTC. The bot has run 476 times so far.
+Last run: 2026-12-07 07:00 UTC. The bot has run 477 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9690**. You started with $1.00, so that is -3.10%.
+- Your pretend money is **$0.9708**. You started with $1.00, so that is -2.92%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 7 trades finished so far: **1 won, 6 lost**. Profit or loss locked in: -$0.0292.
-- This run found **31 new coins** and made 11 decisions: 0 bought, 0 sold, 4 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (2); quality score too low (2); money drained out of the pool (liquidity) (1).
+- This run found **37 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 4 said no.
+- The most common reasons for saying no: too little trading (volume) (2); quality score too low (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 7 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9690 (-3.10%)
+- Total value if everything were sold now: $0.9708 (-2.92%)
 - Cash: $0.9531. The bot may spend $0.4531 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 7.
 - Books check: start $1.00 plus locked-in result -$0.0292 should equal cash $0.9531 plus $0.0177 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0171 at today's prices, about $0.0159 after the cost of selling.
+- Value of the coins held: $0.0189 at today's prices, about $0.0177 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0292
-- Profit or loss only on paper (coins not sold yet): -$0.0018. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0000. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0087 (platform fees $0.0015, network fees $0.0048, price slippage $0.0024)
 - Trades won / lost: 1 / 6 (14% won)
 - Average result per finished trade: -44.01%
@@ -35,13 +35,13 @@ Last run: 2026-12-07 06:55 UTC. The bot has run 476 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 7 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$0.1158 over 7 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0292. Those extra fees alone cost $0.0866, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.0292. Those extra fees alone cost $0.0865, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0165
-- Expectancy (average result per trade): -$0.0165 (-177.81% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -190.23%
-- Per-trade Sharpe-like ratio: -10.60
+- Expectancy (average result per trade): -$0.0165 (-177.70% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -190.10%
+- Per-trade Sharpe-like ratio: -10.62
 - Biggest fall in value from finished trades: 11.6%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (7 of the 100 needed)
@@ -64,35 +64,38 @@ Last run: 2026-12-07 06:55 UTC. The bot has run 476 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.0969, leaving -$0.1261 locked in.
-- Each coin also needs a refundable deposit of about $0.1261 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1260 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PumpFrog: price +6.77% since the buy, spent $0.0099, paper profit or loss -$0.0006, quality score 85.72/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
-- FISHBILL: price -0.98% since the buy, spent $0.0078, paper profit or loss -$0.0012, quality score 81.69/100 - 9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump
+- PumpFrog: price +11.02% since the buy, spent $0.0099, paper profit or loss -$0.0002, quality score 85.77/100 - ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump
+- FISHBILL: price +19.23% since the buy, spent $0.0078, paper profit or loss $0.0002, quality score 82/100 - 9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- Yule Cat: quality score 82.41/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FQKZPQC19NSZu6Qqk6BfHPqpVR7pEdekQuAJmAArYutd
-- NVIDIA: quality score 81.6/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DWt2BeNXPsSH9T7sC9oixd95NenGHohaDeEzhxp1mhTA
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- 龙井: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - D1o5EiKrXYkEwLA1VgKLm2cBFeKbeJ34n4MpoLDuaYZ
+- 🐸跳跳蛙: quality score 81/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 22kdfzudUgRPVfcxiKfAY8y7EEPYCqQEKuvPxLJNaisa
+- Yule Cat: quality score 80.97/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FQKZPQC19NSZu6Qqk6BfHPqpVR7pEdekQuAJmAArYutd
+- NVIDIA: quality score 80.81/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DWt2BeNXPsSH9T7sC9oixd95NenGHohaDeEzhxp1mhTA
 - DOGETTE: quality score 78.39/100. Why not bought yet: quality score 78.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6BsbMfA2mM5niNmLKVrD9YJdxbnt7GitraMVKn9e8F8
 - MEME: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9AhX6reQVVGkc547DKzD7SfgA1UfFcJjH9nWLJdwTLw
 
-## What happened this run (run number 476)
-- New coins found: 31
-- HOLDING PumpFrog: keeping it: +6.77% since the buy, quality score 85.72/100
-- HOLDING FISHBILL: keeping it: -0.98% since the buy, quality score 81.69/100
+## What happened this run (run number 477)
+- New coins found: 37
+- HOLDING PumpFrog: keeping it: +11.02% since the buy, quality score 85.77/100
+- HOLDING FISHBILL: keeping it: +19.23% since the buy, quality score 82/100
 - WATCHING MEME: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING NVIDIA: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Yule Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.74% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING Yule Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.45% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
 - WATCHING DOGETTE: quality score 78.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 龙井: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 🐸跳跳蛙: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.23% in 5 minutes), and the bot does not chase sudden jumps
 - SKIPPED FOR NOW UP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW LAURA: quality score 57.94/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LAURA: quality score 56.04/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW uinhim: too little trading in the last hour (volume): $89.85, the bot needs at least $2,000
-- SKIPPED FOR NOW Jesus: quality score 48.09/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD 龙井: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW Jesus: quality score 51.3/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
