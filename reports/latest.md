@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 17:10 UTC. The bot has run 886 times so far.
+Last run: 2026-12-08 17:15 UTC. The bot has run 887 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9496**. You started with $1.00, so that is -5.04%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 14 trades finished so far: **3 won, 11 lost**. Profit or loss locked in: -$0.0498.
-- This run found **33 new coins** and made 16 decisions: 0 bought, 0 sold, 3 on the watch list, 12 said no.
-- The most common reasons for saying no: quality score too low (5); too little trading (volume) (3); too little money in the pool (liquidity) (2).
+- This run found **35 new coins** and made 16 decisions: 0 bought, 0 sold, 4 on the watch list, 11 said no.
+- The most common reasons for saying no: quality score too low (6); too little trading (volume) (3); too little money in the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 14 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,8 +39,8 @@ Last run: 2026-12-08 17:10 UTC. The bot has run 886 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0158 (-176.82% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.34%
+- Expectancy (average result per trade): -$0.0158 (-176.83% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.35%
 - Per-trade Sharpe-like ratio: -9.73
 - Biggest fall in value from finished trades: 22.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -71,38 +71,39 @@ Last run: 2026-12-08 17:10 UTC. The bot has run 886 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1870, leaving -$0.2369 locked in.
-- Each coin also needs a refundable deposit of about $0.1206 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1207 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +7.52% since the buy, spent $0.0099, paper profit or loss -$0.0005, quality score 55.26/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- PCB: price +7.69% since the buy, spent $0.0099, paper profit or loss -$0.0005, quality score 55.01/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- 梁杰财: quality score 80.23/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DxbE8uN4zTaEpf3aWad6p1hrsoi9gMGZMg7XdasCugYn
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- 梁杰财: quality score 79.48/100. Why not bought yet: quality score 79.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DxbE8uN4zTaEpf3aWad6p1hrsoi9gMGZMg7XdasCugYn
 - OLIVE: quality score 70.61/100. Why not bought yet: quality score 70.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GKuMRfkUrYUNKQ4aJSCfiLJR7udcQexFiMSJZxjknBNf
-- Olive: quality score 69.34/100. Why not bought yet: quality score 69.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 66wk8Y5sK6xaDB5N33YwkpnGEzqCkGehijJdRFAky4oG
+- Olive: quality score 69.38/100. Why not bought yet: quality score 69.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 66wk8Y5sK6xaDB5N33YwkpnGEzqCkGehijJdRFAky4oG
+- Olive: quality score 65.08/100. Why not bought yet: quality score 65.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FRWnpJR1ibiGyPqrEVuduiuEzFzauJcZNFRLNshawgu8
 
-## What happened this run (run number 886)
-- New coins found: 33
-- HOLDING PCB: keeping it: +7.52% since the buy, quality score 55.26/100
-- WATCHING 梁杰财: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.54% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+## What happened this run (run number 887)
+- New coins found: 35
+- HOLDING PCB: keeping it: +7.69% since the buy, quality score 55.01/100
+- WATCHING 梁杰财: quality score 79.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING OLIVE: quality score 70.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+54.14
-- WATCHING Olive: quality score 69.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.83
+- WATCHING Olive: quality score 69.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Olive: quality score 65.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW $AURA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HOHO: too little money in the pool (liquidity): $7,894, the bot needs at least $8,000
 - SKIPPED FOR NOW PAPA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW HOHO: too little trading in the last hour (volume): $488.26, the bot needs at least $2,000
-- SKIPPED FOR NOW BFEE: too little money in the pool (liquidity): $7,745, the bot needs at least $8,000
-- SKIPPED FOR NOW SHEEP: quality score 64.22/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QSOL: quality score 50.51/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW HOHO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW BFEE: too little money in the pool (liquidity): $7,782, the bot needs at least $8,000
+- SKIPPED FOR NOW SHEEP: quality score 64.27/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QSOL: quality score 52.14/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW UNRAPE: quality score 59.72/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW OLIVE: quality score 61.92/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW OLIVE: quality score 62.06/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW OLIVE: quality score 57.27/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD hug: money in the pool (liquidity) is down 93% from its recent high
-- REJECTED FOR GOOD Olive: money in the pool (liquidity) is down 56% from its recent high
+- SKIPPED FOR NOW QTC: quality score 47.07/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
