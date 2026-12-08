@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 03:10 UTC. The bot has run 717 times so far.
+Last run: 2026-12-08 03:15 UTC. The bot has run 718 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9627**. You started with $1.00, so that is -3.73%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 10 trades finished so far: **2 won, 8 lost**. Profit or loss locked in: -$0.0291.
-- This run found **39 new coins** and made 16 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 4 on the watch list, 9 said no.
+- This run found **40 new coins** and made 18 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 6 on the watch list, 9 said no.
 - The most common reasons for saying no: too little trading (volume) (6); quality score too low (2); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 10 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -34,14 +34,14 @@ Last run: 2026-12-08 03:10 UTC. The bot has run 717 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 10 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1587 over 10 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0344. Those extra fees alone cost $0.1244, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1592 over 10 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0344. Those extra fees alone cost $0.1249, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0159 (-176.26% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.56%
-- Per-trade Sharpe-like ratio: -10.61
+- Expectancy (average result per trade): -$0.0159 (-176.84% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -187.19%
+- Per-trade Sharpe-like ratio: -10.59
 - Biggest fall in value from finished trades: 15.9%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (10 of the 100 needed)
@@ -67,41 +67,45 @@ Last run: 2026-12-08 03:10 UTC. The bot has run 717 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1633, leaving -$0.1924 locked in.
-- Each coin also needs a refundable deposit of about $0.1208 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1213 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.47/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 20.98/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.46/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 20.97/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
 - PCB: price -0.23% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 58.85/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
 - ACR: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Edz8PGWUQYKjaCHLSwLNmrdE9e3D1ti9aZ5jzWfQpLnW
-- SATINU: quality score 76.58/100. Why not bought yet: quality score 76.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 34LGjej5JNX4vN1UX5T8cRfB4DwF5EbnYPrvJsqtYDTa
-- NEX Ai: quality score 74.41/100. Why not bought yet: quality score 74.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5bVxyezbs7Jb78227deWrDMcMQh49pA9arJ9vWs2Xanq
-- SI: quality score 74.34/100. Why not bought yet: quality score 74.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - A8hSbnU8gQvkyBvtvwiAmNEfetLwTsGXwDLams5QeuKQ
+- SATINU: quality score 76.94/100. Why not bought yet: quality score 76.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 34LGjej5JNX4vN1UX5T8cRfB4DwF5EbnYPrvJsqtYDTa
+- BITCOINER: quality score 75.85/100. Why not bought yet: quality score 75.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2xNSnfkHt6d61w4EvU2MunEqhtnqzeCL2dRWyRbGMezQ
+- SI: quality score 75.33/100. Why not bought yet: quality score 75.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - A8hSbnU8gQvkyBvtvwiAmNEfetLwTsGXwDLams5QeuKQ
+- NEX Ai: quality score 75.04/100. Why not bought yet: quality score 75.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5bVxyezbs7Jb78227deWrDMcMQh49pA9arJ9vWs2Xanq
+- Jerkbot: quality score 68.77/100. Why not bought yet: quality score 68.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump
 
-## What happened this run (run number 717)
-- New coins found: 39
+## What happened this run (run number 718)
+- New coins found: 40
 - COULD NOT SELL (practice) MEMESTONK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Blip: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - HOLDING PCB: keeping it: -0.23% since the buy, quality score 58.85/100
-- WATCHING NEX Ai: quality score 74.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING SATINU: quality score 76.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Jerkbot: quality score 68.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); the information on who owns the coin is too old
+- WATCHING NEX Ai: quality score 75.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.33
+- WATCHING SATINU: quality score 76.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING ACR: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING SI: quality score 74.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING SI: quality score 75.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING BITCOINER: quality score 75.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.42
 - SKIPPED FOR NOW QRL: too few different buyers in the last hour: 10, the bot needs at least 20
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SOOTS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Jerkbot: quality score 61.01/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ballhog: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW daVinci: too little trading in the last hour (volume): $934.76, the bot needs at least $2,000
-- SKIPPED FOR NOW Callout: quality score 57.27/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Callout: quality score 60.68/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SI: quality score 63.58/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
