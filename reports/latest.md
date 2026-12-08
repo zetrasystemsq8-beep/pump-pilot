@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 05:25 UTC. The bot has run 744 times so far.
+Last run: 2026-12-08 05:30 UTC. The bot has run 745 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9628**. You started with $1.00, so that is -3.72%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 10 trades finished so far: **2 won, 8 lost**. Profit or loss locked in: -$0.0291.
-- This run found **23 new coins** and made 16 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 7 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (2); money drained out of the pool (liquidity) (2); quality score too low (1).
+- This run found **37 new coins** and made 14 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 6 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (2); a few wallets own too much (1); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 10 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -73,38 +73,35 @@ Last run: 2026-12-08 05:25 UTC. The bot has run 744 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.22/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 20.73/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.21/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 20.72/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
 - PCB: price +0.69% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 63.36/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
-- Starship: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - ibopRt5pSpu8EQLGvj9mGa6iPwDFjoSuPot4A2uuAzi
-- Jacksam: quality score 82.4/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - pPgd8mtvjFCHGMBUytUhNY37TBKKWY3gAeuUeLK2cs5
-- FYRO: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8S6j1tU3eJ9B4hmNch9vCspYpNCM1wyAso6cp8gKcrcJ
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- Jacksam: quality score 80.59/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - pPgd8mtvjFCHGMBUytUhNY37TBKKWY3gAeuUeLK2cs5
 - Xmas Cat: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Ep1GfWAffpp6neKZPAwKqhCWeKpLLCKwG42DmiqtZi5Q
-- FYRO: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 27bqLJr3yCzcSSkdYwvhvuSfEmRk61AnvLgPXLwtfxHN
-- Animates: quality score 72.83/100. Why not bought yet: quality score 72.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2axcbHFe5pH5dpm3PVLcGnEbHExrspAYKGUNeLqHEk1F
-- 默: quality score 68.8/100. Why not bought yet: quality score 68.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Z6VhwjLgUCyVrmw2jYZLqmE3zKCDSEKupgWsJNEQ5qo
+- Starship: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ibopRt5pSpu8EQLGvj9mGa6iPwDFjoSuPot4A2uuAzi
+- FYRO: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8S6j1tU3eJ9B4hmNch9vCspYpNCM1wyAso6cp8gKcrcJ
+- Animates: quality score 70.7/100. Why not bought yet: quality score 70.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2axcbHFe5pH5dpm3PVLcGnEbHExrspAYKGUNeLqHEk1F
+- 默: quality score 68.96/100. Why not bought yet: quality score 68.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Z6VhwjLgUCyVrmw2jYZLqmE3zKCDSEKupgWsJNEQ5qo
 
-## What happened this run (run number 744)
-- New coins found: 23
+## What happened this run (run number 745)
+- New coins found: 37
 - COULD NOT SELL (practice) MEMESTONK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Blip: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - HOLDING PCB: keeping it: +0.69% since the buy, quality score 63.36/100
 - WATCHING FYRO: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING FYRO: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING Xmas Cat: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING Animates: quality score 72.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Jacksam: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+163.80%), so it is probably too late
-- WATCHING 默: quality score 68.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Starship: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Animates: quality score 70.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING Jacksam: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+236.41%), so it is probably too late
+- WATCHING 默: quality score 68.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Starship: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW NORMAL: too little trading in the last hour (volume): $0.0169, the bot needs at least $2,000
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $1,469, the bot needs at least $2,000
-- SKIPPED FOR NOW Buffett: quality score 57.22/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Buffett: quality score 60.79/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW GT$$$$$AA: too few different buyers in the last hour: 19, the bot needs at least 20
-- REJECTED FOR GOOD ACR: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD UBF: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD FYRO: the creator still holds 20.3% of all coins (limit 10%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
