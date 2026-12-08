@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 06:00 UTC. The bot has run 751 times so far.
+Last run: 2026-12-08 06:05 UTC. The bot has run 752 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9628**. You started with $1.00, so that is -3.72%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 12 trades finished so far: **3 won, 9 lost**. Profit or loss locked in: -$0.0360.
-- This run found **36 new coins** and made 15 decisions: 0 bought, 0 sold, 5 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (4); quality score too low (2); too few buyers (1).
+- This run found **34 new coins** and made 15 decisions: 0 bought, 0 sold, 6 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (4); money drained out of the pool (liquidity) (2); quality score too low (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,14 +34,14 @@ Last run: 2026-12-08 06:00 UTC. The bot has run 751 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1921 over 12 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0360. Those extra fees alone cost $0.1561, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1918 over 12 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0360. Those extra fees alone cost $0.1558, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-178.76% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -189.51%
-- Per-trade Sharpe-like ratio: -9.41
+- Expectancy (average result per trade): -$0.0160 (-178.53% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -189.24%
+- Per-trade Sharpe-like ratio: -9.43
 - Biggest fall in value from finished trades: 19.2%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (12 of the 100 needed)
@@ -69,7 +69,7 @@ Last run: 2026-12-08 06:00 UTC. The bot has run 751 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1633, leaving -$0.1993 locked in.
-- Each coin also needs a refundable deposit of about $0.1224 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1222 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -78,30 +78,31 @@ Last run: 2026-12-08 06:00 UTC. The bot has run 751 times so far.
 - PCB: price +0.69% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 58.85/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- Starship: quality score 78.6/100. Why not bought yet: quality score 78.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ibopRt5pSpu8EQLGvj9mGa6iPwDFjoSuPot4A2uuAzi
-- BitJesus: quality score 76.34/100. Why not bought yet: quality score 76.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2mkYj7DjFw4BB6JXpYReFeaCAfC8sHhNFCoDNbvCjnWy
-- QC: quality score 75.16/100. Why not bought yet: quality score 75.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4wAk3Fy4VYjBJFuMKqKVK5u1ucPDzy3gbzx645UcVriX
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+- treeusk: quality score 79.22/100. Why not bought yet: quality score 79.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6nPyA3DHr5nrjNb6b59Xm4wTHooEmX8CXwVB7deG45Ww
+- BitJesus: quality score 78.44/100. Why not bought yet: quality score 78.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2mkYj7DjFw4BB6JXpYReFeaCAfC8sHhNFCoDNbvCjnWy
+- WIRE: quality score 76.8/100. Why not bought yet: quality score 76.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - B16Wu9KFgNDKf18dx4hHewwb8m67KdXxs9Ni42XTW1xz
+- QC: quality score 73.39/100. Why not bought yet: quality score 73.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4wAk3Fy4VYjBJFuMKqKVK5u1ucPDzy3gbzx645UcVriX
 - FYRO: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8S6j1tU3eJ9B4hmNch9vCspYpNCM1wyAso6cp8gKcrcJ
-- Buffett: quality score 67.41/100. Why not bought yet: quality score 67.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
+- Buffett: quality score 68/100. Why not bought yet: quality score 68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
 
-## What happened this run (run number 751)
-- New coins found: 36
-- WRITTEN OFF Blip: money in the pool (liquidity) fell 100%, so the bot is getting out. It could not be sold, so it now counts as a total loss
+## What happened this run (run number 752)
+- New coins found: 34
 - HOLDING PCB: keeping it: +0.69% since the buy, quality score 58.85/100
 - WATCHING FYRO: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Buffett: quality score 67.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Starship: quality score 78.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING QC: quality score 75.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING BitJesus: quality score 76.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- SKIPPED FOR NOW NORMAL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- WATCHING Buffett: quality score 68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+- WATCHING QC: quality score 73.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.43
+- WATCHING BitJesus: quality score 78.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING treeusk: quality score 79.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING WIRE: quality score 76.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right no
 - SKIPPED FOR NOW Animates: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW GT$$$$$AA: too few different buyers in the last hour: 19, the bot needs at least 20
-- SKIPPED FOR NOW ALM: quality score 57.46/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Gold: quality score 53.57/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $6.93, the bot needs at least $2,000
+- SKIPPED FOR NOW ALM: quality score 57.45/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Gold: quality score 56.21/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW LIANG: too little trading in the last hour (volume): $671.58, the bot needs at least $2,000
-- REJECTED FOR GOOD SATINU: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD Starship: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD MIAOMIAO: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
