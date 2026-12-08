@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 01:45 UTC. The bot has run 700 times so far.
+Last run: 2026-12-08 01:50 UTC. The bot has run 701 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9640**. You started with $1.00, so that is -3.60%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 10 trades finished so far: **2 won, 8 lost**. Profit or loss locked in: -$0.0291.
-- This run found **33 new coins** and made 14 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 4 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (6); too little money in the pool (liquidity) (1); money drained out of the pool (liquidity) (1).
+- This run found **30 new coins** and made 15 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 3 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (6); too little money in the pool (liquidity) (2); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 10 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,14 +34,14 @@ Last run: 2026-12-08 01:45 UTC. The bot has run 700 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 10 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1590 over 10 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0344. Those extra fees alone cost $0.1247, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1585 over 10 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0344. Those extra fees alone cost $0.1242, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0159 (-176.63% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.96%
-- Per-trade Sharpe-like ratio: -10.60
+- Expectancy (average result per trade): -$0.0159 (-176.05% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.32%
+- Per-trade Sharpe-like ratio: -10.62
 - Biggest fall in value from finished trades: 15.9%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (10 of the 100 needed)
@@ -67,38 +67,38 @@ Last run: 2026-12-08 01:45 UTC. The bot has run 700 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1574, leaving -$0.1865 locked in.
-- Each coin also needs a refundable deposit of about $0.1211 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1206 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.63/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 21.13/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.62/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 21.12/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- Solvex: quality score 74.44/100. Why not bought yet: quality score 74.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DpbsCsojaw7o1h51ExvCJMm8gTyXEqdyLb9zWKUvTofQ
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Solvex: quality score 75.71/100. Why not bought yet: quality score 75.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DpbsCsojaw7o1h51ExvCJMm8gTyXEqdyLb9zWKUvTofQ
 - PCB: quality score 73.41/100. Why not bought yet: quality score 73.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
-- QRL: quality score 66.9/100. Why not bought yet: quality score 66.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - XanrPKt7hqoDuW3fMUWwf16oDn35mea1T97NnDe9QAo
-- Callout: quality score 65.29/100. Why not bought yet: quality score 65.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9siP7PeA644wghekqvjDX1sApzrNZyk6g3JrwMVXr3aD
+- Jerkbot: quality score 65.86/100. Why not bought yet: quality score 65.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump
 
-## What happened this run (run number 700)
-- New coins found: 33
+## What happened this run (run number 701)
+- New coins found: 30
 - COULD NOT SELL (practice) MEMESTONK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Blip: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING QRL: quality score 66.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING PCB: quality score 73.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Callout: quality score 65.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING Solvex: quality score 74.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Solvex: quality score 75.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Jerkbot: quality score 65.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+43.59
 - SKIPPED FOR NOW Pois: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FROQUI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ARS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW good: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW QRL: too few different buyers in the last hour: 12, the bot needs at least 20
 - SKIPPED FOR NOW FUDAMNIT: too little money in the pool (liquidity): $5,956, the bot needs at least $8,000
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $1,416, the bot needs at least $2,000
 - SKIPPED FOR NOW SOOTS: too little trading in the last hour (volume): $131.24, the bot needs at least $2,000
-- REJECTED FOR GOOD Jerkbot: money in the pool (liquidity) is down 41% from its recent high
+- SKIPPED FOR NOW finalcall: too little money in the pool (liquidity): $6,681, the bot needs at least $8,000
+- REJECTED FOR GOOD Callout: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
