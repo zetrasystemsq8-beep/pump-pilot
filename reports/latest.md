@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 17:20 UTC. The bot has run 888 times so far.
+Last run: 2026-12-08 17:25 UTC. The bot has run 889 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9497**. You started with $1.00, so that is -5.03%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 14 trades finished so far: **3 won, 11 lost**. Profit or loss locked in: -$0.0498.
-- This run found **35 new coins** and made 16 decisions: 0 bought, 0 sold, 2 on the watch list, 13 said no.
-- The most common reasons for saying no: quality score too low (6); too little trading (volume) (3); too little money in the pool (liquidity) (2).
+- This run found **36 new coins** and made 15 decisions: 0 bought, 0 sold, 2 on the watch list, 12 said no.
+- The most common reasons for saying no: quality score too low (6); too little money in the pool (liquidity) (2); too little trading (volume) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 14 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-08 17:20 UTC. The bot has run 888 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 14 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.2211 over 14 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0495. Those extra fees alone cost $0.1716, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.2216 over 14 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0495. Those extra fees alone cost $0.1721, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0158 (-176.81% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.32%
-- Per-trade Sharpe-like ratio: -9.73
-- Biggest fall in value from finished trades: 22.1%
+- Expectancy (average result per trade): -$0.0158 (-177.22% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.79%
+- Per-trade Sharpe-like ratio: -9.71
+- Biggest fall in value from finished trades: 22.2%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (14 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -71,37 +71,36 @@ Last run: 2026-12-08 17:20 UTC. The bot has run 888 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1870, leaving -$0.2369 locked in.
-- Each coin also needs a refundable deposit of about $0.1206 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1210 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +7.84% since the buy, spent $0.0099, paper profit or loss -$0.0005, quality score 55/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- PCB: price +8.08% since the buy, spent $0.0099, paper profit or loss -$0.0005, quality score 55.2/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
 2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- OLIVE: quality score 70.63/100. Why not bought yet: quality score 70.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GKuMRfkUrYUNKQ4aJSCfiLJR7udcQexFiMSJZxjknBNf
-- Olive: quality score 69.36/100. Why not bought yet: quality score 69.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 66wk8Y5sK6xaDB5N33YwkpnGEzqCkGehijJdRFAky4oG
+- Olive: quality score 69.32/100. Why not bought yet: quality score 69.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 66wk8Y5sK6xaDB5N33YwkpnGEzqCkGehijJdRFAky4oG
+- Olive: quality score 65.1/100. Why not bought yet: quality score 65.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FRWnpJR1ibiGyPqrEVuduiuEzFzauJcZNFRLNshawgu8
 
-## What happened this run (run number 888)
-- New coins found: 35
-- HOLDING PCB: keeping it: +7.84% since the buy, quality score 55/100
-- WATCHING OLIVE: quality score 70.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Olive: quality score 69.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- SKIPPED FOR NOW $AURA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+## What happened this run (run number 889)
+- New coins found: 36
+- HOLDING PCB: keeping it: +8.08% since the buy, quality score 55.2/100
+- WATCHING Olive: quality score 69.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING Olive: quality score 65.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
 - SKIPPED FOR NOW HOHO: too little money in the pool (liquidity): $7,894, the bot needs at least $8,000
 - SKIPPED FOR NOW PAPA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HOHO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BFEE: too little money in the pool (liquidity): $7,774, the bot needs at least $8,000
 - SKIPPED FOR NOW SHEEP: quality score 64.25/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QSOL: quality score 48.46/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QSOL: quality score 48.47/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW UNRAPE: quality score 59.74/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW OLIVE: quality score 61.9/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Olive: quality score 64.72/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QTC: quality score 49.4/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD 梁杰财: 10 wallets hold 80.2% of all coins (limit 45%)
-- REJECTED FOR GOOD OLIVE: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW OLIVE: quality score 61.24/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QTC: quality score 50.65/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW URANUS: quality score 53.39/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD OLIVE: 10 wallets hold 92.8% of all coins (limit 45%)
+- REJECTED FOR GOOD SHIPORDIE: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
