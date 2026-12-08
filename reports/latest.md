@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 08:24 UTC. The bot has run 780 times so far.
+Last run: 2026-12-08 08:25 UTC. The bot has run 781 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9529**. You started with $1.00, so that is -4.71%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 12 trades finished so far: **3 won, 9 lost**. Profit or loss locked in: -$0.0363.
-- This run found **32 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 9 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); money drained out of the pool (liquidity) (2); quality score too low (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **21 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); quality score too low (1); too few buyers (1).
+- **No problems** were reported this run.
 - **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -34,14 +34,14 @@ Last run: 2026-12-08 08:24 UTC. The bot has run 780 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1908 over 12 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0360. Those extra fees alone cost $0.1548, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1906 over 12 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0360. Those extra fees alone cost $0.1546, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0159 (-177.55% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -188.15%
-- Per-trade Sharpe-like ratio: -9.48
+- Expectancy (average result per trade): -$0.0159 (-177.40% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -187.97%
+- Per-trade Sharpe-like ratio: -9.49
 - Biggest fall in value from finished trades: 19.1%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (12 of the 100 needed)
@@ -69,7 +69,7 @@ Last run: 2026-12-08 08:24 UTC. The bot has run 780 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1753, leaving -$0.2116 locked in.
-- Each coin also needs a refundable deposit of about $0.1214 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1213 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -79,18 +79,18 @@ Last run: 2026-12-08 08:24 UTC. The bot has run 780 times so far.
 - Buffett: price +1857.76% since the buy, spent $0.0096, paper profit or loss -$0.0096, quality score 43.77/100 (selling is being retried) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- Santa hat: quality score 78.6/100. Why not bought yet: quality score 78.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GQ9aWMd9xjSzBix3yNip94ob4fm19dAALzrtsnRhmdgh
-- MORNING: quality score 74.79/100. Why not bought yet: quality score 74.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7hzDJfnoAc2dYfrUxeUfoFPnwCaYjGQtfAPP8Uzz2JaL
-- FMUSK: quality score 74.04/100. Why not bought yet: quality score 74.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CzYjbdeUhra9HDVBMWVDwCKfX6p9RDd1HU9d5hmbHD8N
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- Santa hat: quality score 79.46/100. Why not bought yet: quality score 79.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GQ9aWMd9xjSzBix3yNip94ob4fm19dAALzrtsnRhmdgh
+- MORNING: quality score 75.63/100. Why not bought yet: quality score 75.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7hzDJfnoAc2dYfrUxeUfoFPnwCaYjGQtfAPP8Uzz2JaL
+- FMUSK: quality score 74.38/100. Why not bought yet: quality score 74.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CzYjbdeUhra9HDVBMWVDwCKfX6p9RDd1HU9d5hmbHD8N
 
-## What happened this run (run number 780)
-- New coins found: 32
+## What happened this run (run number 781)
+- New coins found: 21
 - COULD NOT SELL (practice) Buffett: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - HOLDING PCB: keeping it: +0.00% since the buy, quality score 58.72/100
-- WATCHING FMUSK: quality score 74.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.08
-- WATCHING Santa hat: quality score 78.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.14%
-- WATCHING MORNING: quality score 74.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING FMUSK: quality score 74.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.97
+- WATCHING Santa hat: quality score 79.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+35.17
+- WATCHING MORNING: quality score 75.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.81
 - SKIPPED FOR NOW ALM: quality score 62.77/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW FOMOCAT: too few different buyers in the last hour: 12, the bot needs at least 20
 - SKIPPED FOR NOW BetOnBlak: too little money in the pool (liquidity): $5,683, the bot needs at least $8,000
@@ -98,11 +98,6 @@ Last run: 2026-12-08 08:24 UTC. The bot has run 780 times so far.
 - SKIPPED FOR NOW Barron: too little money in the pool (liquidity): $3,534, the bot needs at least $8,000
 - SKIPPED FOR NOW PERO: too little money in the pool (liquidity): $3,632, the bot needs at least $8,000
 - SKIPPED FOR NOW $SLJK: too little trading in the last hour (volume): $533.03, the bot needs at least $2,000
-- REJECTED FOR GOOD 平安幸福: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD Duckcat: money in the pool (liquidity) is down 100% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
