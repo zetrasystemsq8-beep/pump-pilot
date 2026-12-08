@@ -2,24 +2,24 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 19:55 UTC. The bot has run 919 times so far.
+Last run: 2026-12-08 20:00 UTC. The bot has run 920 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9490**. You started with $1.00, so that is -5.10%.
+- Your pretend money is **$0.9489**. You started with $1.00, so that is -5.11%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 14 trades finished so far: **3 won, 11 lost**. Profit or loss locked in: -$0.0498.
-- This run found **38 new coins** and made 12 decisions: 0 bought, 0 sold, 0 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (8); too little trading (volume) (1); quality score too low (1).
+- This run found **30 new coins** and made 13 decisions: 0 bought, 0 sold, 0 on the watch list, 11 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (9); quality score too low (1); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **Too early to judge: 14 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9490 (-5.10%)
+- Total value if everything were sold now: $0.9489 (-5.11%)
 - Cash: $0.9309. The bot may spend $0.4309 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 14.
 - Books check: start $1.00 plus locked-in result -$0.0498 should equal cash $0.9309 plus $0.0193 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0193 at today's prices, about $0.0181 after the cost of selling.
+- Value of the coins held: $0.0193 at today's prices, about $0.0180 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0498
@@ -34,14 +34,14 @@ Last run: 2026-12-08 19:55 UTC. The bot has run 919 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 14 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.2243 over 14 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0495. Those extra fees alone cost $0.1748, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.2242 over 14 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0495. Those extra fees alone cost $0.1746, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-179.43% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -189.26%
-- Per-trade Sharpe-like ratio: -9.55
+- Expectancy (average result per trade): -$0.0160 (-179.28% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -189.10%
+- Per-trade Sharpe-like ratio: -9.56
 - Biggest fall in value from finished trades: 22.4%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (14 of the 100 needed)
@@ -71,33 +71,34 @@ Last run: 2026-12-08 19:55 UTC. The bot has run 919 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1931, leaving -$0.2430 locked in.
-- Each coin also needs a refundable deposit of about $0.1229 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1228 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +12.45% since the buy, spent $0.0099, paper profit or loss -$0.0001, quality score 54.94/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- PCB: price +12.23% since the buy, spent $0.0099, paper profit or loss -$0.0001, quality score 54.75/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 - Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 55.1/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - empty
 
-## What happened this run (run number 919)
-- New coins found: 38
-- HOLDING PCB: keeping it: +12.45% since the buy, quality score 54.94/100
+## What happened this run (run number 920)
+- New coins found: 30
+- HOLDING PCB: keeping it: +12.23% since the buy, quality score 54.75/100
 - HOLDING Olive: keeping it: +0.00% since the buy, quality score 55.1/100
-- SKIPPED FOR NOW FERSPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $MFRG: too little money in the pool (liquidity): $7,326, the bot needs at least $8,000
 - SKIPPED FOR NOW TIMQUI: too little money in the pool (liquidity): $5,225, the bot needs at least $8,000
 - SKIPPED FOR NOW Poppy: too little money in the pool (liquidity): $5,645, the bot needs at least $8,000
-- SKIPPED FOR NOW SHRINCS: too little money in the pool (liquidity): $7,065, the bot needs at least $8,000
+- SKIPPED FOR NOW SHRINCS: too little money in the pool (liquidity): $6,393, the bot needs at least $8,000
 - SKIPPED FOR NOW $CAT: too little money in the pool (liquidity): $6,380, the bot needs at least $8,000
-- SKIPPED FOR NOW Fatmaxxer: too little money in the pool (liquidity): $5,262, the bot needs at least $8,000
-- SKIPPED FOR NOW CELCAT: too little money in the pool (liquidity): $7,146, the bot needs at least $8,000
+- SKIPPED FOR NOW Fatmaxxer: too little money in the pool (liquidity): $5,259, the bot needs at least $8,000
+- SKIPPED FOR NOW CELCAT: too little money in the pool (liquidity): $7,141, the bot needs at least $8,000
 - SKIPPED FOR NOW COMLIL: too little money in the pool (liquidity): $4,875, the bot needs at least $8,000
-- SKIPPED FOR NOW QRL: quality score 60.5/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QRL: quality score 60.28/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW GNB: too little money in the pool (liquidity): $4,375, the bot needs at least $8,000
+- REJECTED FOR GOOD LEAN: the creator still holds 72.3% of all coins (limit 10%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
