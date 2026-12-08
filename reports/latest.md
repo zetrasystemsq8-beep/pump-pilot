@@ -2,32 +2,32 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 01:55 UTC. The bot has run 702 times so far.
+Last run: 2026-12-08 02:00 UTC. The bot has run 703 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9628**. You started with $1.00, so that is -3.72%.
+- Your pretend money is **$0.9627**. You started with $1.00, so that is -3.73%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 10 trades finished so far: **2 won, 8 lost**. Profit or loss locked in: -$0.0291.
-- This run found **34 new coins** and made 15 decisions: 1 bought, 0 sold, 2 could not be sold (nobody will buy them), 1 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (6); too little money in the pool (liquidity) (3); too few buyers (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **31 new coins** and made 16 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 1 on the watch list, 12 said no.
+- The most common reasons for saying no: too little trading (volume) (8); too little money in the pool (liquidity) (2); too few buyers (1).
+- **No problems** were reported this run.
 - **Too early to judge: 10 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9628 (-3.72%)
+- Total value if everything were sold now: $0.9627 (-3.73%)
 - Cash: $0.9541. The bot may spend $0.4541 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 3. Coins sold completely: 10.
 - Books check: start $1.00 plus locked-in result -$0.0291 should equal cash $0.9541 plus $0.0168 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0186 at today's prices, about $0.0087 after the cost of selling.
+- Value of the coins held: $0.0186 at today's prices, about $0.0086 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0291
-- Profit or loss only on paper (coins not sold yet): -$0.0081. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0082. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0144 (platform fees $0.0024, network fees $0.0082, price slippage $0.0038)
 - Trades won / lost: 2 / 8 (20% won)
 - Average result per finished trade: -37.87%
-- Biggest fall from the highest value: 3.82%
+- Biggest fall from the highest value: 3.83%
 - Trades that failed to go through: 4
 - Best coin: Blip +21.63% (still held, not locked in)
 - Worst coin: A=NUS -100.00% (sold)
@@ -35,12 +35,12 @@ Last run: 2026-12-08 01:55 UTC. The bot has run 702 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 10 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$0.1586 over 10 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0344. Those extra fees alone cost $0.1243, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.0344. Those extra fees alone cost $0.1242, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0159 (-176.19% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.47%
+- Expectancy (average result per trade): -$0.0159 (-176.12% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.40%
 - Per-trade Sharpe-like ratio: -10.62
 - Biggest fall in value from finished trades: 15.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -67,40 +67,38 @@ Last run: 2026-12-08 01:55 UTC. The bot has run 702 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1633, leaving -$0.1924 locked in.
-- Each coin also needs a refundable deposit of about $0.1207 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1206 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.61/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 21.12/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
-- PCB: price +0.00% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 84.66/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.6/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 21.11/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+- PCB: price -0.51% since the buy, spent $0.0099, paper profit or loss -$0.0013, quality score 84.66/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
 1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- Solvex: quality score 75.96/100. Why not bought yet: quality score 75.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DpbsCsojaw7o1h51ExvCJMm8gTyXEqdyLb9zWKUvTofQ
+- Jerkbot: quality score 72.58/100. Why not bought yet: quality score 72.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump
 
-## What happened this run (run number 702)
-- New coins found: 34
-- BOUGHT (practice) PCB: quality score 84.66/100; buying and selling is expected to cost about 12.7% in fees and slippage
+## What happened this run (run number 703)
+- New coins found: 31
 - COULD NOT SELL (practice) MEMESTONK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Blip: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Solvex: quality score 75.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- HOLDING PCB: keeping it: -0.51% since the buy, quality score 84.66/100
+- WATCHING Jerkbot: quality score 72.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+20.87% in 5 minutes), and the bot does not chase sudden jumps
 - SKIPPED FOR NOW Pois: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FROQUI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ARS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW good: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW QRL: too few different buyers in the last hour: 12, the bot needs at least 20
-- SKIPPED FOR NOW FUDAMNIT: too little money in the pool (liquidity): $5,941, the bot needs at least $8,000
+- SKIPPED FOR NOW FUDAMNIT: too little money in the pool (liquidity): $5,944, the bot needs at least $8,000
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $1,416, the bot needs at least $2,000
 - SKIPPED FOR NOW SOOTS: too little trading in the last hour (volume): $131.24, the bot needs at least $2,000
-- SKIPPED FOR NOW Jerkbot: quality score 59.51/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW finalcall: too little money in the pool (liquidity): $6,664, the bot needs at least $8,000
-- SKIPPED FOR NOW CELCAT: too little money in the pool (liquidity): $5,091, the bot needs at least $8,000
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW finalcall: too little money in the pool (liquidity): $6,667, the bot needs at least $8,000
+- SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $836.74, the bot needs at least $2,000
+- SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $883.87, the bot needs at least $2,000
+- REJECTED FOR GOOD Solvex: 10 wallets hold 82.5% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
