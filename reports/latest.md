@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 16:40 UTC. The bot has run 880 times so far.
+Last run: 2026-12-08 16:45 UTC. The bot has run 881 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9496**. You started with $1.00, so that is -5.04%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 14 trades finished so far: **3 won, 11 lost**. Profit or loss locked in: -$0.0498.
-- This run found **35 new coins** and made 8 decisions: 0 bought, 0 sold, 0 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (3).
+- This run found **33 new coins** and made 10 decisions: 0 bought, 0 sold, 0 on the watch list, 9 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (3); quality score too low (2).
 - **No problems** were reported this run.
 - **Too early to judge: 14 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -35,12 +35,12 @@ Last run: 2026-12-08 16:40 UTC. The bot has run 880 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 14 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$0.2212 over 14 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0495. Those extra fees alone cost $0.1717, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.0495. Those extra fees alone cost $0.1716, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0158 (-176.89% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.42%
+- Expectancy (average result per trade): -$0.0158 (-176.88% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.40%
 - Per-trade Sharpe-like ratio: -9.73
 - Biggest fall in value from finished trades: 22.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -77,22 +77,24 @@ Last run: 2026-12-08 16:40 UTC. The bot has run 880 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +7.06% since the buy, spent $0.0099, paper profit or loss -$0.0006, quality score 55/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- PCB: price +7.15% since the buy, spent $0.0099, paper profit or loss -$0.0006, quality score 55.08/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
 0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
 - empty
 
-## What happened this run (run number 880)
-- New coins found: 35
-- HOLDING PCB: keeping it: +7.06% since the buy, quality score 55/100
+## What happened this run (run number 881)
+- New coins found: 33
+- HOLDING PCB: keeping it: +7.15% since the buy, quality score 55.08/100
 - SKIPPED FOR NOW ALM: too little money in the pool (liquidity): $7,741, the bot needs at least $8,000
 - SKIPPED FOR NOW $AURA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HOHO: too little money in the pool (liquidity): $7,903, the bot needs at least $8,000
 - SKIPPED FOR NOW PAPA: too little trading in the last hour (volume): $155.98, the bot needs at least $2,000
 - SKIPPED FOR NOW HOHO: too little trading in the last hour (volume): $488.26, the bot needs at least $2,000
-- SKIPPED FOR NOW Comeandsee: too little money in the pool (liquidity): $5,387, the bot needs at least $8,000
-- SKIPPED FOR NOW 💸: too little money in the pool (liquidity): $7,483, the bot needs at least $8,000
+- SKIPPED FOR NOW 💸: too little money in the pool (liquidity): $7,501, the bot needs at least $8,000
+- SKIPPED FOR NOW hug: quality score 59.85/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BFEE: too little money in the pool (liquidity): $7,772, the bot needs at least $8,000
+- SKIPPED FOR NOW SHEEP: quality score 64.25/100 is below the 65 needed to be watched
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
