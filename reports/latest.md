@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 03:30 UTC. The bot has run 721 times so far.
+Last run: 2026-12-08 03:35 UTC. The bot has run 722 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9627**. You started with $1.00, so that is -3.73%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 10 trades finished so far: **2 won, 8 lost**. Profit or loss locked in: -$0.0291.
-- This run found **37 new coins** and made 14 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 3 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (4); money drained out of the pool (liquidity) (2); too few buyers (1).
+- This run found **20 new coins** and made 11 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 3 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too few buyers (1); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 10 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,8 +39,8 @@ Last run: 2026-12-08 03:30 UTC. The bot has run 721 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0159 (-177.01% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -187.38%
+- Expectancy (average result per trade): -$0.0159 (-177.00% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -187.37%
 - Per-trade Sharpe-like ratio: -10.58
 - Biggest fall in value from finished trades: 15.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -73,32 +73,29 @@ Last run: 2026-12-08 03:30 UTC. The bot has run 721 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.43/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 20.94/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.42/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 20.93/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
 - PCB: price -0.23% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 58.85/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Xmas Cat: quality score 81.77/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4Ug5pNNmJLjMVpYsRgFyenGgnQQ3kMrK4AyY2jJCtJuU
-- QC: quality score 78.19/100. Why not bought yet: quality score 78.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7ejaGNK1k1ZdpQAfQapWKr4jJt3F1YCBx9cqPxmu2SRs
-- Jerkbot: quality score 67.41/100. Why not bought yet: quality score 67.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Xmas Cat: quality score 82.35/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4Ug5pNNmJLjMVpYsRgFyenGgnQQ3kMrK4AyY2jJCtJuU
+- QC: quality score 79.86/100. Why not bought yet: quality score 79.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7ejaGNK1k1ZdpQAfQapWKr4jJt3F1YCBx9cqPxmu2SRs
+- Jerkbot: quality score 72.32/100. Why not bought yet: quality score 72.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump
 
-## What happened this run (run number 721)
-- New coins found: 37
+## What happened this run (run number 722)
+- New coins found: 20
 - COULD NOT SELL (practice) MEMESTONK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Blip: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - HOLDING PCB: keeping it: -0.23% since the buy, quality score 58.85/100
-- WATCHING Jerkbot: quality score 67.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); the information on who owns the coin is too old; price has been weak over the last hour (-17.10%)
-- WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING QC: quality score 78.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING Jerkbot: quality score 72.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price has been weak over the last hour (-14.44%)
+- WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+165.96%), so it is probably too late
+- WATCHING QC: quality score 79.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW QRL: too few different buyers in the last hour: 9, the bot needs at least 20
-- SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SOOTS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ballhog: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SI: quality score 61.18/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD SI: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD BITCOINER: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW SI: quality score 59.91/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
