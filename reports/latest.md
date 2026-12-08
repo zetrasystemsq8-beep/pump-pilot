@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 09:50 UTC. The bot has run 798 times so far.
+Last run: 2026-12-08 09:55 UTC. The bot has run 799 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9531**. You started with $1.00, so that is -4.69%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 12 trades finished so far: **3 won, 9 lost**. Profit or loss locked in: -$0.0363.
-- This run found **32 new coins** and made 16 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 12 on the watch list, 2 said no.
-- The most common reasons for saying no: quality score too low (2).
+- This run found **30 new coins** and made 18 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 12 on the watch list, 4 said no.
+- The most common reasons for saying no: quality score too low (2); a few wallets own too much (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,14 +34,14 @@ Last run: 2026-12-08 09:50 UTC. The bot has run 798 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1929 over 12 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0360. Those extra fees alone cost $0.1569, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1926 over 12 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0360. Those extra fees alone cost $0.1565, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-179.54% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -190.38%
-- Per-trade Sharpe-like ratio: -9.37
+- Average winning trade: not enough data yet. Average losing trade: -$0.0160
+- Expectancy (average result per trade): -$0.0160 (-179.20% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -190.00%
+- Per-trade Sharpe-like ratio: -9.39
 - Biggest fall in value from finished trades: 19.3%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (12 of the 100 needed)
@@ -69,48 +69,50 @@ Last run: 2026-12-08 09:50 UTC. The bot has run 798 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1753, leaving -$0.2116 locked in.
-- Each coin also needs a refundable deposit of about $0.1231 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1228 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +2.08% since the buy, spent $0.0099, paper profit or loss -$0.0010, quality score 40.61/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- PCB: price +1.94% since the buy, spent $0.0099, paper profit or loss -$0.0010, quality score 46.68/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 - Buffett: price +1857.76% since the buy, spent $0.0096, paper profit or loss -$0.0096, quality score 22.25/100 (selling is being retried) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
 
 ## Watch list
-12 coins on the watch list (passed the first checks, waiting for a good moment to buy). 8 more are still being checked.
-- PFP: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - N7rn66gXKgnrYknAhFSnhokEVe5nVQqy3SAha82fekj
-- ALM: quality score 80.13/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - pbbRNZxHz3r767AGJZ5nyJu8E1yUr4QpFwvJMYZEXva
-- Jackson: quality score 80.03/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - G57Crm5LG3egUmPQ6jkabppmWyCn3BUeya3q1ZdKMKUV
+12 coins on the watch list (passed the first checks, waiting for a good moment to buy). 6 more are still being checked.
+- Jackson: quality score 81.73/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - G57Crm5LG3egUmPQ6jkabppmWyCn3BUeya3q1ZdKMKUV
+- ALM: quality score 81.39/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - pbbRNZxHz3r767AGJZ5nyJu8E1yUr4QpFwvJMYZEXva
 - Santa hat: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Ca7xyH3RJaa5zEgLGLvwX6G5rvQGSj9F3YiyzbQCDXvF
 - QRL: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 81JutE9Kg9ydYcwosaYufP2WxuXUUtwUWuXNT2f7ZVGu
+- PFP: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - N7rn66gXKgnrYknAhFSnhokEVe5nVQqy3SAha82fekj
 - UBF: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9ePGpnGGbTpxwb4YysNv6syEhhKAJpSjBWXwmXdgPnau
-- 𝕏: quality score 78.87/100. Why not bought yet: quality score 78.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J1gButASX7Xho1NE9r8WEBVrFx9G2GypYYMTp23sHtux
-- 平安幸福: quality score 77.31/100. Why not bought yet: quality score 77.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Ec6FsDAynNWjiXiwh8ncVC7hifTP2Tik6jKJR8dmBkv
+- 𝕏: quality score 78.62/100. Why not bought yet: quality score 78.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J1gButASX7Xho1NE9r8WEBVrFx9G2GypYYMTp23sHtux
+- 平安幸福: quality score 77.43/100. Why not bought yet: quality score 77.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Ec6FsDAynNWjiXiwh8ncVC7hifTP2Tik6jKJR8dmBkv
 - BN254: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AcrEJafNG2Tm74pSyuedsELhZNMtPzEJz5oyNdJhHXdS
-- PUMP: quality score 70.81/100. Why not bought yet: quality score 70.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J5VyLr7hZo9xiShLGvmZNWAjNXRpgrT26gSVmEwVWu3x
-- ALM: quality score 69.16/100. Why not bought yet: quality score 69.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 21Y8oraVRfa5TAmALsEBNHeiR4EHNhDGtVQ5szNZRwcd
-- ALM: quality score 68.39/100. Why not bought yet: quality score 68.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 99NM5XhkzQd1XssvDCGpfgfep1VaT8RKuXcRkMx4c6pn
+- PUMP: quality score 70.86/100. Why not bought yet: quality score 70.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J5VyLr7hZo9xiShLGvmZNWAjNXRpgrT26gSVmEwVWu3x
+- ALM: quality score 69.15/100. Why not bought yet: quality score 69.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 21Y8oraVRfa5TAmALsEBNHeiR4EHNhDGtVQ5szNZRwcd
+- ALM: quality score 65.94/100. Why not bought yet: quality score 65.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 99NM5XhkzQd1XssvDCGpfgfep1VaT8RKuXcRkMx4c6pn
 
-## What happened this run (run number 798)
-- New coins found: 32
+## What happened this run (run number 799)
+- New coins found: 30
 - COULD NOT SELL (practice) Buffett: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING PCB: keeping it: +2.08% since the buy, quality score 40.61/100
-- WATCHING ALM: quality score 69.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); the information on who owns the coin is too old
+- HOLDING PCB: keeping it: +1.94% since the buy, quality score 46.68/100
+- WATCHING ALM: quality score 69.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); the information on who owns the coin is too old
 - WATCHING BN254: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); the information on who owns the coin is too old
-- WATCHING ALM: quality score 68.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); the information on who owns the coin is too old
-- WATCHING 平安幸福: quality score 77.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+29.60
-- WATCHING 𝕏: quality score 78.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING ALM: quality score 65.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); the information on who owns the coin is too old
+- WATCHING 平安幸福: quality score 77.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.42
+- WATCHING 𝕏: quality score 78.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING Santa hat: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING PUMP: quality score 70.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING ALM: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING PUMP: quality score 70.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING ALM: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+155.13%), so it is probably too late
 - WATCHING QRL: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING Jackson: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING PFP: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING PFP: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING UBF: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW Callout: quality score 58.98/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW BitJesus: quality score 61.28/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Callout: quality score 59.82/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BitJesus: quality score 62.97/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD QRL: 10 wallets hold 87.6% of all coins (limit 45%)
+- REJECTED FOR GOOD 2027: 10 wallets hold 84.6% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
