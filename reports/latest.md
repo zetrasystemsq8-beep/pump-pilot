@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 02:45 UTC. The bot has run 712 times so far.
+Last run: 2026-12-08 02:50 UTC. The bot has run 713 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9627**. You started with $1.00, so that is -3.73%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 10 trades finished so far: **2 won, 8 lost**. Profit or loss locked in: -$0.0291.
-- This run found **33 new coins** and made 15 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 3 on the watch list, 9 said no.
+- This run found **35 new coins** and made 14 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 2 on the watch list, 9 said no.
 - The most common reasons for saying no: too little trading (volume) (4); quality score too low (2); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 10 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -39,8 +39,8 @@ Last run: 2026-12-08 02:45 UTC. The bot has run 712 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0159 (-176.61% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.94%
+- Expectancy (average result per trade): -$0.0159 (-176.62% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.95%
 - Per-trade Sharpe-like ratio: -10.60
 - Biggest fall in value from finished trades: 15.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -73,33 +73,31 @@ Last run: 2026-12-08 02:45 UTC. The bot has run 712 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.52/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
-- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 21.02/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
+- MEMESTONK: price +67.41% since the buy, spent $0.0049, paper profit or loss -$0.0049, quality score 29.51/100 (selling is being retried) - 5VxRWyEeq3ieB5SyJZpyVPATMVcYy6pU6tk8HQU9AmoU
+- Blip: price -13.13% since the buy, spent $0.0020, paper profit or loss -$0.0020, quality score 21.01/100 (selling is being retried) - 2X3ySHSyeCFNmcTQw5HJ9eX567V515n2UirKJPbPomdt
 - PCB: price -0.23% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 58.8/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- Let's go!: quality score 81.14/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FkqV8TZrP944BH5AoVooe2jg4aFbuQf41w54Wqyb7aRq
-- ballhog: quality score 77.75/100. Why not bought yet: quality score 77.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 393zBEWuHk9u7h5GHmyYrSg1Xhn9Wsr1fGh6zSVrq3bT
-- Democat: quality score 77.69/100. Why not bought yet: quality score 77.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GvCRdv6SXbsKUJje73R1SRMipV2EAR6yPoXFu3grnYvp
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Let's go!: quality score 82.53/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FkqV8TZrP944BH5AoVooe2jg4aFbuQf41w54Wqyb7aRq
+- Democat: quality score 79.55/100. Why not bought yet: quality score 79.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GvCRdv6SXbsKUJje73R1SRMipV2EAR6yPoXFu3grnYvp
 
-## What happened this run (run number 712)
-- New coins found: 33
+## What happened this run (run number 713)
+- New coins found: 35
 - COULD NOT SELL (practice) MEMESTONK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Blip: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - HOLDING PCB: keeping it: -0.23% since the buy, quality score 58.8/100
 - WATCHING Let's go!: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Democat: quality score 77.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING ballhog: quality score 77.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+30.28
+- WATCHING Democat: quality score 79.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.34
 - SKIPPED FOR NOW QRL: too few different buyers in the last hour: 10, the bot needs at least 20
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SOOTS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Jerkbot: quality score 62.83/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Jerkbot: quality score 64.02/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ballhog: quality score 62.43/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD FMUSK: 10 wallets hold 71.7% of all coins (limit 45%)
-- REJECTED FOR GOOD ballhog: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD ballhog: 10 wallets hold 78.3% of all coins (limit 45%)
+- REJECTED FOR GOOD SINGRA: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
