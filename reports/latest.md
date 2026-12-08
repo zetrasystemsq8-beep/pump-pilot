@@ -2,20 +2,20 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 17:55 UTC. The bot has run 895 times so far.
+Last run: 2026-12-08 18:00 UTC. The bot has run 896 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9498**. You started with $1.00, so that is -5.02%.
+- Your pretend money is **$0.9499**. You started with $1.00, so that is -5.01%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 14 trades finished so far: **3 won, 11 lost**. Profit or loss locked in: -$0.0498.
-- This run found **35 new coins** and made 13 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
-- The most common reasons for saying no: quality score too low (5); too little trading (volume) (3); too few buyers (1).
+- This run found **29 new coins** and made 15 decisions: 0 bought, 0 sold, 3 on the watch list, 11 said no.
+- The most common reasons for saying no: too little trading (volume) (4); quality score too low (4); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 14 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9498 (-5.02%)
+- Total value if everything were sold now: $0.9499 (-5.01%)
 - Cash: $0.9403. The bot may spend $0.4403 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 14.
 - Books check: start $1.00 plus locked-in result -$0.0498 should equal cash $0.9403 plus $0.0099 still tied up in coins at their buy cost. It balances.
@@ -34,14 +34,14 @@ Last run: 2026-12-08 17:55 UTC. The bot has run 895 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 14 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.2236 over 14 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0495. Those extra fees alone cost $0.1741, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.2241 over 14 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0495. Those extra fees alone cost $0.1746, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-178.84% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -188.60%
-- Per-trade Sharpe-like ratio: -9.60
+- Expectancy (average result per trade): -$0.0160 (-179.24% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -189.05%
+- Per-trade Sharpe-like ratio: -9.57
 - Biggest fall in value from finished trades: 22.4%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (14 of the 100 needed)
@@ -71,34 +71,37 @@ Last run: 2026-12-08 17:55 UTC. The bot has run 895 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1870, leaving -$0.2369 locked in.
-- Each coin also needs a refundable deposit of about $0.1224 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1228 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +9.88% since the buy, spent $0.0099, paper profit or loss -$0.0003, quality score 55.2/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- PCB: price +10.17% since the buy, spent $0.0099, paper profit or loss -$0.0003, quality score 55.28/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
 - Olive: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
 - Shitcoin: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6VWTvGZ75U8tbZMRn4Jwd9gvGKnMgeMFnBoscNRFkuk
+- Olive: quality score 71.53/100. Why not bought yet: quality score 71.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FRWnpJR1ibiGyPqrEVuduiuEzFzauJcZNFRLNshawgu8
 
-## What happened this run (run number 895)
-- New coins found: 35
-- HOLDING PCB: keeping it: +9.88% since the buy, quality score 55.2/100
+## What happened this run (run number 896)
+- New coins found: 29
+- HOLDING PCB: keeping it: +10.17% since the buy, quality score 55.28/100
+- WATCHING Olive: quality score 71.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); the information on who owns the coin is too old
 - WATCHING Olive: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING Shitcoin: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW PAPA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HOHO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SHEEP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW UNRAPE: quality score 58.09/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Olive: quality score 59.49/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QTC: quality score 58.05/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW UNRAPE: quality score 64.53/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QTC: quality score 50.19/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW WEC: too few different buyers in the last hour: 15, the bot needs at least 20
-- SKIPPED FOR NOW Shitcoin: quality score 56.05/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 42069K: quality score 64.6/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 42069K: too little money in the pool (liquidity): $7,355, the bot needs at least $8,000
+- SKIPPED FOR NOW 42069K: quality score 59.22/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 42069K: quality score 56.57/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW FERSPE: too little trading in the last hour (volume): $675.79, the bot needs at least $2,000
+- REJECTED FOR GOOD Shitcoin: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD GORF: the creator still holds 98.6% of all coins (limit 10%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
