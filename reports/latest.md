@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 14:15 UTC. The bot has run 851 times so far.
+Last run: 2026-12-08 14:20 UTC. The bot has run 852 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9534**. You started with $1.00, so that is -4.66%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 13 trades finished so far: **3 won, 10 lost**. Profit or loss locked in: -$0.0459.
-- This run found **20 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (3); money drained out of the pool (liquidity) (1).
+- This run found **35 new coins** and made 11 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 13 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,8 +39,8 @@ Last run: 2026-12-08 14:15 UTC. The bot has run 851 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-177.32% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -187.46%
+- Expectancy (average result per trade): -$0.0160 (-177.28% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -187.42%
 - Per-trade Sharpe-like ratio: -9.50
 - Biggest fall in value from finished trades: 20.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -76,25 +76,28 @@ Last run: 2026-12-08 14:15 UTC. The bot has run 851 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +5.90% since the buy, spent $0.0099, paper profit or loss -$0.0007, quality score 55.06/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- PCB: price +5.87% since the buy, spent $0.0099, paper profit or loss -$0.0007, quality score 55.08/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- QRL: quality score 78.33/100. Why not bought yet: quality score 78.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HkA1j31zi4Etk9VGcaWaSx6ihCkT3WzkCbRru3RCB8tK
-- PQM: quality score 78.16/100. Why not bought yet: quality score 78.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3aWqoxgCJmr8VBDM8sQpeyBUcsi16tgt2HepaHoebGEt
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- QRL: quality score 80.02/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HkA1j31zi4Etk9VGcaWaSx6ihCkT3WzkCbRru3RCB8tK
+- PQM: quality score 77.92/100. Why not bought yet: quality score 77.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3aWqoxgCJmr8VBDM8sQpeyBUcsi16tgt2HepaHoebGEt
+- PQM: quality score 70.36/100. Why not bought yet: quality score 70.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8sEUiHizCdSZ5QPd6H1VGqfZscRV9yckSsctfUcHZ7UY
+- Shitcoin: quality score 65.29/100. Why not bought yet: quality score 65.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump
 
-## What happened this run (run number 851)
-- New coins found: 20
-- HOLDING PCB: keeping it: +5.90% since the buy, quality score 55.06/100
-- WATCHING PQM: quality score 78.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING QRL: quality score 78.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 852)
+- New coins found: 35
+- HOLDING PCB: keeping it: +5.87% since the buy, quality score 55.08/100
+- WATCHING PQM: quality score 77.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING QRL: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+158.61%), so it is probably too late
+- WATCHING Shitcoin: quality score 65.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+67.27
+- WATCHING PQM: quality score 70.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price jumped since the l
 - SKIPPED FOR NOW XAI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW jewcoin: too little trading in the last hour (volume): $341.63, the bot needs at least $2,000
-- SKIPPED FOR NOW QTC: quality score 62.18/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW dogbaton: too little trading in the last hour (volume): $246.38, the bot needs at least $2,000
-- SKIPPED FOR NOW Poppy: quality score 50.79/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Poppy: quality score 52.08/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW PQM: quality score 30.61/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD 보라: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD QTC: money in the pool (liquidity) is down 37% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
