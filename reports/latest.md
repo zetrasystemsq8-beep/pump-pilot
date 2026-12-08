@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 11:25 UTC. The bot has run 817 times so far.
+Last run: 2026-12-08 11:30 UTC. The bot has run 818 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9533**. You started with $1.00, so that is -4.67%.
@@ -19,7 +19,7 @@ Last run: 2026-12-08 11:25 UTC. The bot has run 817 times so far.
 - Cash: $0.9442. The bot may spend $0.4442 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 12.
 - Books check: start $1.00 plus locked-in result -$0.0363 should equal cash $0.9442 plus $0.0195 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.1856 at today's prices, about $0.0090 after the cost of selling.
+- Value of the coins held: $0.1856 at today's prices, about $0.0091 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0363
@@ -34,13 +34,13 @@ Last run: 2026-12-08 11:25 UTC. The bot has run 817 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1933 over 12 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0360. Those extra fees alone cost $0.1573, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1934 over 12 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0360. Those extra fees alone cost $0.1574, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-179.92% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -190.81%
+- Expectancy (average result per trade): -$0.0161 (-179.98% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -190.88%
 - Per-trade Sharpe-like ratio: -9.35
 - Biggest fall in value from finished trades: 19.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -75,28 +75,28 @@ Last run: 2026-12-08 11:25 UTC. The bot has run 817 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +4.04% since the buy, spent $0.0099, paper profit or loss -$0.0009, quality score 55.93/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
-- Buffett: price +1857.76% since the buy, spent $0.0096, paper profit or loss -$0.0096, quality score 22.2/100 (selling is being retried) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
+- PCB: price +4.21% since the buy, spent $0.0099, paper profit or loss -$0.0008, quality score 55.99/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- Buffett: price +1857.76% since the buy, spent $0.0096, paper profit or loss -$0.0096, quality score 22.19/100 (selling is being retried) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - empty
 
-## What happened this run (run number 817)
+## What happened this run (run number 818)
 - New coins found: 35
 - COULD NOT SELL (practice) Buffett: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING PCB: keeping it: +4.04% since the buy, quality score 55.93/100
+- HOLDING PCB: keeping it: +4.21% since the buy, quality score 55.99/100
 - SKIPPED FOR NOW ALM: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW maddog: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW ABR: too little trading in the last hour (volume): $107.70, the bot needs at least $2,000
+- SKIPPED FOR NOW ABR: too little trading in the last hour (volume): $113.77, the bot needs at least $2,000
 - SKIPPED FOR NOW LEADER: too little money in the pool (liquidity): $4,552, the bot needs at least $8,000
-- SKIPPED FOR NOW Mayhem: too little money in the pool (liquidity): $6,129, the bot needs at least $8,000
-- SKIPPED FOR NOW SCRONTY: too little money in the pool (liquidity): $4,710, the bot needs at least $8,000
-- SKIPPED FOR NOW LEADER: too little money in the pool (liquidity): $4,655, the bot needs at least $8,000
-- SKIPPED FOR NOW LEADER: too little money in the pool (liquidity): $5,042, the bot needs at least $8,000
-- SKIPPED FOR NOW Jesus: quality score 61.1/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Mayhem: too little money in the pool (liquidity): $6,130, the bot needs at least $8,000
+- SKIPPED FOR NOW SCRONTY: too little money in the pool (liquidity): $4,680, the bot needs at least $8,000
+- SKIPPED FOR NOW LEADER: too little money in the pool (liquidity): $4,656, the bot needs at least $8,000
+- SKIPPED FOR NOW LEADER: too little money in the pool (liquidity): $5,043, the bot needs at least $8,000
 - SKIPPED FOR NOW WEIRDCAT: too little trading in the last hour (volume): $1,567, the bot needs at least $2,000
-- REJECTED FOR GOOD CaiLiangji: 10 wallets hold 97.8% of all coins (limit 45%)
+- REJECTED FOR GOOD Jesus: 10 wallets hold 58.5% of all coins (limit 45%)
+- REJECTED FOR GOOD CORGI: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
