@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 14:30 UTC. The bot has run 854 times so far.
+Last run: 2026-12-08 14:35 UTC. The bot has run 855 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9535**. You started with $1.00, so that is -4.65%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 13 trades finished so far: **3 won, 10 lost**. Profit or loss locked in: -$0.0459.
-- This run found **35 new coins** and made 12 decisions: 0 bought, 0 sold, 0 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (3); too little money in the pool (liquidity) (3).
+- This run found **31 new coins** and made 11 decisions: 0 bought, 0 sold, 0 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); quality score too low (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 13 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -19,11 +19,11 @@ Last run: 2026-12-08 14:30 UTC. The bot has run 854 times so far.
 - Cash: $0.9442. The bot may spend $0.4442 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 13.
 - Books check: start $1.00 plus locked-in result -$0.0459 should equal cash $0.9442 plus $0.0099 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0099 at today's prices, about $0.0092 after the cost of selling.
+- Value of the coins held: $0.0099 at today's prices, about $0.0093 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0459
-- Profit or loss only on paper (coins not sold yet): -$0.0007. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0006. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0153 (platform fees $0.0025, network fees $0.0088, price slippage $0.0040)
 - Trades won / lost: 3 / 10 (23% won)
 - Average result per finished trade: -37.78%
@@ -39,8 +39,8 @@ Last run: 2026-12-08 14:30 UTC. The bot has run 854 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-177.34% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -187.49%
+- Expectancy (average result per trade): -$0.0160 (-177.31% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -187.46%
 - Per-trade Sharpe-like ratio: -9.50
 - Biggest fall in value from finished trades: 20.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -76,26 +76,25 @@ Last run: 2026-12-08 14:30 UTC. The bot has run 854 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +6.29% since the buy, spent $0.0099, paper profit or loss -$0.0007, quality score 55.04/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- PCB: price +6.45% since the buy, spent $0.0099, paper profit or loss -$0.0006, quality score 55.05/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
 - empty
 
-## What happened this run (run number 854)
-- New coins found: 35
-- HOLDING PCB: keeping it: +6.29% since the buy, quality score 55.04/100
+## What happened this run (run number 855)
+- New coins found: 31
+- HOLDING PCB: keeping it: +6.45% since the buy, quality score 55.05/100
 - SKIPPED FOR NOW XAI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW jewcoin: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW dogbaton: too little trading in the last hour (volume): $246.38, the bot needs at least $2,000
-- SKIPPED FOR NOW Poppy: quality score 54.69/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PQM: quality score 30.58/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Shitcoin: quality score 59.21/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW song: too little money in the pool (liquidity): $6,651, the bot needs at least $8,000
-- SKIPPED FOR NOW PGT: too little money in the pool (liquidity): $3,249, the bot needs at least $8,000
-- SKIPPED FOR NOW PGT: too little money in the pool (liquidity): $2,648, the bot needs at least $8,000
-- REJECTED FOR GOOD QRL: 10 wallets hold 70.0% of all coins (limit 45%)
-- REJECTED FOR GOOD PQM: 10 wallets hold 94.1% of all coins (limit 45%)
+- SKIPPED FOR NOW dogbaton: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW PQM: quality score 30.63/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Shitcoin: quality score 60.41/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW song: too little money in the pool (liquidity): $6,683, the bot needs at least $8,000
+- SKIPPED FOR NOW PGT: too little money in the pool (liquidity): $3,264, the bot needs at least $8,000
+- SKIPPED FOR NOW LILBRO: too little trading in the last hour (volume): $1,665, the bot needs at least $2,000
+- SKIPPED FOR NOW GLAHON: too little money in the pool (liquidity): $4,204, the bot needs at least $8,000
+- REJECTED FOR GOOD Poppy: 10 wallets hold 84.0% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
