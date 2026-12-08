@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 14:55 UTC. The bot has run 859 times so far.
+Last run: 2026-12-08 15:00 UTC. The bot has run 860 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9534**. You started with $1.00, so that is -4.66%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 13 trades finished so far: **3 won, 10 lost**. Profit or loss locked in: -$0.0459.
-- This run found **22 new coins** and made 14 decisions: 0 bought, 0 sold, 2 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (4); money drained out of the pool (liquidity) (3).
+- This run found **31 new coins** and made 12 decisions: 0 bought, 0 sold, 1 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (3); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **Too early to judge: 13 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -19,11 +19,11 @@ Last run: 2026-12-08 14:55 UTC. The bot has run 859 times so far.
 - Cash: $0.9442. The bot may spend $0.4442 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 13.
 - Books check: start $1.00 plus locked-in result -$0.0459 should equal cash $0.9442 plus $0.0099 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0098 at today's prices, about $0.0092 after the cost of selling.
+- Value of the coins held: $0.0097 at today's prices, about $0.0091 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0459
-- Profit or loss only on paper (coins not sold yet): -$0.0007. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0008. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0153 (platform fees $0.0025, network fees $0.0088, price slippage $0.0040)
 - Trades won / lost: 3 / 10 (23% won)
 - Average result per finished trade: -37.78%
@@ -39,8 +39,8 @@ Last run: 2026-12-08 14:55 UTC. The bot has run 859 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0158 (-175.85% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -185.80%
+- Expectancy (average result per trade): -$0.0158 (-175.83% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -185.77%
 - Per-trade Sharpe-like ratio: -9.61
 - Biggest fall in value from finished trades: 20.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -76,29 +76,26 @@ Last run: 2026-12-08 14:55 UTC. The bot has run 859 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +5.46% since the buy, spent $0.0099, paper profit or loss -$0.0007, quality score 54.68/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- PCB: price +5.00% since the buy, spent $0.0099, paper profit or loss -$0.0008, quality score 54.57/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- NEX Ai: quality score 81.32/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GU4qG4s3yw5Lg5DYfWdZf4hRxL4STDu39Vt33Lmshcir
-- Shitcoin: quality score 66.01/100. Why not bought yet: quality score 66.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- Shitcoin: quality score 66.55/100. Why not bought yet: quality score 66.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump
 
-## What happened this run (run number 859)
-- New coins found: 22
-- HOLDING PCB: keeping it: +5.46% since the buy, quality score 54.68/100
-- WATCHING Shitcoin: quality score 66.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-8.71% in the last 5 minutes); price already rose a lot in the last hour (+311.63%), so it is probably too late
-- WATCHING NEX Ai: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW XAI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+## What happened this run (run number 860)
+- New coins found: 31
+- HOLDING PCB: keeping it: +5.00% since the buy, quality score 54.57/100
+- WATCHING Shitcoin: quality score 66.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-19.37% in the last 5 minutes); price already rose a lot in the last hour (+268.44%), so it is probably too late
 - SKIPPED FOR NOW jewcoin: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW dogbaton: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW song: too little money in the pool (liquidity): $6,603, the bot needs at least $8,000
-- SKIPPED FOR NOW PGT: too little money in the pool (liquidity): $3,225, the bot needs at least $8,000
+- SKIPPED FOR NOW song: too little money in the pool (liquidity): $6,566, the bot needs at least $8,000
+- SKIPPED FOR NOW PGT: too little money in the pool (liquidity): $3,207, the bot needs at least $8,000
 - SKIPPED FOR NOW LILBRO: too little trading in the last hour (volume): $1,665, the bot needs at least $2,000
-- SKIPPED FOR NOW GLAHON: too little money in the pool (liquidity): $4,154, the bot needs at least $8,000
-- SKIPPED FOR NOW CHIMP: too little money in the pool (liquidity): $4,858, the bot needs at least $8,000
-- REJECTED FOR GOOD 梁杰财: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD tail: money in the pool (liquidity) is down 37% from its recent high
-- REJECTED FOR GOOD RF3: money in the pool (liquidity) is down 74% from its recent high
+- SKIPPED FOR NOW GLAHON: too little money in the pool (liquidity): $4,130, the bot needs at least $8,000
+- SKIPPED FOR NOW CHIMP: too little money in the pool (liquidity): $4,838, the bot needs at least $8,000
+- SKIPPED FOR NOW Shitcoin: too little money in the pool (liquidity): $4,399, the bot needs at least $8,000
+- SKIPPED FOR NOW beer: too little money in the pool (liquidity): $6,425, the bot needs at least $8,000
+- REJECTED FOR GOOD NEX Ai: 10 wallets hold 73.8% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
