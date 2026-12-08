@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 12:40 UTC. The bot has run 832 times so far.
+Last run: 2026-12-08 12:45 UTC. The bot has run 833 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9533**. You started with $1.00, so that is -4.67%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 12 trades finished so far: **3 won, 9 lost**. Profit or loss locked in: -$0.0363.
-- This run found **22 new coins** and made 15 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 6 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (3); money drained out of the pool (liquidity) (1).
+- This run found **26 new coins** and made 15 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 9 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (3); a few wallets own too much (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-08 12:40 UTC. The bot has run 832 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.1931 over 12 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0360. Those extra fees alone cost $0.1571, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.1925 over 12 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0360. Those extra fees alone cost $0.1565, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-179.72% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -190.58%
-- Per-trade Sharpe-like ratio: -9.36
-- Biggest fall in value from finished trades: 19.3%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0160
+- Expectancy (average result per trade): -$0.0160 (-179.13% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -189.92%
+- Per-trade Sharpe-like ratio: -9.39
+- Biggest fall in value from finished trades: 19.2%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (12 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -69,41 +69,39 @@ Last run: 2026-12-08 12:40 UTC. The bot has run 832 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.1753, leaving -$0.2116 locked in.
-- Each coin also needs a refundable deposit of about $0.1232 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1227 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +4.82% since the buy, spent $0.0099, paper profit or loss -$0.0008, quality score 55.56/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
-- Buffett: price +1857.76% since the buy, spent $0.0096, paper profit or loss -$0.0096, quality score 22.05/100 (selling is being retried) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
+- PCB: price +4.85% since the buy, spent $0.0099, paper profit or loss -$0.0008, quality score 55.45/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- Buffett: price +1857.76% since the buy, spent $0.0096, paper profit or loss -$0.0096, quality score 22.04/100 (selling is being retried) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- NEX Ai: quality score 82.79/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - W3Ym8SVeGMoeRGMKC8P3LDrZE9RQkVMYaqXWYTXasGV
-- 梁杰财: quality score 79.72/100. Why not bought yet: quality score 79.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CuNWeXnprj1kE1njv5XXnYv8V4ke6aFeyK5nCQP9srwz
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
 - Monkeypox: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EntVFCpvvVkYhRbnHcbeKLfoyivKJi9nG7ALLQCNNT8
-- Monkeypox: quality score 73.52/100. Why not bought yet: quality score 73.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BXxzP71vuNNS8zFnXRE2LT2aDcnFNqpcd7VHXPt3cvH
-- Roth: quality score 72.09/100. Why not bought yet: quality score 72.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fu4Xg8mFuh6iMY3mBJ2g5KQBPumQfBHz63KJdd9G3uSt
-- ALM: quality score 66.79/100. Why not bought yet: quality score 66.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ABeMoQ7iTccBgirD1g4zVUkw5CrWC3uhBf13MbXLVthZ
+- Monkeypox: quality score 73.99/100. Why not bought yet: quality score 73.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BXxzP71vuNNS8zFnXRE2LT2aDcnFNqpcd7VHXPt3cvH
+- Roth: quality score 73.36/100. Why not bought yet: quality score 73.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fu4Xg8mFuh6iMY3mBJ2g5KQBPumQfBHz63KJdd9G3uSt
+- ALM: quality score 66.61/100. Why not bought yet: quality score 66.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ABeMoQ7iTccBgirD1g4zVUkw5CrWC3uhBf13MbXLVthZ
 
-## What happened this run (run number 832)
-- New coins found: 22
+## What happened this run (run number 833)
+- New coins found: 26
 - COULD NOT SELL (practice) Buffett: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING PCB: keeping it: +4.82% since the buy, quality score 55.56/100
-- WATCHING NEX Ai: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-12.47% in the last 5 minutes)
-- WATCHING Monkeypox: quality score 73.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 梁杰财: quality score 79.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.02
+- HOLDING PCB: keeping it: +4.85% since the buy, quality score 55.45/100
+- WATCHING Monkeypox: quality score 73.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING Monkeypox: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Roth: quality score 72.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+33.99
-- WATCHING ALM: quality score 66.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Roth: quality score 73.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING ALM: quality score 66.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW Mayhem: too little money in the pool (liquidity): $6,130, the bot needs at least $8,000
 - SKIPPED FOR NOW WEIRDCAT: too little trading in the last hour (volume): $0.7816, the bot needs at least $2,000
-- SKIPPED FOR NOW SHRINC: too little money in the pool (liquidity): $5,740, the bot needs at least $8,000
-- SKIPPED FOR NOW $LOAD: too little money in the pool (liquidity): $7,378, the bot needs at least $8,000
+- SKIPPED FOR NOW SHRINC: too little money in the pool (liquidity): $5,718, the bot needs at least $8,000
+- SKIPPED FOR NOW $LOAD: too little money in the pool (liquidity): $7,348, the bot needs at least $8,000
 - SKIPPED FOR NOW mmrich: too little trading in the last hour (volume): $62.94, the bot needs at least $2,000
 - SKIPPED FOR NOW 100001: too little trading in the last hour (volume): $984.85, the bot needs at least $2,000
-- REJECTED FOR GOOD CUIN: money in the pool (liquidity) is down 48% from its recent high
+- REJECTED FOR GOOD NEX Ai: 10 wallets hold 68.5% of all coins (limit 45%)
+- REJECTED FOR GOOD 梁杰财: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD FMUSK: 10 wallets hold 82.9% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
