@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 20:30 UTC. The bot has run 926 times so far.
+Last run: 2026-12-08 20:35 UTC. The bot has run 927 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9490**. You started with $1.00, so that is -5.10%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 14 trades finished so far: **3 won, 11 lost**. Profit or loss locked in: -$0.0498.
-- This run found **38 new coins** and made 15 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (7); money drained out of the pool (liquidity) (2); quality score too low (1).
+- This run found **34 new coins** and made 14 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (7); quality score too low (1); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 14 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,8 +39,8 @@ Last run: 2026-12-08 20:30 UTC. The bot has run 926 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-178.95% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -188.73%
+- Expectancy (average result per trade): -$0.0160 (-178.90% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -188.68%
 - Per-trade Sharpe-like ratio: -9.59
 - Biggest fall in value from finished trades: 22.4%
 - Checks that must all pass before the strategy counts as proven:
@@ -77,32 +77,30 @@ Last run: 2026-12-08 20:30 UTC. The bot has run 926 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +12.86% since the buy, spent $0.0099, paper profit or loss -$0.0001, quality score 54.62/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- PCB: price +12.81% since the buy, spent $0.0099, paper profit or loss -$0.0001, quality score 54.55/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 - Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 55.1/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- Poppy: quality score 81.88/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6Xb1dNk7LmRUscqZpTjS2MSSzja27yfDRVZknMXDni3c
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - 梁杰财: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BUgkjG5rdy5JokpbJcZxY9fnCxC9v8tCzpxTWEitdZWT
-- ACR: quality score 78.82/100. Why not bought yet: quality score 78.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fy5DtiPvzTmzD8K3wqeYvbdVeZe5x3sNmauy7Bmx44d2
+- ACR: quality score 78.67/100. Why not bought yet: quality score 78.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fy5DtiPvzTmzD8K3wqeYvbdVeZe5x3sNmauy7Bmx44d2
 
-## What happened this run (run number 926)
-- New coins found: 38
-- HOLDING PCB: keeping it: +12.86% since the buy, quality score 54.62/100
+## What happened this run (run number 927)
+- New coins found: 34
+- HOLDING PCB: keeping it: +12.81% since the buy, quality score 54.55/100
 - HOLDING Olive: keeping it: +0.00% since the buy, quality score 55.1/100
-- WATCHING Poppy: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-7.01% in the last 5 minutes); price already rose a lot in the last hour (+155.48%), so it i
-- WATCHING ACR: quality score 78.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 梁杰财: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.63% i
+- WATCHING ACR: quality score 78.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 梁杰财: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
 - SKIPPED FOR NOW Poppy: too little money in the pool (liquidity): $5,648, the bot needs at least $8,000
-- SKIPPED FOR NOW SHRINCS: too little money in the pool (liquidity): $5,434, the bot needs at least $8,000
+- SKIPPED FOR NOW SHRINCS: too little money in the pool (liquidity): $5,345, the bot needs at least $8,000
 - SKIPPED FOR NOW $CAT: too little money in the pool (liquidity): $6,385, the bot needs at least $8,000
 - SKIPPED FOR NOW Fatmaxxer: too little money in the pool (liquidity): $5,261, the bot needs at least $8,000
 - SKIPPED FOR NOW CELCAT: too little money in the pool (liquidity): $7,123, the bot needs at least $8,000
-- SKIPPED FOR NOW QRL: quality score 61.62/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QRL: quality score 57.17/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW TI: too little money in the pool (liquidity): $6,750, the bot needs at least $8,000
 - SKIPPED FOR NOW don: too little money in the pool (liquidity): $5,564, the bot needs at least $8,000
-- REJECTED FOR GOOD SATOSHI: money in the pool (liquidity) is down 89% from its recent high
-- REJECTED FOR GOOD GIFTS: 10 wallets hold 47.3% of all coins (limit 45%); money in the pool (liquidity) is down 31% from its recent high
+- REJECTED FOR GOOD Poppy: 10 wallets hold 69.5% of all coins (limit 45%)
+- REJECTED FOR GOOD Optimus: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
