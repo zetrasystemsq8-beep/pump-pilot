@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 06:10 UTC. The bot has run 753 times so far.
+Last run: 2026-12-08 06:15 UTC. The bot has run 754 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9628**. You started with $1.00, so that is -3.72%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 12 trades finished so far: **3 won, 9 lost**. Profit or loss locked in: -$0.0360.
-- This run found **32 new coins** and made 13 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (4); quality score too low (2).
+- This run found **35 new coins** and made 14 decisions: 0 bought, 0 sold, 5 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (4); quality score too low (2); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -40,7 +40,7 @@ Last run: 2026-12-08 06:10 UTC. The bot has run 753 times so far.
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
 - Expectancy (average result per trade): -$0.0160 (-178.49% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -189.21%
+- Cautious estimate of that average (95% sure it is at least this): -189.20%
 - Per-trade Sharpe-like ratio: -9.43
 - Biggest fall in value from finished trades: 19.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -78,29 +78,29 @@ Last run: 2026-12-08 06:10 UTC. The bot has run 753 times so far.
 - PCB: price +0.69% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 58.85/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- treeusk: quality score 80.2/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6nPyA3DHr5nrjNb6b59Xm4wTHooEmX8CXwVB7deG45Ww
-- BitJesus: quality score 79.7/100. Why not bought yet: quality score 79.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2mkYj7DjFw4BB6JXpYReFeaCAfC8sHhNFCoDNbvCjnWy
-- WIRE: quality score 75.41/100. Why not bought yet: quality score 75.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - B16Wu9KFgNDKf18dx4hHewwb8m67KdXxs9Ni42XTW1xz
-- FYRO: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8S6j1tU3eJ9B4hmNch9vCspYpNCM1wyAso6cp8gKcrcJ
-- Buffett: quality score 69.35/100. Why not bought yet: quality score 69.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
-- QC: quality score 65.95/100. Why not bought yet: quality score 65.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4wAk3Fy4VYjBJFuMKqKVK5u1ucPDzy3gbzx645UcVriX
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- treeusk: quality score 81.95/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6nPyA3DHr5nrjNb6b59Xm4wTHooEmX8CXwVB7deG45Ww
+- BitJesus: quality score 80.1/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 2mkYj7DjFw4BB6JXpYReFeaCAfC8sHhNFCoDNbvCjnWy
+- GTA 7 VII: quality score 78.13/100. Why not bought yet: quality score 78.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9NndW1y9n49gvsZb6eXRhK3WiS6mbgd9c8WQtn2neaxD
+- Buffett: quality score 70.22/100. Why not bought yet: quality score 70.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
+- QC: quality score 65.96/100. Why not bought yet: quality score 65.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4wAk3Fy4VYjBJFuMKqKVK5u1ucPDzy3gbzx645UcVriX
 
-## What happened this run (run number 753)
-- New coins found: 32
+## What happened this run (run number 754)
+- New coins found: 35
 - HOLDING PCB: keeping it: +0.69% since the buy, quality score 58.85/100
-- WATCHING FYRO: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Buffett: quality score 69.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING QC: quality score 65.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING BitJesus: quality score 79.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Buffett: quality score 70.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING QC: quality score 65.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING BitJesus: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING treeusk: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING WIRE: quality score 75.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.32
+- WATCHING GTA 7 VII: quality score 78.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW Animates: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GT$$$$$AA: too little trading in the last hour (volume): $5.94, the bot needs at least $2,000
 - SKIPPED FOR NOW ALM: quality score 57.45/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Gold: quality score 58.94/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Gold: quality score 61.23/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW LIANG: too little trading in the last hour (volume): $671.58, the bot needs at least $2,000
+- REJECTED FOR GOOD FYRO: 10 wallets hold 94.2% of all coins (limit 45%)
+- REJECTED FOR GOOD WIRE: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
