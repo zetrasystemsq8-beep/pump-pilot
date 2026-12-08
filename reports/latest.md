@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-08 11:05 UTC. The bot has run 813 times so far.
+Last run: 2026-12-08 11:10 UTC. The bot has run 814 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9532**. You started with $1.00, so that is -4.68%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 12 trades finished so far: **3 won, 9 lost**. Profit or loss locked in: -$0.0363.
-- This run found **32 new coins** and made 9 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (2); a few wallets own too much (2); too few buyers (1).
+- This run found **31 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (2); too little money in the pool (liquidity) (2); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 12 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,10 +39,10 @@ Last run: 2026-12-08 11:05 UTC. The bot has run 813 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-179.16% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -189.95%
+- Expectancy (average result per trade): -$0.0160 (-179.15% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -189.94%
 - Per-trade Sharpe-like ratio: -9.39
-- Biggest fall in value from finished trades: 19.3%
+- Biggest fall in value from finished trades: 19.2%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (12 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -75,24 +75,26 @@ Last run: 2026-12-08 11:05 UTC. The bot has run 813 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- PCB: price +3.09% since the buy, spent $0.0099, paper profit or loss -$0.0009, quality score 55.91/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
-- Buffett: price +1857.76% since the buy, spent $0.0096, paper profit or loss -$0.0096, quality score 22.24/100 (selling is being retried) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
+- PCB: price +3.13% since the buy, spent $0.0099, paper profit or loss -$0.0009, quality score 55.87/100 - ALTrUMCwTn8WggDKRxRaAaJu9sqpYeWEKh8Qrw2pump
+- Buffett: price +1857.76% since the buy, spent $0.0096, paper profit or loss -$0.0096, quality score 22.23/100 (selling is being retried) - 9JhXc7RrRnqFk537mkX4BGK5u42hD6ZiXnBaBGxofjZf
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
 - XEF: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5sMcPYcb9KhLhesXrSsxn4BEE6hHpPq6R3w1QchF1tjV
+- CaiLiangji: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AVrfMUB9VifkicELXNRQeKCqugGCHYnMR1CJjoLRUqvZ
 
-## What happened this run (run number 813)
-- New coins found: 32
+## What happened this run (run number 814)
+- New coins found: 31
 - COULD NOT SELL (practice) Buffett: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING PCB: keeping it: +3.09% since the buy, quality score 55.91/100
+- HOLDING PCB: keeping it: +3.13% since the buy, quality score 55.87/100
 - WATCHING XEF: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING CaiLiangji: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW ALM: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW maddog: too little trading in the last hour (volume): $995.89, the bot needs at least $2,000
 - SKIPPED FOR NOW ABR: too few different buyers in the last hour: 13, the bot needs at least 20
-- SKIPPED FOR NOW LEADER: too little money in the pool (liquidity): $4,539, the bot needs at least $8,000
-- REJECTED FOR GOOD Duckcat: 10 wallets hold 89.7% of all coins (limit 45%)
-- REJECTED FOR GOOD Callout: 10 wallets hold 94.2% of all coins (limit 45%)
+- SKIPPED FOR NOW LEADER: too little money in the pool (liquidity): $4,533, the bot needs at least $8,000
+- SKIPPED FOR NOW Mayhem: too little money in the pool (liquidity): $6,103, the bot needs at least $8,000
+- REJECTED FOR GOOD BitJesus: 10 wallets hold 92.8% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
