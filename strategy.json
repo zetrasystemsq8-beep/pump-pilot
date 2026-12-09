@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796845225376,
+ "updatedAt": 1796845526859,
  "settings": {
   "initialBalanceUsd": 1,
   "seed": "pumppilot",
@@ -51,11 +51,11 @@
    "useGoPlus": true,
    "useRugCheck": false,
    "useGeckoTokenInfo": true,
-   "maxGoPlusPerCycle": 12,
+   "maxGoPlusPerCycle": 8,
    "maxRugCheckPerCycle": 12,
    "maxGeckoInfoPerCycle": 2,
    "ttlMinutes": 30,
-   "retryIncompleteMinutes": 5,
+   "retryIncompleteMinutes": 10,
    "maxAgeForEntryMinutes": 45
   },
   "scoring": {
@@ -116,9 +116,10 @@
    "minObservations": 2,
    "minObservationGapMinutes": 3,
    "minPriceChangeM5Pct": -6,
-   "maxPriceChangeM5Pct": 20,
+   "maxPriceChangeM5Pct": 10,
    "minPriceChangeH1Pct": -10,
-   "maxPriceChangeH1Pct": 150,
+   "maxPriceChangeH1Pct": 60,
+   "maxAboveRecentLowPct": 40,
    "maxPriceJumpSinceLastCheckPct": 25
   },
   "sizing": {
@@ -183,22 +184,26 @@
    "geckoterminal": {
     "baseUrl": "https://api.geckoterminal.com/api/v2",
     "requestsPerMinute": 5,
-    "maxRequestsPerRun": 5
+    "maxRequestsPerRun": 5,
+    "minGapMs": 0
    },
    "dexscreener": {
     "baseUrl": "https://api.dexscreener.com",
     "requestsPerMinute": 50,
-    "maxRequestsPerRun": 8
+    "maxRequestsPerRun": 8,
+    "minGapMs": 0
    },
    "goplus": {
     "baseUrl": "https://api.gopluslabs.io",
-    "requestsPerMinute": 20,
-    "maxRequestsPerRun": 12
+    "requestsPerMinute": 15,
+    "maxRequestsPerRun": 8,
+    "minGapMs": 1500
    },
    "rugcheck": {
     "baseUrl": "https://api.rugcheck.xyz",
     "requestsPerMinute": 12,
-    "maxRequestsPerRun": 12
+    "maxRequestsPerRun": 12,
+    "minGapMs": 1500
    }
   },
   "telegram": {
