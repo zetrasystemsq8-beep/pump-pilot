@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 04:15 UTC. The bot has run 1020 times so far.
+Last run: 2026-12-09 04:20 UTC. The bot has run 1021 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9405**. You started with $1.00, so that is -5.95%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 17 trades finished so far: **4 won, 13 lost**. Profit or loss locked in: -$0.0585.
-- This run found **39 new coins** and made 6 decisions: 0 bought, 0 sold, 0 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (2); too little money in the pool (liquidity) (1); quality score too low (1).
+- This run found **36 new coins** and made 8 decisions: 0 bought, 0 sold, 0 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (2); money drained out of the pool (liquidity) (2); too little money in the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 17 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,8 +39,8 @@ Last run: 2026-12-09 04:15 UTC. The bot has run 1020 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0157
-- Expectancy (average result per trade): -$0.0157 (-175.53% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.68%
+- Expectancy (average result per trade): -$0.0157 (-175.51% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.66%
 - Per-trade Sharpe-like ratio: -7.48
 - Biggest fall in value from finished trades: 26.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -78,20 +78,22 @@ Last run: 2026-12-09 04:15 UTC. The bot has run 1020 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.55/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
+- Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.54/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - empty
 
-## What happened this run (run number 1020)
-- New coins found: 39
-- HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.55/100
+## What happened this run (run number 1021)
+- New coins found: 36
+- HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.54/100
 - SKIPPED FOR NOW ELIZABETH: too little money in the pool (liquidity): $7,915, the bot needs at least $8,000
-- SKIPPED FOR NOW Saturn: quality score 62.63/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Saturn: quality score 63.34/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW pruple: too little trading in the last hour (volume): $376.77, the bot needs at least $2,000
 - SKIPPED FOR NOW lptp: too little trading in the last hour (volume): $899.37, the bot needs at least $2,000
 - SKIPPED FOR NOW CATE: too few different buyers in the last hour: 9, the bot needs at least 20
+- REJECTED FOR GOOD Clownflare: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD mmrich: money in the pool (liquidity) is down 53% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
