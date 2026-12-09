@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 20:35 UTC. The bot has run 1218 times so far.
+Last run: 2026-12-09 20:40 UTC. The bot has run 1219 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9384**. You started with $1.00, so that is -6.16%.
@@ -79,7 +79,7 @@ Last run: 2026-12-09 20:35 UTC. The bot has run 1218 times so far.
 
 ## Coins held right now
 - TOWN: price +45.93% since the buy, spent $0.0086, paper profit or loss $0.0024, quality score 83.64/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
-- NOAF: price +11.92% since the buy, spent $0.0105, paper profit or loss -$0.0001, quality score 59.13/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
+- NOAF: price +11.92% since the buy, spent $0.0105, paper profit or loss -$0.0001, quality score 59.12/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
 
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
@@ -87,10 +87,10 @@ Last run: 2026-12-09 20:35 UTC. The bot has run 1218 times so far.
 - SANTAHAT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CqA4XvqChFQJoYb71spBLXS92sT4Y51TNe4koWdf7xf
 - STRN: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - LdugcARWCHopEoXSn11eTzgYhP8LsSz7rQdV5QG5M7v
 
-## What happened this run (run number 1218)
+## What happened this run (run number 1219)
 - New coins found: 3
 - HOLDING TOWN: keeping it: +45.93% since the buy, quality score 83.64/100
-- HOLDING NOAF: keeping it: +11.92% since the buy, quality score 59.13/100
+- HOLDING NOAF: keeping it: +11.92% since the buy, quality score 59.12/100
 - WATCHING QRL: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 66% above 
 - WATCHING SANTAHAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING STRN: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
@@ -109,7 +109,7 @@ Last run: 2026-12-09 20:35 UTC. The bot has run 1218 times so far.
 - SKIPPED FOR NOW JUMP: too little money in the pool (liquidity): $2,719, the bot needs at least $8,000
 - SKIPPED FOR NOW Millie: too little money in the pool (liquidity): $1,463, the bot needs at least $8,000
 - SKIPPED FOR NOW OTTER: too little money in the pool (liquidity): $1,728, the bot needs at least $8,000
-- SKIPPED FOR NOW PUMBA: too little money in the pool (liquidity): $1,459, the bot needs at least $8,000
+- SKIPPED FOR NOW PUMBA: too little money in the pool (liquidity): $1,458, the bot needs at least $8,000
 - SKIPPED FOR NOW Shitcoin: too little money in the pool (liquidity): $9.57, the bot needs at least $8,000
 
 ## Words explained
