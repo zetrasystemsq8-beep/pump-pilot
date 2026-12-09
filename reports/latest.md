@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 19:55 UTC. The bot has run 1210 times so far.
+Last run: 2026-12-09 20:00 UTC. The bot has run 1211 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9384**. You started with $1.00, so that is -6.16%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 20 trades finished so far: **4 won, 16 lost**. Profit or loss locked in: -$0.0639.
-- This run found **1 new coin** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too little money in the pool (liquidity) (1).
-- **No problems** were reported this run.
+- This run found **0 new coins** and made 15 decisions: 0 bought, 0 sold, 4 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); quality score too low (2).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 20 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -78,31 +78,36 @@ Last run: 2026-12-09 19:55 UTC. The bot has run 1210 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- TOWN: price +45.93% since the buy, spent $0.0086, paper profit or loss $0.0024, quality score 83.88/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
-- NOAF: price +12.17% since the buy, spent $0.0105, paper profit or loss -$0.0001, quality score 59.67/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
+- TOWN: price +45.93% since the buy, spent $0.0086, paper profit or loss $0.0024, quality score 83.87/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- NOAF: price +12.17% since the buy, spent $0.0105, paper profit or loss -$0.0001, quality score 59.2/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
 - QRL: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FYfPGYJ5va48aEq5vvaAHHMsjgmoE7XB7tQJue6ixXkL
 - pumpmas: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ES1B5KfroUY54t2m5De4ga8izv5Pvc1CmutZ7FBYesR8
 - SANTAHAT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CqA4XvqChFQJoYb71spBLXS92sT4Y51TNe4koWdf7xf
 - STRN: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - LdugcARWCHopEoXSn11eTzgYhP8LsSz7rQdV5QG5M7v
 
-## What happened this run (run number 1210)
-- New coins found: 1
-- HOLDING TOWN: keeping it: +45.93% since the buy, quality score 83.88/100
-- HOLDING NOAF: keeping it: +12.17% since the buy, quality score 59.67/100
+## What happened this run (run number 1211)
+- New coins found: 0
+- HOLDING TOWN: keeping it: +45.93% since the buy, quality score 83.87/100
+- HOLDING NOAF: keeping it: +12.17% since the buy, quality score 59.2/100
 - WATCHING QRL: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 65% above 
 - WATCHING pumpmas: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
 - WATCHING SANTAHAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING STRN: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW SAH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NANINOEL: too little trading in the last hour (volume): $1,006, the bot needs at least $2,000
-- SKIPPED FOR NOW TRUTH: too little money in the pool (liquidity): $6,097, the bot needs at least $8,000
+- SKIPPED FOR NOW TRUTH: too little money in the pool (liquidity): $6,090, the bot needs at least $8,000
 - SKIPPED FOR NOW TWO: quality score 63.91/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW cashcow: quality score 60.76/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW $BISCUIT: too little trading in the last hour (volume): $1,859, the bot needs at least $2,000
-- REJECTED FOR GOOD McAfee: money in the pool (liquidity) is down 51% from its recent high
+- SKIPPED FOR NOW MCAFEE: too little money in the pool (liquidity): $2,505, the bot needs at least $8,000
+- REJECTED FOR GOOD Jesus: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD $CAT: money in the pool (liquidity) is down 67% from its recent high
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
