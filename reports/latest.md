@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 03:15 UTC. The bot has run 1008 times so far.
+Last run: 2026-12-09 03:20 UTC. The bot has run 1009 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9450**. You started with $1.00, so that is -5.50%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 16 trades finished so far: **4 won, 12 lost**. Profit or loss locked in: -$0.0539.
-- This run found **38 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
+- This run found **24 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); quality score too low (1).
 - **No problems** were reported this run.
 - **Too early to judge: 16 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-09 03:15 UTC. The bot has run 1008 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 16 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.2492 over 16 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0536. Those extra fees alone cost $0.1956, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.2489 over 16 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0536. Those extra fees alone cost $0.1953, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0156
-- Expectancy (average result per trade): -$0.0156 (-172.94% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.22%
+- Expectancy (average result per trade): -$0.0156 (-172.75% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -184.01%
 - Per-trade Sharpe-like ratio: -7.52
 - Biggest fall in value from finished trades: 24.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,33 +72,31 @@ Last run: 2026-12-09 03:15 UTC. The bot has run 1008 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2111, leaving -$0.2651 locked in.
-- Each coin also needs a refundable deposit of about $0.1209 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1207 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.66/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
+- Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.65/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- PQC: quality score 79.91/100. Why not bought yet: quality score 79.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - oNCeZHEA5Whe98F7BcVboxg79pizvFKQB6KVER8aKJm
-- XMAS: quality score 77.82/100. Why not bought yet: quality score 77.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Uk2BVjZ139XwTm6F9qay7KJDGchUNpiC76ihVwPh6dy
-- CATE: quality score 75.21/100. Why not bought yet: quality score 75.21/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - BSfG8sm4Cb9NnHoV2KyNeqD84rd8YbaX1c2tc9dVXx9C
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- XMAS: quality score 80.35/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8Uk2BVjZ139XwTm6F9qay7KJDGchUNpiC76ihVwPh6dy
+- CATE: quality score 75.26/100. Why not bought yet: quality score 75.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - BSfG8sm4Cb9NnHoV2KyNeqD84rd8YbaX1c2tc9dVXx9C
 
-## What happened this run (run number 1008)
-- New coins found: 38
-- HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.66/100
-- WATCHING CATE: quality score 75.21/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+900.35%), so it is probably too late
-- WATCHING PQC: quality score 79.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.46
-- WATCHING XMAS: quality score 77.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 1009)
+- New coins found: 24
+- HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.65/100
+- WATCHING CATE: quality score 75.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+502.84%), so it is probably too late
+- WATCHING XMAS: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+29.10% in 5 minutes), and the bot does not chase sudden jumps; price jumped since the last check
 - SKIPPED FOR NOW SATOSHI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MAGA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GETPAID: too little money in the pool (liquidity): $5,797, the bot needs at least $8,000
-- SKIPPED FOR NOW ELIZABETH: too little money in the pool (liquidity): $7,857, the bot needs at least $8,000
-- SKIPPED FOR NOW PussPuss: too little money in the pool (liquidity): $6,172, the bot needs at least $8,000
-- SKIPPED FOR NOW BITCAT: quality score 47.45/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD CLAVICULAR: money in the pool (liquidity) is down 95% from its recent high
+- SKIPPED FOR NOW ELIZABETH: too little money in the pool (liquidity): $7,848, the bot needs at least $8,000
+- SKIPPED FOR NOW PussPuss: too little money in the pool (liquidity): $6,165, the bot needs at least $8,000
+- SKIPPED FOR NOW BITCAT: quality score 49.28/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD PQC: 10 wallets hold 72.2% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
