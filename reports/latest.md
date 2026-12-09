@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 10:50 UTC. The bot has run 1100 times so far.
+Last run: 2026-12-09 10:55 UTC. The bot has run 1101 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9374**. You started with $1.00, so that is -6.26%.
 - The bot is **not holding any coins** right now.
 - 19 trades finished so far: **4 won, 15 lost**. Profit or loss locked in: -$0.0626.
-- This run found **35 new coins** and made 8 decisions: 0 bought, 0 sold, 3 on the watch list, 5 said no.
-- The most common reasons for saying no: quality score too low (4); a few wallets own too much (1).
+- This run found **34 new coins** and made 8 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
+- The most common reasons for saying no: quality score too low (4); money drained out of the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -81,21 +81,20 @@ Last run: 2026-12-09 10:50 UTC. The bot has run 1100 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- GTA6: quality score 71.5/100. Why not bought yet: quality score 71.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - NTqPv2XUKr4QmR4L25NxEiSUbzpFciJFGCmGfvwxkpv
-- COSTB: quality score 71.5/100. Why not bought yet: quality score 71.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - EvrNT7CKug5o7FtcH18GLZWMa6mriAo5H8NgY4SaJJ86
-- XDC NET: quality score 67.13/100. Why not bought yet: quality score 67.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - UgXfHWwqWBpfGbfamLpU6gErSGcw5dbfhprbrERpump
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- GTA6: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - NTqPv2XUKr4QmR4L25NxEiSUbzpFciJFGCmGfvwxkpv
+- XDC NET: quality score 66.98/100. Why not bought yet: quality score 66.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - UgXfHWwqWBpfGbfamLpU6gErSGcw5dbfhprbrERpump
 
-## What happened this run (run number 1100)
-- New coins found: 35
-- WATCHING XDC NET: quality score 67.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%)
-- WATCHING GTA6: quality score 71.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING COSTB: quality score 71.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW SPCX: quality score 54.19/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW oi: quality score 64.14/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ETCHY: quality score 60.45/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW NVDAx: quality score 57.78/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Arkash: 10 wallets hold 76.3% of all coins (limit 45%)
+## What happened this run (run number 1101)
+- New coins found: 34
+- WATCHING XDC NET: quality score 66.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%)
+- WATCHING GTA6: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW SPCX: quality score 51.21/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ETCHY: quality score 62.39/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NVDAx: quality score 59.76/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ZenoCoin: quality score 48.98/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD oi: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD COSTB: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
