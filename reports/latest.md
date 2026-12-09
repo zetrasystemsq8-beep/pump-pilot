@@ -2,24 +2,24 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 17:15 UTC. The bot has run 1177 times so far.
+Last run: 2026-12-09 17:20 UTC. The bot has run 1178 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9378**. You started with $1.00, so that is -6.22%.
+- Your pretend money is **$0.9377**. You started with $1.00, so that is -6.23%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 20 trades finished so far: **4 won, 16 lost**. Profit or loss locked in: -$0.0639.
-- This run found **32 new coins** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 7 said no.
-- The most common reasons for saying no: quality score too low (3); money drained out of the pool (liquidity) (2); too little trading (volume) (1).
+- This run found **38 new coins** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 7 said no.
+- The most common reasons for saying no: quality score too low (3); too little trading (volume) (2); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 20 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9378 (-6.22%)
+- Total value if everything were sold now: $0.9377 (-6.23%)
 - Cash: $0.9170. The bot may spend $0.4170 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 20.
 - Books check: start $1.00 plus locked-in result -$0.0639 should equal cash $0.9170 plus $0.0190 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0221 at today's prices, about $0.0208 after the cost of selling.
+- Value of the coins held: $0.0220 at today's prices, about $0.0207 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0639
@@ -29,18 +29,18 @@ Last run: 2026-12-09 17:15 UTC. The bot has run 1177 times so far.
 - Average result per finished trade: -35.17%
 - Biggest fall from the highest value: 7.22%
 - Trades that failed to go through: 7
-- Best coin: TOWN +24.50% (still held, not locked in)
+- Best coin: TOWN +23.89% (still held, not locked in)
 - Worst coin: Buffett -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 20 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3251 over 20 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0636. Those extra fees alone cost $0.2615, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3245 over 20 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0636. Those extra fees alone cost $0.2609, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0163 (-182.67% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -197.51%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0162
+- Expectancy (average result per trade): -$0.0162 (-182.31% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -197.12%
 - Per-trade Sharpe-like ratio: -5.39
 - Biggest fall in value from finished trades: 32.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,37 +72,37 @@ Last run: 2026-12-09 17:15 UTC. The bot has run 1177 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2717, leaving -$0.3356 locked in.
-- Each coin also needs a refundable deposit of about $0.1270 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1267 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- TOWN: price +41.66% since the buy, spent $0.0086, paper profit or loss $0.0021, quality score 85.08/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
-- NOAF: price +9.55% since the buy, spent $0.0105, paper profit or loss -$0.0004, quality score 57.96/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
+- TOWN: price +40.98% since the buy, spent $0.0086, paper profit or loss $0.0020, quality score 84.69/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- NOAF: price +9.29% since the buy, spent $0.0105, paper profit or loss -$0.0004, quality score 58.41/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Underwear: quality score 81.69/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7uDP4KQaCFxVR4NZ64CLBtxxNeh1CRy9D4BuTMJynL7C
-- GORP: quality score 81.28/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CDJXroUAGy3nGpoqY1hpjHoifHweN3HhCsSjz3EVwJdv
-- LIANG: quality score 79.85/100. Why not bought yet: quality score 79.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Ge69bnXycXpk7WgLiUQeURLmy3JQkugU7SLWHvykk5Ay
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- GORP: quality score 82.75/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CDJXroUAGy3nGpoqY1hpjHoifHweN3HhCsSjz3EVwJdv
+- Underwear: quality score 80.64/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7uDP4KQaCFxVR4NZ64CLBtxxNeh1CRy9D4BuTMJynL7C
+- LIANG: quality score 79.54/100. Why not bought yet: quality score 79.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Ge69bnXycXpk7WgLiUQeURLmy3JQkugU7SLWHvykk5Ay
 - NO DEAL: quality score 78.86/100. Why not bought yet: quality score 78.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FGwHhvAQ6o44atm2v1xSZzfDK3JGw1KFKfpLYL5Zay5y
 
-## What happened this run (run number 1177)
-- New coins found: 32
-- HOLDING TOWN: keeping it: +41.66% since the buy, quality score 85.08/100
-- HOLDING NOAF: keeping it: +9.55% since the buy, quality score 57.96/100
-- WATCHING LIANG: quality score 79.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Underwear: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+192.36%), so it is probably too late
+## What happened this run (run number 1178)
+- New coins found: 38
+- HOLDING TOWN: keeping it: +40.98% since the buy, quality score 84.69/100
+- HOLDING NOAF: keeping it: +9.29% since the buy, quality score 58.41/100
+- WATCHING LIANG: quality score 79.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Underwear: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+234.32%), so it is probably too late
 - WATCHING NO DEAL: quality score 78.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
 - WATCHING GORP: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW ALM: too little trading in the last hour (volume): $11.30, the bot needs at least $2,000
-- SKIPPED FOR NOW USOV: too few different buyers in the last hour: 18, the bot needs at least 20
-- SKIPPED FOR NOW NO DEAL: quality score 59.61/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Patchup: quality score 60.3/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW BUFDOG: quality score 62.27/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD JOSE: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD Rockstar: money in the pool (liquidity) is down 88% from its recent high
+- SKIPPED FOR NOW USOV: too little trading in the last hour (volume): $579.60, the bot needs at least $2,000
+- SKIPPED FOR NOW NO DEAL: quality score 53.54/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Patchup: quality score 60.14/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BUFDOG: quality score 63.91/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW orange man: too little money in the pool (liquidity): $7,394, the bot needs at least $8,000
+- REJECTED FOR GOOD Rockstar: the creator still holds 99.2% of all coins (limit 10%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
