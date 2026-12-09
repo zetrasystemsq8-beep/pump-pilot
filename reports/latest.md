@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 10:35 UTC. The bot has run 1097 times so far.
+Last run: 2026-12-09 10:40 UTC. The bot has run 1098 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9374**. You started with $1.00, so that is -6.26%.
 - The bot is **not holding any coins** right now.
 - 19 trades finished so far: **4 won, 15 lost**. Profit or loss locked in: -$0.0626.
-- This run found **35 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (3); too little money in the pool (liquidity) (2).
+- This run found **38 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
+- The most common reasons for saying no: quality score too low (4); too little trading (volume) (3); too little money in the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-09 10:35 UTC. The bot has run 1097 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3050 over 19 finished trades
+- Net result after realistic costs: -$0.3049 over 19 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.0623. Those extra fees alone cost $0.2426, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-180.90% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -195.58%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0160
+- Expectancy (average result per trade): -$0.0160 (-180.89% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -195.57%
 - Per-trade Sharpe-like ratio: -5.54
 - Biggest fall in value from finished trades: 30.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,26 +81,26 @@ Last run: 2026-12-09 10:35 UTC. The bot has run 1097 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Arkash: quality score 76.05/100. Why not bought yet: quality score 76.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FczLVbck8W7cqxyMqUQxnbWPVpE9QR9UApTGoLrmfZ3m
-- XDC NET: quality score 73.88/100. Why not bought yet: quality score 73.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - UgXfHWwqWBpfGbfamLpU6gErSGcw5dbfhprbrERpump
-- TWO: quality score 73.37/100. Why not bought yet: quality score 73.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BmxXfgy9KRSdSHNj7Zov4mK6894oMNnqou3wRspvt83T
-- Democat: quality score 72.99/100. Why not bought yet: quality score 72.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3nZuu7w7KrfExa5r5hcUwxpyAMWkB3fsaNzzFoey2ebq
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Arkash: quality score 77.4/100. Why not bought yet: quality score 77.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FczLVbck8W7cqxyMqUQxnbWPVpE9QR9UApTGoLrmfZ3m
+- XDC NET: quality score 73.86/100. Why not bought yet: quality score 73.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - UgXfHWwqWBpfGbfamLpU6gErSGcw5dbfhprbrERpump
+- TWO: quality score 73.36/100. Why not bought yet: quality score 73.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BmxXfgy9KRSdSHNj7Zov4mK6894oMNnqou3wRspvt83T
 
-## What happened this run (run number 1097)
-- New coins found: 35
-- WATCHING XDC NET: quality score 73.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%)
-- WATCHING TWO: quality score 73.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+35.77
-- WATCHING Democat: quality score 72.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.30
-- WATCHING Arkash: quality score 76.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+30.36
+## What happened this run (run number 1098)
+- New coins found: 38
+- WATCHING XDC NET: quality score 73.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%)
+- WATCHING TWO: quality score 73.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Arkash: quality score 77.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW PORKI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SPCX: quality score 52.64/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW $CCOW: too little money in the pool (liquidity): $6,475, the bot needs at least $8,000
-- SKIPPED FOR NOW oi: quality score 63.77/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SPCX: quality score 52.78/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW $CCOW: too little money in the pool (liquidity): $6,471, the bot needs at least $8,000
+- SKIPPED FOR NOW oi: quality score 64.52/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW $FIGHTS: too little trading in the last hour (volume): $262.19, the bot needs at least $2,000
-- SKIPPED FOR NOW JUMP: too little money in the pool (liquidity): $4,195, the bot needs at least $8,000
+- SKIPPED FOR NOW JUMP: too little money in the pool (liquidity): $4,189, the bot needs at least $8,000
 - SKIPPED FOR NOW $EKOTEK: too little trading in the last hour (volume): $420.41, the bot needs at least $2,000
-- SKIPPED FOR NOW ETCHY: quality score 53.18/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ETCHY: quality score 56.28/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NVDAx: quality score 53.03/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Democat: 10 wallets hold 94.0% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
