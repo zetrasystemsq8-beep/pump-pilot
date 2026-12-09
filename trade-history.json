@@ -1040,6 +1040,27 @@
    "reason": "stop-loss: the price fell 99.9% below the buy price; remaining value below the network fee",
    "realisedPnlUsd": -0.0104790272,
    "closed": true
+  },
+  {
+   "id": "c1229-sell-9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8",
+   "time": 1796851816592,
+   "side": "sell",
+   "status": "filled",
+   "mint": "9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8",
+   "symbol": "TOWN",
+   "reason": "take-profit level 1: the price is +50.82% above the buy price, so part is sold to lock in the gain",
+   "quantity": 1329.8055570616252,
+   "midPriceUsd": 0.000004534999440040136,
+   "fillPriceUsd": 0.0000044296238580588136,
+   "proceedsUsd": 0.0055067338,
+   "costBasisUsd": 0.0042781164,
+   "grossPnlUsd": 0.0020320775,
+   "realisedPnlUsd": 0.0012286174,
+   "platformFeeUsd": 0.0000736317,
+   "networkFeeUsd": 0.0003101729,
+   "slippageCostUsd": 0.000140129,
+   "partialFill": false,
+   "closed": false
   }
  ]
 }

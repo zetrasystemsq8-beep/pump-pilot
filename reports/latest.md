@@ -2,45 +2,45 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 21:25 UTC. The bot has run 1228 times so far.
+Last run: 2026-12-09 21:30 UTC. The bot has run 1229 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9283**. You started with $1.00, so that is -7.17%.
+- Your pretend money is **$0.9281**. You started with $1.00, so that is -7.19%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
-- 21 trades finished so far: **4 won, 17 lost**. Profit or loss locked in: -$0.0744.
-- This run found **34 new coins** and made 15 decisions: 0 bought, 0 sold, 0 on the watch list, 14 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (11); too little trading (volume) (3).
+- 21 trades finished so far: **4 won, 17 lost**. Profit or loss locked in: -$0.0732.
+- This run found **38 new coins** and made 14 decisions: 0 bought, 1 sold, 0 on the watch list, 13 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (10); too little trading (volume) (3).
 - **No problems** were reported this run.
 - **Too early to judge: 21 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9283 (-7.17%)
-- Cash: $0.9170. The bot may spend $0.4170 of it; $0.5000 is kept back as a safety reserve.
+- Total value if everything were sold now: $0.9281 (-7.19%)
+- Cash: $0.9225. The bot may spend $0.4225 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 21.
-- Books check: start $1.00 plus locked-in result -$0.0744 should equal cash $0.9170 plus $0.0086 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0120 at today's prices, about $0.0113 after the cost of selling.
+- Books check: start $1.00 plus locked-in result -$0.0732 should equal cash $0.9225 plus $0.0043 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0060 at today's prices, about $0.0055 after the cost of selling.
 
 ## How the trades went
-- Profit or loss locked in (after costs): -$0.0744
-- Profit or loss only on paper (coins not sold yet): $0.0027. This is not real profit until the coin is sold.
-- Costs paid so far: $0.0237 (platform fees $0.0039, network fees $0.0136, price slippage $0.0062)
+- Profit or loss locked in (after costs): -$0.0732
+- Profit or loss only on paper (coins not sold yet): $0.0012. This is not real profit until the coin is sold.
+- Costs paid so far: $0.0242 (platform fees $0.0040, network fees $0.0139, price slippage $0.0063)
 - Trades won / lost: 4 / 17 (19% won)
 - Average result per finished trade: -38.26%
 - Biggest fall from the highest value: 7.29%
 - Trades that failed to go through: 7
-- Best coin: TOWN +31.62% (still held, not locked in)
+- Best coin: TOWN +28.94% (still held, not locked in)
 - Worst coin: NOAF -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 21 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3406 over 21 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0741. Those extra fees alone cost $0.2665, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3409 over 21 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0741. Those extra fees alone cost $0.2667, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0162 (-180.88% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -195.10%
+- Expectancy (average result per trade): -$0.0162 (-181.03% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -195.27%
 - Per-trade Sharpe-like ratio: -5.44
 - Biggest fall in value from finished trades: 34.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -71,23 +71,22 @@ Last run: 2026-12-09 21:25 UTC. The bot has run 1228 times so far.
 - Next: bought with a quality score of 88.14/100 and $33,162 in the pool, held 10 minutes. Result -58.19% (-$0.0057). Highest price reached: +0.00% against the buy price. How it ended: stop-loss: the price fell 50.9% below the buy price
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.2717, leaving -$0.3461 locked in.
-- Each coin also needs a refundable deposit of about $0.1264 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3511 locked in.
+- Each coin also needs a refundable deposit of about $0.1265 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- TOWN: price +49.52% since the buy, spent $0.0086, paper profit or loss $0.0027, quality score 83.95/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- TOWN: price +50.82% since the buy, spent $0.0043, paper profit or loss $0.0012, quality score 84.54/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
 - empty
 
-## What happened this run (run number 1228)
-- New coins found: 34
-- HOLDING TOWN: keeping it: +49.52% since the buy, quality score 83.95/100
-- SKIPPED FOR NOW TRUTH: too little money in the pool (liquidity): $6,090, the bot needs at least $8,000
+## What happened this run (run number 1229)
+- New coins found: 38
+- SOLD (practice) TOWN: take-profit level 1: the price is +50.82% above the buy price, so part is sold to lock in the gain
 - SKIPPED FOR NOW TWO: too little trading in the last hour (volume): $0.0475, the bot needs at least $2,000
 - SKIPPED FOR NOW $BISCUIT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MCAFEE: too little money in the pool (liquidity): $2,505, the bot needs at least $8,000
