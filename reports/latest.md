@@ -2,28 +2,28 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 13:55 UTC. The bot has run 1137 times so far.
+Last run: 2026-12-09 14:00 UTC. The bot has run 1138 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9348**. You started with $1.00, so that is -6.52%.
+- Your pretend money is **$0.9347**. You started with $1.00, so that is -6.53%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 19 trades finished so far: **4 won, 15 lost**. Profit or loss locked in: -$0.0626.
-- This run found **34 new coins** and made 14 decisions: 0 bought, 0 sold, 6 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too few buyers (1); quality score too low (1).
+- This run found **25 new coins** and made 15 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (4); quality score too low (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9348 (-6.52%)
+- Total value if everything were sold now: $0.9347 (-6.53%)
 - Cash: $0.9088. The bot may spend $0.4088 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 3. Coins sold completely: 19.
 - Books check: start $1.00 plus locked-in result -$0.0626 should equal cash $0.9088 plus $0.0286 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0279 at today's prices, about $0.0261 after the cost of selling.
+- Value of the coins held: $0.0278 at today's prices, about $0.0260 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0626
-- Profit or loss only on paper (coins not sold yet): -$0.0025. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0026. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0230 (platform fees $0.0038, network fees $0.0133, price slippage $0.0059)
 - Trades won / lost: 4 / 15 (21% won)
 - Average result per finished trade: -36.29%
@@ -34,15 +34,15 @@ Last run: 2026-12-09 13:55 UTC. The bot has run 1137 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3115 over 19 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0623. Those extra fees alone cost $0.2492, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3111 over 19 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0623. Those extra fees alone cost $0.2488, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0164 (-184.82% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -199.90%
+- Expectancy (average result per trade): -$0.0164 (-184.57% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -199.63%
 - Per-trade Sharpe-like ratio: -5.51
-- Biggest fall in value from finished trades: 31.2%
+- Biggest fall in value from finished trades: 31.1%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (19 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,41 +72,42 @@ Last run: 2026-12-09 13:55 UTC. The bot has run 1137 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2655, leaving -$0.3281 locked in.
-- Each coin also needs a refundable deposit of about $0.1271 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1269 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
 - GTA6: price +0.00% since the buy, spent $0.0096, paper profit or loss -$0.0013, quality score 55.1/100 - NTqPv2XUKr4QmR4L25NxEiSUbzpFciJFGCmGfvwxkpv
-- TOWN: price +13.35% since the buy, spent $0.0086, paper profit or loss -$0.0001, quality score 83.44/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
-- NOAF: price +0.79% since the buy, spent $0.0105, paper profit or loss -$0.0012, quality score 59.06/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
+- TOWN: price +12.14% since the buy, spent $0.0086, paper profit or loss -$0.0002, quality score 82.73/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- NOAF: price +0.79% since the buy, spent $0.0105, paper profit or loss -$0.0012, quality score 58.99/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
 
 ## Watch list
 6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Christmas: quality score 81.51/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5stdeW4n2yYnTvY6RtCp3FSMjyUwU97KWC82vNJdFi5b
-- Xmas Cat: quality score 80.6/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - H2bsUTkZttBoX3peLMEVaTu8A7U8n1GcLeeKZjYbaTA3
+- Christmas: quality score 81.9/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5stdeW4n2yYnTvY6RtCp3FSMjyUwU97KWC82vNJdFi5b
+- UBF: quality score 79.75/100. Why not bought yet: quality score 79.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - TXNtQsRHDp2v39hNUbXQ8Dhn42wNg68zQ3NjJ8bpump
+- Xmas Cat: quality score 79.63/100. Why not bought yet: quality score 79.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - H2bsUTkZttBoX3peLMEVaTu8A7U8n1GcLeeKZjYbaTA3
 - Anthropic: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DsaMA7cNvHHgYdWrpw2FULb1VoNeivGyQ65pkyK6givD
-- LIANG: quality score 76.39/100. Why not bought yet: quality score 76.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4xvX9raat44sarmNJZDGS1DVHZTd8dSLgprDz3SdU3Lg
-- CLAWDE: quality score 75.64/100. Why not bought yet: quality score 75.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2eiCid9oxF96K5Q6YU8GNfmrKj96q66hnrpBV9MM8Scj
-- UBF: quality score 68.5/100. Why not bought yet: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - TXNtQsRHDp2v39hNUbXQ8Dhn42wNg68zQ3NjJ8bpump
+- LIANG: quality score 78.42/100. Why not bought yet: quality score 78.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4xvX9raat44sarmNJZDGS1DVHZTd8dSLgprDz3SdU3Lg
+- CLAWDE: quality score 77.4/100. Why not bought yet: quality score 77.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2eiCid9oxF96K5Q6YU8GNfmrKj96q66hnrpBV9MM8Scj
 
-## What happened this run (run number 1137)
-- New coins found: 34
+## What happened this run (run number 1138)
+- New coins found: 25
 - HOLDING GTA6: keeping it: +0.00% since the buy, quality score 55.1/100
-- HOLDING TOWN: keeping it: +13.35% since the buy, quality score 83.44/100
-- HOLDING NOAF: keeping it: +0.79% since the buy, quality score 59.06/100
-- WATCHING UBF: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING Christmas: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+199.67%), so it is probably too late
-- WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+236.11%), so it is probably too late
+- HOLDING TOWN: keeping it: +12.14% since the buy, quality score 82.73/100
+- HOLDING NOAF: keeping it: +0.79% since the buy, quality score 58.99/100
+- WATCHING UBF: quality score 79.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+1997.30%), so it is probably too late
+- WATCHING Christmas: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-6.17% in the last 5 minutes); price already rose a lot in the last hour (+183.87%), so it i
+- WATCHING Xmas Cat: quality score 79.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING Anthropic: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING CLAWDE: quality score 75.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING LIANG: quality score 76.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING CLAWDE: quality score 77.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+29.35%
+- WATCHING LIANG: quality score 78.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW TWO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GETPAID: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HDG: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW DOOROC: too few different buyers in the last hour: 8, the bot needs at least 20
-- SKIPPED FOR NOW MIM: quality score 57.27/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW DOOROC: too little trading in the last hour (volume): $0.6962, the bot needs at least $2,000
+- SKIPPED FOR NOW MIM: quality score 58.96/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Jesus: quality score 60.88/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
