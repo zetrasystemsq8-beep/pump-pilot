@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 21:15 UTC. The bot has run 1226 times so far.
+Last run: 2026-12-09 21:20 UTC. The bot has run 1227 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9282**. You started with $1.00, so that is -7.18%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 21 trades finished so far: **4 won, 17 lost**. Profit or loss locked in: -$0.0744.
-- This run found **1 new coin** and made 21 decisions: 0 bought, 0 sold, 2 on the watch list, 18 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (12); too little trading (volume) (4); quality score too low (2).
+- This run found **33 new coins** and made 21 decisions: 0 bought, 0 sold, 0 on the watch list, 20 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (11); money drained out of the pool (liquidity) (5); too little trading (volume) (4).
 - **No problems** were reported this run.
 - **Too early to judge: 21 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -23,24 +23,24 @@ Last run: 2026-12-09 21:15 UTC. The bot has run 1226 times so far.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0744
-- Profit or loss only on paper (coins not sold yet): $0.0026. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0027. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0237 (platform fees $0.0039, network fees $0.0136, price slippage $0.0062)
 - Trades won / lost: 4 / 17 (19% won)
 - Average result per finished trade: -38.26%
 - Biggest fall from the highest value: 7.29%
 - Trades that failed to go through: 7
-- Best coin: TOWN +30.90% (still held, not locked in)
+- Best coin: TOWN +31.01% (still held, not locked in)
 - Worst coin: NOAF -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 21 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3412 over 21 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0741. Those extra fees alone cost $0.2671, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3413 over 21 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0741. Those extra fees alone cost $0.2672, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0162 (-181.20% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -195.45%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0163
+- Expectancy (average result per trade): -$0.0163 (-181.26% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -195.51%
 - Per-trade Sharpe-like ratio: -5.44
 - Biggest fall in value from finished trades: 34.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -78,36 +78,35 @@ Last run: 2026-12-09 21:15 UTC. The bot has run 1226 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- TOWN: price +48.73% since the buy, spent $0.0086, paper profit or loss $0.0026, quality score 83.57/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- TOWN: price +48.86% since the buy, spent $0.0086, paper profit or loss $0.0027, quality score 83.72/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- SANTAHAT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CqA4XvqChFQJoYb71spBLXS92sT4Y51TNe4koWdf7xf
-- STRN: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - LdugcARWCHopEoXSn11eTzgYhP8LsSz7rQdV5QG5M7v
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- empty
 
-## What happened this run (run number 1226)
-- New coins found: 1
-- HOLDING TOWN: keeping it: +48.73% since the buy, quality score 83.57/100
-- WATCHING SANTAHAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING STRN: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 8037652% a
-- SKIPPED FOR NOW QRL: too little trading in the last hour (volume): $0.8216, the bot needs at least $2,000
+## What happened this run (run number 1227)
+- New coins found: 33
+- HOLDING TOWN: keeping it: +48.86% since the buy, quality score 83.72/100
 - SKIPPED FOR NOW NANINOEL: too little trading in the last hour (volume): $1,006, the bot needs at least $2,000
 - SKIPPED FOR NOW TRUTH: too little money in the pool (liquidity): $6,090, the bot needs at least $8,000
-- SKIPPED FOR NOW TWO: quality score 56.53/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW cashcow: too little money in the pool (liquidity): $6,417, the bot needs at least $8,000
+- SKIPPED FOR NOW TWO: too little trading in the last hour (volume): $0.0475, the bot needs at least $2,000
 - SKIPPED FOR NOW $BISCUIT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MCAFEE: too little money in the pool (liquidity): $2,505, the bot needs at least $8,000
-- SKIPPED FOR NOW Jackson: too little trading in the last hour (volume): $1,494, the bot needs at least $2,000
+- SKIPPED FOR NOW Jackson: too little trading in the last hour (volume): $6.00, the bot needs at least $2,000
 - SKIPPED FOR NOW WHACKD: too little money in the pool (liquidity): $2,578, the bot needs at least $8,000
 - SKIPPED FOR NOW McAfee: too little money in the pool (liquidity): $2,617, the bot needs at least $8,000
-- SKIPPED FOR NOW GDAY: too little money in the pool (liquidity): $2,626, the bot needs at least $8,000
-- SKIPPED FOR NOW MCAFEE: quality score 56.58/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW GDAY: too little money in the pool (liquidity): $2,515, the bot needs at least $8,000
 - SKIPPED FOR NOW Millie: too little money in the pool (liquidity): $1,858, the bot needs at least $8,000
 - SKIPPED FOR NOW JUMP: too little money in the pool (liquidity): $2,719, the bot needs at least $8,000
-- SKIPPED FOR NOW haGAY: too little money in the pool (liquidity): $3,497, the bot needs at least $8,000
-- SKIPPED FOR NOW Rāmen: too little money in the pool (liquidity): $2,860, the bot needs at least $8,000
-- SKIPPED FOR NOW TOGI: too little money in the pool (liquidity): $1,740, the bot needs at least $8,000
-- SKIPPED FOR NOW McPepe: too little money in the pool (liquidity): $2,482, the bot needs at least $8,000
+- SKIPPED FOR NOW haGAY: too little money in the pool (liquidity): $3,523, the bot needs at least $8,000
+- SKIPPED FOR NOW Rāmen: too little money in the pool (liquidity): $2,871, the bot needs at least $8,000
+- SKIPPED FOR NOW TOGI: too little money in the pool (liquidity): $1,747, the bot needs at least $8,000
+- SKIPPED FOR NOW McPepe: too little money in the pool (liquidity): $2,495, the bot needs at least $8,000
+- REJECTED FOR GOOD QRL: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD SANTAHAT: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD STRN: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD cashcow: money in the pool (liquidity) is down 50% from its recent high
+- REJECTED FOR GOOD MCAFEE: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
