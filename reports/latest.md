@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 06:00 UTC. The bot has run 1042 times so far.
+Last run: 2026-12-09 06:05 UTC. The bot has run 1043 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9405**. You started with $1.00, so that is -5.95%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 17 trades finished so far: **4 won, 13 lost**. Profit or loss locked in: -$0.0585.
-- This run found **40 new coins** and made 14 decisions: 0 bought, 0 sold, 4 on the watch list, 9 said no.
-- The most common reasons for saying no: quality score too low (4); money drained out of the pool (liquidity) (2); too few buyers (1).
+- This run found **39 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 8 said no.
+- The most common reasons for saying no: quality score too low (4); too few buyers (2); too little trading (volume) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 17 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-09 06:00 UTC. The bot has run 1042 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 17 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.2671 over 17 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0582. Those extra fees alone cost $0.2089, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.2670 over 17 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0582. Those extra fees alone cost $0.2088, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0157
-- Expectancy (average result per trade): -$0.0157 (-175.58% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.74%
+- Expectancy (average result per trade): -$0.0157 (-175.52% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.67%
 - Per-trade Sharpe-like ratio: -7.48
 - Biggest fall in value from finished trades: 26.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,28 +81,25 @@ Last run: 2026-12-09 06:00 UTC. The bot has run 1042 times so far.
 - Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.35/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- BITCAT: quality score 81.71/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FUGVQC2qKFU6qJh9w3uhVppoN52WaUU7yjMbWgt1Efy7
-- Retail: quality score 78.92/100. Why not bought yet: quality score 78.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4wRsikRcPadPh9CC9ZshZfru6tKwFgnc62wzkTLaPvXW
-- GTA 7 VII: quality score 76.7/100. Why not bought yet: quality score 76.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9Mwbw22Fh4ipbjsuzdtvK5LZaBJTDY9qsdECqF7eZoB2
-- niggly: quality score 66.88/100. Why not bought yet: quality score 66.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7F8dx3x6zBDGeZGr9VKDWRGdQEYvDXAS1rssqN87RqcZ
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- BITCAT: quality score 80.79/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FUGVQC2qKFU6qJh9w3uhVppoN52WaUU7yjMbWgt1Efy7
+- Retail: quality score 78.85/100. Why not bought yet: quality score 78.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4wRsikRcPadPh9CC9ZshZfru6tKwFgnc62wzkTLaPvXW
+- GTA 7 VII: quality score 76.43/100. Why not bought yet: quality score 76.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9Mwbw22Fh4ipbjsuzdtvK5LZaBJTDY9qsdECqF7eZoB2
 
-## What happened this run (run number 1042)
-- New coins found: 40
+## What happened this run (run number 1043)
+- New coins found: 39
 - HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.35/100
-- WATCHING niggly: quality score 66.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING GTA 7 VII: quality score 76.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING BITCAT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+164.25%), so it is probably too late
-- WATCHING Retail: quality score 78.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING GTA 7 VII: quality score 76.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING BITCAT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.98% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING Retail: quality score 78.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW CATE: too few different buyers in the last hour: 9, the bot needs at least 20
 - SKIPPED FOR NOW GORF: too little trading in the last hour (volume): $27.82, the bot needs at least $2,000
 - SKIPPED FOR NOW QRL: quality score 64.15/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW NIGGLY: quality score 59.9/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NIGGLY: quality score 60.91/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW UEI: quality score 15.35/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Retail: quality score 60.74/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Xmas Cat: 10 wallets hold 63.0% of all coins (limit 45%)
-- REJECTED FOR GOOD CATE: money in the pool (liquidity) is down 33% from its recent high
-- REJECTED FOR GOOD Retail: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW Retail: quality score 60.68/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PORKI: too few different buyers in the last hour: 17, the bot needs at least 20
+- REJECTED FOR GOOD niggly: 10 wallets hold 53.7% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
