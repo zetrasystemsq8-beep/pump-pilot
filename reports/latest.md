@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 08:35 UTC. The bot has run 1073 times so far.
+Last run: 2026-12-09 08:40 UTC. The bot has run 1074 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9374**. You started with $1.00, so that is -6.26%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 18 trades finished so far: **4 won, 14 lost**. Profit or loss locked in: -$0.0615.
-- This run found **35 new coins** and made 15 decisions: 0 bought, 0 sold, 5 on the watch list, 9 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (2); quality score too low (2).
+- This run found **38 new coins** and made 14 decisions: 0 bought, 0 sold, 5 on the watch list, 8 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); quality score too low (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 18 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -38,9 +38,9 @@ Last run: 2026-12-09 08:35 UTC. The bot has run 1073 times so far.
 - The same trades before the extra fees a real wallet would pay: -$0.0612. Those extra fees alone cost $0.2295, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-182.41% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -197.19%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0162
+- Expectancy (average result per trade): -$0.0162 (-182.46% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -197.25%
 - Per-trade Sharpe-like ratio: -5.70
 - Biggest fall in value from finished trades: 29.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,39 +72,38 @@ Last run: 2026-12-09 08:35 UTC. The bot has run 1073 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2411, leaving -$0.3026 locked in.
-- Each coin also needs a refundable deposit of about $0.1231 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1232 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.07/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
+- Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.06/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- Xmas Cat: quality score 82.67/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9Tuso8QRWS6Dg2VixWZv5B49GBgCbGfwmVhguBxQHKab
-- ALM: quality score 82.38/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CdtLvAsw5bRAY1c43hyKmKRdxb3FAfRDKtabbduj35Mh
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- Xmas Cat: quality score 82.92/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9Tuso8QRWS6Dg2VixWZv5B49GBgCbGfwmVhguBxQHKab
+- $SUSDUCK: quality score 79.79/100. Why not bought yet: quality score 79.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EQ8fZE2gmvD4U4Wjro6jaPpbm8F87NaXAb9Pf9WyBFpD
 - der: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5nf5u4rxe8iDKbDWkHSrugxwGhGDTgZEDGUXQwwv3WmV
 - ALM: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6W4MFgFqKAo4Stmub9uDW1a7p4zrKoMgM7NoKNSfrfy
-- $SUSDUCK: quality score 78.04/100. Why not bought yet: quality score 78.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EQ8fZE2gmvD4U4Wjro6jaPpbm8F87NaXAb9Pf9WyBFpD
+- CLAUDIA: quality score 75.04/100. Why not bought yet: quality score 75.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BgW3xidEt15x627QEdkfbvTDVDndF8sd3Ni4tz2dMqgy
 
-## What happened this run (run number 1073)
-- New coins found: 35
-- HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.07/100
-- WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+153.00%), so it is probably too late
-- WATCHING ALM: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+164.96%), so it is probably too late
-- WATCHING $SUSDUCK: quality score 78.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 1074)
+- New coins found: 38
+- HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.06/100
+- WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-12.09% in the last 5 minutes)
+- WATCHING $SUSDUCK: quality score 79.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.81
 - WATCHING der: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING ALM: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING CLAUDIA: quality score 75.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.31
 - SKIPPED FOR NOW $MEGA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW mayhem: too little money in the pool (liquidity): $6,866, the bot needs at least $8,000
 - SKIPPED FOR NOW trench: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Evil Coin: too little money in the pool (liquidity): $5,304, the bot needs at least $8,000
-- SKIPPED FOR NOW RABBI: too little money in the pool (liquidity): $5,812, the bot needs at least $8,000
-- SKIPPED FOR NOW HDG: too little money in the pool (liquidity): $5,995, the bot needs at least $8,000
-- SKIPPED FOR NOW Lone: too little money in the pool (liquidity): $5,655, the bot needs at least $8,000
-- SKIPPED FOR NOW PUTER: quality score 60.82/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ®️: quality score 56.8/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW RABBI: too little money in the pool (liquidity): $5,846, the bot needs at least $8,000
+- SKIPPED FOR NOW HDG: too little money in the pool (liquidity): $6,034, the bot needs at least $8,000
+- SKIPPED FOR NOW PUTER: quality score 60.93/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ®️: quality score 59.59/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD ALM: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
