@@ -2,20 +2,20 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 13:35 UTC. The bot has run 1133 times so far.
+Last run: 2026-12-09 13:40 UTC. The bot has run 1134 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9348**. You started with $1.00, so that is -6.52%.
+- Your pretend money is **$0.9349**. You started with $1.00, so that is -6.51%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 19 trades finished so far: **4 won, 15 lost**. Profit or loss locked in: -$0.0626.
-- This run found **27 new coins** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too few buyers (1).
+- This run found **23 new coins** and made 15 decisions: 0 bought, 0 sold, 4 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9348 (-6.52%)
+- Total value if everything were sold now: $0.9349 (-6.51%)
 - Cash: $0.9088. The bot may spend $0.4088 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 3. Coins sold completely: 19.
 - Books check: start $1.00 plus locked-in result -$0.0626 should equal cash $0.9088 plus $0.0286 still tied up in coins at their buy cost. It balances.
@@ -23,7 +23,7 @@ Last run: 2026-12-09 13:35 UTC. The bot has run 1133 times so far.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0626
-- Profit or loss only on paper (coins not sold yet): -$0.0026. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0025. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0230 (platform fees $0.0038, network fees $0.0133, price slippage $0.0059)
 - Trades won / lost: 4 / 15 (21% won)
 - Average result per finished trade: -36.29%
@@ -39,8 +39,8 @@ Last run: 2026-12-09 13:35 UTC. The bot has run 1133 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0164 (-185.20% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -200.32%
+- Expectancy (average result per trade): -$0.0164 (-185.24% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -200.36%
 - Per-trade Sharpe-like ratio: -5.51
 - Biggest fall in value from finished trades: 31.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -79,31 +79,33 @@ Last run: 2026-12-09 13:35 UTC. The bot has run 1133 times so far.
 
 ## Coins held right now
 - GTA6: price +0.00% since the buy, spent $0.0096, paper profit or loss -$0.0013, quality score 55.1/100 - NTqPv2XUKr4QmR4L25NxEiSUbzpFciJFGCmGfvwxkpv
-- TOWN: price +13.34% since the buy, spent $0.0086, paper profit or loss -$0.0001, quality score 83.66/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
-- NOAF: price +0.79% since the buy, spent $0.0105, paper profit or loss -$0.0012, quality score 65.55/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
+- TOWN: price +13.89% since the buy, spent $0.0086, paper profit or loss -$0.0001, quality score 83.28/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- NOAF: price +0.79% since the buy, spent $0.0105, paper profit or loss -$0.0012, quality score 59.1/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Christmas: quality score 82.34/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5stdeW4n2yYnTvY6RtCp3FSMjyUwU97KWC82vNJdFi5b
-- Xmas Cat: quality score 82.07/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - H2bsUTkZttBoX3peLMEVaTu8A7U8n1GcLeeKZjYbaTA3
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- Xmas Cat: quality score 83.15/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - H2bsUTkZttBoX3peLMEVaTu8A7U8n1GcLeeKZjYbaTA3
+- Christmas: quality score 82.98/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5stdeW4n2yYnTvY6RtCp3FSMjyUwU97KWC82vNJdFi5b
 - UBF: quality score 68.5/100. Why not bought yet: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - TXNtQsRHDp2v39hNUbXQ8Dhn42wNg68zQ3NjJ8bpump
-- Jesus: quality score 66.19/100. Why not bought yet: quality score 66.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GRPQYiFQkXxRzJDMYzriD5Ub6e17Q987NZ54YjfPcEa3
+- Jesus: quality score 66.98/100. Why not bought yet: quality score 66.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GRPQYiFQkXxRzJDMYzriD5Ub6e17Q987NZ54YjfPcEa3
 
-## What happened this run (run number 1133)
-- New coins found: 27
+## What happened this run (run number 1134)
+- New coins found: 23
 - HOLDING GTA6: keeping it: +0.00% since the buy, quality score 55.1/100
-- HOLDING TOWN: keeping it: +13.34% since the buy, quality score 83.66/100
-- HOLDING NOAF: keeping it: +0.79% since the buy, quality score 65.55/100
-- WATCHING Jesus: quality score 66.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- HOLDING TOWN: keeping it: +13.89% since the buy, quality score 83.28/100
+- HOLDING NOAF: keeping it: +0.79% since the buy, quality score 59.1/100
+- WATCHING Jesus: quality score 66.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING UBF: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING Christmas: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Christmas: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-7.10% in the last 5 minutes)
 - WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW TWO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW GETPAID: too little trading in the last hour (volume): $539.61, the bot needs at least $2,000
+- SKIPPED FOR NOW GETPAID: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HDG: too little trading in the last hour (volume): $66.78, the bot needs at least $2,000
-- SKIPPED FOR NOW Keyhole: quality score 55.58/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Keyhole: too little money in the pool (liquidity): $7,794, the bot needs at least $8,000
 - SKIPPED FOR NOW DOOROC: too few different buyers in the last hour: 8, the bot needs at least 20
-- SKIPPED FOR NOW MIM: quality score 51.77/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MIM: quality score 53.74/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW DOG: quality score 59.46/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Pumpball: 10 wallets hold 79.5% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
