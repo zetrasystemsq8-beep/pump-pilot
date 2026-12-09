@@ -2,28 +2,28 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 11:50 UTC. The bot has run 1112 times so far.
+Last run: 2026-12-09 11:55 UTC. The bot has run 1113 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9352**. You started with $1.00, so that is -6.48%.
+- Your pretend money is **$0.9353**. You started with $1.00, so that is -6.47%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 19 trades finished so far: **4 won, 15 lost**. Profit or loss locked in: -$0.0626.
-- This run found **34 new coins** and made 11 decisions: 0 bought, 0 sold, 1 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (2); quality score too low (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 1 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); quality score too low (1).
+- **No problems** were reported this run.
 - **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9352 (-6.48%)
+- Total value if everything were sold now: $0.9353 (-6.47%)
 - Cash: $0.9193. The bot may spend $0.4193 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 19.
 - Books check: start $1.00 plus locked-in result -$0.0626 should equal cash $0.9193 plus $0.0181 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0171 at today's prices, about $0.0160 after the cost of selling.
+- Value of the coins held: $0.0172 at today's prices, about $0.0160 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0626
-- Profit or loss only on paper (coins not sold yet): -$0.0022. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0021. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0224 (platform fees $0.0037, network fees $0.0130, price slippage $0.0057)
 - Trades won / lost: 4 / 15 (21% won)
 - Average result per finished trade: -36.29%
@@ -35,12 +35,12 @@ Last run: 2026-12-09 11:50 UTC. The bot has run 1112 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$0.3057 over 19 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0623. Those extra fees alone cost $0.2433, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.0623. Those extra fees alone cost $0.2434, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-181.31% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -196.04%
+- Expectancy (average result per trade): -$0.0161 (-181.35% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -196.08%
 - Per-trade Sharpe-like ratio: -5.54
 - Biggest fall in value from finished trades: 30.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -79,28 +79,24 @@ Last run: 2026-12-09 11:50 UTC. The bot has run 1112 times so far.
 
 ## Coins held right now
 - GTA6: price +0.00% since the buy, spent $0.0096, paper profit or loss -$0.0013, quality score 55.1/100 - NTqPv2XUKr4QmR4L25NxEiSUbzpFciJFGCmGfvwxkpv
-- TOWN: price +2.75% since the buy, spent $0.0086, paper profit or loss -$0.0009, quality score 83.81/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- TOWN: price +3.13% since the buy, spent $0.0086, paper profit or loss -$0.0009, quality score 83.69/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- oi: quality score 76.8/100. Why not bought yet: quality score 76.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9X1pJ2dSm9y5iiHyXwdbfX3eEynBCTev9M1rx9bwx5wk
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- ACR: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8FiBqtacoeEEnQE2zGDifnC6tsENbxWsmeHVcoQTV77
 
-## What happened this run (run number 1112)
-- New coins found: 34
+## What happened this run (run number 1113)
+- New coins found: 35
 - HOLDING GTA6: keeping it: +0.00% since the buy, quality score 55.1/100
-- HOLDING TOWN: keeping it: +2.75% since the buy, quality score 83.81/100
-- WATCHING oi: quality score 76.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- HOLDING TOWN: keeping it: +3.13% since the buy, quality score 83.69/100
+- WATCHING ACR: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW XDC NET: too little trading in the last hour (volume): $15.90, the bot needs at least $2,000
 - SKIPPED FOR NOW PORKI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW 七: quality score 57.96/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 七: quality score 56.51/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW lptp: too little trading in the last hour (volume): $1,464, the bot needs at least $2,000
 - SKIPPED FOR NOW lptp: too little money in the pool (liquidity): $4,115, the bot needs at least $8,000
-- REJECTED FOR GOOD Arkash: 10 wallets hold 60.4% of all coins (limit 45%)
-- REJECTED FOR GOOD 团结: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD UPDOG: money in the pool (liquidity) is down 100% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW HDG: too little money in the pool (liquidity): $6,426, the bot needs at least $8,000
+- REJECTED FOR GOOD oi: 10 wallets hold 99.9% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
