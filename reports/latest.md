@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 09:40 UTC. The bot has run 1086 times so far.
+Last run: 2026-12-09 09:45 UTC. The bot has run 1087 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9374**. You started with $1.00, so that is -6.26%.
 - The bot is **not holding any coins** right now.
 - 19 trades finished so far: **4 won, 15 lost**. Profit or loss locked in: -$0.0626.
-- This run found **33 new coins** and made 9 decisions: 0 bought, 0 sold, 6 on the watch list, 3 said no.
-- The most common reasons for saying no: quality score too low (1); too little money in the pool (liquidity) (1); too little trading (volume) (1).
+- This run found **36 new coins** and made 11 decisions: 0 bought, 0 sold, 7 on the watch list, 4 said no.
+- The most common reasons for saying no: quality score too low (2); too little money in the pool (liquidity) (1); too little trading (volume) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-09 09:40 UTC. The bot has run 1086 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3037 over 19 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0623. Those extra fees alone cost $0.2414, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3033 over 19 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0623. Those extra fees alone cost $0.2410, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-180.15% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -194.76%
-- Per-trade Sharpe-like ratio: -5.54
-- Biggest fall in value from finished trades: 30.4%
+- Expectancy (average result per trade): -$0.0160 (-179.90% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -194.49%
+- Per-trade Sharpe-like ratio: -5.55
+- Biggest fall in value from finished trades: 30.3%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (19 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,7 +72,7 @@ Last run: 2026-12-09 09:40 UTC. The bot has run 1086 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2472, leaving -$0.3098 locked in.
-- Each coin also needs a refundable deposit of about $0.1231 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1229 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,25 +81,28 @@ Last run: 2026-12-09 09:40 UTC. The bot has run 1086 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- QC: quality score 81.39/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3GCA6GxwWAGeUJUfs7hVedJSnMcrE3QSv45Bd5KbCoWA
-- Solvex: quality score 80.52/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4r8EZvofDjawtV3VvDohL8CMqKs4Z1HW9hCpBRWGoeSA
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+- QC: quality score 81.82/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3GCA6GxwWAGeUJUfs7hVedJSnMcrE3QSv45Bd5KbCoWA
+- Solvex: quality score 80.79/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4r8EZvofDjawtV3VvDohL8CMqKs4Z1HW9hCpBRWGoeSA
 - QRL: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Hhnp4xmJhBNVnC6b6AjdXi9uQb2MCbvtGkCkvXrHAqEA
-- ACR: quality score 78.45/100. Why not bought yet: quality score 78.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FEVxkhSvLyCH5XktESxUGBLrCeTgxXHW3TvVH1DcYJi
-- AGENT: quality score 67.3/100. Why not bought yet: quality score 67.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - bx8UqxFCaYBNfA9TxiS5RhBFZB21r1khVS8e4RHFNMD
-- TESSTNO-2: quality score 65.33/100. Why not bought yet: quality score 65.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BGaqBW4swpiJSn57RDDSA8D8a2vHfag9YPGQ88E67FWe
+- ACR: quality score 78.3/100. Why not bought yet: quality score 78.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FEVxkhSvLyCH5XktESxUGBLrCeTgxXHW3TvVH1DcYJi
+- Rice  good: quality score 73.65/100. Why not bought yet: quality score 73.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Dj3UTdPB4NQv8xP7PgevweTcUkyMZyrj5wXmYjL9iyWB
+- XDC NET: quality score 69.74/100. Why not bought yet: quality score 69.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - UgXfHWwqWBpfGbfamLpU6gErSGcw5dbfhprbrERpump
+- AGENT: quality score 68.8/100. Why not bought yet: quality score 68.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - bx8UqxFCaYBNfA9TxiS5RhBFZB21r1khVS8e4RHFNMD
 
-## What happened this run (run number 1086)
-- New coins found: 33
-- WATCHING Solvex: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+181.58%), so it is probably too late; more people are selling than buying ri
+## What happened this run (run number 1087)
+- New coins found: 36
+- WATCHING Solvex: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); more people are selling than buying right now
 - WATCHING QRL: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING ACR: quality score 78.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING ACR: quality score 78.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING QC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING AGENT: quality score 67.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING TESSTNO-2: quality score 65.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+77.74
-- SKIPPED FOR NOW puter: quality score 63.12/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW vaporwave: too little money in the pool (liquidity): $7,392, the bot needs at least $8,000
+- WATCHING AGENT: quality score 68.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING XDC NET: quality score 69.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Rice  good: quality score 73.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW puter: quality score 63.11/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW vaporwave: too little money in the pool (liquidity): $7,187, the bot needs at least $8,000
 - SKIPPED FOR NOW PORKI: too little trading in the last hour (volume): $662.69, the bot needs at least $2,000
+- SKIPPED FOR NOW TESSTNO-2: quality score 59.85/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
