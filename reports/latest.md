@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 21:00 UTC. The bot has run 1223 times so far.
+Last run: 2026-12-09 21:05 UTC. The bot has run 1224 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9280**. You started with $1.00, so that is -7.20%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 21 trades finished so far: **4 won, 17 lost**. Profit or loss locked in: -$0.0744.
-- This run found **17 new coins** and made 22 decisions: 0 bought, 0 sold, 2 on the watch list, 18 said no.
+- This run found **17 new coins** and made 21 decisions: 0 bought, 0 sold, 2 on the watch list, 18 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (12); too little trading (volume) (4); quality score too low (2).
 - **No problems** were reported this run.
 - **Too early to judge: 21 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -78,17 +78,16 @@ Last run: 2026-12-09 21:00 UTC. The bot has run 1223 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- TOWN: price +46.20% since the buy, spent $0.0086, paper profit or loss $0.0024, quality score 83.6/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- TOWN: price +46.20% since the buy, spent $0.0086, paper profit or loss $0.0024, quality score 83.59/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
 
 ## Watch list
 2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - SANTAHAT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CqA4XvqChFQJoYb71spBLXS92sT4Y51TNe4koWdf7xf
 - STRN: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - LdugcARWCHopEoXSn11eTzgYhP8LsSz7rQdV5QG5M7v
 
-## What happened this run (run number 1223)
+## What happened this run (run number 1224)
 - New coins found: 17
-- WRITTEN OFF NOAF: stop-loss: the price fell 99.9% below the buy price. It could not be sold, so it now counts as a total loss
-- HOLDING TOWN: keeping it: +46.20% since the buy, quality score 83.6/100
+- HOLDING TOWN: keeping it: +46.20% since the buy, quality score 83.59/100
 - WATCHING SANTAHAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING STRN: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW QRL: too little trading in the last hour (volume): $0.8216, the bot needs at least $2,000
@@ -106,8 +105,8 @@ Last run: 2026-12-09 21:00 UTC. The bot has run 1223 times so far.
 - SKIPPED FOR NOW Millie: too little money in the pool (liquidity): $1,858, the bot needs at least $8,000
 - SKIPPED FOR NOW JUMP: too little money in the pool (liquidity): $2,719, the bot needs at least $8,000
 - SKIPPED FOR NOW haGAY: too little money in the pool (liquidity): $3,497, the bot needs at least $8,000
-- SKIPPED FOR NOW Rāmen: too little money in the pool (liquidity): $2,857, the bot needs at least $8,000
-- SKIPPED FOR NOW TOGI: too little money in the pool (liquidity): $1,736, the bot needs at least $8,000
+- SKIPPED FOR NOW Rāmen: too little money in the pool (liquidity): $2,860, the bot needs at least $8,000
+- SKIPPED FOR NOW TOGI: too little money in the pool (liquidity): $1,740, the bot needs at least $8,000
 - SKIPPED FOR NOW McPepe: too little money in the pool (liquidity): $2,482, the bot needs at least $8,000
 
 ## Words explained
