@@ -2,32 +2,32 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 12:55 UTC. The bot has run 1125 times so far.
+Last run: 2026-12-09 13:00 UTC. The bot has run 1126 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9359**. You started with $1.00, so that is -6.41%.
-- The bot is holding **2 coins** right now (see "Coins held" below).
+- Your pretend money is **$0.9347**. You started with $1.00, so that is -6.53%.
+- The bot is holding **3 coins** right now (see "Coins held" below).
 - 19 trades finished so far: **4 won, 15 lost**. Profit or loss locked in: -$0.0626.
-- This run found **37 new coins** and made 13 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (1); a few wallets own too much (1).
+- This run found **34 new coins** and made 12 decisions: 1 bought, 0 sold, 2 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (5); quality score too low (1); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9359 (-6.41%)
-- Cash: $0.9193. The bot may spend $0.4193 of it; $0.5000 is kept back as a safety reserve.
-- Coins held: 2. Coins sold completely: 19.
-- Books check: start $1.00 plus locked-in result -$0.0626 should equal cash $0.9193 plus $0.0181 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0178 at today's prices, about $0.0166 after the cost of selling.
+- Total value if everything were sold now: $0.9347 (-6.53%)
+- Cash: $0.9088. The bot may spend $0.4088 of it; $0.5000 is kept back as a safety reserve.
+- Coins held: 3. Coins sold completely: 19.
+- Books check: start $1.00 plus locked-in result -$0.0626 should equal cash $0.9088 plus $0.0286 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0278 at today's prices, about $0.0259 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0626
-- Profit or loss only on paper (coins not sold yet): -$0.0015. This is not real profit until the coin is sold.
-- Costs paid so far: $0.0224 (platform fees $0.0037, network fees $0.0130, price slippage $0.0057)
+- Profit or loss only on paper (coins not sold yet): -$0.0027. This is not real profit until the coin is sold.
+- Costs paid so far: $0.0230 (platform fees $0.0038, network fees $0.0133, price slippage $0.0059)
 - Trades won / lost: 4 / 15 (21% won)
 - Average result per finished trade: -36.29%
-- Biggest fall from the highest value: 6.59%
+- Biggest fall from the highest value: 6.62%
 - Trades that failed to go through: 6
 - Best coin: Blip +21.63% (sold)
 - Worst coin: Buffett -100.00% (sold)
@@ -71,7 +71,7 @@ Last run: 2026-12-09 12:55 UTC. The bot has run 1125 times so far.
 - WBTC: bought with a quality score of 90.05/100 and $42,729 in the pool, held 70 minutes. Result -36.51% (-$0.0038). Highest price reached: +24.26% against the buy price. How it ended: stop-loss: the price fell 26.6% below the buy price
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.2593, leaving -$0.3219 locked in.
+- Real trades pay extra network fees. Here that would add about $0.2655, leaving -$0.3281 locked in.
 - Each coin also needs a refundable deposit of about $0.1262 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
@@ -79,28 +79,28 @@ Last run: 2026-12-09 12:55 UTC. The bot has run 1125 times so far.
 
 ## Coins held right now
 - GTA6: price +0.00% since the buy, spent $0.0096, paper profit or loss -$0.0013, quality score 55.1/100 - NTqPv2XUKr4QmR4L25NxEiSUbzpFciJFGCmGfvwxkpv
-- TOWN: price +11.66% since the buy, spent $0.0086, paper profit or loss -$0.0002, quality score 84.89/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- TOWN: price +12.78% since the buy, spent $0.0086, paper profit or loss -$0.0001, quality score 85.27/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- NOAF: price +0.00% since the buy, spent $0.0105, paper profit or loss -$0.0013, quality score 87.56/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- NOAF: quality score 76.31/100. Why not bought yet: quality score 76.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
-- QRL: quality score 75.85/100. Why not bought yet: quality score 75.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9yvwiQLFoGJZXnowY1Gi6kUZxJFQLWDphU8p5ZPT5gEL
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- TERSE: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 65NUUgpJxzsMiMhqtELkxC1ZDEnnhRZdXwV2hQyNbq8f
+- QRL: quality score 77.89/100. Why not bought yet: quality score 77.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9yvwiQLFoGJZXnowY1Gi6kUZxJFQLWDphU8p5ZPT5gEL
 
-## What happened this run (run number 1125)
-- New coins found: 37
+## What happened this run (run number 1126)
+- New coins found: 34
+- BOUGHT (practice) NOAF: quality score 87.56/100; buying and selling is expected to cost about 12.7% in fees and slippage
 - HOLDING GTA6: keeping it: +0.00% since the buy, quality score 55.1/100
-- HOLDING TOWN: keeping it: +11.66% since the buy, quality score 84.89/100
-- WATCHING NOAF: quality score 76.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING QRL: quality score 75.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- HOLDING TOWN: keeping it: +12.78% since the buy, quality score 85.27/100
+- WATCHING QRL: quality score 77.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.74
+- WATCHING TERSE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW XDC NET: too little trading in the last hour (volume): $1.97, the bot needs at least $2,000
-- SKIPPED FOR NOW PORKI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW lptp: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW TWO: quality score 54.89/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TWO: quality score 55.72/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW TWO: too little trading in the last hour (volume): $157.43, the bot needs at least $2,000
-- SKIPPED FOR NOW WOUND: too little money in the pool (liquidity): $5,318, the bot needs at least $8,000
+- SKIPPED FOR NOW WOUND: too little money in the pool (liquidity): $5,307, the bot needs at least $8,000
 - SKIPPED FOR NOW GETPAID: too little trading in the last hour (volume): $539.61, the bot needs at least $2,000
-- REJECTED FOR GOOD Xmas Cat: 10 wallets hold 72.5% of all coins (limit 45%)
-- REJECTED FOR GOOD MOTTU: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW HDG: too little trading in the last hour (volume): $66.78, the bot needs at least $2,000
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
