@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 05:30 UTC. The bot has run 1036 times so far.
+Last run: 2026-12-09 05:35 UTC. The bot has run 1037 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9405**. You started with $1.00, so that is -5.95%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 17 trades finished so far: **4 won, 13 lost**. Profit or loss locked in: -$0.0585.
-- This run found **38 new coins** and made 14 decisions: 0 bought, 0 sold, 5 on the watch list, 8 said no.
+- This run found **23 new coins** and made 15 decisions: 0 bought, 0 sold, 7 on the watch list, 7 said no.
 - The most common reasons for saying no: quality score too low (5); too few buyers (1); too little trading (volume) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 17 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -34,13 +34,13 @@ Last run: 2026-12-09 05:30 UTC. The bot has run 1036 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 17 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.2668 over 17 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0582. Those extra fees alone cost $0.2086, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.2671 over 17 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0582. Those extra fees alone cost $0.2089, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0157
-- Expectancy (average result per trade): -$0.0157 (-175.38% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.52%
+- Expectancy (average result per trade): -$0.0157 (-175.59% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.74%
 - Per-trade Sharpe-like ratio: -7.48
 - Biggest fall in value from finished trades: 26.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,38 +72,41 @@ Last run: 2026-12-09 05:30 UTC. The bot has run 1036 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2230, leaving -$0.2815 locked in.
-- Each coin also needs a refundable deposit of about $0.1216 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1217 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.41/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
+- Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.4/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- CATE: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - A9tuknsx5mRqXwaVW5Q84GmLQAyTetASdLUXy13J4Lo9
-- Retail: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - RfxeYTSA988ZEaAFzndsFSz1Y5dki4TkrJDSDpyqkHU
-- Democat: quality score 76.85/100. Why not bought yet: quality score 76.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9zVnzYiBwAE1u4GvyzxrvfTjTLmKHCifE4EdFp81YGBR
-- QRL: quality score 76.55/100. Why not bought yet: quality score 76.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4N8rtJUsCLnBoiKFXPjYV6LNvrZP2pFdmrZfzhZwjgFA
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- Xmas Cat: quality score 79.55/100. Why not bought yet: quality score 79.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 62L72qhAG6vmRugx8bFnxBeBPxTeCgbSKJRs7U3izdr1
+- Democat: quality score 78.04/100. Why not bought yet: quality score 78.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9zVnzYiBwAE1u4GvyzxrvfTjTLmKHCifE4EdFp81YGBR
+- QRL: quality score 77.39/100. Why not bought yet: quality score 77.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4N8rtJUsCLnBoiKFXPjYV6LNvrZP2pFdmrZfzhZwjgFA
+- CATE: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - A9tuknsx5mRqXwaVW5Q84GmLQAyTetASdLUXy13J4Lo9
+- Retail: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - RfxeYTSA988ZEaAFzndsFSz1Y5dki4TkrJDSDpyqkHU
 - URANUS: quality score 70.8/100. Why not bought yet: quality score 70.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9NdpC3w6gfB6uSDxzoUiE6uXxubvaRMJjt1s117AvM9e
+- niggly: quality score 66.88/100. Why not bought yet: quality score 66.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7F8dx3x6zBDGeZGr9VKDWRGdQEYvDXAS1rssqN87RqcZ
 
-## What happened this run (run number 1036)
-- New coins found: 38
-- HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.41/100
-- WATCHING CATE: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING QRL: quality score 76.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.08
-- WATCHING Retail: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 1037)
+- New coins found: 23
+- HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.4/100
+- WATCHING CATE: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+- WATCHING QRL: quality score 77.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Retail: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING URANUS: quality score 70.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right no
-- WATCHING Democat: quality score 76.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Democat: quality score 78.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Xmas Cat: quality score 79.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.33
+- WATCHING niggly: quality score 66.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
 - SKIPPED FOR NOW CATE: too few different buyers in the last hour: 9, the bot needs at least 20
 - SKIPPED FOR NOW GORF: too little trading in the last hour (volume): $27.82, the bot needs at least $2,000
 - SKIPPED FOR NOW QRL: quality score 64.15/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW NIGGLY: quality score 63.34/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NIGGLY: quality score 62.29/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW UEI: quality score 15.35/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 宝儿姐: quality score 56.4/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Retail: quality score 58.15/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Retail: 10 wallets hold 80.1% of all coins (limit 45%)
+- SKIPPED FOR NOW 宝儿姐: quality score 56.79/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Retail: quality score 59.21/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
