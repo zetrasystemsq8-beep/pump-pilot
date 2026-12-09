@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 19:45 UTC. The bot has run 1208 times so far.
+Last run: 2026-12-09 19:50 UTC. The bot has run 1209 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9384**. You started with $1.00, so that is -6.16%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 20 trades finished so far: **4 won, 16 lost**. Profit or loss locked in: -$0.0639.
-- This run found **19 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too little money in the pool (liquidity) (1).
+- This run found **34 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
+- The most common reasons for saying no: quality score too low (3); too little trading (volume) (2); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 20 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -29,20 +29,20 @@ Last run: 2026-12-09 19:45 UTC. The bot has run 1208 times so far.
 - Average result per finished trade: -35.17%
 - Biggest fall from the highest value: 7.22%
 - Trades that failed to go through: 7
-- Best coin: TOWN +28.33% (still held, not locked in)
+- Best coin: TOWN +28.42% (still held, not locked in)
 - Worst coin: Buffett -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 20 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3218 over 20 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0636. Those extra fees alone cost $0.2582, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3207 over 20 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0636. Those extra fees alone cost $0.2570, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-180.81% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -195.48%
-- Per-trade Sharpe-like ratio: -5.40
-- Biggest fall in value from finished trades: 32.2%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0160
+- Expectancy (average result per trade): -$0.0160 (-180.14% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -194.74%
+- Per-trade Sharpe-like ratio: -5.41
+- Biggest fall in value from finished trades: 32.1%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (20 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,34 +72,36 @@ Last run: 2026-12-09 19:45 UTC. The bot has run 1208 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2717, leaving -$0.3356 locked in.
-- Each coin also needs a refundable deposit of about $0.1254 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1248 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- TOWN: price +45.85% since the buy, spent $0.0086, paper profit or loss $0.0024, quality score 84.51/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
-- NOAF: price +12.44% since the buy, spent $0.0105, paper profit or loss -$0.0001, quality score 59.95/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
+- TOWN: price +45.93% since the buy, spent $0.0086, paper profit or loss $0.0024, quality score 83.89/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- NOAF: price +12.17% since the buy, spent $0.0105, paper profit or loss -$0.0001, quality score 59.68/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
 - pumpmas: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ES1B5KfroUY54t2m5De4ga8izv5Pvc1CmutZ7FBYesR8
 - SANTAHAT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CqA4XvqChFQJoYb71spBLXS92sT4Y51TNe4koWdf7xf
-- QRL: quality score 78.52/100. Why not bought yet: quality score 78.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FYfPGYJ5va48aEq5vvaAHHMsjgmoE7XB7tQJue6ixXkL
+- STRN: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - LdugcARWCHopEoXSn11eTzgYhP8LsSz7rQdV5QG5M7v
+- QRL: quality score 78.84/100. Why not bought yet: quality score 78.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FYfPGYJ5va48aEq5vvaAHHMsjgmoE7XB7tQJue6ixXkL
 
-## What happened this run (run number 1208)
-- New coins found: 19
-- HOLDING TOWN: keeping it: +45.85% since the buy, quality score 84.51/100
-- HOLDING NOAF: keeping it: +12.44% since the buy, quality score 59.95/100
-- WATCHING QRL: quality score 78.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING pumpmas: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+33.58% i
+## What happened this run (run number 1209)
+- New coins found: 34
+- HOLDING TOWN: keeping it: +45.93% since the buy, quality score 83.89/100
+- HOLDING NOAF: keeping it: +12.17% since the buy, quality score 59.68/100
+- WATCHING QRL: quality score 78.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING pumpmas: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.38% i
 - WATCHING SANTAHAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW NO DEAL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW PQC: quality score 59.38/100 is below the 65 needed to be watched
+- WATCHING STRN: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW PQC: quality score 59.53/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW SAH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NANINOEL: too little trading in the last hour (volume): $1,006, the bot needs at least $2,000
-- SKIPPED FOR NOW TRUTH: too little money in the pool (liquidity): $6,106, the bot needs at least $8,000
-- SKIPPED FOR NOW TWO: quality score 63.02/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TRUTH: too little money in the pool (liquidity): $6,097, the bot needs at least $8,000
+- SKIPPED FOR NOW TWO: quality score 63.9/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW cashcow: quality score 60.78/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
