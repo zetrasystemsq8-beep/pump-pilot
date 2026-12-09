@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 21:30 UTC. The bot has run 1229 times so far.
+Last run: 2026-12-09 21:35 UTC. The bot has run 1230 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9281**. You started with $1.00, so that is -7.19%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 21 trades finished so far: **4 won, 17 lost**. Profit or loss locked in: -$0.0732.
-- This run found **38 new coins** and made 14 decisions: 0 bought, 1 sold, 0 on the watch list, 13 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (10); too little trading (volume) (3).
-- **No problems** were reported this run.
+- This run found **15 new coins** and made 14 decisions: 0 bought, 0 sold, 0 on the watch list, 13 said no.
+- The most common reasons for saying no: information is missing (11); money drained out of the pool (liquidity) (2).
+- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 21 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -34,13 +34,13 @@ Last run: 2026-12-09 21:30 UTC. The bot has run 1229 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 21 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3409 over 21 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0741. Those extra fees alone cost $0.2667, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3410 over 21 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0741. Those extra fees alone cost $0.2669, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0162 (-181.03% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -195.27%
+- Expectancy (average result per trade): -$0.0162 (-181.13% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -195.37%
 - Per-trade Sharpe-like ratio: -5.44
 - Biggest fall in value from finished trades: 34.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,7 +72,7 @@ Last run: 2026-12-09 21:30 UTC. The bot has run 1229 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3511 locked in.
-- Each coin also needs a refundable deposit of about $0.1265 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1266 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,25 +81,29 @@ Last run: 2026-12-09 21:30 UTC. The bot has run 1229 times so far.
 - TOWN: price +50.82% since the buy, spent $0.0043, paper profit or loss $0.0012, quality score 84.54/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - empty
 
-## What happened this run (run number 1229)
-- New coins found: 38
-- SOLD (practice) TOWN: take-profit level 1: the price is +50.82% above the buy price, so part is sold to lock in the gain
-- SKIPPED FOR NOW TWO: too little trading in the last hour (volume): $0.0475, the bot needs at least $2,000
-- SKIPPED FOR NOW $BISCUIT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW MCAFEE: too little money in the pool (liquidity): $2,505, the bot needs at least $8,000
-- SKIPPED FOR NOW Jackson: too little trading in the last hour (volume): $6.00, the bot needs at least $2,000
-- SKIPPED FOR NOW WHACKD: too little money in the pool (liquidity): $2,578, the bot needs at least $8,000
-- SKIPPED FOR NOW McAfee: too little money in the pool (liquidity): $2,617, the bot needs at least $8,000
-- SKIPPED FOR NOW GDAY: too little money in the pool (liquidity): $2,515, the bot needs at least $8,000
-- SKIPPED FOR NOW Millie: too little money in the pool (liquidity): $1,858, the bot needs at least $8,000
-- SKIPPED FOR NOW JUMP: too little money in the pool (liquidity): $2,719, the bot needs at least $8,000
-- SKIPPED FOR NOW haGAY: too little money in the pool (liquidity): $3,523, the bot needs at least $8,000
-- SKIPPED FOR NOW Rāmen: too little money in the pool (liquidity): $2,871, the bot needs at least $8,000
-- SKIPPED FOR NOW TOGI: too little money in the pool (liquidity): $1,747, the bot needs at least $8,000
-- SKIPPED FOR NOW McPepe: too little money in the pool (liquidity): $2,495, the bot needs at least $8,000
+## What happened this run (run number 1230)
+- New coins found: 15
+- HOLDING TOWN: no price data this run, so nothing can be done
+- SKIPPED FOR NOW $BISCUIT: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW MCAFEE: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW WHACKD: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW McAfee: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW GDAY: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Millie: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW JUMP: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW haGAY: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Rāmen: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW TOGI: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW McPepe: cannot see how much money is in the coin's pool (liquidity)
+- REJECTED FOR GOOD TWO: money in the pool (liquidity) is down 97% from its recent high
+- REJECTED FOR GOOD Jackson: money in the pool (liquidity) is down 91% from its recent high
+
+## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: per-run request budget used up
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
