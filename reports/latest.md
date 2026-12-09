@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 03:10 UTC. The bot has run 1007 times so far.
+Last run: 2026-12-09 03:15 UTC. The bot has run 1008 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9450**. You started with $1.00, so that is -5.50%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 16 trades finished so far: **4 won, 12 lost**. Profit or loss locked in: -$0.0539.
-- This run found **25 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (3); a few wallets own too much (1).
+- This run found **38 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 16 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,9 +39,9 @@ Last run: 2026-12-09 03:10 UTC. The bot has run 1007 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0156
-- Expectancy (average result per trade): -$0.0156 (-172.96% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.24%
-- Per-trade Sharpe-like ratio: -7.51
+- Expectancy (average result per trade): -$0.0156 (-172.94% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -184.22%
+- Per-trade Sharpe-like ratio: -7.52
 - Biggest fall in value from finished trades: 24.9%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (16 of the 100 needed)
@@ -78,27 +78,27 @@ Last run: 2026-12-09 03:10 UTC. The bot has run 1007 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.67/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
+- Olive: price +0.00% since the buy, spent $0.0093, paper profit or loss -$0.0011, quality score 54.66/100 - 13Q6xNzUi7okrQjdzqEQ5JuVbyyZHTfs9rRtqfMimkgD
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- CATE: quality score 75.28/100. Why not bought yet: quality score 75.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - BSfG8sm4Cb9NnHoV2KyNeqD84rd8YbaX1c2tc9dVXx9C
-- CLAVICULAR: quality score 70.68/100. Why not bought yet: quality score 70.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- PQC: quality score 79.91/100. Why not bought yet: quality score 79.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - oNCeZHEA5Whe98F7BcVboxg79pizvFKQB6KVER8aKJm
+- XMAS: quality score 77.82/100. Why not bought yet: quality score 77.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Uk2BVjZ139XwTm6F9qay7KJDGchUNpiC76ihVwPh6dy
+- CATE: quality score 75.21/100. Why not bought yet: quality score 75.21/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - BSfG8sm4Cb9NnHoV2KyNeqD84rd8YbaX1c2tc9dVXx9C
 
-## What happened this run (run number 1007)
-- New coins found: 25
-- HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.67/100
-- WATCHING CATE: quality score 75.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+1291.90%), so it is probably too late
-- WATCHING CLAVICULAR: quality score 70.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW LIANG: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+## What happened this run (run number 1008)
+- New coins found: 38
+- HOLDING Olive: keeping it: +0.00% since the buy, quality score 54.66/100
+- WATCHING CATE: quality score 75.21/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+900.35%), so it is probably too late
+- WATCHING PQC: quality score 79.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.46
+- WATCHING XMAS: quality score 77.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW SATOSHI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MAGA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW GETPAID: too little money in the pool (liquidity): $5,798, the bot needs at least $8,000
-- SKIPPED FOR NOW ELIZABETH: too little money in the pool (liquidity): $7,859, the bot needs at least $8,000
-- SKIPPED FOR NOW PussPuss: too little money in the pool (liquidity): $6,173, the bot needs at least $8,000
-- SKIPPED FOR NOW BITCAT: quality score 45.95/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD ACR: 10 wallets hold 94.6% of all coins (limit 45%)
-- REJECTED FOR GOOD Shitcoin: money in the pool (liquidity) is down 36% from its recent high
+- SKIPPED FOR NOW GETPAID: too little money in the pool (liquidity): $5,797, the bot needs at least $8,000
+- SKIPPED FOR NOW ELIZABETH: too little money in the pool (liquidity): $7,857, the bot needs at least $8,000
+- SKIPPED FOR NOW PussPuss: too little money in the pool (liquidity): $6,172, the bot needs at least $8,000
+- SKIPPED FOR NOW BITCAT: quality score 47.45/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD CLAVICULAR: money in the pool (liquidity) is down 95% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
