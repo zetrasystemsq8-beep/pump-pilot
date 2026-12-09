@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 12:05 UTC. The bot has run 1115 times so far.
+Last run: 2026-12-09 12:10 UTC. The bot has run 1116 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9352**. You started with $1.00, so that is -6.48%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 19 trades finished so far: **4 won, 15 lost**. Profit or loss locked in: -$0.0626.
-- This run found **29 new coins** and made 11 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); money drained out of the pool (liquidity) (2).
+- This run found **37 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (4); quality score too low (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -19,11 +19,11 @@ Last run: 2026-12-09 12:05 UTC. The bot has run 1115 times so far.
 - Cash: $0.9193. The bot may spend $0.4193 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 19.
 - Books check: start $1.00 plus locked-in result -$0.0626 should equal cash $0.9193 plus $0.0181 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0171 at today's prices, about $0.0159 after the cost of selling.
+- Value of the coins held: $0.0172 at today's prices, about $0.0160 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0626
-- Profit or loss only on paper (coins not sold yet): -$0.0022. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0021. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0224 (platform fees $0.0037, network fees $0.0130, price slippage $0.0057)
 - Trades won / lost: 4 / 15 (21% won)
 - Average result per finished trade: -36.29%
@@ -39,8 +39,8 @@ Last run: 2026-12-09 12:05 UTC. The bot has run 1115 times so far.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0161 (-181.21% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -195.93%
+- Expectancy (average result per trade): -$0.0161 (-181.20% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -195.91%
 - Per-trade Sharpe-like ratio: -5.54
 - Biggest fall in value from finished trades: 30.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -79,26 +79,27 @@ Last run: 2026-12-09 12:05 UTC. The bot has run 1115 times so far.
 
 ## Coins held right now
 - GTA6: price +0.00% since the buy, spent $0.0096, paper profit or loss -$0.0013, quality score 55.1/100 - NTqPv2XUKr4QmR4L25NxEiSUbzpFciJFGCmGfvwxkpv
-- TOWN: price +2.30% since the buy, spent $0.0086, paper profit or loss -$0.0009, quality score 84.7/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- TOWN: price +3.03% since the buy, spent $0.0086, paper profit or loss -$0.0009, quality score 84.73/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- 梁杰财: quality score 79.42/100. Why not bought yet: quality score 79.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 84QXgRzyjwYAp5uNUoiLaR3K8ckxrKbAJiwQBr9NjQhK
 - ACR: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8FiBqtacoeEEnQE2zGDifnC6tsENbxWsmeHVcoQTV77
-- 梁杰财: quality score 78.49/100. Why not bought yet: quality score 78.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 84QXgRzyjwYAp5uNUoiLaR3K8ckxrKbAJiwQBr9NjQhK
+- 七: quality score 65.85/100. Why not bought yet: quality score 65.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - AU8up7ZhHF97cymCZnm9P48iK4Gi3TPnypD7tAaR8i5v
 
-## What happened this run (run number 1115)
-- New coins found: 29
+## What happened this run (run number 1116)
+- New coins found: 37
 - HOLDING GTA6: keeping it: +0.00% since the buy, quality score 55.1/100
-- HOLDING TOWN: keeping it: +2.30% since the buy, quality score 84.7/100
+- HOLDING TOWN: keeping it: +3.03% since the buy, quality score 84.73/100
+- WATCHING 七: quality score 65.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING ACR: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 梁杰财: quality score 78.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+35.41
-- SKIPPED FOR NOW XDC NET: too little trading in the last hour (volume): $15.90, the bot needs at least $2,000
+- WATCHING 梁杰财: quality score 79.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- SKIPPED FOR NOW XDC NET: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW PORKI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW 七: quality score 56.45/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW lptp: too little trading in the last hour (volume): $1,464, the bot needs at least $2,000
-- SKIPPED FOR NOW JOSE: quality score 64.22/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD AGENT: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD RUMORS: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW JOSE: quality score 64.96/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW GETPAID: too little trading in the last hour (volume): $79.33, the bot needs at least $2,000
+- SKIPPED FOR NOW NEURALESE: quality score 61.47/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
