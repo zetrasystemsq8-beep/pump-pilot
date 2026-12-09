@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 20:30 UTC. The bot has run 1217 times so far.
+Last run: 2026-12-09 20:35 UTC. The bot has run 1218 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9384**. You started with $1.00, so that is -6.16%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 20 trades finished so far: **4 won, 16 lost**. Profit or loss locked in: -$0.0639.
-- This run found **4 new coins** and made 22 decisions: 0 bought, 0 sold, 3 on the watch list, 17 said no.
+- This run found **3 new coins** and made 22 decisions: 0 bought, 0 sold, 3 on the watch list, 17 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (12); too little trading (volume) (3); quality score too low (2).
 - **No problems** were reported this run.
 - **Too early to judge: 20 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -19,7 +19,7 @@ Last run: 2026-12-09 20:30 UTC. The bot has run 1217 times so far.
 - Cash: $0.9170. The bot may spend $0.4170 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 20.
 - Books check: start $1.00 plus locked-in result -$0.0639 should equal cash $0.9170 plus $0.0190 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0227 at today's prices, about $0.0214 after the cost of selling.
+- Value of the coins held: $0.0227 at today's prices, about $0.0213 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0639
@@ -78,8 +78,8 @@ Last run: 2026-12-09 20:30 UTC. The bot has run 1217 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- TOWN: price +45.93% since the buy, spent $0.0086, paper profit or loss $0.0024, quality score 83.65/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
-- NOAF: price +12.17% since the buy, spent $0.0105, paper profit or loss -$0.0001, quality score 59.14/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
+- TOWN: price +45.93% since the buy, spent $0.0086, paper profit or loss $0.0024, quality score 83.64/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- NOAF: price +11.92% since the buy, spent $0.0105, paper profit or loss -$0.0001, quality score 59.13/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
 
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
@@ -87,11 +87,11 @@ Last run: 2026-12-09 20:30 UTC. The bot has run 1217 times so far.
 - SANTAHAT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CqA4XvqChFQJoYb71spBLXS92sT4Y51TNe4koWdf7xf
 - STRN: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - LdugcARWCHopEoXSn11eTzgYhP8LsSz7rQdV5QG5M7v
 
-## What happened this run (run number 1217)
-- New coins found: 4
-- HOLDING TOWN: keeping it: +45.93% since the buy, quality score 83.65/100
-- HOLDING NOAF: keeping it: +12.17% since the buy, quality score 59.14/100
-- WATCHING QRL: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 65% above 
+## What happened this run (run number 1218)
+- New coins found: 3
+- HOLDING TOWN: keeping it: +45.93% since the buy, quality score 83.64/100
+- HOLDING NOAF: keeping it: +11.92% since the buy, quality score 59.13/100
+- WATCHING QRL: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 66% above 
 - WATCHING SANTAHAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING STRN: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW NANINOEL: too little trading in the last hour (volume): $1,006, the bot needs at least $2,000
