@@ -2,45 +2,45 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 11:20 UTC. The bot has run 1106 times so far.
+Last run: 2026-12-09 11:25 UTC. The bot has run 1107 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9361**. You started with $1.00, so that is -6.39%.
-- The bot is holding **1 coin** right now (see "Coins held" below).
+- Your pretend money is **$0.9350**. You started with $1.00, so that is -6.50%.
+- The bot is holding **2 coins** right now (see "Coins held" below).
 - 19 trades finished so far: **4 won, 15 lost**. Profit or loss locked in: -$0.0626.
-- This run found **26 new coins** and made 14 decisions: 0 bought, 0 sold, 8 on the watch list, 5 said no.
-- The most common reasons for saying no: quality score too low (3); too little trading (volume) (1); too little money in the pool (liquidity) (1).
+- This run found **35 new coins** and made 13 decisions: 1 bought, 0 sold, 4 on the watch list, 7 said no.
+- The most common reasons for saying no: quality score too low (3); money drained out of the pool (liquidity) (2); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9361 (-6.39%)
-- Cash: $0.9278. The bot may spend $0.4278 of it; $0.5000 is kept back as a safety reserve.
-- Coins held: 1. Coins sold completely: 19.
-- Books check: start $1.00 plus locked-in result -$0.0626 should equal cash $0.9278 plus $0.0096 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0089 at today's prices, about $0.0083 after the cost of selling.
+- Total value if everything were sold now: $0.9350 (-6.50%)
+- Cash: $0.9193. The bot may spend $0.4193 of it; $0.5000 is kept back as a safety reserve.
+- Coins held: 2. Coins sold completely: 19.
+- Books check: start $1.00 plus locked-in result -$0.0626 should equal cash $0.9193 plus $0.0181 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0169 at today's prices, about $0.0158 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0626
-- Profit or loss only on paper (coins not sold yet): -$0.0013. This is not real profit until the coin is sold.
-- Costs paid so far: $0.0218 (platform fees $0.0036, network fees $0.0127, price slippage $0.0056)
+- Profit or loss only on paper (coins not sold yet): -$0.0024. This is not real profit until the coin is sold.
+- Costs paid so far: $0.0224 (platform fees $0.0037, network fees $0.0130, price slippage $0.0057)
 - Trades won / lost: 4 / 15 (21% won)
 - Average result per finished trade: -36.29%
-- Biggest fall from the highest value: 6.48%
+- Biggest fall from the highest value: 6.59%
 - Trades that failed to go through: 6
 - Best coin: Blip +21.63% (sold)
 - Worst coin: Buffett -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3046 over 19 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0623. Those extra fees alone cost $0.2423, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3050 over 19 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0623. Those extra fees alone cost $0.2427, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-180.66% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -195.33%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0161
+- Expectancy (average result per trade): -$0.0161 (-180.91% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -195.60%
 - Per-trade Sharpe-like ratio: -5.54
 - Biggest fall in value from finished trades: 30.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -71,42 +71,38 @@ Last run: 2026-12-09 11:20 UTC. The bot has run 1106 times so far.
 - WBTC: bought with a quality score of 90.05/100 and $42,729 in the pool, held 70 minutes. Result -36.51% (-$0.0038). Highest price reached: +24.26% against the buy price. How it ended: stop-loss: the price fell 26.6% below the buy price
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.2532, leaving -$0.3158 locked in.
-- Each coin also needs a refundable deposit of about $0.1235 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Real trades pay extra network fees. Here that would add about $0.2593, leaving -$0.3219 locked in.
+- Each coin also needs a refundable deposit of about $0.1237 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
 - GTA6: price +0.00% since the buy, spent $0.0096, paper profit or loss -$0.0013, quality score 86.5/100 - NTqPv2XUKr4QmR4L25NxEiSUbzpFciJFGCmGfvwxkpv
+- TOWN: price +0.00% since the buy, spent $0.0086, paper profit or loss -$0.0011, quality score 83.43/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
 
 ## Watch list
-8 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- STRN: quality score 84.83/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HyUiN3jjLVwtkx6ga2hCuJJCc6FcTGLai6QamdaDKGgM
-- cosmos: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9uqLmbWKgMyLChzCEaP3sea3bXPJSiFk6SqXuZ9VzsML
-- JOSE: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FsKRFJLbBAYab6HiozgucR9RZQsU6SMZGmaitLaphjy
-- TOWN: quality score 77.48/100. Why not bought yet: quality score 77.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
-- Arkash: quality score 75.93/100. Why not bought yet: quality score 75.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8UgrpFFafufvpvBEhMhdtdMeLSxPcu7N45f6BbngyvjZ
-- UBF: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4idfDugEcZox6FWpcAr9wrvf9rAqLR43ZNpyBVZjMwDB
-- ETCHY: quality score 69.36/100. Why not bought yet: quality score 69.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GbTWqJCV6CRTRST5k2Woy4sZvf8Ew54cRS6zvL8WF3iU
-- JOSE: quality score 66.91/100. Why not bought yet: quality score 66.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J3A14EYeZorqpgkHw2WroHxuxzNF43UZLJVdpCwMTakH
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+- STRN: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HyUiN3jjLVwtkx6ga2hCuJJCc6FcTGLai6QamdaDKGgM
+- JOSE: quality score 78.94/100. Why not bought yet: quality score 78.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FsKRFJLbBAYab6HiozgucR9RZQsU6SMZGmaitLaphjy
+- Arkash: quality score 77.69/100. Why not bought yet: quality score 77.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8UgrpFFafufvpvBEhMhdtdMeLSxPcu7N45f6BbngyvjZ
+- cosmos: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9uqLmbWKgMyLChzCEaP3sea3bXPJSiFk6SqXuZ9VzsML
 
-## What happened this run (run number 1106)
-- New coins found: 26
+## What happened this run (run number 1107)
+- New coins found: 35
+- BOUGHT (practice) TOWN: quality score 83.43/100; buying and selling is expected to cost about 13.9% in fees and slippage
 - HOLDING GTA6: keeping it: +0.00% since the buy, quality score 86.5/100
-- WATCHING ETCHY: quality score 69.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING TOWN: quality score 77.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING JOSE: quality score 66.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+101.7
-- WATCHING cosmos: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING cosmos: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING STRN: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING JOSE: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Arkash: quality score 75.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING UBF: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+- WATCHING JOSE: quality score 78.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Arkash: quality score 77.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.74
 - SKIPPED FOR NOW XDC NET: quality score 64.31/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ZenoCoin: quality score 60.06/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW PORKI: too little trading in the last hour (volume): $110.69, the bot needs at least $2,000
-- SKIPPED FOR NOW 七: quality score 56.92/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW $freak: too little money in the pool (liquidity): $4,602, the bot needs at least $8,000
+- SKIPPED FOR NOW JOSE: quality score 62.45/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 七: quality score 57.87/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD ETCHY: 10 wallets hold 60.0% of all coins (limit 45%)
+- REJECTED FOR GOOD ZenoCoin: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD UBF: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
