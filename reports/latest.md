@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 18:10 UTC. The bot has run 1188 times so far.
+Last run: 2026-12-09 18:15 UTC. The bot has run 1189 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9376**. You started with $1.00, so that is -6.24%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 20 trades finished so far: **4 won, 16 lost**. Profit or loss locked in: -$0.0639.
-- This run found **36 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (3).
+- This run found **33 new coins** and made 14 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
+- The most common reasons for saying no: quality score too low (5); too little trading (volume) (3); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 20 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -19,7 +19,7 @@ Last run: 2026-12-09 18:10 UTC. The bot has run 1188 times so far.
 - Cash: $0.9170. The bot may spend $0.4170 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 20.
 - Books check: start $1.00 plus locked-in result -$0.0639 should equal cash $0.9170 plus $0.0190 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0219 at today's prices, about $0.0205 after the cost of selling.
+- Value of the coins held: $0.0219 at today's prices, about $0.0206 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0639
@@ -34,13 +34,13 @@ Last run: 2026-12-09 18:10 UTC. The bot has run 1188 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 20 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3251 over 20 finished trades
+- Net result after realistic costs: -$0.3250 over 20 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.0636. Those extra fees alone cost $0.2614, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0163 (-182.62% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -197.46%
+- Expectancy (average result per trade): -$0.0163 (-182.60% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -197.44%
 - Per-trade Sharpe-like ratio: -5.39
 - Biggest fall in value from finished trades: 32.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -78,30 +78,31 @@ Last run: 2026-12-09 18:10 UTC. The bot has run 1188 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- TOWN: price +37.12% since the buy, spent $0.0086, paper profit or loss $0.0017, quality score 83.55/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
-- NOAF: price +10.85% since the buy, spent $0.0105, paper profit or loss -$0.0002, quality score 60.15/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
+- TOWN: price +37.02% since the buy, spent $0.0086, paper profit or loss $0.0017, quality score 83.15/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- NOAF: price +11.18% since the buy, spent $0.0105, paper profit or loss -$0.0002, quality score 59.87/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- 刘亦菲: quality score 82.34/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Dkseskq1N59MyVdLBQwGPfTw1QmeHAta4pVWoBT4cYtn
-- TWO: quality score 80.24/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - AK26KNVhpdNxjbinQPPfB42f3KpeELfT7hSeqiBitfzE
-- Starknet: quality score 69.89/100. Why not bought yet: quality score 69.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- 刘亦菲: quality score 82.1/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Dkseskq1N59MyVdLBQwGPfTw1QmeHAta4pVWoBT4cYtn
+- TWO: quality score 81.15/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - AK26KNVhpdNxjbinQPPfB42f3KpeELfT7hSeqiBitfzE
 - SAH: quality score 67.68/100. Why not bought yet: quality score 67.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Gkd9k84i17T1ZnEASwSmjDeCiSMzPWtURQjDCk3QZd3K
 
-## What happened this run (run number 1188)
-- New coins found: 36
-- HOLDING TOWN: keeping it: +37.12% since the buy, quality score 83.55/100
-- HOLDING NOAF: keeping it: +10.85% since the buy, quality score 60.15/100
-- WATCHING 刘亦菲: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+166.35%), so it is probably too late
+## What happened this run (run number 1189)
+- New coins found: 33
+- HOLDING TOWN: keeping it: +37.02% since the buy, quality score 83.15/100
+- HOLDING NOAF: keeping it: +11.18% since the buy, quality score 59.87/100
+- WATCHING 刘亦菲: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+176.09%), so it is probably too late
 - WATCHING SAH: quality score 67.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING TWO: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Starknet: quality score 69.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW USOV: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NO DEAL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW bob: too little trading in the last hour (volume): $1,278, the bot needs at least $2,000
-- SKIPPED FOR NOW PQC: quality score 59.04/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SAH: quality score 60.24/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW TYRION: quality score 60.31/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PQC: quality score 59.15/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SAH: quality score 60.19/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Starknet: quality score 63.69/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TYRION: quality score 60.24/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MEMECOIN: quality score 55.23/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD QBTC: 10 wallets hold 92.0% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
