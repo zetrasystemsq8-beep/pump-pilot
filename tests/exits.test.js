@@ -86,3 +86,30 @@ test('a moderate liquidity dip below the exit threshold is held', () => {
   const analysis = analyzeToken({ snapshot, security: safeSecurity(), history: position.history, config });
   assert.equal(evaluateExit({ position, snapshot, analysis, config, now: START }).action, 'hold');
 });
+
+test('the bot does not chase a coin that is far above its own recent low or already jumped a lot', () => {
+  const snapshot = pool('A', 'T', { priceUsd: 0.00016, priceChange: { m5: 3, h1: 20 } });
+  const analysis = analyzeToken({ snapshot, security: safeSecurity(), config });
+  const history = [
+    { time: START - 1200000, priceUsd: 0.0001, liquidityUsd: 45000, poolAddress: snapshot.poolAddress },
+    { time: START - 600000, priceUsd: 0.00015, liquidityUsd: 45000, poolAddress: snapshot.poolAddress },
+  ];
+  const text = entryBlockers({ entry: { security: safeSecurity(), history }, snapshot, analysis, config, now: START }).join(' | ');
+  assert.match(text, /60% above its lowest recent level/);
+  assert.equal(config.entry.maxPriceChangeM5Pct, 10);
+  assert.equal(config.entry.maxPriceChangeH1Pct, 60);
+  const calm = pool('A', 'T', { priceUsd: 0.00012, priceChange: { m5: 3, h1: 20 } });
+  const calmHistory = [{ time: START - 1200000, priceUsd: 0.0001, liquidityUsd: 45000, poolAddress: calm.poolAddress }];
+  assert.doesNotMatch(entryBlockers({ entry: { security: safeSecurity(), history: calmHistory }, snapshot: calm, analysis, config, now: START }).join(' | '), /lowest recent level/);
+});
+
+test('a buy is never allowed while the top-10 share is unknown or too high', () => {
+  const snapshot = pool('A', 'T');
+  const analysis = analyzeToken({ snapshot, security: safeSecurity(), config });
+  const history = [{ time: START - 600000, priceUsd: 0.0001, liquidityUsd: 45000, poolAddress: snapshot.poolAddress }];
+  const unknown = entryBlockers({ entry: { security: safeSecurity({ top10Pct: null }), history }, snapshot, analysis, config, now: START });
+  assert.match(unknown.join(), /missing safety facts/);
+  const crowded = analyzeToken({ snapshot, security: safeSecurity({ top10Pct: 100 }), config });
+  assert.notEqual(crowded.verdict, 'eligible');
+  assert.ok(crowded.flags.hard.length > 0);
+});

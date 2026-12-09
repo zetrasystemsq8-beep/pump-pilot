@@ -112,3 +112,10 @@ test('long messages are split and repeated errors are muted', () => {
   assert.ok(!first.join().includes('quiet'));
   assert.equal(buildNotifications({ state, config, result: { ...result, events: [] }, now: START + 1000, summaryText: '' }).length, 0);
 });
+
+test('a minimum gap is kept between two calls to the same service', async () => {
+  const c = client([reply(200, {})], (cfg) => { cfg.sources.geckoterminal.minGapMs = 1500; });
+  await c.http.getJson('geckoterminal', '/a');
+  await c.http.getJson('geckoterminal', '/b');
+  assert.deepEqual(c.sleeps, [1500]);
+});

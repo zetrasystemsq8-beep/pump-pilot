@@ -38,7 +38,10 @@ export function createHttpClient(config, deps = {}) {
       }
       // Sliding one-minute window.
       s.times = s.times.filter((t) => clock() - t < 60000);
-      const wait = s.times.length >= source.requestsPerMinute ? s.times[0] + 60000 - clock() : 0;
+      const windowWait = s.times.length >= source.requestsPerMinute ? s.times[0] + 60000 - clock() : 0;
+      // Optional pause between two calls to the same service, so bursts do not trip its rate limit.
+      const gapWait = source.minGapMs && s.times.length ? Math.max(0, s.times.at(-1) + source.minGapMs - clock()) : 0;
+      const wait = Math.max(windowWait, gapWait);
       if (clock() - started + wait + timeoutMs > runDeadlineMs) {
         throw lastError ?? new HttpError(`${sourceName}: run deadline reached`, { kind: 'deadline' });
       }

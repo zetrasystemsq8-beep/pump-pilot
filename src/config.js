@@ -18,7 +18,7 @@ const costProfile = {
   tokenAccountRentSol: n(0, 1),
   maxRoundTripCostPct: n(0, 100),
 };
-const source = { baseUrl: str, requestsPerMinute: int(1, 600), maxRequestsPerRun: int(0, 200) };
+const source = { baseUrl: str, requestsPerMinute: int(1, 600), maxRequestsPerRun: int(0, 200), minGapMs: int(0, 60000) };
 
 const SCHEMA = {
   initialBalanceUsd: n(0.01, 1e9),
@@ -64,7 +64,7 @@ const SCHEMA = {
     minObservations: int(1, 100), minObservationGapMinutes: n(0),
     minPriceChangeM5Pct: n(-100, 1000), maxPriceChangeM5Pct: n(-100, 100000),
     minPriceChangeH1Pct: n(-100, 1000), maxPriceChangeH1Pct: n(-100, 100000),
-    maxPriceJumpSinceLastCheckPct: n(0),
+    maxPriceJumpSinceLastCheckPct: n(0), maxAboveRecentLowPct: n(0, 100000),
   },
   sizing: {
     targetPositionUsd: n(0.000001), minPositionUsd: n(0.000001), maxPositionUsd: n(0.000001),

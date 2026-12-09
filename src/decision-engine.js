@@ -47,6 +47,12 @@ export function entryBlockers({ entry, snapshot, analysis, config, now }) {
   if (last && isNum(last.priceUsd) && (snapshot.priceUsd / last.priceUsd - 1) * 100 > e.maxPriceJumpSinceLastCheckPct) {
     blockers.push('price jumped since the last check');
   }
+  // A coin far above its own recent low has usually already had its move: many losses began right after such a buy.
+  const lows = history.map((h) => h.priceUsd).filter((p) => isNum(p) && p > 0);
+  if (lows.length && isNum(snapshot.priceUsd) && e.maxAboveRecentLowPct !== undefined) {
+    const up = (snapshot.priceUsd / Math.min(...lows) - 1) * 100;
+    if (up > e.maxAboveRecentLowPct) blockers.push(`price is already ${up.toFixed(0)}% above its lowest recent level, so the bot does not chase it`);
+  }
   const flow = snapshot.txns?.m5;
   if (isNum(flow?.buys) && isNum(flow?.sells) && flow.sells > flow.buys * 1.5 && flow.sells >= 5) {
     blockers.push('more people are selling than buying right now');

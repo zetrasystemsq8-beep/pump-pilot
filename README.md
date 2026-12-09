@@ -331,3 +331,10 @@ security data, and tuning on the same week will overfit. Test changes on later d
 | No Telegram messages | Check both secrets, message your bot once, run `telegram-test`. |
 
 Market data by GeckoTerminal and DexScreener. Security data by GoPlus.
+
+## Update 6: no longer chasing spikes
+
+- A coin is not bought when its price rose more than 10% in the last 5 minutes, more than 60% in the last hour, or is more than 40% above its own lowest recent level. These limits are first guesses, not proven values; the scorecard will show whether they help.
+- New buys are tagged `no-chase-v1`, so the scorecard can show them separately from the older trades.
+- Calls to the safety-data service are spaced 1.5 seconds apart, fewer per run (8), and missing facts are asked for again after 10 minutes instead of 5.
+- The report calls a coin that could not be sold "written off" (not "sold"), and explains why the scorecard win rate can be lower than the win count.

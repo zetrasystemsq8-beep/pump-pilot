@@ -39,7 +39,12 @@ export function reasonGroup(reason) {
 
 function ranked(state, summary) {
   const all = [
-    ...state.positions.closed.map((p) => ({ symbol: p.symbol, returnPct: p.returnPct, label: 'sold' })),
+    ...state.positions.closed.map((p) => ({
+      symbol: p.symbol,
+      returnPct: p.returnPct,
+      // A coin that could not be sold was written off, not sold.
+      label: /unable to sell|below the network fee|missing for too long/i.test(String(p.closeReason ?? '')) ? 'written off, could not be sold' : 'sold',
+    })),
     ...summary.open.map((p) => ({
       symbol: p.symbol,
       label: 'still held, not locked in',
@@ -88,7 +93,7 @@ function scorecard(state, config) {
     `**${overall.verdict}**`,
     `- Net result after realistic costs: ${money(m.netPnlUsd)} over ${m.count} finished ${m.count === 1 ? 'trade' : 'trades'}`,
     `- The same trades before the extra fees a real wallet would pay: ${money(overall.rawNetPnlUsd)}. Those extra fees alone cost ${money(overall.rawNetPnlUsd - m.netPnlUsd)}, which is why trades this small could never work with real money.`,
-    `- Win rate: ${known(m.winRatePct, (v) => `${v.toFixed(0)}%`)}`,
+    `- Win rate: ${known(m.winRatePct, (v) => `${v.toFixed(0)}%`)} (counted after the extra real-wallet fees, so it can be lower than the win count above)`,
     `- Profit factor: ${known(m.profitFactor, ratio)} (profit made for every $1 lost; it must be well above 1)`,
     `- Average winning trade: ${known(m.averageWinUsd, money)}. Average losing trade: ${known(m.averageLossUsd, money)}`,
     `- Expectancy (average result per trade): ${known(m.expectancyUsd, money)}${m.expectancyPct === null ? '' : ` (${pct(m.expectancyPct)} of the amount spent)`}`,

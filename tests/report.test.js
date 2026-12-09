@@ -71,3 +71,16 @@ test('a sale that could not go through is labelled as such, and the fee impact i
   assert.match(text, /1 could not be sold/);
   assert.match(text, /before the extra fees a real wallet would pay/);
 });
+
+test('a coin that could not be sold is called written off, not sold', async () => {
+  const config = await loadConfig('config/settings.json');
+  const state = newState(config, Date.now());
+  state.positions.closed.push(
+    { symbol: 'GOOD', returnPct: 5, closeReason: 'trailing stop', realisedPnlUsd: 0.0005, initialCostUsd: 0.01, closedAt: 2 },
+    { symbol: 'DEAD', returnPct: -100, closeReason: 'unable to sell for too long: insufficient liquidity to sell', realisedPnlUsd: -0.01, initialCostUsd: 0.01, closedAt: 1 },
+  );
+  const text = buildReport(state, config);
+  assert.match(text, /Worst coin: DEAD -100\.00% \(written off, could not be sold\)/);
+  assert.match(text, /Best coin: GOOD .*\(sold\)/);
+  assert.match(text, /can be lower than the win count above/);
+});

@@ -109,7 +109,8 @@ export function applyBuy(state, { id, snapshot, fill, analysis, reason, config, 
     lastPriceUsd: snapshot.priceUsd, lastLiquidityUsd: snapshot.liquidityUsd, peakPriceUsd: snapshot.priceUsd,
     lastScore: analysis.score, lastSeenAt: now, missedCycles: 0, lowScoreCycles: 0, unknownLiquidityCycles: 0,
     takeProfitDone: 0, momentumTrimmed: false, pendingExit: null,
-    strategy: 'baseline',
+    // Named so results before and after the no-chase rules can be compared in the scorecard.
+    strategy: 'no-chase-v1',
     security: null, history: [],
   };
   positions.open.push(position);

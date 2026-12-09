@@ -160,7 +160,7 @@ test('the buy blocker says why the top-10 share is unknown', async () => {
 test('missing facts are asked for again after a few minutes, not after half an hour', async () => {
   let asked = 0;
   const sources = {
-    goplus: { report: async () => { asked += 1; return safeSecurity({ source: 'goplus', top10Pct: 20, fetchedAt: START + 6 * 60000 }); } },
+    goplus: { report: async () => { asked += 1; return safeSecurity({ source: 'goplus', top10Pct: 20, fetchedAt: START + 11 * 60000 }); } },
     gecko: { tokenInfo: async () => assert.fail('GoPlus answered, so GeckoTerminal is not needed') },
   };
   const config = testConfig();
@@ -168,9 +168,9 @@ test('missing facts are asked for again after a few minutes, not after half an h
   const early = await fetchEnrichment({ requests: [request(current)], sources: { ...sources, gecko: { tokenInfo: async () => null } }, config, now: START + 60000, errors: [] });
   assert.equal(asked, 0, 'too soon to ask again');
   assert.equal(early.get(address('A'))?.top10Pct ?? null, null);
-  const later = await fetchEnrichment({ requests: [request(current)], sources, config, now: START + 6 * 60000, errors: [] });
+  const later = await fetchEnrichment({ requests: [request(current)], sources, config, now: START + 11 * 60000, errors: [] });
   assert.equal(asked, 1);
   assert.equal(later.get(address('A')).top10Pct, 20);
   assert.equal(later.get(address('A')).holderGap, null);
-  assert.equal(later.get(address('A')).fetchedAt, START + 6 * 60000);
+  assert.equal(later.get(address('A')).fetchedAt, START + 11 * 60000);
 });
