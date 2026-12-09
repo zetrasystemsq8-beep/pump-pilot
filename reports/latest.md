@@ -2,49 +2,49 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-09 16:40 UTC. The bot has run 1170 times so far.
+Last run: 2026-12-09 16:45 UTC. The bot has run 1171 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9288**. You started with $1.00, so that is -7.12%.
-- The bot is holding **3 coins** right now (see "Coins held" below).
-- 19 trades finished so far: **4 won, 15 lost**. Profit or loss locked in: -$0.0626.
-- This run found **8 new coins** and made 17 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 13 said no.
-- The most common reasons for saying no: information is missing (7); quality score too low (3); too little trading (volume) (2).
-- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
-- **Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
+- Your pretend money is **$0.9373**. You started with $1.00, so that is -6.27%.
+- The bot is holding **2 coins** right now (see "Coins held" below).
+- 20 trades finished so far: **4 won, 16 lost**. Profit or loss locked in: -$0.0639.
+- This run found **33 new coins** and made 10 decisions: 0 bought, 1 sold, 2 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (2); quality score too low (2); too few buyers (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- **Too early to judge: 20 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9288 (-7.12%)
-- Cash: $0.9088. The bot may spend $0.4088 of it; $0.5000 is kept back as a safety reserve.
-- Coins held: 3. Coins sold completely: 19.
-- Books check: start $1.00 plus locked-in result -$0.0626 should equal cash $0.9088 plus $0.0286 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0302 at today's prices, about $0.0200 after the cost of selling.
+- Total value if everything were sold now: $0.9373 (-6.27%)
+- Cash: $0.9170. The bot may spend $0.4170 of it; $0.5000 is kept back as a safety reserve.
+- Coins held: 2. Coins sold completely: 20.
+- Books check: start $1.00 plus locked-in result -$0.0639 should equal cash $0.9170 plus $0.0190 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0215 at today's prices, about $0.0202 after the cost of selling.
 
 ## How the trades went
-- Profit or loss locked in (after costs): -$0.0626
-- Profit or loss only on paper (coins not sold yet): -$0.0086. This is not real profit until the coin is sold.
-- Costs paid so far: $0.0230 (platform fees $0.0038, network fees $0.0133, price slippage $0.0059)
-- Trades won / lost: 4 / 15 (21% won)
-- Average result per finished trade: -36.29%
+- Profit or loss locked in (after costs): -$0.0639
+- Profit or loss only on paper (coins not sold yet): $0.0012. This is not real profit until the coin is sold.
+- Costs paid so far: $0.0237 (platform fees $0.0039, network fees $0.0136, price slippage $0.0062)
+- Trades won / lost: 4 / 16 (20% won)
+- Average result per finished trade: -35.17%
 - Biggest fall from the highest value: 7.22%
 - Trades that failed to go through: 7
 - Best coin: Blip +21.63% (sold)
-- Worst coin: GTA6 -100.00% (still held, not locked in)
+- Worst coin: Buffett -100.00% (sold)
 
 ## Scorecard: is the strategy any good?
-**Too early to judge: 19 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3126 over 19 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0623. Those extra fees alone cost $0.2503, which is why trades this small could never work with real money.
+**Too early to judge: 20 finished trades so far, and at least 100 are needed before the results mean anything.**
+- Net result after realistic costs: -$0.3252 over 20 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0636. Those extra fees alone cost $0.2615, which is why trades this small could never work with real money.
 - Win rate: 0%
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0165
-- Expectancy (average result per trade): -$0.0165 (-185.43% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -200.58%
-- Per-trade Sharpe-like ratio: -5.51
-- Biggest fall in value from finished trades: 31.3%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0163
+- Expectancy (average result per trade): -$0.0163 (-182.68% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -197.53%
+- Per-trade Sharpe-like ratio: -5.39
+- Biggest fall in value from finished trades: 32.5%
 - Checks that must all pass before the strategy counts as proven:
-  - not yet: enough finished trades (19 of the 100 needed)
+  - not yet: enough finished trades (20 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
   - not yet: still positive in a bad-luck case (the cautious (95%) estimate of the average is above zero)
   - not yet: wins outweigh losses (profit factor at least 1.3)
@@ -53,7 +53,8 @@ Last run: 2026-12-09 16:40 UTC. The bot has run 1170 times so far.
   - not yet: losses stay small (the biggest fall stays under 20%)
 
 ## Finished trades (newest first)
-- 6 of 19 finished trades lost almost everything (the coin crashed or its pool was emptied).
+- 6 of 20 finished trades lost almost everything (the coin crashed or its pool was emptied).
+- GTA6: bought with a quality score of 86.5/100 and $87,765 in the pool, held 5.8 hours. Result -13.80% (-$0.0013). Highest price reached: +0.00% against the buy price. How it ended: money in the pool (liquidity) fell 100%, so the bot is getting out
 - Olive: bought with a quality score of 86.5/100 and $85,476 in the pool, held 15.1 hours. Result -11.91% (-$0.0011). Highest price reached: +0.00% against the buy price. How it ended: serious warning sign: 10 wallets hold 100.0% of all coins (limit 45%)
 - ®️: bought with a quality score of 81.08/100 and $36,930 in the pool, held 65 minutes. Result -39.02% (-$0.0030). Highest price reached: +8.04% against the buy price. How it ended: stop-loss: the price fell 27.4% below the buy price
 - CATE: bought with a quality score of 81.71/100 and $50,183 in the pool, held 5 minutes. Result -55.78% (-$0.0046). Highest price reached: +0.00% against the buy price. How it ended: stop-loss: the price fell 47.5% below the buy price
@@ -68,48 +69,37 @@ Last run: 2026-12-09 16:40 UTC. The bot has run 1170 times so far.
 - FISHBILL: bought with a quality score of 81.29/100 and $18,461 in the pool, held 30 minutes. Result -44.14% (-$0.0035). Highest price reached: +39.99% against the buy price. How it ended: stop-loss: the price fell 33.3% below the buy price
 - Next: bought with a quality score of 88.14/100 and $33,162 in the pool, held 10 minutes. Result -58.19% (-$0.0057). Highest price reached: +0.00% against the buy price. How it ended: stop-loss: the price fell 50.9% below the buy price
 - クマ: bought with a quality score of 86.35/100 and $54,081 in the pool, held 8.3 hours. Result -35.36% (-$0.0033). Highest price reached: +60.56% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
-- WBTC: bought with a quality score of 90.05/100 and $42,729 in the pool, held 70 minutes. Result -36.51% (-$0.0038). Highest price reached: +24.26% against the buy price. How it ended: stop-loss: the price fell 26.6% below the buy price
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.2655, leaving -$0.3281 locked in.
-- Each coin also needs a refundable deposit of about $0.1276 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Real trades pay extra network fees. Here that would add about $0.2717, leaving -$0.3356 locked in.
+- Each coin also needs a refundable deposit of about $0.1270 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- GTA6: price -0.32% since the buy, spent $0.0096, paper profit or loss -$0.0096, quality score 26.48/100 (selling is being retried) - NTqPv2XUKr4QmR4L25NxEiSUbzpFciJFGCmGfvwxkpv
-- TOWN: price +34.79% since the buy, spent $0.0086, paper profit or loss $0.0016, quality score 84.54/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
-- NOAF: price +6.98% since the buy, spent $0.0105, paper profit or loss -$0.0006, quality score 63.92/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
+- TOWN: price +37.84% since the buy, spent $0.0086, paper profit or loss $0.0018, quality score 84.52/100 - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- NOAF: price +6.86% since the buy, spent $0.0105, paper profit or loss -$0.0006, quality score 63.28/100 - G7fyurEe5r98tAgaEQrfaxDofREiC96wRhgZ3J2pump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- MEMECOIN: quality score 68.5/100. Why not bought yet: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - RjyZzkdUNwgEzpDpv6wevpm8KA373CcVoJKCK31Xb4n
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- LIANG: quality score 77.48/100. Why not bought yet: quality score 77.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Ge69bnXycXpk7WgLiUQeURLmy3JQkugU7SLWHvykk5Ay
+- MEMECOIN: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - RjyZzkdUNwgEzpDpv6wevpm8KA373CcVoJKCK31Xb4n
 
-## What happened this run (run number 1170)
-- New coins found: 8
-- COULD NOT SELL (practice) GTA6: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING TOWN: no price data this run, so nothing can be done
-- HOLDING NOAF: keeping it: +6.98% since the buy, quality score 63.92/100
-- WATCHING MEMECOIN: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW UBF: too little trading in the last hour (volume): $92.77, the bot needs at least $2,000
-- SKIPPED FOR NOW SCRVAN: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW DMSDY: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW ALM: too little trading in the last hour (volume): $18.61, the bot needs at least $2,000
-- SKIPPED FOR NOW beer: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW TOPP: quality score 56.69/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW omni post: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW Dog Think: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW USOV: quality score 61/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SOLQUEEN: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW FFIJ: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW Jesus: quality score 39.98/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Cupsey: too little money in the pool (liquidity): $1,233, the bot needs at least $8,000
+## What happened this run (run number 1171)
+- New coins found: 33
+- SOLD (practice) GTA6: money in the pool (liquidity) fell 100%, so the bot is getting out
+- HOLDING TOWN: keeping it: +37.84% since the buy, quality score 84.52/100
+- HOLDING NOAF: keeping it: +6.86% since the buy, quality score 63.28/100
+- WATCHING MEMECOIN: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING LIANG: quality score 77.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW UBF: too little trading in the last hour (volume): $48.78, the bot needs at least $2,000
+- SKIPPED FOR NOW ALM: too little trading in the last hour (volume): $12.83, the bot needs at least $2,000
+- SKIPPED FOR NOW TOPP: quality score 61.77/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW USOV: too few different buyers in the last hour: 17, the bot needs at least 20
+- SKIPPED FOR NOW Jesus: quality score 55.15/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
-- discovery: geckoterminal: HTTP 429
-- market data: geckoterminal: rate limited, skipped for this run
-- enrichment: geckoterminal: rate limited, skipped for this run
 - enrichment: goplus: too many requests
 
 ## Words explained
