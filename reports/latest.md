@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 21:30 UTC. The bot has run 1518 times so far.
+Last run: 2026-12-10 21:35 UTC. The bot has run 1519 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **21 new coins** and made 6 decisions: 0 bought, 0 sold, 3 on the watch list, 3 said no.
-- The most common reasons for saying no: quality score too low (3).
-- **No problems** were reported this run.
+- This run found **11 new coins** and made 9 decisions: 0 bought, 0 sold, 5 on the watch list, 4 said no.
+- The most common reasons for saying no: quality score too low (2); too little money in the pool (liquidity) (2).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -81,19 +81,30 @@ Last run: 2026-12-10 21:30 UTC. The bot has run 1518 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- qrBTC: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump
-- QBTC: quality score 84.75/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6KjXHkC9vRBaPW8vgF5BXRCYr2Z67rVabEGcrzFmpzDn
-- AYKANYSH: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Dt2LLXy9km8rDsNfaeV7qHAqVqnS7fYudNZMZzvARcP
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- QBTC: quality score 74.17/100. Why not bought yet: quality score 74.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 6KjXHkC9vRBaPW8vgF5BXRCYr2Z67rVabEGcrzFmpzDn
+- qrBTC: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - E1kNoVB9XskY83mvYo8Sysoe8cLUAsYrsX7fU6kkqyBM
+- qrBTC: quality score 68.67/100. Why not bought yet: quality score 68.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump
+- AYKANYSH: quality score 68.5/100. Why not bought yet: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - Dt2LLXy9km8rDsNfaeV7qHAqVqnS7fYudNZMZzvARcP
+- AU79: quality score 67/100. Why not bought yet: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 67%) - 3o34DrGGWKvkDRhNdcNe1hmhCouNS527HskLD6Ap4Ww2
 
-## What happened this run (run number 1518)
-- New coins found: 21
-- WATCHING qrBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.36% in 5 minutes), and the bot does not chase sudden jumps
-- WATCHING QBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 200% above its lowest recent level, so the bot does not chase it
-- WATCHING AYKANYSH: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW qrBTC: quality score 61.95/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Eisenkot: quality score 55.43/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW DOG: quality score 63.54/100 is below the 65 needed to be watched
+## What happened this run (run number 1519)
+- New coins found: 11
+- WATCHING qrBTC: quality score 68.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING qrBTC: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 99% above 
+- WATCHING QBTC: quality score 74.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 213% ab
+- WATCHING AYKANYSH: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING AU79: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 67%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW Eisenkot: quality score 50.51/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ABTC: quality score 55.18/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TAILWATCH: too little money in the pool (liquidity): $7,127, the bot needs at least $8,000
+- SKIPPED FOR NOW FREEMAP: too little money in the pool (liquidity): $7,142, the bot needs at least $8,000
+
+## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
