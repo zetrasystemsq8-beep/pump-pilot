@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 12:25 UTC. The bot has run 1409 times so far.
+Last run: 2026-12-10 12:30 UTC. The bot has run 1410 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **33 new coins** and made 14 decisions: 0 bought, 0 sold, 12 on the watch list, 2 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (1); too little trading (volume) (1).
+- This run found **30 new coins** and made 14 decisions: 0 bought, 0 sold, 10 on the watch list, 4 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (2); too little trading (volume) (1); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-10 12:25 UTC. The bot has run 1409 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3470 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2698, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3471 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2699, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0158 (-176.24% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -189.36%
+- Expectancy (average result per trade): -$0.0158 (-176.28% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -189.40%
 - Per-trade Sharpe-like ratio: -5.62
 - Biggest fall in value from finished trades: 34.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,36 +81,34 @@ Last run: 2026-12-10 12:25 UTC. The bot has run 1409 times so far.
 - none
 
 ## Watch list
-12 coins on the watch list (passed the first checks, waiting for a good moment to buy). 7 more are still being checked.
-- ALM: quality score 81.64/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FBE1E8gbMHgH5AiXdbyGFvoEHr7BXVFueo6XUPD1Fhyh
-- GIWAdex: quality score 79.39/100. Why not bought yet: quality score 79.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EiR87x3vGiQtELPAuwfd4MsJzide6cBbqAkUvqjnMzUo
+10 coins on the watch list (passed the first checks, waiting for a good moment to buy). 8 more are still being checked.
+- ALM: quality score 81.57/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FBE1E8gbMHgH5AiXdbyGFvoEHr7BXVFueo6XUPD1Fhyh
+- GIWAdex: quality score 79.62/100. Why not bought yet: quality score 79.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EiR87x3vGiQtELPAuwfd4MsJzide6cBbqAkUvqjnMzUo
 - USCR: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5q2KiMJdzXnpfuSGNdv7t2Bm286ZbQbVWzVqmg5p8jY4
 - 狗哥: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CoZFRmETBffG1ZcCw5n6EjKb2SLB4cGyNPb5wR7zLuC
 - TWO: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5n8ecHcrwss3kPjkmmpiYuN4eURLmQUAfLD3exQKYDR1
-- Gifts: quality score 77.17/100. Why not bought yet: quality score 77.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BX5SmKnXZR39yDVU9URCgTEeTArbH5CjCxgvjXpNHsac
-- QRL: quality score 76.96/100. Why not bought yet: quality score 76.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FULyZcCM4wickbnsbXJvT9e3cSVJ5BohWp39frnNCpj1
-- QRL: quality score 75.59/100. Why not bought yet: quality score 75.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F169bB6AqZWT2a3ZAVJJ3VaawKkj59CKZVXF75JNNABG
-- moots: quality score 74.96/100. Why not bought yet: quality score 74.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EiH9avy6xbLDvUA2e53d5XGJehv4jRX59VS6147SLwj1
-- Kumar: quality score 74.11/100. Why not bought yet: quality score 74.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 776kCtS4uMFF1bKBoAbv5doqHcLyvJ1H5qyef4GYpump
-- RUMORS: quality score 74.06/100. Why not bought yet: quality score 74.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump
+- Gifts: quality score 77.67/100. Why not bought yet: quality score 77.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BX5SmKnXZR39yDVU9URCgTEeTArbH5CjCxgvjXpNHsac
+- QRL: quality score 76.97/100. Why not bought yet: quality score 76.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FULyZcCM4wickbnsbXJvT9e3cSVJ5BohWp39frnNCpj1
+- moots: quality score 75.9/100. Why not bought yet: quality score 75.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EiH9avy6xbLDvUA2e53d5XGJehv4jRX59VS6147SLwj1
+- RUMORS: quality score 73.96/100. Why not bought yet: quality score 73.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump
 - AU79: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4SuiLTpeJ8HSCZFNYE1vVgxFfoXdNerZiCZkk1yb6nfX
 
-## What happened this run (run number 1409)
-- New coins found: 33
-- WATCHING RUMORS: quality score 74.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 1410)
+- New coins found: 30
+- WATCHING RUMORS: quality score 73.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING AU79: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING USCR: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING moots: quality score 74.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.13
-- WATCHING Kumar: quality score 74.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING QRL: quality score 76.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING USCR: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 47% above 
+- WATCHING moots: quality score 75.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING QRL: quality score 76.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING 狗哥: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING TWO: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING GIWAdex: quality score 79.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING ALM: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.53% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING Gifts: quality score 77.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING QRL: quality score 75.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 59% abo
+- WATCHING GIWAdex: quality score 79.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING ALM: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+157.94%), so it is probably too late; price is already 160% above its lowest
+- WATCHING Gifts: quality score 77.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.07
 - SKIPPED FOR NOW SOLQUEEN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- REJECTED FOR GOOD TWO: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW EGC: quality score 64.73/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Kumar: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD QRL: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
