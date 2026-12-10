@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 18:20 UTC. The bot has run 1480 times so far.
+Last run: 2026-12-10 18:25 UTC. The bot has run 1481 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **35 new coins** and made 11 decisions: 0 bought, 0 sold, 5 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too few buyers (1).
+- This run found **34 new coins** and made 11 decisions: 0 bought, 0 sold, 6 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (2); quality score too low (2); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-10 18:20 UTC. The bot has run 1480 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3451 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2679, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3450 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2678, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0157
-- Expectancy (average result per trade): -$0.0157 (-175.26% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -188.29%
+- Expectancy (average result per trade): -$0.0157 (-175.23% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -188.25%
 - Per-trade Sharpe-like ratio: -5.62
 - Biggest fall in value from finished trades: 34.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,26 +81,27 @@ Last run: 2026-12-10 18:20 UTC. The bot has run 1480 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- qrBTC: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump
-- PUMPCHAN: quality score 77.97/100. Why not bought yet: quality score 77.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2jVHPPvLKWfbYWYw9wRbWVomUnYN9jCDEmqVcqUppump
-- QBTC: quality score 77.93/100. Why not bought yet: quality score 77.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GTNTEHgaGGG3K6XtwH8Q7jJEdWUhjZqajX5ZPqcQ2Jbn
-- Mittens: quality score 70.64/100. Why not bought yet: quality score 70.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- qrBTC: quality score 83.29/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - E1kNoVB9XskY83mvYo8Sysoe8cLUAsYrsX7fU6kkqyBM
+- PUMPCHAN: quality score 78.83/100. Why not bought yet: quality score 78.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2jVHPPvLKWfbYWYw9wRbWVomUnYN9jCDEmqVcqUppump
+- QBTC: quality score 78.11/100. Why not bought yet: quality score 78.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GTNTEHgaGGG3K6XtwH8Q7jJEdWUhjZqajX5ZPqcQ2Jbn
+- qrBTC: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump
+- Mittens: quality score 70.74/100. Why not bought yet: quality score 70.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump
 - Spacecat: quality score 67.35/100. Why not bought yet: quality score 67.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 134VaikJrtrJeeM7KLosdGbeJgbTEi3BPEyj7zyWR4hA
 
-## What happened this run (run number 1480)
-- New coins found: 35
-- WATCHING Mittens: quality score 70.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING PUMPCHAN: quality score 77.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.65
-- WATCHING QBTC: quality score 77.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING qrBTC: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.55% i
+## What happened this run (run number 1481)
+- New coins found: 34
+- WATCHING Mittens: quality score 70.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING PUMPCHAN: quality score 78.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING QBTC: quality score 78.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING qrBTC: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now 
 - WATCHING Spacecat: quality score 67.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 43% abo
-- SKIPPED FOR NOW AU79: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- WATCHING qrBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW maxmayhem: too little trading in the last hour (volume): $833.88, the bot needs at least $2,000
 - SKIPPED FOR NOW TwoPair: too few different buyers in the last hour: 13, the bot needs at least 20
 - SKIPPED FOR NOW CHARLOT: too little trading in the last hour (volume): $1,223, the bot needs at least $2,000
-- SKIPPED FOR NOW 波比: quality score 52.34/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW CNT: quality score 58.28/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 波比: quality score 52.29/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW CNT: quality score 52.52/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
