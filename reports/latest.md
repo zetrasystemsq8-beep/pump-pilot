@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 23:20 UTC. The bot has run 1540 times so far.
+Last run: 2026-12-10 23:25 UTC. The bot has run 1541 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
 - This run found **35 new coins** and made 11 decisions: 0 bought, 0 sold, 4 on the watch list, 7 said no.
-- The most common reasons for saying no: quality score too low (3); too little trading (volume) (2); money drained out of the pool (liquidity) (2).
+- The most common reasons for saying no: quality score too low (4); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-10 23:20 UTC. The bot has run 1540 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3392 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2620, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3388 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2617, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-172.24% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.98%
+- Expectancy (average result per trade): -$0.0154 (-172.06% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -184.79%
 - Per-trade Sharpe-like ratio: -5.65
 - Biggest fall in value from finished trades: 33.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,7 +72,7 @@ Last run: 2026-12-10 23:20 UTC. The bot has run 1540 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1187 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1186 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -82,24 +82,24 @@ Last run: 2026-12-10 23:20 UTC. The bot has run 1540 times so far.
 
 ## Watch list
 4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- CIH😊: quality score 80.12/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7w9PKZjvLHYkzqJZDDfsR5CfmCDjbBFdVcNtxWMtGHYN
+- CIH😊: quality score 80.13/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7w9PKZjvLHYkzqJZDDfsR5CfmCDjbBFdVcNtxWMtGHYN
 - GROKTORA: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BobPaGBUh6CPAAZGRKsZW154MbKVCT2wiBTXBk2qAkmo
 - 401k: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GmRc3nKgGv8uo7pnQ8UwKdwz2wWTiiNyCdF38XMFeEkn
-- ABTC: quality score 65.54/100. Why not bought yet: quality score 65.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump
+- QBTC: quality score 66.25/100. Why not bought yet: quality score 66.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2mGaxM76nR1HNYXb25bUKv8mRQZKpikfmuJYY7oQ6WZy
 
-## What happened this run (run number 1540)
+## What happened this run (run number 1541)
 - New coins found: 35
-- WATCHING ABTC: quality score 65.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 59% abo
+- WATCHING QBTC: quality score 66.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING GROKTORA: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING 401k: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING CIH😊: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+112.70%), so it is probably too late; price is already 97% above its lowest 
+- WATCHING CIH😊: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+109.61%), so it is probably too late; price is already 98% above its lowest 
 - SKIPPED FOR NOW qrBTC: quality score 61.95/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW DOG: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NOVA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW call: quality score 35.4/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QBTC: quality score 64.8/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD TESLA ERA: money in the pool (liquidity) is down 90% from its recent high
-- REJECTED FOR GOOD BITBUX: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW ABTC: quality score 64.79/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW call: quality score 35.11/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW JEFF: quality score 48.05/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Bnpix: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
