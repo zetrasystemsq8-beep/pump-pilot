@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 17:25 UTC. The bot has run 1469 times so far.
+Last run: 2026-12-10 17:30 UTC. The bot has run 1470 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **38 new coins** and made 11 decisions: 0 bought, 0 sold, 0 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (4); quality score too low (1).
+- This run found **30 new coins** and made 11 decisions: 0 bought, 0 sold, 0 on the watch list, 11 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (5); quality score too low (1).
 - **No problems** were reported this run.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -81,22 +81,22 @@ Last run: 2026-12-10 17:25 UTC. The bot has run 1469 times so far.
 - none
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - empty
 
-## What happened this run (run number 1469)
-- New coins found: 38
+## What happened this run (run number 1470)
+- New coins found: 30
 - SKIPPED FOR NOW RUMORS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NETS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MOTE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BBCОIN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW AU79: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW $Novavit: too little money in the pool (liquidity): $5,507, the bot needs at least $8,000
-- SKIPPED FOR NOW MemeCoin: quality score 61.9/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW pohuj: too little money in the pool (liquidity): $6,561, the bot needs at least $8,000
-- SKIPPED FOR NOW keepup: too little money in the pool (liquidity): $7,132, the bot needs at least $8,000
-- SKIPPED FOR NOW FortBully: too little money in the pool (liquidity): $4,878, the bot needs at least $8,000
-- REJECTED FOR GOOD Spongy: money in the pool (liquidity) is down 42% from its recent high
+- SKIPPED FOR NOW $Novavit: too little money in the pool (liquidity): $5,509, the bot needs at least $8,000
+- SKIPPED FOR NOW MemeCoin: quality score 64.46/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW pohuj: too little money in the pool (liquidity): $6,562, the bot needs at least $8,000
+- SKIPPED FOR NOW keepup: too little money in the pool (liquidity): $7,144, the bot needs at least $8,000
+- SKIPPED FOR NOW FortBully: too little money in the pool (liquidity): $4,879, the bot needs at least $8,000
+- SKIPPED FOR NOW baby: too little money in the pool (liquidity): $7,557, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
