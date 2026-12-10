@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 07:15 UTC. The bot has run 1346 times so far.
+Last run: 2026-12-10 07:20 UTC. The bot has run 1347 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **20 new coins** and made 14 decisions: 0 bought, 0 sold, 9 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (2); money drained out of the pool (liquidity) (2); quality score too low (1).
+- This run found **26 new coins** and made 13 decisions: 0 bought, 0 sold, 9 on the watch list, 4 said no.
+- The most common reasons for saying no: too little trading (volume) (2); quality score too low (1); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-10 07:15 UTC. The bot has run 1346 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3511 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2739, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3507 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2735, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-178.35% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -191.67%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0159
+- Expectancy (average result per trade): -$0.0159 (-178.14% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -191.43%
 - Per-trade Sharpe-like ratio: -5.60
 - Biggest fall in value from finished trades: 35.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,7 +72,7 @@ Last run: 2026-12-10 07:15 UTC. The bot has run 1346 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1241 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1240 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,33 +81,32 @@ Last run: 2026-12-10 07:15 UTC. The bot has run 1346 times so far.
 - none
 
 ## Watch list
-9 coins on the watch list (passed the first checks, waiting for a good moment to buy). 9 more are still being checked.
+9 coins on the watch list (passed the first checks, waiting for a good moment to buy). 10 more are still being checked.
 - Speed: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 2Dgzou2GWvXqoEkkHeo8rdgtD8VnqFRXfpaqN7tdnJ8c
 - STRN: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - H2GBJX3MoZ4XTh3gL4bj6Ejo9qFxtaESYnuamFbRQjK9
-- BITCAT: quality score 82.55/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - tBeYYvt8Mjm8kLyi1TXAZXc3oVHbzsgvARFvHpzbYGF
-- TWO: quality score 81.69/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Ha4KTw6RqZNgRojULKTc45Smd3vZPYw8MJiqBJcQZ2pS
-- QC: quality score 81.53/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CvGyhH8q64uXWWr9MdsJhQ2GDj3itpUFgA1QUZHLBe27
-- 团结: quality score 77.71/100. Why not bought yet: quality score 77.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4n2QsWNpd9F9rapcYYz7iBuRS1bmuNfzbwMPZbkvwwsW
-- Democat: quality score 76.38/100. Why not bought yet: quality score 76.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FVG6SU3EygQqaEYtnr9AiGpcZRGDCMPowjc1rkXnkVtf
-- RUMORS: quality score 74.28/100. Why not bought yet: quality score 74.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump
-- GTA6 Coin: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9HBzgqAC2kfWRtpD31pj2UnePe6Q68kJHYocJjXQs6sT
+- BITCAT: quality score 82.33/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - tBeYYvt8Mjm8kLyi1TXAZXc3oVHbzsgvARFvHpzbYGF
+- TWO: quality score 82.32/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Ha4KTw6RqZNgRojULKTc45Smd3vZPYw8MJiqBJcQZ2pS
+- QC: quality score 82.2/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CvGyhH8q64uXWWr9MdsJhQ2GDj3itpUFgA1QUZHLBe27
+- Democat: quality score 76.79/100. Why not bought yet: quality score 76.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FVG6SU3EygQqaEYtnr9AiGpcZRGDCMPowjc1rkXnkVtf
+- RUMORS: quality score 74.22/100. Why not bought yet: quality score 74.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump
+- GTA6 Coin: quality score 72.85/100. Why not bought yet: quality score 72.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9HBzgqAC2kfWRtpD31pj2UnePe6Q68kJHYocJjXQs6sT
+- AC: quality score 68.25/100. Why not bought yet: quality score 68.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7raN4qpdsCnwP2PpwrFC84HEEtJr1CvxY91FyVjdYB5o
 
-## What happened this run (run number 1346)
-- New coins found: 20
-- WATCHING RUMORS: quality score 74.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 1347)
+- New coins found: 26
+- WATCHING RUMORS: quality score 74.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING Speed: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 52% above its lowest recent level, so the bot does not chase it
-- WATCHING TWO: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.50% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING GTA6 Coin: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 42% above 
-- WATCHING QC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+198.89%), so it is probably too late; price is already 170% above its lowest
-- WATCHING BITCAT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+148.98%), so it is probably too late; price is already 139% above its lowest
-- WATCHING Democat: quality score 76.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.21
-- WATCHING 团结: quality score 77.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.90
+- WATCHING TWO: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+167.40%), so it is probably too late; price is already 255% above its lowest
+- WATCHING GTA6 Coin: quality score 72.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 43% abo
+- WATCHING QC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-6.56% in the last 5 minutes); price already rose a lot in the last hour (+172.05%), so it i
+- WATCHING BITCAT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+166.78%), so it is probably too late; price is already 164% above its lowest
+- WATCHING Democat: quality score 76.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING STRN: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW TWO: quality score 63.64/100 is below the 65 needed to be watched
+- WATCHING AC: quality score 68.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- SKIPPED FOR NOW TWO: quality score 63.7/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW AU79: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HOLDMFORK: too little trading in the last hour (volume): $33.96, the bot needs at least $2,000
-- REJECTED FOR GOOD QRL: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD 梁杰财: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD 团结: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
