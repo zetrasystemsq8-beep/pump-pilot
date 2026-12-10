@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 04:25 UTC. The bot has run 1312 times so far.
+Last run: 2026-12-10 04:30 UTC. The bot has run 1313 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 21 trades finished so far: **4 won, 17 lost**. Profit or loss locked in: -$0.0732.
-- This run found **37 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 9 on the watch list, 4 said no.
-- The most common reasons for saying no: quality score too low (3); too little trading (volume) (1).
+- This run found **30 new coins** and made 17 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 9 on the watch list, 7 said no.
+- The most common reasons for saying no: quality score too low (4); money drained out of the pool (liquidity) (2); too little trading (volume) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 21 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-10 04:25 UTC. The bot has run 1312 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 21 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3362 over 21 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0741. Those extra fees alone cost $0.2621, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3368 over 21 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0741. Those extra fees alone cost $0.2627, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0160 (-178.55% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -192.54%
+- Expectancy (average result per trade): -$0.0160 (-178.87% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -192.89%
 - Per-trade Sharpe-like ratio: -5.46
-- Biggest fall in value from finished trades: 33.6%
+- Biggest fall in value from finished trades: 33.7%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (21 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,42 +72,45 @@ Last run: 2026-12-10 04:25 UTC. The bot has run 1312 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3511 locked in.
-- Each coin also needs a refundable deposit of about $0.1243 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1246 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- TOWN: price +66.42% since the buy, spent $0.0043, paper profit or loss -$0.0043, quality score 22.33/100 (selling is being retried) - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
+- TOWN: price +66.42% since the buy, spent $0.0043, paper profit or loss -$0.0043, quality score 22.32/100 (selling is being retried) - 9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8
 
 ## Watch list
-9 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
-- GUNGUN: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - A3cSxJyNPnEnKsbubG2yDyVqoQk35dzfNkvCUxE7ZJ6G
-- QEPE: quality score 79.6/100. Why not bought yet: quality score 79.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GXX3S6Dr3x4REXT12d98h3m9sCyAgoKJZkmakuYvW7gk
-- AMC: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3y9fiNk2om9tFfcs7F7WeLds59CKe2zzkwTo9Qkgj7qr
-- 𝕏: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - A5X3bhDKtjYnDW4NaEafVuQSZAgqi2B7K8fR7UUwTsNe
-- QEPE: quality score 75.47/100. Why not bought yet: quality score 75.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5dYXJDgcAA3oWdsV4XdTE8p9KFYBW4wYE564bkZHLMXU
-- Spacecat: quality score 75.39/100. Why not bought yet: quality score 75.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FeySCfThSSkCeT8oSevcy7FVcgW6vf4ubaJQ5xXx989
-- QEPE: quality score 72.54/100. Why not bought yet: quality score 72.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AeyuNpj6QQ4kRHnt1PukNpw6JCkisLcraW9ZtvwLgum
-- DOG: quality score 71.7/100. Why not bought yet: quality score 71.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EWLeSoa5Q2CaiNjXBrryRMcZdhiQZB9KnsFuiwJk5j3H
-- Flokimas: quality score 69.99/100. Why not bought yet: quality score 69.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DGMSzjycbNjbznUN117d3ua9QvrRfzkcUmjk23uN4csz
+9 coins on the watch list (passed the first checks, waiting for a good moment to buy). 9 more are still being checked.
+- QC: quality score 80.73/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GbWAgBmFEANKpbWGS1sYQTdEPomzx1CHwYj3LV8KbTxK
+- QEPE: quality score 80.68/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GXX3S6Dr3x4REXT12d98h3m9sCyAgoKJZkmakuYvW7gk
+- GUNGUN: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - A3cSxJyNPnEnKsbubG2yDyVqoQk35dzfNkvCUxE7ZJ6G
+- AMC: quality score 78.95/100. Why not bought yet: quality score 78.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3y9fiNk2om9tFfcs7F7WeLds59CKe2zzkwTo9Qkgj7qr
+- Spacecat: quality score 76.37/100. Why not bought yet: quality score 76.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FeySCfThSSkCeT8oSevcy7FVcgW6vf4ubaJQ5xXx989
+- QEPE: quality score 76.29/100. Why not bought yet: quality score 76.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5dYXJDgcAA3oWdsV4XdTE8p9KFYBW4wYE564bkZHLMXU
+- QEPE: quality score 72.32/100. Why not bought yet: quality score 72.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AeyuNpj6QQ4kRHnt1PukNpw6JCkisLcraW9ZtvwLgum
+- DOG: quality score 72.31/100. Why not bought yet: quality score 72.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EWLeSoa5Q2CaiNjXBrryRMcZdhiQZB9KnsFuiwJk5j3H
+- Flokimas: quality score 71.04/100. Why not bought yet: quality score 71.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DGMSzjycbNjbznUN117d3ua9QvrRfzkcUmjk23uN4csz
 
-## What happened this run (run number 1312)
-- New coins found: 37
+## What happened this run (run number 1313)
+- New coins found: 30
 - COULD NOT SELL (practice) TOWN: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Flokimas: quality score 69.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING QEPE: quality score 75.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING QEPE: quality score 72.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING DOG: quality score 71.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+34.45%
-- WATCHING QEPE: quality score 79.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.18%
-- WATCHING AMC: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 𝕏: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Spacecat: quality score 75.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.48
-- WATCHING GUNGUN: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Flokimas: quality score 71.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING QEPE: quality score 76.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING QEPE: quality score 72.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING DOG: quality score 72.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING QEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+150.98%), so it is probably too late; price is already 149% above its lowest
+- WATCHING AMC: quality score 78.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Spacecat: quality score 76.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING GUNGUN: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING QC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.82% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
 - SKIPPED FOR NOW WEIRDCAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW QDOGE: quality score 53.9/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW FIGHT: quality score 58.72/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QOGE: quality score 45.28/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QDOGE: quality score 52.66/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW FIGHT: quality score 61.07/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QOGE: quality score 45.3/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Cupsey: quality score 47.84/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD 𝕏: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD QOGE: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
