@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 11:10 UTC. The bot has run 1394 times so far.
+Last run: 2026-12-10 11:15 UTC. The bot has run 1395 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
 - This run found **34 new coins** and made 13 decisions: 0 bought, 0 sold, 10 on the watch list, 3 said no.
-- The most common reasons for saying no: quality score too low (2); too little trading (volume) (1).
+- The most common reasons for saying no: money drained out of the pool (liquidity) (2); too little trading (volume) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-10 11:10 UTC. The bot has run 1394 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3473 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2701, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3477 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2705, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0158 (-176.39% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -189.52%
+- Expectancy (average result per trade): -$0.0158 (-176.59% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -189.74%
 - Per-trade Sharpe-like ratio: -5.61
-- Biggest fall in value from finished trades: 34.7%
+- Biggest fall in value from finished trades: 34.8%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,7 +72,7 @@ Last run: 2026-12-10 11:10 UTC. The bot has run 1394 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1224 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1226 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,33 +81,33 @@ Last run: 2026-12-10 11:10 UTC. The bot has run 1394 times so far.
 - none
 
 ## Watch list
-10 coins on the watch list (passed the first checks, waiting for a good moment to buy). 10 more are still being checked.
-- Cupsey: quality score 82.27/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3EwcDZkmTgtNJuN2ZWTjP7qLQQfNLJEm1osQ6sXeKmg4
-- ALM: quality score 81.01/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6i9vjaWaSpBqjdak2QFbwzcJBMUX1zm4ngaWCDHK8c6Y
-- SOOTS: quality score 80.51/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GeDjUXyiisgxLc8B6ocTxMuc4HLDe9KjvzBcTqfSodH9
-- AU79: quality score 78.91/100. Why not bought yet: quality score 78.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - JKopAX9h8wMo8hxYVi369tSzumnyk76t3QHoyRu9FW3
-- RUMORS: quality score 74.76/100. Why not bought yet: quality score 74.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump
-- USPR: quality score 72.63/100. Why not bought yet: quality score 72.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - H8FUrGzzv4DdxdXSES5dNHSURg4aHadgLZHa6zRp5NVW
-- TAPPR: quality score 72.18/100. Why not bought yet: quality score 72.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - C2VnRqByBEWpu4JcpMJCDKtZkc8RWvKaPb85hhLdgtQf
-- Gifts: quality score 72.03/100. Why not bought yet: quality score 72.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - H8ddbdUPBav7U1gf5BDwhLU75NsWRDbM7kmFC1wia73Z
-- CIH😊: quality score 71.01/100. Why not bought yet: quality score 71.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5m12cbFh64r586TMHyjkXrmYAuqskBFLXvwWaWs2u1Vz
-- TAPPR: quality score 65.34/100. Why not bought yet: quality score 65.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FqSEEP4ZoGY1WAXhX422EKAqkZ452EityRe4iGbZcBEz
+10 coins on the watch list (passed the first checks, waiting for a good moment to buy). 8 more are still being checked.
+- Cupsey: quality score 82.73/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3EwcDZkmTgtNJuN2ZWTjP7qLQQfNLJEm1osQ6sXeKmg4
+- ALM: quality score 81.5/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6i9vjaWaSpBqjdak2QFbwzcJBMUX1zm4ngaWCDHK8c6Y
+- SOOTS: quality score 80.83/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GeDjUXyiisgxLc8B6ocTxMuc4HLDe9KjvzBcTqfSodH9
+- AU79: quality score 78.73/100. Why not bought yet: quality score 78.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - JKopAX9h8wMo8hxYVi369tSzumnyk76t3QHoyRu9FW3
+- RUMORS: quality score 75.15/100. Why not bought yet: quality score 75.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump
+- Gifts: quality score 74.46/100. Why not bought yet: quality score 74.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - H8ddbdUPBav7U1gf5BDwhLU75NsWRDbM7kmFC1wia73Z
+- TAPPR: quality score 74.18/100. Why not bought yet: quality score 74.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - C2VnRqByBEWpu4JcpMJCDKtZkc8RWvKaPb85hhLdgtQf
+- USPR: quality score 72.67/100. Why not bought yet: quality score 72.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - H8FUrGzzv4DdxdXSES5dNHSURg4aHadgLZHa6zRp5NVW
+- CIH😊: quality score 70.83/100. Why not bought yet: quality score 70.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5m12cbFh64r586TMHyjkXrmYAuqskBFLXvwWaWs2u1Vz
+- TAPPR: quality score 65.42/100. Why not bought yet: quality score 65.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FqSEEP4ZoGY1WAXhX422EKAqkZ452EityRe4iGbZcBEz
 
-## What happened this run (run number 1394)
+## What happened this run (run number 1395)
 - New coins found: 34
-- WATCHING RUMORS: quality score 74.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Cupsey: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+169.05%), so it is probably too late; price is already 379% above its lowest
-- WATCHING USPR: quality score 72.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING CIH😊: quality score 71.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING ALM: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+106.98%), so it is probably too late; price is already 96% above its lowest 
-- WATCHING SOOTS: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+72.58%), so it is probably too late; price is already 69% above its lowest r
-- WATCHING Gifts: quality score 72.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.53
-- WATCHING TAPPR: quality score 65.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING AU79: quality score 78.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING TAPPR: quality score 72.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.34
+- WATCHING RUMORS: quality score 75.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Cupsey: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+150.68%), so it is probably too late; price is already 419% above its lowest
+- WATCHING USPR: quality score 72.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING CIH😊: quality score 70.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING ALM: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.69% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING SOOTS: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+79.69%), so it is probably too late; price is already 72% above its lowest r
+- WATCHING Gifts: quality score 74.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.57
+- WATCHING TAPPR: quality score 65.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING AU79: quality score 78.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING TAPPR: quality score 74.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+41.15
 - SKIPPED FOR NOW QTC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW TWOAPES: quality score 53.41/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW HYPNOTOAD: quality score 63.34/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD TWOAPES: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD HYPNOTOAD: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
