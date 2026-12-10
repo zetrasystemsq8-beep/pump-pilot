@@ -1,228 +1,5 @@
 {
- "open": [
-  {
-   "id": "c1107-buy-9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8",
-   "mint": "9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8",
-   "symbol": "TOWN",
-   "name": "townsquare",
-   "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-   "dex": "pumpswap",
-   "openedAt": 1796815519726,
-   "entryPriceUsd": 0.0000030068982481260935,
-   "entryFillPriceUsd": 0.000003064733771308143,
-   "entryLiquidityUsd": 101839.8127,
-   "entryScore": 83.43,
-   "initialQuantity": 2659.6111141232504,
-   "quantity": 1329.8055570616252,
-   "initialCostUsd": 0.0085562327,
-   "costBasisUsd": 0.0042781163,
-   "rentUsd": 0,
-   "realisedPnlUsd": 0.0012286174,
-   "failedFeesUsd": 0,
-   "lastPriceUsd": 0.0000050041446106714285,
-   "lastLiquidityUsd": 0.5418,
-   "peakPriceUsd": 0.0000050041446106714285,
-   "lastScore": 22.19,
-   "lastSeenAt": 1796881215163,
-   "missedCycles": 0,
-   "lowScoreCycles": 60,
-   "unknownLiquidityCycles": 0,
-   "takeProfitDone": 1,
-   "momentumTrimmed": false,
-   "pendingExit": {
-    "code": "liquidity",
-    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
-   },
-   "strategy": "baseline",
-   "security": {
-    "source": "goplus+geckoterminal-info",
-    "fetchedAt": 1796880616633,
-    "top10Pct": 29.117,
-    "holderGap": null,
-    "largestHolderPct": null,
-    "creatorPct": 13.14,
-    "creator": "69ZMCL2fS8xPuxdZNDyLnBUxzhWZxF3kSfYqjbwAUMgT",
-    "holderCount": 2600,
-    "mintAuthority": false,
-    "freezeAuthority": false,
-    "rugged": null,
-    "insidersDetected": null,
-    "risks": [],
-    "similarHolderCluster": null
-   },
-   "history": [
-    {
-     "time": 1796874313126,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5445,
-     "score": 22.4
-    },
-    {
-     "time": 1796874622847,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5425,
-     "score": 22.39
-    },
-    {
-     "time": 1796874919759,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5425,
-     "score": 22.38
-    },
-    {
-     "time": 1796875216559,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5425,
-     "score": 22.37
-    },
-    {
-     "time": 1796875514858,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5425,
-     "score": 22.36
-    },
-    {
-     "time": 1796875815157,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5411,
-     "score": 22.35
-    },
-    {
-     "time": 1796876116178,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5411,
-     "score": 22.34
-    },
-    {
-     "time": 1796876415146,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5411,
-     "score": 22.33
-    },
-    {
-     "time": 1796876723504,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5411,
-     "score": 22.33
-    },
-    {
-     "time": 1796877016572,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5411,
-     "score": 22.32
-    },
-    {
-     "time": 1796877325549,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5411,
-     "score": 22.31
-    },
-    {
-     "time": 1796877615522,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5449,
-     "score": 22.3
-    },
-    {
-     "time": 1796877914801,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5449,
-     "score": 22.29
-    },
-    {
-     "time": 1796878212202,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5449,
-     "score": 22.28
-    },
-    {
-     "time": 1796878519228,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5449,
-     "score": 22.27
-    },
-    {
-     "time": 1796878817846,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5449,
-     "score": 22.26
-    },
-    {
-     "time": 1796879112018,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5449,
-     "score": 22.25
-    },
-    {
-     "time": 1796879413874,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5433,
-     "score": 22.24
-    },
-    {
-     "time": 1796879713497,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5433,
-     "score": 22.23
-    },
-    {
-     "time": 1796880013435,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5433,
-     "score": 22.22
-    },
-    {
-     "time": 1796880313258,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5433,
-     "score": 22.21
-    },
-    {
-     "time": 1796880616117,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5433,
-     "score": 22.21
-    },
-    {
-     "time": 1796880913390,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5433,
-     "score": 22.2
-    },
-    {
-     "time": 1796881215886,
-     "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
-     "priceUsd": 0.0000050041446106714285,
-     "liquidityUsd": 0.5418,
-     "score": 22.19
-    }
-   ],
-   "unsellableSince": 1796859915235
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": "c51-buy-3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump",
@@ -932,6 +709,40 @@
    "closedAt": 1796850020467,
    "closeReason": "stop-loss: the price fell 99.9% below the buy price; remaining value below the network fee",
    "returnPct": -100
+  },
+  {
+   "id": "c1107-buy-9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8",
+   "mint": "9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8",
+   "symbol": "TOWN",
+   "name": "townsquare",
+   "poolAddress": "FvtKkHZpHsJHsPUcCA8uoQXhcWdekrjKE2WNbRLnu6PL",
+   "dex": "pumpswap",
+   "openedAt": 1796815519726,
+   "entryPriceUsd": 0.0000030068982481260935,
+   "entryFillPriceUsd": 0.000003064733771308143,
+   "entryLiquidityUsd": 101839.8127,
+   "entryScore": 83.43,
+   "initialQuantity": 2659.6111141232504,
+   "quantity": 0,
+   "initialCostUsd": 0.0085562327,
+   "costBasisUsd": 0,
+   "rentUsd": 0,
+   "realisedPnlUsd": -0.0030494989,
+   "failedFeesUsd": 0,
+   "lastPriceUsd": 0.0000050041446106714285,
+   "lastLiquidityUsd": 0.5418,
+   "peakPriceUsd": 0.0000050041446106714285,
+   "lastScore": 22.18,
+   "lastSeenAt": 1796881521317,
+   "missedCycles": 0,
+   "lowScoreCycles": 61,
+   "unknownLiquidityCycles": 0,
+   "takeProfitDone": 1,
+   "momentumTrimmed": false,
+   "strategy": "baseline",
+   "closedAt": 1796881521317,
+   "closeReason": "unable to sell for too long: insufficient liquidity to sell",
+   "returnPct": -35.640673
   }
  ]
 }
