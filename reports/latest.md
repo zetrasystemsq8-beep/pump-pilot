@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 23:35 UTC. The bot has run 1543 times so far.
+Last run: 2026-12-10 23:40 UTC. The bot has run 1544 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **28 new coins** and made 10 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
-- The most common reasons for saying no: quality score too low (3); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
+- This run found **29 new coins** and made 9 decisions: 0 bought, 0 sold, 4 on the watch list, 5 said no.
+- The most common reasons for saying no: quality score too low (3); too little trading (volume) (1); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,8 +39,8 @@ Last run: 2026-12-10 23:35 UTC. The bot has run 1543 times so far.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-172.05% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.78%
+- Expectancy (average result per trade): -$0.0154 (-172.04% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -184.77%
 - Per-trade Sharpe-like ratio: -5.65
 - Biggest fall in value from finished trades: 33.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,24 +81,23 @@ Last run: 2026-12-10 23:35 UTC. The bot has run 1543 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- CIH😊: quality score 81.69/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7w9PKZjvLHYkzqJZDDfsR5CfmCDjbBFdVcNtxWMtGHYN
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- CIH😊: quality score 81.68/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7w9PKZjvLHYkzqJZDDfsR5CfmCDjbBFdVcNtxWMtGHYN
 - GROKTORA: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BobPaGBUh6CPAAZGRKsZW154MbKVCT2wiBTXBk2qAkmo
-- ABTC: quality score 73.09/100. Why not bought yet: quality score 73.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump
-- QBTC: quality score 65.79/100. Why not bought yet: quality score 65.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2mGaxM76nR1HNYXb25bUKv8mRQZKpikfmuJYY7oQ6WZy
+- ABTC: quality score 72.39/100. Why not bought yet: quality score 72.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump
+- QBTC: quality score 66.63/100. Why not bought yet: quality score 66.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2mGaxM76nR1HNYXb25bUKv8mRQZKpikfmuJYY7oQ6WZy
 
-## What happened this run (run number 1543)
-- New coins found: 28
-- WATCHING ABTC: quality score 73.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 74% abo
-- WATCHING QBTC: quality score 65.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.07
+## What happened this run (run number 1544)
+- New coins found: 29
+- WATCHING ABTC: quality score 72.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 83% abo
+- WATCHING QBTC: quality score 66.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING GROKTORA: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING CIH😊: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+168.95%), so it is probably too late; price is already 155% above its lowest
-- SKIPPED FOR NOW qrBTC: quality score 61.95/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW NOVA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW call: quality score 32.37/100 is below the 65 needed to be watched
+- WATCHING CIH😊: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+192.63%), so it is probably too late; price is already 176% above its lowest
+- SKIPPED FOR NOW call: quality score 32.63/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW JEFF: quality score 48.04/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW RTRD: too little trading in the last hour (volume): $140.26, the bot needs at least $2,000
-- REJECTED FOR GOOD 401k: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW angryshib: too little money in the pool (liquidity): $6,270, the bot needs at least $8,000
+- SKIPPED FOR NOW GTA6 Coin: quality score 53.73/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
