@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 21:00 UTC. The bot has run 1512 times so far.
+Last run: 2026-12-10 21:05 UTC. The bot has run 1513 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **35 new coins** and made 14 decisions: 0 bought, 0 sold, 6 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); money drained out of the pool (liquidity) (1).
+- This run found **26 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-10 21:00 UTC. The bot has run 1512 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3425 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2654, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3424 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2652, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0156
-- Expectancy (average result per trade): -$0.0156 (-173.96% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.86%
+- Expectancy (average result per trade): -$0.0156 (-173.88% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.78%
 - Per-trade Sharpe-like ratio: -5.63
-- Biggest fall in value from finished trades: 34.3%
+- Biggest fall in value from finished trades: 34.2%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,7 +72,7 @@ Last run: 2026-12-10 21:00 UTC. The bot has run 1512 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1203 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1202 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,30 +81,28 @@ Last run: 2026-12-10 21:00 UTC. The bot has run 1512 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
 - qrBTC: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump
-- QBTC: quality score 84.58/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6KjXHkC9vRBaPW8vgF5BXRCYr2Z67rVabEGcrzFmpzDn
-- JENSEN: quality score 83.01/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - BCFvEeeKeLPz51BEfiSgmviBnG85pVevhJTqRoLhDQj
+- QBTC: quality score 84.65/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6KjXHkC9vRBaPW8vgF5BXRCYr2Z67rVabEGcrzFmpzDn
 - AYKANYSH: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Dt2LLXy9km8rDsNfaeV7qHAqVqnS7fYudNZMZzvARcP
-- bob: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - SK7zR1RsgKcA9dD5ZHjZD4DQn1S6S1i7Rgwg1YytaM1
-- Eisenkot: quality score 65.73/100. Why not bought yet: quality score 65.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6RFLk2Qx43FzwgiLswGeVYB79k7ZFJ9xJmyXKDLepump
+- JENSEN: quality score 77.48/100. Why not bought yet: quality score 77.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BCFvEeeKeLPz51BEfiSgmviBnG85pVevhJTqRoLhDQj
+- bob: quality score 72.98/100. Why not bought yet: quality score 72.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - SK7zR1RsgKcA9dD5ZHjZD4DQn1S6S1i7Rgwg1YytaM1
+- Eisenkot: quality score 66.23/100. Why not bought yet: quality score 66.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6RFLk2Qx43FzwgiLswGeVYB79k7ZFJ9xJmyXKDLepump
 
-## What happened this run (run number 1512)
-- New coins found: 35
-- WATCHING qrBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING QBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+73.93%), so it is probably too late; price is already 348% above its lowest 
-- WATCHING JENSEN: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.19% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING bob: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 56% above 
+## What happened this run (run number 1513)
+- New coins found: 26
+- WATCHING qrBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-6.47% in the last 5 minutes)
+- WATCHING QBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+67.57%), so it is probably too late; price is already 324% above its lowest 
+- WATCHING JENSEN: quality score 77.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING bob: quality score 72.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING AYKANYSH: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Eisenkot: quality score 65.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+54.08
+- WATCHING Eisenkot: quality score 66.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW QBTC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW qrBTC: quality score 54.55/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW qrBTC: quality score 54.56/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW popiril: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW sushiest: too little money in the pool (liquidity): $6,338, the bot needs at least $8,000
-- SKIPPED FOR NOW fartball: quality score 61.01/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW sushiest: too little money in the pool (liquidity): $6,327, the bot needs at least $8,000
+- SKIPPED FOR NOW fartball: quality score 60.13/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW NEX Ai: too little trading in the last hour (volume): $1,866, the bot needs at least $2,000
-- REJECTED FOR GOOD DAC: money in the pool (liquidity) is down 44% from its recent high
-- REJECTED FOR GOOD DAISY: the creator still holds 12.5% of all coins (limit 10%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
