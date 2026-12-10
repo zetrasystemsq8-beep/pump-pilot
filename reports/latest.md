@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 13:10 UTC. The bot has run 1418 times so far.
+Last run: 2026-12-10 13:15 UTC. The bot has run 1419 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **34 new coins** and made 10 decisions: 0 bought, 0 sold, 8 on the watch list, 2 said no.
-- The most common reasons for saying no: too little trading (volume) (2).
+- This run found **20 new coins** and made 11 decisions: 0 bought, 0 sold, 7 on the watch list, 4 said no.
+- The most common reasons for saying no: too little trading (volume) (2); money drained out of the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-10 13:10 UTC. The bot has run 1418 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3482 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2710, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3483 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2712, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0158 (-176.85% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -190.02%
+- Expectancy (average result per trade): -$0.0158 (-176.92% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -190.10%
 - Per-trade Sharpe-like ratio: -5.61
 - Biggest fall in value from finished trades: 34.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,7 +72,7 @@ Last run: 2026-12-10 13:10 UTC. The bot has run 1418 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1228 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1229 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,28 +81,28 @@ Last run: 2026-12-10 13:10 UTC. The bot has run 1418 times so far.
 - none
 
 ## Watch list
-8 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- CIH😊: quality score 82.04/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HyYkaPFyuoawA7vaVXJbrELn6uAXKhyBYmLJQLXr9wfo
-- TWODRAWERS: quality score 77.28/100. Why not bought yet: quality score 77.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9esRQhXR3ddC22pUpSckv8x8EsFUBzxCaLUaYmq4Pfwx
-- Snowball: quality score 75.61/100. Why not bought yet: quality score 75.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BqHRufnZVneKE6fTUSoSQ9LV38DRZ78jLkupvr8duX3d
-- Capybara: quality score 74.48/100. Why not bought yet: quality score 74.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BRp79h97F9oAuPXy6P5JV9BbzPUUE5Q4gWk1V4dak5eK
-- RUMORS: quality score 73.46/100. Why not bought yet: quality score 73.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
+- CIH😊: quality score 81.41/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HyYkaPFyuoawA7vaVXJbrELn6uAXKhyBYmLJQLXr9wfo
+- TWODRAWERS: quality score 77.79/100. Why not bought yet: quality score 77.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9esRQhXR3ddC22pUpSckv8x8EsFUBzxCaLUaYmq4Pfwx
+- NEX Ai: quality score 77.64/100. Why not bought yet: quality score 77.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CwXehzMtou94L6Xh7PSi8JdFHS7qNMfDti7ukH5QZB44
+- Capybara: quality score 75.48/100. Why not bought yet: quality score 75.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BRp79h97F9oAuPXy6P5JV9BbzPUUE5Q4gWk1V4dak5eK
+- RUMORS: quality score 73.85/100. Why not bought yet: quality score 73.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump
 - AU79: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4SuiLTpeJ8HSCZFNYE1vVgxFfoXdNerZiCZkk1yb6nfX
-- NEURABOOK: quality score 66.64/100. Why not bought yet: quality score 66.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8FaYqyZnbhDXAp6Dsog5ywmFUVW2vLoR4ex9t9pFLRia
-- HYPNOTOAD: quality score 65.61/100. Why not bought yet: quality score 65.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CkqR1BTDveTTHSG2KBfdJo3i6QgzqndA1gT1Sr6gw3Rc
+- NEURABOOK: quality score 67.07/100. Why not bought yet: quality score 67.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8FaYqyZnbhDXAp6Dsog5ywmFUVW2vLoR4ex9t9pFLRia
 
-## What happened this run (run number 1418)
-- New coins found: 34
-- WATCHING RUMORS: quality score 73.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING AU79: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 57% above 
-- WATCHING TWODRAWERS: quality score 77.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Snowball: quality score 75.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.63
-- WATCHING NEURABOOK: quality score 66.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING HYPNOTOAD: quality score 65.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING CIH😊: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.42% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING Capybara: quality score 74.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 1419)
+- New coins found: 20
+- WATCHING RUMORS: quality score 73.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING AU79: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 54% above 
+- WATCHING TWODRAWERS: quality score 77.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING NEURABOOK: quality score 67.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING CIH😊: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.86% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING Capybara: quality score 75.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING NEX Ai: quality score 77.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.25
 - SKIPPED FOR NOW SOLQUEEN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW QRL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- REJECTED FOR GOOD Snowball: money in the pool (liquidity) is down 31% from its recent high
+- REJECTED FOR GOOD HYPNOTOAD: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
