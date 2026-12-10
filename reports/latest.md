@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 06:20 UTC. The bot has run 1335 times so far.
+Last run: 2026-12-10 06:25 UTC. The bot has run 1336 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **36 new coins** and made 15 decisions: 0 bought, 0 sold, 11 on the watch list, 4 said no.
-- The most common reasons for saying no: quality score too low (2); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
+- This run found **35 new coins** and made 15 decisions: 0 bought, 0 sold, 12 on the watch list, 3 said no.
+- The most common reasons for saying no: quality score too low (2); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -81,36 +81,37 @@ Last run: 2026-12-10 06:20 UTC. The bot has run 1335 times so far.
 - none
 
 ## Watch list
-11 coins on the watch list (passed the first checks, waiting for a good moment to buy). 7 more are still being checked.
-- Speed: quality score 83.1/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 2Dgzou2GWvXqoEkkHeo8rdgtD8VnqFRXfpaqN7tdnJ8c
+12 coins on the watch list (passed the first checks, waiting for a good moment to buy). 7 more are still being checked.
+- Speed: quality score 83.21/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 2Dgzou2GWvXqoEkkHeo8rdgtD8VnqFRXfpaqN7tdnJ8c
 - OPCAT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J3Rx6MgzYp6pfgXezncFX1qj2JC6ZaTfThtQSMDUuryu
 - GTA6 Coin: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9HBzgqAC2kfWRtpD31pj2UnePe6Q68kJHYocJjXQs6sT
-- Optimus: quality score 78.93/100. Why not bought yet: quality score 78.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5nthG8Fk1qsx7r3LiEWryYpWZakfXPkZCaYyRH8789vN
-- TWO: quality score 75.48/100. Why not bought yet: quality score 75.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5d7LFeYAZQ71B3JREoPb5FycpmKjgTyaT5CkhRTTdPTi
-- TWO: quality score 73.02/100. Why not bought yet: quality score 73.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Ha4KTw6RqZNgRojULKTc45Smd3vZPYw8MJiqBJcQZ2pS
+- AU79: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AUETMhmXhbCCM6GxCiLF2ozTqh3bUudLT1TSWKWLrNqy
+- Optimus: quality score 78.7/100. Why not bought yet: quality score 78.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5nthG8Fk1qsx7r3LiEWryYpWZakfXPkZCaYyRH8789vN
+- TWO: quality score 75.5/100. Why not bought yet: quality score 75.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5d7LFeYAZQ71B3JREoPb5FycpmKjgTyaT5CkhRTTdPTi
+- TWO: quality score 74.11/100. Why not bought yet: quality score 74.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Ha4KTw6RqZNgRojULKTc45Smd3vZPYw8MJiqBJcQZ2pS
 - PREDICT: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FjQwLGdEeF7tix3xKFGpVrtPxAduVTLkAFU2yEMUQJ7R
 - TWO: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 13SCWKExrzTvM9Fnjqm3eDrycYpV3qAm2ozTBqe5t6uZ
-- AU79: quality score 72.82/100. Why not bought yet: quality score 72.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - N98H8uLDNe8DC7LyEQizobgYFqQLBNyHTXrqe7U9Qvg
-- RUMORS: quality score 71.58/100. Why not bought yet: quality score 71.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump
-- TWO: quality score 66.42/100. Why not bought yet: quality score 66.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GYjfc3DcfQk3VbX1HDWFuGCWcQTC6kUAex2viZ4N3zYZ
+- AU79: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - N98H8uLDNe8DC7LyEQizobgYFqQLBNyHTXrqe7U9Qvg
+- Green Cat: quality score 72.69/100. Why not bought yet: quality score 72.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 945JwGoGLRm4hfHKAEcw69uUbGrh9vjJchHMhZZ7hVy7
+- RUMORS: quality score 72.37/100. Why not bought yet: quality score 72.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump
 
-## What happened this run (run number 1335)
-- New coins found: 36
+## What happened this run (run number 1336)
+- New coins found: 35
 - WATCHING PREDICT: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 47% above 
-- WATCHING RUMORS: quality score 71.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING TWO: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 41% above 
-- WATCHING AU79: quality score 72.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING OPCAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING Optimus: quality score 78.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING TWO: quality score 75.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING TWO: quality score 66.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.16
-- WATCHING Speed: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING TWO: quality score 73.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.15
+- WATCHING RUMORS: quality score 72.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING TWO: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 42% above 
+- WATCHING AU79: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 113% above
+- WATCHING OPCAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.67% i
+- WATCHING Optimus: quality score 78.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING TWO: quality score 75.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING Speed: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+66.95%), so it is probably too late
+- WATCHING TWO: quality score 74.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.25
 - WATCHING GTA6 Coin: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW QOGE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW HOLDMFORK: quality score 64.79/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW $1: quality score 60.86/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD QOGE: money in the pool (liquidity) is down 49% from its recent high
+- WATCHING Green Cat: quality score 72.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING AU79: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW HOLDMFORK: quality score 64.84/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW $1: quality score 63.94/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD TWO: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
