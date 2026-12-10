@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-10 22:15 UTC. The bot has run 1527 times so far.
+Last run: 2026-12-10 22:20 UTC. The bot has run 1528 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **37 new coins** and made 15 decisions: 0 bought, 0 sold, 5 on the watch list, 10 said no.
-- The most common reasons for saying no: quality score too low (7); too little money in the pool (liquidity) (3).
+- This run found **37 new coins** and made 15 decisions: 0 bought, 0 sold, 3 on the watch list, 12 said no.
+- The most common reasons for saying no: quality score too low (7); too little money in the pool (liquidity) (3); too little trading (volume) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-10 22:15 UTC. The bot has run 1527 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3422 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2651, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3425 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2653, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0156
-- Expectancy (average result per trade): -$0.0156 (-173.80% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -186.69%
+- Expectancy (average result per trade): -$0.0156 (-173.93% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -186.83%
 - Per-trade Sharpe-like ratio: -5.63
 - Biggest fall in value from finished trades: 34.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,7 +72,7 @@ Last run: 2026-12-10 22:15 UTC. The bot has run 1527 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1201 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1202 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,30 +81,28 @@ Last run: 2026-12-10 22:15 UTC. The bot has run 1527 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - Eisenkot: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9S25d9TxptU2byEcYjxoDCraTtEFa61j4bDu9M5cyB65
-- Cybercab: quality score 78.92/100. Why not bought yet: quality score 78.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E15XbefLVWyAK2ZBs2Jg8pa2y63fzyFmGa4GPNwYkpP
+- Cybercab: quality score 78.72/100. Why not bought yet: quality score 78.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E15XbefLVWyAK2ZBs2Jg8pa2y63fzyFmGa4GPNwYkpP
 - qrBTC: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump
-- BITBUX: quality score 66.51/100. Why not bought yet: quality score 66.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fbt9i7D1xZ4YdqZrqtY9ESwMqtykoJPiyz7PENDXpump
-- Charity: quality score 65.66/100. Why not bought yet: quality score 65.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8JUHsgq6J6BsEmGg7tQxiaP2PvBTN9FLBGnKBxk2pump
 
-## What happened this run (run number 1527)
+## What happened this run (run number 1528)
 - New coins found: 37
-- WATCHING qrBTC: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over th
+- WATCHING qrBTC: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now 
 - WATCHING Eisenkot: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Cybercab: quality score 78.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Charity: quality score 65.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING BITBUX: quality score 66.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 144% ab
+- WATCHING Cybercab: quality score 78.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW qrBTC: quality score 54.45/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW AYKANYSH: quality score 57.43/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW DOG: quality score 60.02/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW NOVA: quality score 60.71/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ABTC: quality score 59.78/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW NOVA: quality score 62.25/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW FREEMAP: too little money in the pool (liquidity): $6,899, the bot needs at least $8,000
-- SKIPPED FOR NOW call: quality score 50.39/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Calypso: too little money in the pool (liquidity): $6,597, the bot needs at least $8,000
-- SKIPPED FOR NOW CHRISTIN: too little money in the pool (liquidity): $5,585, the bot needs at least $8,000
+- SKIPPED FOR NOW AYKANYSH: quality score 57.42/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW DOG: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW NOVA: quality score 60.72/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ABTC: quality score 58.63/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NOVA: quality score 58.68/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW FREEMAP: too little money in the pool (liquidity): $6,819, the bot needs at least $8,000
+- SKIPPED FOR NOW call: quality score 50.58/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Charity: quality score 58.7/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Calypso: too little money in the pool (liquidity): $6,606, the bot needs at least $8,000
+- SKIPPED FOR NOW CHRISTIN: too little money in the pool (liquidity): $5,593, the bot needs at least $8,000
+- REJECTED FOR GOOD BITBUX: money in the pool (liquidity) is down 64% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
