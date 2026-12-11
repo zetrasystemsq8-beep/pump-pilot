@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 13:45 UTC. The bot has run 1714 times so far.
+Last run: 2026-12-11 13:50 UTC. The bot has run 1715 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **23 new coins** and made 11 decisions: 0 bought, 0 sold, 7 on the watch list, 4 said no.
-- The most common reasons for saying no: too little trading (volume) (4).
+- This run found **35 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (4); quality score too low (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-11 13:45 UTC. The bot has run 1714 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3350 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2579, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3345 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2573, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0152
-- Expectancy (average result per trade): -$0.0152 (-170.13% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -182.69%
+- Expectancy (average result per trade): -$0.0152 (-169.84% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -182.37%
 - Per-trade Sharpe-like ratio: -5.66
-- Biggest fall in value from finished trades: 33.5%
+- Biggest fall in value from finished trades: 33.4%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,7 +72,7 @@ Last run: 2026-12-11 13:45 UTC. The bot has run 1714 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1169 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1166 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,28 +81,28 @@ Last run: 2026-12-11 13:45 UTC. The bot has run 1714 times so far.
 - none
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- Punch: quality score 79.11/100. Why not bought yet: quality score 79.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Ajk3DxsaTWwbLrKFFMRfdbLrixwTDpxjCpDF2BPaoCdk
 - 黄仁勋: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4QujVAw4NBkVkJU7VtKdHhG12jUhP9yZypxRY4zkLnXK
-- Punch: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Ajk3DxsaTWwbLrKFFMRfdbLrixwTDpxjCpDF2BPaoCdk
 - AU79: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CewJCucvCdSfvbWUAD5mAFWHE9K7Xvxweq1Y3ihQDWH
-- QOGE: quality score 76.13/100. Why not bought yet: quality score 76.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DXdzFa6LGgcyfDoa24eVvLo8cj95RjxVunGjyrpxpump
-- VYN: quality score 72.52/100. Why not bought yet: quality score 72.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7PS3hXEvq7qNJwC6oDUB941cjfkvqiw3MmeHf7isCxGP
-- Punch: quality score 71.5/100. Why not bought yet: quality score 71.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CSmAN9pDgXHEXkQwASqSisy2tZm83CuAMUvdyNPP6XEe
-- RAGEBAIT: quality score 65.19/100. Why not bought yet: quality score 65.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 27C2K8VAZJ9XXbDk9B4xaxsc1PAP8TDnSNdrCUkhbDqD
+- QOGE: quality score 76.9/100. Why not bought yet: quality score 76.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DXdzFa6LGgcyfDoa24eVvLo8cj95RjxVunGjyrpxpump
+- Punch: quality score 72.77/100. Why not bought yet: quality score 72.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CSmAN9pDgXHEXkQwASqSisy2tZm83CuAMUvdyNPP6XEe
+- RAGEBAIT: quality score 65.16/100. Why not bought yet: quality score 65.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 27C2K8VAZJ9XXbDk9B4xaxsc1PAP8TDnSNdrCUkhbDqD
 
-## What happened this run (run number 1714)
-- New coins found: 23
-- WATCHING QOGE: quality score 76.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); more people are selling 
-- WATCHING VYN: quality score 72.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 62% abo
-- WATCHING 黄仁勋: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING Punch: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.78% i
-- WATCHING Punch: quality score 71.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.39%
+## What happened this run (run number 1715)
+- New coins found: 35
+- WATCHING QOGE: quality score 76.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 黄仁勋: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+877661.3
+- WATCHING Punch: quality score 79.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Punch: quality score 72.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.07
 - WATCHING AU79: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING RAGEBAIT: quality score 65.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING RAGEBAIT: quality score 65.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW Wayly: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW speedrun: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW DOOB: too little trading in the last hour (volume): $82.11, the bot needs at least $2,000
+- SKIPPED FOR NOW VYN: quality score 56.95/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW DOOB: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Btown: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW SHRINCS: quality score 58.66/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
