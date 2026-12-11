@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 20:15 UTC. The bot has run 1793 times so far.
+Last run: 2026-12-11 20:20 UTC. The bot has run 1794 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **31 new coins** and made 9 decisions: 0 bought, 0 sold, 1 on the watch list, 8 said no.
-- The most common reasons for saying no: quality score too low (5); money drained out of the pool (liquidity) (2); too little trading (volume) (1).
+- This run found **18 new coins** and made 7 decisions: 0 bought, 0 sold, 1 on the watch list, 6 said no.
+- The most common reasons for saying no: quality score too low (4); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,8 +39,8 @@ Last run: 2026-12-11 20:15 UTC. The bot has run 1793 times so far.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0150
-- Expectancy (average result per trade): -$0.0150 (-167.47% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -179.80%
+- Expectancy (average result per trade): -$0.0150 (-167.49% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -179.82%
 - Per-trade Sharpe-like ratio: -5.68
 - Biggest fall in value from finished trades: 33.0%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,20 +81,18 @@ Last run: 2026-12-11 20:15 UTC. The bot has run 1793 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- PO: quality score 71.2/100. Why not bought yet: quality score 71.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9KzEFktfq8kr6vcbrkCqUjbR68qHSpwsFoRYA76s53A9
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- PO: quality score 71.86/100. Why not bought yet: quality score 71.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9KzEFktfq8kr6vcbrkCqUjbR68qHSpwsFoRYA76s53A9
 
-## What happened this run (run number 1793)
-- New coins found: 31
-- WATCHING PO: quality score 71.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+## What happened this run (run number 1794)
+- New coins found: 18
+- WATCHING PO: quality score 71.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW WARIOLON: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Up: quality score 57.45/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PunchFund: quality score 33.54/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Rent: quality score 59.23/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Up: quality score 63.54/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW HANK: quality score 58.35/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD BROS: money in the pool (liquidity) is down 58% from its recent high
-- REJECTED FOR GOOD BAGWORKER: money in the pool (liquidity) is down 41% from its recent high
+- SKIPPED FOR NOW Up: quality score 64.03/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PunchFund: quality score 38.39/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Rent: quality score 63.13/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Up: quality score 64.24/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD HANK: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
