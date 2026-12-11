@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 11:40 UTC. The bot has run 1689 times so far.
+Last run: 2026-12-11 11:45 UTC. The bot has run 1690 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **35 new coins** and made 16 decisions: 0 bought, 0 sold, 9 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (2).
+- This run found **28 new coins** and made 16 decisions: 0 bought, 0 sold, 8 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (5); quality score too low (2); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-11 11:40 UTC. The bot has run 1689 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3355 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2583, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3356 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2585, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0153 (-170.36% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -182.94%
+- Expectancy (average result per trade): -$0.0153 (-170.43% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.02%
 - Per-trade Sharpe-like ratio: -5.66
 - Biggest fall in value from finished trades: 33.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,35 +81,34 @@ Last run: 2026-12-11 11:40 UTC. The bot has run 1689 times so far.
 - none
 
 ## Watch list
-9 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
+8 coins on the watch list (passed the first checks, waiting for a good moment to buy). 10 more are still being checked.
 - CAPTAIN Pa: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - EPagJG9nVffzymZSMQptLtREnPihih7x6gP59Bso3CZq
-- Jesus: quality score 84.95/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 52etGPrLFEGeTz8niofioYWFkSHqUJ4t1CxsbMi5VUMN
-- Punch: quality score 81.65/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - gb9q8tNP3HpJG4vYjQ1s19wSNvdMWwZQZSwSu2KBrwg
-- Punch: quality score 79.93/100. Why not bought yet: quality score 79.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 54yVPud8T5agxFBGokXsoZcZasrFDzcpsosRtXCJysY2
-- CATE: quality score 79.69/100. Why not bought yet: quality score 79.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HUFjZeeaLZup6fPW3YmYLJdPwpaXTnR98YEGXyMkNefq
-- パンチ: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E4Jj7bsWDiGtC8KpqsF9wMrc6CpEWD9eXq52ig6eya1z
-- QOGE: quality score 77.48/100. Why not bought yet: quality score 77.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DXdzFa6LGgcyfDoa24eVvLo8cj95RjxVunGjyrpxpump
-- QRL: quality score 75.37/100. Why not bought yet: quality score 75.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AgB9n5S4WxeAVqPAhj1vCepUih78724gzbqFkNx1TFBg
-- Jack: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump
+- Jesus: quality score 84.87/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 52etGPrLFEGeTz8niofioYWFkSHqUJ4t1CxsbMi5VUMN
+- Punch: quality score 81.7/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - gb9q8tNP3HpJG4vYjQ1s19wSNvdMWwZQZSwSu2KBrwg
+- Punch: quality score 80.53/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 54yVPud8T5agxFBGokXsoZcZasrFDzcpsosRtXCJysY2
+- CATE: quality score 79.63/100. Why not bought yet: quality score 79.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HUFjZeeaLZup6fPW3YmYLJdPwpaXTnR98YEGXyMkNefq
+- QOGE: quality score 77.65/100. Why not bought yet: quality score 77.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DXdzFa6LGgcyfDoa24eVvLo8cj95RjxVunGjyrpxpump
+- QRL: quality score 76.41/100. Why not bought yet: quality score 76.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AgB9n5S4WxeAVqPAhj1vCepUih78724gzbqFkNx1TFBg
+- パンチ: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E4Jj7bsWDiGtC8KpqsF9wMrc6CpEWD9eXq52ig6eya1z
 
-## What happened this run (run number 1689)
-- New coins found: 35
-- WATCHING Jesus: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 112% above its lowest recent level, so the bot does not chase it
-- WATCHING QOGE: quality score 77.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING パンチ: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING Jack: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now 
-- WATCHING CATE: quality score 79.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.04
+## What happened this run (run number 1690)
+- New coins found: 28
+- WATCHING Jesus: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 110% above its lowest recent level, so the bot does not chase it
+- WATCHING QOGE: quality score 77.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING パンチ: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+- WATCHING CATE: quality score 79.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING CAPTAIN Pa: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Punch: quality score 79.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.01
-- WATCHING Punch: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+101.05%), so it is probably too late; price is already 92% above its lowest 
-- WATCHING QRL: quality score 75.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.79
+- WATCHING Punch: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+204.66%), so it is probably too late; price is already 188% above its lowest
+- WATCHING Punch: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+115.58%), so it is probably too late; price is already 106% above its lowest
+- WATCHING QRL: quality score 76.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.75
 - SKIPPED FOR NOW ALM: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW パンチ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SÉGUIN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW KOSUKE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MCH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BULLCA𝖳: quality score 51.22/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW TWO: quality score 47.22/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TWO: quality score 49.74/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Jack: money in the pool (liquidity) is down 94% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
