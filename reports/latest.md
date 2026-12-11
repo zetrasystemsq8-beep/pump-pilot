@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 02:25 UTC. The bot has run 1578 times so far.
+Last run: 2026-12-11 02:30 UTC. The bot has run 1579 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **21 new coins** and made 11 decisions: 0 bought, 0 sold, 5 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); money drained out of the pool (liquidity) (1).
+- This run found **24 new coins** and made 12 decisions: 0 bought, 0 sold, 5 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-11 02:25 UTC. The bot has run 1578 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3392 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2621, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3396 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2625, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-172.27% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -185.02%
-- Per-trade Sharpe-like ratio: -5.65
-- Biggest fall in value from finished trades: 33.9%
+- Expectancy (average result per trade): -$0.0154 (-172.47% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -185.24%
+- Per-trade Sharpe-like ratio: -5.64
+- Biggest fall in value from finished trades: 34.0%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,7 +72,7 @@ Last run: 2026-12-11 02:25 UTC. The bot has run 1578 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1188 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1189 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,26 +81,27 @@ Last run: 2026-12-11 02:25 UTC. The bot has run 1578 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- QEPE: quality score 80.64/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3X3b9ZyocJh3qGwpDY7GsunZbA6AneYtBBDghrkPN6vr
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- QEPE: quality score 81.27/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3X3b9ZyocJh3qGwpDY7GsunZbA6AneYtBBDghrkPN6vr
 - MOONCAT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BuiQoF8BSTBuNgPrtkWztWsDh5dksjJNAvZXr3WbKN4m
-- Rocket Cat: quality score 73.69/100. Why not bought yet: quality score 73.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4k8VDSj7bfYmD6nGPH5hEsV7Kw2FusVfNLHjBjJVbycW
+- Rocket Cat: quality score 74.66/100. Why not bought yet: quality score 74.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4k8VDSj7bfYmD6nGPH5hEsV7Kw2FusVfNLHjBjJVbycW
 - QuantBULL: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - KSEJKLJyzVeLF3kadnwLV1WfTodRpofgYCJuoGwfk3w
 - BITBUX: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2SoL1xGBARb5JGHY2Vu5qhDosdQTgzc7f9xEAtRys6GV
 
-## What happened this run (run number 1578)
-- New coins found: 21
-- WATCHING QuantBULL: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 56% above 
-- WATCHING BITBUX: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 48% above 
-- WATCHING Rocket Cat: quality score 73.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 1579)
+- New coins found: 24
+- WATCHING QuantBULL: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 60% above 
+- WATCHING BITBUX: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 51% above 
+- WATCHING Rocket Cat: quality score 74.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING MOONCAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING QEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+104.83%), so it is probably too late; price is already 100% above its lowest
+- WATCHING QEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+123.03%), so it is probably too late; price is already 114% above its lowest
 - SKIPPED FOR NOW cap: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BDY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NBR: too little trading in the last hour (volume): $3.52, the bot needs at least $2,000
-- SKIPPED FOR NOW MOONCAT: quality score 61.95/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MOONCAT: quality score 55.63/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW BERTCOIN: quality score 36.94/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Spacecat: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW NBR: too few different buyers in the last hour: 11, the bot needs at least 20
+- REJECTED FOR GOOD 梁杰财: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
