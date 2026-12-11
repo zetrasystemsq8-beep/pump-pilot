@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 07:45 UTC. The bot has run 1642 times so far.
+Last run: 2026-12-11 07:50 UTC. The bot has run 1643 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **35 new coins** and made 11 decisions: 0 bought, 0 sold, 7 on the watch list, 4 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too few buyers (1).
+- This run found **38 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (1); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-11 07:45 UTC. The bot has run 1642 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3343 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2571, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3326 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2555, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0152
-- Expectancy (average result per trade): -$0.0152 (-169.74% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -182.27%
-- Per-trade Sharpe-like ratio: -5.66
-- Biggest fall in value from finished trades: 33.4%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0151
+- Expectancy (average result per trade): -$0.0151 (-168.89% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -181.34%
+- Per-trade Sharpe-like ratio: -5.67
+- Biggest fall in value from finished trades: 33.3%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,7 +72,7 @@ Last run: 2026-12-11 07:45 UTC. The bot has run 1642 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1165 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1158 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,28 +81,28 @@ Last run: 2026-12-11 07:45 UTC. The bot has run 1642 times so far.
 - none
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- Xmas Cat: quality score 81.23/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - ETNAQAn7s2qDGvX7AKQ89PcKJmMgU4SVLcqsiSsMjngK
-- DPHN: quality score 80.32/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3G8QSTXkotkv49fD59PKVsKQE4tcnNQxG1Vfr5HzB1Y7
-- BITPE: quality score 79.55/100. Why not bought yet: quality score 79.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9DDZLC6jMcBpsvg3MYLVkfWMD9LhdNfZAGEn46GQNHAf
-- 梁杰财: quality score 76.14/100. Why not bought yet: quality score 76.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4jTM3SzxdC6S41erPxzjbwSXaNQce8SdbMCC6UPhJ5Jd
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- Xmas Cat: quality score 81.97/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - ETNAQAn7s2qDGvX7AKQ89PcKJmMgU4SVLcqsiSsMjngK
+- BITPE: quality score 80.16/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9DDZLC6jMcBpsvg3MYLVkfWMD9LhdNfZAGEn46GQNHAf
+- 梁杰财: quality score 76.12/100. Why not bought yet: quality score 76.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4jTM3SzxdC6S41erPxzjbwSXaNQce8SdbMCC6UPhJ5Jd
 - MOONCAT: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ELw78NyWh6LsHF5G5qkRbP8wcpirwABC13WViQiwni5H
-- 🔪: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7kQYsVapG3NeTxxz64QS9JfKuG29MbURYDkPK7G8diDw
-- Jesus: quality score 66.15/100. Why not bought yet: quality score 66.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 52etGPrLFEGeTz8niofioYWFkSHqUJ4t1CxsbMi5VUMN
+- 🔪: quality score 72.68/100. Why not bought yet: quality score 72.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7kQYsVapG3NeTxxz64QS9JfKuG29MbURYDkPK7G8diDw
+- Jesus: quality score 65.96/100. Why not bought yet: quality score 65.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 52etGPrLFEGeTz8niofioYWFkSHqUJ4t1CxsbMi5VUMN
 
-## What happened this run (run number 1642)
-- New coins found: 35
-- WATCHING MOONCAT: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 68% above 
-- WATCHING 梁杰财: quality score 76.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING 🔪: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 52% above 
-- WATCHING DPHN: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-7.57% in the last 5 minutes); price already rose a lot in the last hour (+96.26%), so it is
-- WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+115.15%), so it is probably too late; price is already 110% above its lowest
-- WATCHING Jesus: quality score 66.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING BITPE: quality score 79.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.11
+## What happened this run (run number 1643)
+- New coins found: 38
+- WATCHING MOONCAT: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 66% above 
+- WATCHING 梁杰财: quality score 76.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 589% ab
+- WATCHING 🔪: quality score 72.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 54% abo
+- WATCHING Xmas Cat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+134.83%), so it is probably too late; price is already 124% above its lowest
+- WATCHING Jesus: quality score 65.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING BITPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+179.46%), so it is probably too late; price is already 177% above its lowest
 - SKIPPED FOR NOW UOF: too little trading in the last hour (volume): $0.5501, the bot needs at least $2,000
-- SKIPPED FOR NOW UOX: too little trading in the last hour (volume): $29.14, the bot needs at least $2,000
+- SKIPPED FOR NOW UOX: too little trading in the last hour (volume): $54.34, the bot needs at least $2,000
 - SKIPPED FOR NOW ARC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $JOBLESS: too few different buyers in the last hour: 15, the bot needs at least 20
+- SKIPPED FOR NOW GOAT: quality score 51.89/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD DPHN: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
