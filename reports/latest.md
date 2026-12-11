@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 09:05 UTC. The bot has run 1658 times so far.
+Last run: 2026-12-11 09:10 UTC. The bot has run 1659 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **37 new coins** and made 15 decisions: 0 bought, 0 sold, 8 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); money drained out of the pool (liquidity) (1).
+- This run found **33 new coins** and made 15 decisions: 0 bought, 0 sold, 9 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (1); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -81,33 +81,34 @@ Last run: 2026-12-11 09:05 UTC. The bot has run 1658 times so far.
 - none
 
 ## Watch list
-8 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
-- BITPE: quality score 79.83/100. Why not bought yet: quality score 79.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3ym2xGoYufSjD2qp5h4tLtY3qGCEWXwbUZvhfD1VYgir
-- ALM: quality score 77.88/100. Why not bought yet: quality score 77.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6uiLFj7CJqC7ksH5oSWNxTf2nARhTtSMYbgBDSpXFA6s
-- XMAS: quality score 76.79/100. Why not bought yet: quality score 76.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3sVUMDtfHJsZtcrMA7krN9rQiNFEm2bHVVd9cuA7QJyk
-- Jesus: quality score 76.59/100. Why not bought yet: quality score 76.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 52etGPrLFEGeTz8niofioYWFkSHqUJ4t1CxsbMi5VUMN
-- SUKI: quality score 74.45/100. Why not bought yet: quality score 74.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2bzyyeZcVkKXRdZgupFAKPLwDf5hSwxE6jERQkvFxGw8
-- POOPCOIN: quality score 72.88/100. Why not bought yet: quality score 72.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Dc8ZEFUQPFeF3MCfpjzxWveutBs13k92jvfbPFhppump
-- QOGE: quality score 72.38/100. Why not bought yet: quality score 72.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DXdzFa6LGgcyfDoa24eVvLo8cj95RjxVunGjyrpxpump
-- BITBUX: quality score 67.6/100. Why not bought yet: quality score 67.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 23s5pXLgQXHDxye4bZpEnnjQU9jh79RShrrrYFGLDAfm
+9 coins on the watch list (passed the first checks, waiting for a good moment to buy). 10 more are still being checked.
+- BITPE: quality score 81.67/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3ym2xGoYufSjD2qp5h4tLtY3qGCEWXwbUZvhfD1VYgir
+- ALM: quality score 78.83/100. Why not bought yet: quality score 78.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6uiLFj7CJqC7ksH5oSWNxTf2nARhTtSMYbgBDSpXFA6s
+- XMAS: quality score 78.04/100. Why not bought yet: quality score 78.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3sVUMDtfHJsZtcrMA7krN9rQiNFEm2bHVVd9cuA7QJyk
+- Jesus: quality score 77.22/100. Why not bought yet: quality score 77.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 52etGPrLFEGeTz8niofioYWFkSHqUJ4t1CxsbMi5VUMN
+- POOPCOIN: quality score 75.21/100. Why not bought yet: quality score 75.21/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Dc8ZEFUQPFeF3MCfpjzxWveutBs13k92jvfbPFhppump
+- SUKI: quality score 75.06/100. Why not bought yet: quality score 75.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2bzyyeZcVkKXRdZgupFAKPLwDf5hSwxE6jERQkvFxGw8
+- QOGE: quality score 72.68/100. Why not bought yet: quality score 72.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DXdzFa6LGgcyfDoa24eVvLo8cj95RjxVunGjyrpxpump
+- パンチ: quality score 69.86/100. Why not bought yet: quality score 69.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ARvutpN32buVEKacxtUKLC8ZVyYrjw7osYnLGDGZiHYE
+- パンチ: quality score 68.18/100. Why not bought yet: quality score 68.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump
 
-## What happened this run (run number 1658)
-- New coins found: 37
-- WATCHING Jesus: quality score 76.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING QOGE: quality score 72.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING BITPE: quality score 79.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING BITBUX: quality score 67.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING XMAS: quality score 76.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.10
-- WATCHING POOPCOIN: quality score 72.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.67
-- WATCHING ALM: quality score 77.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.69
-- WATCHING SUKI: quality score 74.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 1659)
+- New coins found: 33
+- WATCHING Jesus: quality score 77.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING QOGE: quality score 72.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING BITPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+193.01%), so it is probably too late; price is already 309% above its lowest
+- WATCHING XMAS: quality score 78.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.52
+- WATCHING POOPCOIN: quality score 75.21/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.21
+- WATCHING パンチ: quality score 68.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+78.18
+- WATCHING ALM: quality score 78.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.85
+- WATCHING SUKI: quality score 75.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING パンチ: quality score 69.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+86.99
 - SKIPPED FOR NOW 梁杰财: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $JOBLESS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW $HAVOC: too little trading in the last hour (volume): $209.34, the bot needs at least $2,000
+- SKIPPED FOR NOW $HAVOC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW XHS: too few different buyers in the last hour: 7, the bot needs at least 20
-- SKIPPED FOR NOW パンチ: quality score 62.01/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Punch: quality score 60.23/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD MOONCAT: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW Punch: quality score 63.67/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD BITBUX: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
