@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 19:50 UTC. The bot has run 1788 times so far.
+Last run: 2026-12-11 19:55 UTC. The bot has run 1789 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **34 new coins** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (3); too little money in the pool (liquidity) (2).
+- This run found **37 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
+- The most common reasons for saying no: quality score too low (6); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,14 +34,14 @@ Last run: 2026-12-11 19:50 UTC. The bot has run 1788 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3305 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2533, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3302 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2531, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0150
-- Expectancy (average result per trade): -$0.0150 (-167.79% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.14%
-- Per-trade Sharpe-like ratio: -5.67
+- Expectancy (average result per trade): -$0.0150 (-167.66% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.01%
+- Per-trade Sharpe-like ratio: -5.68
 - Biggest fall in value from finished trades: 33.0%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
@@ -72,7 +72,7 @@ Last run: 2026-12-11 19:50 UTC. The bot has run 1788 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1148 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1147 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,27 +81,24 @@ Last run: 2026-12-11 19:50 UTC. The bot has run 1788 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Up: quality score 68.43/100. Why not bought yet: quality score 68.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DrkLnJidL6xz9duSFQ2bNJDkbB27qJCpPGcoJv84dpGU
-- PUMPY: quality score 67.38/100. Why not bought yet: quality score 67.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3vqUV5MoWc9mNpaXNz1fcZ8XiJxuWSag5aiWPNsPuU8E
-- BROS: quality score 66.1/100. Why not bought yet: quality score 66.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - B4utdzo8wxPGZ7x7HotAUsczJUSXUXRL26saf1UJKCiu
-- PO: quality score 65.79/100. Why not bought yet: quality score 65.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9KzEFktfq8kr6vcbrkCqUjbR68qHSpwsFoRYA76s53A9
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- PO: quality score 66.94/100. Why not bought yet: quality score 66.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9KzEFktfq8kr6vcbrkCqUjbR68qHSpwsFoRYA76s53A9
+- BROS: quality score 65.2/100. Why not bought yet: quality score 65.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - B4utdzo8wxPGZ7x7HotAUsczJUSXUXRL26saf1UJKCiu
 
-## What happened this run (run number 1788)
-- New coins found: 34
-- WATCHING PUMPY: quality score 67.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.89
-- WATCHING PO: quality score 65.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING BROS: quality score 66.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.34%
-- WATCHING Up: quality score 68.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+57.71
-- SKIPPED FOR NOW FOOLCOIN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+## What happened this run (run number 1789)
+- New coins found: 37
+- WATCHING PO: quality score 66.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.29
+- WATCHING BROS: quality score 65.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+39.02%
 - SKIPPED FOR NOW FOOLCOIN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FOOL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW WARIOLON: quality score 47.17/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PunchFund: quality score 54.43/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW https: quality score 47.62/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW TENSO: too little money in the pool (liquidity): $5,946, the bot needs at least $8,000
-- SKIPPED FOR NOW Rent: too little money in the pool (liquidity): $5,934, the bot needs at least $8,000
-- REJECTED FOR GOOD UP: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW WARIOLON: quality score 47.15/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Up: quality score 58.66/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PunchFund: quality score 45.49/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW https: quality score 47.65/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TENSO: too little money in the pool (liquidity): $5,546, the bot needs at least $8,000
+- SKIPPED FOR NOW Rent: quality score 58.45/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BAGWORKER: quality score 59.56/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD PUMPY: money in the pool (liquidity) is down 53% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
