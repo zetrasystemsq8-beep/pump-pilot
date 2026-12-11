@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 18:50 UTC. The bot has run 1776 times so far.
+Last run: 2026-12-11 18:55 UTC. The bot has run 1777 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **38 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (7); money drained out of the pool (liquidity) (1); quality score too low (1).
+- This run found **34 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (7); quality score too low (1); too little money in the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-11 18:50 UTC. The bot has run 1776 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3329 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2557, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3328 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2556, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0151
-- Expectancy (average result per trade): -$0.0151 (-169.03% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -181.50%
+- Expectancy (average result per trade): -$0.0151 (-168.96% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -181.41%
 - Per-trade Sharpe-like ratio: -5.67
 - Biggest fall in value from finished trades: 33.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,7 +72,7 @@ Last run: 2026-12-11 18:50 UTC. The bot has run 1776 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1159 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1158 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,16 +81,16 @@ Last run: 2026-12-11 18:50 UTC. The bot has run 1776 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- NEX Ai: quality score 81.25/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4FNDUZMyQREwJxDjLafuoMsuf6bKtwRYxZRe9CBGcvdj
-- 英伟达: quality score 80.21/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7yVWXMNowf3i8ZvKAGSAmNFHEbPo7ckoEQPF52uEZvpX
-- RAGEJAK: quality score 77.22/100. Why not bought yet: quality score 77.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5b6ABjSYwCr4TFwmVsFLvhn7KQdW43B5CgPBV2gY8H8c
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- 英伟达: quality score 81.78/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7yVWXMNowf3i8ZvKAGSAmNFHEbPo7ckoEQPF52uEZvpX
+- NEX Ai: quality score 80.24/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4FNDUZMyQREwJxDjLafuoMsuf6bKtwRYxZRe9CBGcvdj
+- RAGEJAK: quality score 77.48/100. Why not bought yet: quality score 77.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5b6ABjSYwCr4TFwmVsFLvhn7KQdW43B5CgPBV2gY8H8c
 
-## What happened this run (run number 1776)
-- New coins found: 38
-- WATCHING 英伟达: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.45% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING RAGEJAK: quality score 77.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.21
-- WATCHING NEX Ai: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+209.92%), so it is probably too late; price is already 184% above its lowest
+## What happened this run (run number 1777)
+- New coins found: 34
+- WATCHING 英伟达: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+188.64%), so it is probably too late; price is already 232% above its lowest
+- WATCHING RAGEJAK: quality score 77.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING NEX Ai: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.11% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
 - SKIPPED FOR NOW xQc: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW groyper: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FOOLCOIN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
@@ -98,8 +98,8 @@ Last run: 2026-12-11 18:50 UTC. The bot has run 1776 times so far.
 - SKIPPED FOR NOW FOOL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BACK: too little trading in the last hour (volume): $231.53, the bot needs at least $2,000
 - SKIPPED FOR NOW $DONKEYF: too little trading in the last hour (volume): $157.77, the bot needs at least $2,000
-- SKIPPED FOR NOW BAGWORKER: quality score 59.88/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD PO: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW BAGWORKER: quality score 62.4/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Ballchy: too little money in the pool (liquidity): $6,011, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
