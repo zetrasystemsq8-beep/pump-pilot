@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 17:45 UTC. The bot has run 1763 times so far.
+Last run: 2026-12-11 17:50 UTC. The bot has run 1764 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **32 new coins** and made 14 decisions: 0 bought, 0 sold, 6 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (4); quality score too low (2); money drained out of the pool (liquidity) (1).
+- This run found **37 new coins** and made 14 decisions: 0 bought, 0 sold, 7 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (4); quality score too low (3).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-11 17:45 UTC. The bot has run 1763 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3337 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2565, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3336 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2564, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0152
-- Expectancy (average result per trade): -$0.0152 (-169.42% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -181.92%
+- Expectancy (average result per trade): -$0.0152 (-169.38% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -181.88%
 - Per-trade Sharpe-like ratio: -5.67
 - Biggest fall in value from finished trades: 33.4%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,30 +81,31 @@ Last run: 2026-12-11 17:45 UTC. The bot has run 1763 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- PO: quality score 81.66/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - EGJcZs6R8Wf21Y588GEuLmpL8skrxWAdHPzGSAv1JDLv
-- Democat: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8cFheGFAfu3avqbAoUgAWGUxTDGjkycQQ3eY3jrFp9Er
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- PO: quality score 82.49/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - EGJcZs6R8Wf21Y588GEuLmpL8skrxWAdHPzGSAv1JDLv
+- Democat: quality score 81.01/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8cFheGFAfu3avqbAoUgAWGUxTDGjkycQQ3eY3jrFp9Er
+- パンチ: quality score 79.09/100. Why not bought yet: quality score 79.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F7oeMB1B1tQzDENVnJYopWgYa9z18Ewe9c4XyefHVvjP
 - NEX Ai: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3XxEMqDxFzdSpkntbbuxEWoXdmJEb38DKbof64r9jKVB
-- パンチ: quality score 78.45/100. Why not bought yet: quality score 78.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F7oeMB1B1tQzDENVnJYopWgYa9z18Ewe9c4XyefHVvjP
-- Spacecat: quality score 75.15/100. Why not bought yet: quality score 75.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HufS4pcLnSoaH15ByZdewpAvfrBFWfajrFpGapSxFFxC
-- FOOLCOIN: quality score 68.63/100. Why not bought yet: quality score 68.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7eRfWYbBAHYMv4kDxCkCGaSd2pTHsdTqnpk27spKrMh7
+- Spacecat: quality score 75.86/100. Why not bought yet: quality score 75.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HufS4pcLnSoaH15ByZdewpAvfrBFWfajrFpGapSxFFxC
+- FOOLCOIN: quality score 68.64/100. Why not bought yet: quality score 68.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7eRfWYbBAHYMv4kDxCkCGaSd2pTHsdTqnpk27spKrMh7
+- BCAT: quality score 66.08/100. Why not bought yet: quality score 66.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH
 
-## What happened this run (run number 1763)
-- New coins found: 32
-- WATCHING パンチ: quality score 78.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING PO: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+91.97%), so it is probably too late; price is already 362% above its lowest 
-- WATCHING Democat: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+## What happened this run (run number 1764)
+- New coins found: 37
+- WATCHING パンチ: quality score 79.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 183% ab
+- WATCHING PO: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+94.15%), so it is probably too late; price is already 339% above its lowest 
+- WATCHING BCAT: quality score 66.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); the information on who owns the coin is too old; price is spiking (+37.30% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the l
+- WATCHING Democat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+219.73%), so it is probably too late; price is already 328% above its lowest
 - WATCHING NEX Ai: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING FOOLCOIN: quality score 68.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Spacecat: quality score 75.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.48
+- WATCHING FOOLCOIN: quality score 68.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Spacecat: quality score 75.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW xQc: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW COSMICTU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BUMPFUN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW BCAT: quality score 63.76/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW groyper: too little trading in the last hour (volume): $549.80, the bot needs at least $2,000
-- SKIPPED FOR NOW BAGWORKER: quality score 56.82/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD FOOL: money in the pool (liquidity) is down 47% from its recent high
-- REJECTED FOR GOOD BAGWORKER: the creator still holds 18.0% of all coins (limit 10%)
+- SKIPPED FOR NOW BAGWORKER: quality score 57.62/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW FOOLCOIN: quality score 61.56/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ZCAT: quality score 52.02/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
