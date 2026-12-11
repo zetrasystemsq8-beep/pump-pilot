@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 09:35 UTC. The bot has run 1664 times so far.
+Last run: 2026-12-11 09:40 UTC. The bot has run 1665 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **15 new coins** and made 14 decisions: 0 bought, 0 sold, 7 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (3); quality score too low (1).
+- This run found **25 new coins** and made 12 decisions: 0 bought, 0 sold, 7 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (1); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-11 09:35 UTC. The bot has run 1664 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3341 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2569, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3345 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2573, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0152
-- Expectancy (average result per trade): -$0.0152 (-169.62% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -182.14%
+- Expectancy (average result per trade): -$0.0152 (-169.85% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -182.39%
 - Per-trade Sharpe-like ratio: -5.66
-- Biggest fall in value from finished trades: 33.4%
+- Biggest fall in value from finished trades: 33.5%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,7 +72,7 @@ Last run: 2026-12-11 09:35 UTC. The bot has run 1664 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1164 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1166 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,31 +81,29 @@ Last run: 2026-12-11 09:35 UTC. The bot has run 1664 times so far.
 - none
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 10 more are still being checked.
-- Jesus: quality score 81.18/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 52etGPrLFEGeTz8niofioYWFkSHqUJ4t1CxsbMi5VUMN
-- XMAS: quality score 80.61/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3sVUMDtfHJsZtcrMA7krN9rQiNFEm2bHVVd9cuA7QJyk
-- ALM: quality score 79.23/100. Why not bought yet: quality score 79.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6uiLFj7CJqC7ksH5oSWNxTf2nARhTtSMYbgBDSpXFA6s
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+- XMAS: quality score 82.09/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3sVUMDtfHJsZtcrMA7krN9rQiNFEm2bHVVd9cuA7QJyk
+- Jesus: quality score 81.58/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 52etGPrLFEGeTz8niofioYWFkSHqUJ4t1CxsbMi5VUMN
+- ALM: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6uiLFj7CJqC7ksH5oSWNxTf2nARhTtSMYbgBDSpXFA6s
 - Punch: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 81s5xNi94ejWxUrCuXZ1LfKxkCZazxqMueKgxYMYJpr
-- OPENAI: quality score 77.19/100. Why not bought yet: quality score 77.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - b8XUtM8HYA1uEhhmNQGh3spCQrRcgg1pHbHGbRKE4hU
-- QOGE: quality score 72.92/100. Why not bought yet: quality score 72.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DXdzFa6LGgcyfDoa24eVvLo8cj95RjxVunGjyrpxpump
-- パンチ: quality score 72.28/100. Why not bought yet: quality score 72.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - D6UTk5uiGF3BVfs5CqJb8WGoyDgYRaxtCcm6uoug2QoJ
+- OPENAI: quality score 77.91/100. Why not bought yet: quality score 77.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - b8XUtM8HYA1uEhhmNQGh3spCQrRcgg1pHbHGbRKE4hU
+- QOGE: quality score 73.23/100. Why not bought yet: quality score 73.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DXdzFa6LGgcyfDoa24eVvLo8cj95RjxVunGjyrpxpump
+- パンチ: quality score 72.89/100. Why not bought yet: quality score 72.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - D6UTk5uiGF3BVfs5CqJb8WGoyDgYRaxtCcm6uoug2QoJ
 
-## What happened this run (run number 1664)
-- New coins found: 15
-- WATCHING Jesus: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+81.39%), so it is probably too late; price is already 354% above its lowest 
-- WATCHING QOGE: quality score 72.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING XMAS: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+184.76%), so it is probably too late; price is already 202% above its lowest
-- WATCHING ALM: quality score 79.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.29
+## What happened this run (run number 1665)
+- New coins found: 25
+- WATCHING Jesus: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+71.45%), so it is probably too late; price is already 285% above its lowest 
+- WATCHING QOGE: quality score 73.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 40% abo
+- WATCHING XMAS: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+170.55%), so it is probably too late; price is already 229% above its lowest
+- WATCHING ALM: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
 - WATCHING Punch: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING パンチ: quality score 72.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.84
-- WATCHING OPENAI: quality score 77.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.40
+- WATCHING パンチ: quality score 72.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING OPENAI: quality score 77.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW 梁杰财: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $HAVOC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW XHS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Punch: quality score 64.79/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD POOPCOIN: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD パンチ: money in the pool (liquidity) is down 30% from its recent high
-- REJECTED FOR GOOD SUKI: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW HAPPYBEA: too little money in the pool (liquidity): $5,710, the bot needs at least $8,000
+- REJECTED FOR GOOD Punch: money in the pool (liquidity) is down 43% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
