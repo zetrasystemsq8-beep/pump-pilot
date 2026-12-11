@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-11 05:35 UTC. The bot has run 1616 times so far.
+Last run: 2026-12-11 05:40 UTC. The bot has run 1617 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **37 new coins** and made 15 decisions: 0 bought, 0 sold, 11 on the watch list, 4 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (1).
+- This run found **28 new coins** and made 16 decisions: 0 bought, 0 sold, 11 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-11 05:35 UTC. The bot has run 1616 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3373 over 22 finished trades
+- Net result after realistic costs: -$0.3372 over 22 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2601, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0153 (-171.28% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.94%
+- Expectancy (average result per trade): -$0.0153 (-171.25% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.91%
 - Per-trade Sharpe-like ratio: -5.65
 - Biggest fall in value from finished trades: 33.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,36 +81,37 @@ Last run: 2026-12-11 05:35 UTC. The bot has run 1616 times so far.
 - none
 
 ## Watch list
-11 coins on the watch list (passed the first checks, waiting for a good moment to buy). 9 more are still being checked.
-- MOONCAT: quality score 82.98/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CKGcpYfNajLPuXdoNymBzHah8qnGfnUkkZK5rZz6GyvH
+11 coins on the watch list (passed the first checks, waiting for a good moment to buy). 6 more are still being checked.
+- MOONCAT: quality score 83.14/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CKGcpYfNajLPuXdoNymBzHah8qnGfnUkkZK5rZz6GyvH
 - MR: quality score 82/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3KhoMmPo2sdbAGUpdfCbBfhc1t7WJJmLKLMVxBxgfkK4
-- Spacecat: quality score 77.54/100. Why not bought yet: quality score 77.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DjuJTYtSxZoBbLSEVYALJJcYCT3EGfJ9ikkvkm48RAck
-- MoonCat: quality score 74.38/100. Why not bought yet: quality score 74.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FU9dgDR9h1eqAar4mZUQWXNsh3bZ6Li1zsbYvkXfpxaB
-- BITBUX: quality score 73.78/100. Why not bought yet: quality score 73.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - r5FTqqdqa6roSoJ9io8tswgUUkkbqR28iW2gZ8WAg5D
-- MOONCAT: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - vEasPVJKDffuqbUReucuebREoBnJnEZF8PSVy4vFaAC
+- QBTC: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Kb6wDfBUcZDnCXnUN4cEqAJ2zyX8stMPnZLBJdbvh6J
+- Spacecat: quality score 78.71/100. Why not bought yet: quality score 78.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DjuJTYtSxZoBbLSEVYALJJcYCT3EGfJ9ikkvkm48RAck
+- MoonCat: quality score 75.24/100. Why not bought yet: quality score 75.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FU9dgDR9h1eqAar4mZUQWXNsh3bZ6Li1zsbYvkXfpxaB
 - GOTF: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2v58vE8wT7Xp3LXdPNbr4MGuzNZphigmXEmV55eBCmZr
 - STRN: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9B7u5Mo6GrFCC4E94KWPaEYZecCa8dJLJbSpvMJTcN9
-- ALM: quality score 72.43/100. Why not bought yet: quality score 72.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DWXCabaw6ZdnijMVy7Tuu8ySBT9tzNuMirWxBLU4UanG
-- JENSEN: quality score 68.69/100. Why not bought yet: quality score 68.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8rn3ngEQXoG9suZ49KFCcpFYnEVjyRkZPx4SFXCqinvd
-- Bubblana: quality score 67.46/100. Why not bought yet: quality score 67.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump
+- ALM: quality score 71.84/100. Why not bought yet: quality score 71.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DWXCabaw6ZdnijMVy7Tuu8ySBT9tzNuMirWxBLU4UanG
+- Bubblana: quality score 69.35/100. Why not bought yet: quality score 69.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump
+- BITBUX: quality score 68.57/100. Why not bought yet: quality score 68.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - r5FTqqdqa6roSoJ9io8tswgUUkkbqR28iW2gZ8WAg5D
+- JENSEN: quality score 68.45/100. Why not bought yet: quality score 68.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8rn3ngEQXoG9suZ49KFCcpFYnEVjyRkZPx4SFXCqinvd
 
-## What happened this run (run number 1616)
-- New coins found: 37
-- WATCHING MOONCAT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+140.94%), so it is probably too late; price is already 417% above its lowest
+## What happened this run (run number 1617)
+- New coins found: 28
+- WATCHING MOONCAT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+134.21%), so it is probably too late; price is already 440% above its lowest
 - WATCHING MR: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 465% above its lowest recent level, so the bot does not chase it
-- WATCHING BITBUX: quality score 73.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING ALM: quality score 72.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 54% abo
-- WATCHING JENSEN: quality score 68.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING MOONCAT: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Bubblana: quality score 67.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING BITBUX: quality score 68.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.01
+- WATCHING ALM: quality score 71.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 56% abo
+- WATCHING JENSEN: quality score 68.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.00
+- WATCHING Bubblana: quality score 69.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+36.84
 - WATCHING GOTF: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING STRN: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Spacecat: quality score 77.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.96
-- WATCHING MoonCat: quality score 74.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 44% abo
+- WATCHING Spacecat: quality score 78.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.81
+- WATCHING MoonCat: quality score 75.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.04
+- WATCHING QBTC: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW QuantBULL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW KEITH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GEPE: too little trading in the last hour (volume): $0.4905, the bot needs at least $2,000
-- SKIPPED FOR NOW FLFT: quality score 63.9/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD MOONCAT: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD FLFT: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
