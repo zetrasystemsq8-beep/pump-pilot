@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 10:25 UTC. The bot has run 1963 times so far.
+Last run: 2026-12-12 10:30 UTC. The bot has run 1964 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9077**. You started with $1.00, so that is -9.23%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 23 trades finished so far: **4 won, 19 lost**. Profit or loss locked in: -$0.0806.
-- This run found **21 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 8 said no.
+- This run found **30 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 8 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (7); quality score too low (1).
-- **No problems** were reported this run.
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 23 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -40,7 +40,7 @@ Last run: 2026-12-12 10:25 UTC. The bot has run 1963 times so far.
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
 - Expectancy (average result per trade): -$0.0154 (-172.22% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.39%
+- Cautious estimate of that average (95% sure it is at least this): -184.38%
 - Per-trade Sharpe-like ratio: -5.78
 - Biggest fall in value from finished trades: 35.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,24 +81,31 @@ Last run: 2026-12-12 10:25 UTC. The bot has run 1963 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 21.82/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+- wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 21.81/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
 - SirCat: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 83MnLY51JsTwT6P4X73SE8rYpSCMNEV6Y1WGiGnCJnVi
+- 梁杰财: quality score 75.25/100. Why not bought yet: quality score 75.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Cc1JZ8MT8UFhWM4Dmk8w6r4zjUomNPtNswugjMCRA1zu
+- MOONCAT: quality score 72.06/100. Why not bought yet: quality score 72.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2atVhdQynfQsprq29nFgiwkXT5NBq5AkgqZDe3WLZZpw
 
-## What happened this run (run number 1963)
-- New coins found: 21
+## What happened this run (run number 1964)
+- New coins found: 30
 - COULD NOT SELL (practice) wwwbtc: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - WATCHING SirCat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW ghosti: too little money in the pool (liquidity): $6,896, the bot needs at least $8,000
-- SKIPPED FOR NOW Dog Think: too little money in the pool (liquidity): $4,178, the bot needs at least $8,000
+- WATCHING 梁杰财: quality score 75.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING MOONCAT: quality score 72.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- SKIPPED FOR NOW ghosti: too little money in the pool (liquidity): $6,323, the bot needs at least $8,000
+- SKIPPED FOR NOW Dog Think: too little money in the pool (liquidity): $4,183, the bot needs at least $8,000
 - SKIPPED FOR NOW HDG: too little money in the pool (liquidity): $6,641, the bot needs at least $8,000
 - SKIPPED FOR NOW CALYPSO: too little money in the pool (liquidity): $5,285, the bot needs at least $8,000
-- SKIPPED FOR NOW FOMO: too little money in the pool (liquidity): $3,360, the bot needs at least $8,000
-- SKIPPED FOR NOW Prince: too little money in the pool (liquidity): $4,665, the bot needs at least $8,000
-- SKIPPED FOR NOW MATOKY: quality score 55.83/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW RRR: too little money in the pool (liquidity): $6,569, the bot needs at least $8,000
+- SKIPPED FOR NOW FOMO: too little money in the pool (liquidity): $3,357, the bot needs at least $8,000
+- SKIPPED FOR NOW Prince: too little money in the pool (liquidity): $4,668, the bot needs at least $8,000
+- SKIPPED FOR NOW MATOKY: quality score 55.82/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW RRR: too little money in the pool (liquidity): $6,573, the bot needs at least $8,000
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
