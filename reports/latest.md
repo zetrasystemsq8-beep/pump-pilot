@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 09:50 UTC. The bot has run 1956 times so far.
+Last run: 2026-12-12 09:55 UTC. The bot has run 1957 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9077**. You started with $1.00, so that is -9.23%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 23 trades finished so far: **4 won, 19 lost**. Profit or loss locked in: -$0.0806.
-- This run found **36 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 8 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); quality score too low (2); money drained out of the pool (liquidity) (2).
+- This run found **30 new coins** and made 11 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 9 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (5); quality score too low (2); a few wallets own too much (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 23 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-12 09:50 UTC. The bot has run 1956 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 23 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3521 over 23 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0803. Those extra fees alone cost $0.2718, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3523 over 23 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0803. Those extra fees alone cost $0.2720, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0153 (-171.60% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.72%
+- Expectancy (average result per trade): -$0.0153 (-171.70% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.83%
 - Per-trade Sharpe-like ratio: -5.79
 - Biggest fall in value from finished trades: 35.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-12 09:50 UTC. The bot has run 1956 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3374, win rate 0%
+  - baseline: 22 trades, net -$0.3376, win rate 0%
   - no-chase-v1: 1 trades, net -$0.0147, win rate 0%
 
 ## Finished trades (newest first)
@@ -75,7 +75,7 @@ Last run: 2026-12-12 09:50 UTC. The bot has run 1956 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2953, leaving -$0.3759 locked in.
-- Each coin also needs a refundable deposit of about $0.1179 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1180 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -84,25 +84,22 @@ Last run: 2026-12-12 09:50 UTC. The bot has run 1956 times so far.
 - wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 21.88/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- XMAS PEPE: quality score 80.68/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6h6Ywu8KXmne7PLdSt8qBuvt1Dccj3zTaa1N4wcEC6Gv
-- si: quality score 66.37/100. Why not bought yet: quality score 66.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FYvh9wqeKWxwgcQbYPqbn79qv5rUEie8ka7ZDWMRK8Sd
-- Hashco: quality score 65.43/100. Why not bought yet: quality score 65.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 338UpGnGm9pPrihEurPLkXZGwtVWpfJFd9huNncJB1eX
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- XMAS PEPE: quality score 81.28/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6h6Ywu8KXmne7PLdSt8qBuvt1Dccj3zTaa1N4wcEC6Gv
 
-## What happened this run (run number 1956)
-- New coins found: 36
+## What happened this run (run number 1957)
+- New coins found: 30
 - COULD NOT SELL (practice) wwwbtc: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Hashco: quality score 65.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.56
-- WATCHING si: quality score 66.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.55
-- WATCHING XMAS PEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+30.88% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- SKIPPED FOR NOW ghosti: quality score 57.33/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Dog Think: too little money in the pool (liquidity): $4,166, the bot needs at least $8,000
-- SKIPPED FOR NOW HDG: too little money in the pool (liquidity): $6,607, the bot needs at least $8,000
-- SKIPPED FOR NOW CALYPSO: too little money in the pool (liquidity): $5,257, the bot needs at least $8,000
-- SKIPPED FOR NOW PRUNCE: quality score 62.38/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW FOMO: too little money in the pool (liquidity): $3,342, the bot needs at least $8,000
-- REJECTED FOR GOOD BEAT: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD PULSE: money in the pool (liquidity) is down 48% from its recent high
+- WATCHING XMAS PEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.91% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- SKIPPED FOR NOW ghosti: quality score 56.94/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Dog Think: too little money in the pool (liquidity): $4,167, the bot needs at least $8,000
+- SKIPPED FOR NOW HDG: too little money in the pool (liquidity): $6,610, the bot needs at least $8,000
+- SKIPPED FOR NOW CALYPSO: too little money in the pool (liquidity): $5,259, the bot needs at least $8,000
+- SKIPPED FOR NOW PRUNCE: quality score 64.62/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW FOMO: too little money in the pool (liquidity): $3,344, the bot needs at least $8,000
+- SKIPPED FOR NOW Prince: too little money in the pool (liquidity): $4,651, the bot needs at least $8,000
+- REJECTED FOR GOOD Hashco: 10 wallets hold 91.5% of all coins (limit 45%)
+- REJECTED FOR GOOD si: 10 wallets hold 87.7% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
