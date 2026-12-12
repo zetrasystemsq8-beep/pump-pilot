@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 02:45 UTC. The bot has run 1870 times so far.
+Last run: 2026-12-12 02:50 UTC. The bot has run 1871 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **33 new coins** and made 10 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (3).
+- This run found **21 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 8 said no.
+- The most common reasons for saying no: quality score too low (4); too little trading (volume) (3); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-12 02:45 UTC. The bot has run 1870 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3362 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2591, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3365 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2593, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0153 (-170.74% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.35%
+- Expectancy (average result per trade): -$0.0153 (-170.87% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.50%
 - Per-trade Sharpe-like ratio: -5.66
-- Biggest fall in value from finished trades: 33.6%
+- Biggest fall in value from finished trades: 33.7%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,7 +72,7 @@ Last run: 2026-12-12 02:45 UTC. The bot has run 1870 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1174 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1175 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,24 +81,24 @@ Last run: 2026-12-12 02:45 UTC. The bot has run 1870 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- wwwbtc: quality score 93.88/100. Why not bought yet: price is already 90% above its lowest recent level, so the bot does not chase it - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- wwwbtc: quality score 93.91/100. Why not bought yet: price is already 79% above its lowest recent level, so the bot does not chase it - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 - TRUMPMAS: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8d2xnEZUGkVx4dGo1M7gXqvS2CjHBKM2WSM7Fkfu6af
-- 黄仁勋: quality score 80.37/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 44F2LeVvKy5VeFAyWneGjhBuC31hvBqDDC86fmvWMMZE
-- TOWN: quality score 77.57/100. Why not bought yet: quality score 77.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8ZjA9NDQYwp4ekPLuiPk7K8jKvuNW7YKUiaYYDKY3QB9
+- 黄仁勋: quality score 80.79/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 44F2LeVvKy5VeFAyWneGjhBuC31hvBqDDC86fmvWMMZE
 
-## What happened this run (run number 1870)
-- New coins found: 33
-- WATCHING wwwbtc: price is already 90% above its lowest recent level, so the bot does not chase it
-- WATCHING 黄仁勋: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+154.42%), so it is probably too late; price is already 144% above its lowest
-- WATCHING TOWN: quality score 77.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 1871)
+- New coins found: 21
+- WATCHING wwwbtc: price is already 79% above its lowest recent level, so the bot does not chase it
+- WATCHING 黄仁勋: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+163.40%), so it is probably too late; price is already 157% above its lowest
 - WATCHING TRUMPMAS: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW FERSPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Glyph: quality score 44.87/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Glyph: quality score 45.74/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW BABYTRUMP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Trilo: too little trading in the last hour (volume): $63.39, the bot needs at least $2,000
 - SKIPPED FOR NOW TINU: quality score 45.52/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW DOOMPAUSE: quality score 63.17/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW DOOMPAUSE: quality score 63.08/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ELON: quality score 60.31/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD TOWN: 10 wallets hold 68.9% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
