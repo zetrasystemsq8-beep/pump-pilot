@@ -2,45 +2,45 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 03:45 UTC. The bot has run 1882 times so far.
+Last run: 2026-12-12 03:50 UTC. The bot has run 1883 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9212**. You started with $1.00, so that is -7.88%.
+- Your pretend money is **$0.9210**. You started with $1.00, so that is -7.90%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **29 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (4); money drained out of the pool (liquidity) (3); quality score too low (1).
+- This run found **31 new coins** and made 13 decisions: 0 bought, 0 sold, 5 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (4); quality score too low (1); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9212 (-7.88%)
+- Total value if everything were sold now: $0.9210 (-7.90%)
 - Cash: $0.9109. The bot may spend $0.4109 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 22.
 - Books check: start $1.00 plus locked-in result -$0.0775 should equal cash $0.9109 plus $0.0117 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0110 at today's prices, about $0.0103 after the cost of selling.
+- Value of the coins held: $0.0108 at today's prices, about $0.0102 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0775
-- Profit or loss only on paper (coins not sold yet): -$0.0014. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0015. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0248 (platform fees $0.0042, network fees $0.0142, price slippage $0.0065)
 - Trades won / lost: 4 / 18 (18% won)
 - Average result per finished trade: -38.14%
-- Biggest fall from the highest value: 7.98%
+- Biggest fall from the highest value: 7.99%
 - Trades that failed to go through: 8
 - Best coin: Blip +21.63% (written off, could not be sold)
 - Worst coin: NOAF -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3371 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2599, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3373 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2602, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0153 (-171.16% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.81%
+- Expectancy (average result per trade): -$0.0153 (-171.30% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.96%
 - Per-trade Sharpe-like ratio: -5.65
 - Biggest fall in value from finished trades: 33.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,35 +72,37 @@ Last run: 2026-12-12 03:45 UTC. The bot has run 1882 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2837, leaving -$0.3611 locked in.
-- Each coin also needs a refundable deposit of about $0.1178 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1179 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- wwwbtc: price -0.88% since the buy, spent $0.0117, paper profit or loss -$0.0014, quality score 91.98/100 - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+- wwwbtc: price -2.22% since the buy, spent $0.0117, paper profit or loss -$0.0015, quality score 91.75/100 - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- TGA: quality score 79.57/100. Why not bought yet: quality score 79.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9aJdCTYgs2gtf3bL6fTVaLS5xHb3tMYB3aXu6PHY9pxD
-- Christmax: quality score 77.41/100. Why not bought yet: quality score 77.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - y6jDnMvHLcAprwzKtCBNxbq8VzeiHYS6BC4DcBRTJKJ
-- COVID-19😷: quality score 76.45/100. Why not bought yet: quality score 76.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CG2Ag3C1X46kGngxRZ4nEmXVTzjb3EUQA9PD1UEPHpb
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- TGA: quality score 80.99/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9aJdCTYgs2gtf3bL6fTVaLS5xHb3tMYB3aXu6PHY9pxD
+- MoonPepe: quality score 80.32/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump
+- Christmax: quality score 78.13/100. Why not bought yet: quality score 78.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - y6jDnMvHLcAprwzKtCBNxbq8VzeiHYS6BC4DcBRTJKJ
+- COVID-19😷: quality score 77.32/100. Why not bought yet: quality score 77.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CG2Ag3C1X46kGngxRZ4nEmXVTzjb3EUQA9PD1UEPHpb
+- Pedo: quality score 70.36/100. Why not bought yet: quality score 70.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CRVcMEcq6iExJ1k9cmZ9KjNmMMCXQQ6p9JRQvHdLr8rZ
 
-## What happened this run (run number 1882)
-- New coins found: 29
-- HOLDING wwwbtc: keeping it: -0.88% since the buy, quality score 91.98/100
-- WATCHING Christmax: quality score 77.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.77
-- WATCHING TGA: quality score 79.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING COVID-19😷: quality score 76.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.81
+## What happened this run (run number 1883)
+- New coins found: 31
+- HOLDING wwwbtc: keeping it: -2.22% since the buy, quality score 91.75/100
+- WATCHING Christmax: quality score 78.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.29
+- WATCHING TGA: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.03% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING COVID-19😷: quality score 77.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.31
+- WATCHING MoonPepe: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+33.00% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING Pedo: quality score 70.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+35.84
 - SKIPPED FOR NOW Trilo: too little trading in the last hour (volume): $0.5619, the bot needs at least $2,000
 - SKIPPED FOR NOW TINU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW ELON: quality score 56.16/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ELON: quality score 63.19/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW UPURS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW LMAO: too little trading in the last hour (volume): $371.14, the bot needs at least $2,000
-- SKIPPED FOR NOW $GOAT: too little money in the pool (liquidity): $7,533, the bot needs at least $8,000
-- REJECTED FOR GOOD TRUMPMAS: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD GRIPKEEP: money in the pool (liquidity) is down 91% from its recent high
-- REJECTED FOR GOOD 🌀: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW $GOAT: too little money in the pool (liquidity): $7,536, the bot needs at least $8,000
+- REJECTED FOR GOOD SOOTS: money in the pool (liquidity) is down 40% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
