@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 19:15 UTC. The bot has run 2069 times so far.
+Last run: 2026-12-12 19:20 UTC. The bot has run 2070 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9064**. You started with $1.00, so that is -9.36%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (2); too few buyers (1).
+- This run found **38 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (2); too few buyers (1).
 - **No problems** were reported this run.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -35,12 +35,12 @@ Last run: 2026-12-12 19:15 UTC. The bot has run 2069 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$0.3685 over 24 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2765, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2766, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-170.20% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -181.89%
+- Expectancy (average result per trade): -$0.0154 (-170.22% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -181.91%
 - Per-trade Sharpe-like ratio: -5.82
 - Biggest fall in value from finished trades: 36.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,19 +81,20 @@ Last run: 2026-12-12 19:15 UTC. The bot has run 2069 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price -1.15% since the buy, spent $0.0103, paper profit or loss -$0.0013, quality score 58.65/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price -1.15% since the buy, spent $0.0103, paper profit or loss -$0.0013, quality score 58.64/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- RAGEPROMPT: quality score 80.4/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7CGjV3wHD4tDcCJT9gXQHDGB3hVimBzXBZMLphwUo8iC
-- Christmas: quality score 75.05/100. Why not bought yet: quality score 75.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8AaSg74DZppyeWVR6gyAR2MouEBAPrXVD9dEec6mp6wM
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- RAGEPROMPT: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 6FsTDXMrSVQoKzBHBC296f1KHYb4knj5krrLv1ne6vS
+- RAGEPROMPT: quality score 80.44/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7CGjV3wHD4tDcCJT9gXQHDGB3hVimBzXBZMLphwUo8iC
+- Christmas: quality score 76.28/100. Why not bought yet: quality score 76.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8AaSg74DZppyeWVR6gyAR2MouEBAPrXVD9dEec6mp6wM
 
-## What happened this run (run number 2069)
-- New coins found: 36
-- HOLDING NBR: keeping it: -1.15% since the buy, quality score 58.65/100
-- WATCHING RAGEPROMPT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.79% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING Christmas: quality score 75.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW SI: too little money in the pool (liquidity): $4,406, the bot needs at least $8,000
+## What happened this run (run number 2070)
+- New coins found: 38
+- HOLDING NBR: keeping it: -1.15% since the buy, quality score 58.64/100
+- WATCHING RAGEPROMPT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+242.44%), so it is probably too late; price is already 219% above its lowest
+- WATCHING Christmas: quality score 76.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 41% abo
+- WATCHING RAGEPROMPT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.40% in 5 minutes), and the bot does not chase sudden jumps
 - SKIPPED FOR NOW $HAVOC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DERP: too little money in the pool (liquidity): $4,894, the bot needs at least $8,000
 - SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $4,714, the bot needs at least $8,000
@@ -102,7 +103,7 @@ Last run: 2026-12-12 19:15 UTC. The bot has run 2069 times so far.
 - SKIPPED FOR NOW PIXELHOU: too few different buyers in the last hour: 18, the bot needs at least 20
 - SKIPPED FOR NOW $NOBODY: too little money in the pool (liquidity): $5,038, the bot needs at least $8,000
 - SKIPPED FOR NOW $MFRG: too little money in the pool (liquidity): $4,982, the bot needs at least $8,000
-- SKIPPED FOR NOW Jesus: quality score 49.68/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Jesus: quality score 52.66/100 is below the 65 needed to be watched
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
