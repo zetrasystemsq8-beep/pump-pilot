@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 03:15 UTC. The bot has run 1876 times so far.
+Last run: 2026-12-12 03:20 UTC. The bot has run 1877 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **32 new coins** and made 13 decisions: 0 bought, 0 sold, 2 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (6); quality score too low (4); too little money in the pool (liquidity) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **29 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (5); quality score too low (2); a few wallets own too much (1).
+- **No problems** were reported this run.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -34,13 +34,13 @@ Last run: 2026-12-12 03:15 UTC. The bot has run 1876 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3364 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2592, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3359 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2588, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0153 (-170.83% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.45%
+- Expectancy (average result per trade): -$0.0153 (-170.58% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.18%
 - Per-trade Sharpe-like ratio: -5.66
 - Biggest fall in value from finished trades: 33.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -72,7 +72,7 @@ Last run: 2026-12-12 03:15 UTC. The bot has run 1876 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1175 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1173 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,28 +81,24 @@ Last run: 2026-12-12 03:15 UTC. The bot has run 1876 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- wwwbtc: quality score 92.89/100. Why not bought yet: price is already 49% above its lowest recent level, so the bot does not chase it - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- wwwbtc: quality score 93.02/100. Why not bought yet: price is already 41% above its lowest recent level, so the bot does not chase it - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 - TRUMPMAS: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8d2xnEZUGkVx4dGo1M7gXqvS2CjHBKM2WSM7Fkfu6af
 
-## What happened this run (run number 1876)
-- New coins found: 32
-- WATCHING wwwbtc: price is already 49% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 1877)
+- New coins found: 29
+- WATCHING wwwbtc: price is already 41% above its lowest recent level, so the bot does not chase it
 - WATCHING TRUMPMAS: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW FERSPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Glyph: quality score 54.12/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Glyph: quality score 54.55/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW BABYTRUMP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Trilo: too little trading in the last hour (volume): $14.95, the bot needs at least $2,000
+- SKIPPED FOR NOW Trilo: too little trading in the last hour (volume): $0.5619, the bot needs at least $2,000
 - SKIPPED FOR NOW TINU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW DOOMPAUSE: quality score 62.99/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ELON: quality score 60.1/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ELON: quality score 60.37/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW UPURS: too little trading in the last hour (volume): $541.29, the bot needs at least $2,000
-- SKIPPED FOR NOW TRUMP: quality score 60.76/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $4,577, the bot needs at least $8,000
+- SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $4,569, the bot needs at least $8,000
 - SKIPPED FOR NOW LMAO: too little trading in the last hour (volume): $371.14, the bot needs at least $2,000
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- REJECTED FOR GOOD DOOMPAUSE: 10 wallets hold 79.5% of all coins (limit 45%)
+- REJECTED FOR GOOD TRUMP: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
