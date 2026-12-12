@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 21:30 UTC. The bot has run 2096 times so far.
+Last run: 2026-12-12 21:35 UTC. The bot has run 2097 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9068**. You started with $1.00, so that is -9.32%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **21 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 5 said no.
+- This run found **30 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 5 said no.
 - The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2).
 - **No problems** were reported this run.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -81,25 +81,25 @@ Last run: 2026-12-12 21:30 UTC. The bot has run 2096 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +3.63% since the buy, spent $0.0103, paper profit or loss -$0.0009, quality score 59.54/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price +3.59% since the buy, spent $0.0103, paper profit or loss -$0.0009, quality score 59.17/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- Cephalon: quality score 70.51/100. Why not bought yet: quality score 70.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E6MQTS8QGwXY8Z4LZnTRCeFsyvVcE3JWNLck4DzogmV6
-- G20GOLF: quality score 68.07/100. Why not bought yet: quality score 68.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7qZvU5dDo9UmHvKwXVMSS9P69VRfy3sxXDDH3Fdgrr7z
-- PREDICT: quality score 65.36/100. Why not bought yet: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AMoHhxttuG31sfuBfVkJMEraGjWue51ZNJd6yQAHAoQ6
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Cephalon: quality score 72.17/100. Why not bought yet: quality score 72.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E6MQTS8QGwXY8Z4LZnTRCeFsyvVcE3JWNLck4DzogmV6
+- PREDICT: quality score 68.26/100. Why not bought yet: quality score 68.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AMoHhxttuG31sfuBfVkJMEraGjWue51ZNJd6yQAHAoQ6
+- G20GOLF: quality score 65.92/100. Why not bought yet: quality score 65.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7qZvU5dDo9UmHvKwXVMSS9P69VRfy3sxXDDH3Fdgrr7z
 
-## What happened this run (run number 2096)
-- New coins found: 21
-- HOLDING NBR: keeping it: +3.63% since the buy, quality score 59.54/100
-- WATCHING PREDICT: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.33
-- WATCHING Cephalon: quality score 70.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING G20GOLF: quality score 68.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+59.98
+## What happened this run (run number 2097)
+- New coins found: 30
+- HOLDING NBR: keeping it: +3.59% since the buy, quality score 59.17/100
+- WATCHING PREDICT: quality score 68.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+34.46
+- WATCHING Cephalon: quality score 72.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+75.70
+- WATCHING G20GOLF: quality score 65.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
 - SKIPPED FOR NOW Ozone: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW PUMP: too little money in the pool (liquidity): $7,705, the bot needs at least $8,000
 - SKIPPED FOR NOW police: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW GETPAID: too little trading in the last hour (volume): $194.60, the bot needs at least $2,000
-- SKIPPED FOR NOW song: too little money in the pool (liquidity): $3,335, the bot needs at least $8,000
+- SKIPPED FOR NOW GETPAID: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW song: too little money in the pool (liquidity): $3,339, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
