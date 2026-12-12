@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 20:25 UTC. The bot has run 2083 times so far.
+Last run: 2026-12-12 20:30 UTC. The bot has run 2084 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9065**. You started with $1.00, so that is -9.35%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **29 new coins** and made 13 decisions: 0 bought, 0 sold, 0 on the watch list, 12 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); a few wallets own too much (2).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **38 new coins** and made 11 decisions: 0 bought, 0 sold, 0 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too few buyers (2); a few wallets own too much (2).
+- **No problems** were reported this run.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -19,7 +19,7 @@ Last run: 2026-12-12 20:25 UTC. The bot has run 2083 times so far.
 - Cash: $0.8974. The bot may spend $0.3974 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 24.
 - Books check: start $1.00 plus locked-in result -$0.0923 should equal cash $0.8974 plus $0.0103 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0097 at today's prices, about $0.0091 after the cost of selling.
+- Value of the coins held: $0.0098 at today's prices, about $0.0092 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0923
@@ -34,15 +34,15 @@ Last run: 2026-12-12 20:25 UTC. The bot has run 2083 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3685 over 24 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2765, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3687 over 24 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2767, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-170.17% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -181.87%
+- Expectancy (average result per trade): -$0.0154 (-170.27% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -181.97%
 - Per-trade Sharpe-like ratio: -5.82
-- Biggest fall in value from finished trades: 36.8%
+- Biggest fall in value from finished trades: 36.9%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (24 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -52,7 +52,7 @@ Last run: 2026-12-12 20:25 UTC. The bot has run 2083 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3363, win rate 0%
+  - baseline: 22 trades, net -$0.3365, win rate 0%
   - no-chase-v1: 2 trades, net -$0.0321, win rate 0%
 
 ## Finished trades (newest first)
@@ -81,30 +81,25 @@ Last run: 2026-12-12 20:25 UTC. The bot has run 2083 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +0.30% since the buy, spent $0.0103, paper profit or loss -$0.0012, quality score 57.47/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price +0.60% since the buy, spent $0.0103, paper profit or loss -$0.0012, quality score 57.5/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
 - empty
 
-## What happened this run (run number 2083)
-- New coins found: 29
-- HOLDING NBR: keeping it: +0.30% since the buy, quality score 57.47/100
-- SKIPPED FOR NOW CAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+## What happened this run (run number 2084)
+- New coins found: 38
+- HOLDING NBR: keeping it: +0.60% since the buy, quality score 57.5/100
 - SKIPPED FOR NOW PIXELHOU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW $NOBODY: too little money in the pool (liquidity): $5,042, the bot needs at least $8,000
-- SKIPPED FOR NOW $AURA: too little money in the pool (liquidity): $5,713, the bot needs at least $8,000
-- SKIPPED FOR NOW Ozone: too few different buyers in the last hour: 8, the bot needs at least 20
-- SKIPPED FOR NOW FAUCAT: quality score 64.81/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW $NOBODY: too little money in the pool (liquidity): $5,041, the bot needs at least $8,000
+- SKIPPED FOR NOW $AURA: too little money in the pool (liquidity): $5,711, the bot needs at least $8,000
+- SKIPPED FOR NOW Ozone: too few different buyers in the last hour: 7, the bot needs at least 20
 - SKIPPED FOR NOW PUMP: too little money in the pool (liquidity): $7,701, the bot needs at least $8,000
 - SKIPPED FOR NOW police: too few different buyers in the last hour: 3, the bot needs at least 20
-- SKIPPED FOR NOW PJN-1: quality score 58.95/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD BEAT: 10 wallets hold 93.0% of all coins (limit 45%)
-- REJECTED FOR GOOD RAGEPROMPT: 10 wallets hold 62.8% of all coins (limit 45%)
-- REJECTED FOR GOOD HP: money in the pool (liquidity) is down 100% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW SCRVAN: too little money in the pool (liquidity): $2,876, the bot needs at least $8,000
+- REJECTED FOR GOOD FAUCAT: 10 wallets hold 54.1% of all coins (limit 45%)
+- REJECTED FOR GOOD PJN-1: 10 wallets hold 99.0% of all coins (limit 45%)
+- REJECTED FOR GOOD MORPH: money in the pool (liquidity) is down 42% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
