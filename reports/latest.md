@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 14:00 UTC. The bot has run 2006 times so far.
+Last run: 2026-12-12 14:05 UTC. The bot has run 2007 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9064**. You started with $1.00, so that is -9.36%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **40 new coins** and made 12 decisions: 0 bought, 0 sold, 1 on the watch list, 10 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (2).
+- This run found **30 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3).
 - **No problems** were reported this run.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -23,7 +23,7 @@ Last run: 2026-12-12 14:00 UTC. The bot has run 2006 times so far.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0923
-- Profit or loss only on paper (coins not sold yet): -$0.0013. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0014. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0265 (platform fees $0.0044, network fees $0.0151, price slippage $0.0070)
 - Trades won / lost: 4 / 20 (17% won)
 - Average result per finished trade: -40.72%
@@ -34,13 +34,13 @@ Last run: 2026-12-12 14:00 UTC. The bot has run 2006 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3709 over 24 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2789, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3714 over 24 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2794, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-171.32% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.12%
+- Expectancy (average result per trade): -$0.0155 (-171.56% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.38%
 - Per-trade Sharpe-like ratio: -5.81
 - Biggest fall in value from finished trades: 37.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-12 14:00 UTC. The bot has run 2006 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3386, win rate 0%
+  - baseline: 22 trades, net -$0.3391, win rate 0%
   - no-chase-v1: 2 trades, net -$0.0323, win rate 0%
 
 ## Finished trades (newest first)
@@ -75,32 +75,31 @@ Last run: 2026-12-12 14:00 UTC. The bot has run 2006 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.3011, leaving -$0.3934 locked in.
-- Each coin also needs a refundable deposit of about $0.1185 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1187 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price -1.20% since the buy, spent $0.0103, paper profit or loss -$0.0013, quality score 58.85/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price -1.20% since the buy, spent $0.0103, paper profit or loss -$0.0014, quality score 58.85/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- briefed: quality score 84.25/100. Why not bought yet: price already rose a lot in the last hour (+3403.77%), so it is probably too late - 9h3RGJuV4reMdpWmohhR3A2voNhCJjcQc6Qi9sTUpump
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- briefed: quality score 84.25/100. Why not bought yet: price is falling right now (-14.94% in the last 5 minutes) - 9h3RGJuV4reMdpWmohhR3A2voNhCJjcQc6Qi9sTUpump
+- NEX Ai: quality score 81.08/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - J6o7th4R75c5dPzfz7kYVyCPoyA7muwxRytg7jzReYKJ
 
-## What happened this run (run number 2006)
-- New coins found: 40
+## What happened this run (run number 2007)
+- New coins found: 30
 - HOLDING NBR: keeping it: -1.20% since the buy, quality score 58.85/100
-- WATCHING briefed: price already rose a lot in the last hour (+3403.77%), so it is probably too late; price is already 1725% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW GOATFACE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- WATCHING briefed: price is falling right now (-14.94% in the last 5 minutes); price already rose a lot in the last hour (+2790.03%), so it is probably too late; price is already 1402% above its lowest recent level, so the bot does not chase it
+- WATCHING NEX Ai: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.08% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
 - SKIPPED FOR NOW Democat: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW DOG: too little money in the pool (liquidity): $7,877, the bot needs at least $8,000
-- SKIPPED FOR NOW ELIZABETH: too little money in the pool (liquidity): $6,707, the bot needs at least $8,000
+- SKIPPED FOR NOW DOG: too little money in the pool (liquidity): $7,904, the bot needs at least $8,000
+- SKIPPED FOR NOW ELIZABETH: too little money in the pool (liquidity): $6,729, the bot needs at least $8,000
 - SKIPPED FOR NOW SONIKFOX: too little trading in the last hour (volume): $1,497, the bot needs at least $2,000
-- SKIPPED FOR NOW STENKS: too little money in the pool (liquidity): $7,315, the bot needs at least $8,000
+- SKIPPED FOR NOW STENKS: too little money in the pool (liquidity): $7,340, the bot needs at least $8,000
 - SKIPPED FOR NOW CRAZYKOA: too little trading in the last hour (volume): $501.56, the bot needs at least $2,000
 - SKIPPED FOR NOW Jesus: too little trading in the last hour (volume): $411.27, the bot needs at least $2,000
-- REJECTED FOR GOOD BRIEFED: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD WHO: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
