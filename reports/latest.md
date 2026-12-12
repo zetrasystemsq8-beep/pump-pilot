@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 11:35 UTC. The bot has run 1977 times so far.
+Last run: 2026-12-12 11:40 UTC. The bot has run 1978 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9077**. You started with $1.00, so that is -9.23%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 23 trades finished so far: **4 won, 19 lost**. Profit or loss locked in: -$0.0806.
-- This run found **29 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 5 on the watch list, 8 said no.
+- This run found **27 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 8 said no.
 - The most common reasons for saying no: too little trading (volume) (5); quality score too low (2); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 23 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -34,13 +34,13 @@ Last run: 2026-12-12 11:35 UTC. The bot has run 1977 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 23 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3533 over 23 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0803. Those extra fees alone cost $0.2730, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3535 over 23 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0803. Those extra fees alone cost $0.2732, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-172.21% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.37%
+- Expectancy (average result per trade): -$0.0154 (-172.28% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -184.45%
 - Per-trade Sharpe-like ratio: -5.78
 - Biggest fall in value from finished trades: 35.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-12 11:35 UTC. The bot has run 1977 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3385, win rate 0%
+  - baseline: 22 trades, net -$0.3387, win rate 0%
   - no-chase-v1: 1 trades, net -$0.0148, win rate 0%
 
 ## Finished trades (newest first)
@@ -81,32 +81,30 @@ Last run: 2026-12-12 11:35 UTC. The bot has run 1977 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 21.69/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+- wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 21.68/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- MERKLE: quality score 81.94/100. Why not bought yet: price is spiking (+22.32% in 5 minutes), and the bot does not chase sudden jumps - 5koAAogptppiUjtptXvx9993CGYdkYQpCeedZKa5Cdq1
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- MERKLE: quality score 84.51/100. Why not bought yet: price is spiking (+21.63% in 5 minutes), and the bot does not chase sudden jumps - 5koAAogptppiUjtptXvx9993CGYdkYQpCeedZKa5Cdq1
 - ETCHY: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CQQXdTEPMCJbWAjYUgB2rfU3f9fmwLSZpKsJVY23Ddv
-- Wow: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - LmJxxai6HmctzEaf3DJ4fZ4TWrV4Rg56wDfYgywwTb4
-- QRL: quality score 77.55/100. Why not bought yet: quality score 77.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6uVp6b7rCgQyVtMn2LMUnu7rpmXcYcVdTvioWCHZ4YRh
-- AMZNx: quality score 73.35/100. Why not bought yet: quality score 73.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - c7XYoqmtQvDGiFEwZVHGewNeZptqHgVwgqYQjaBNH5m
+- QRL: quality score 78.37/100. Why not bought yet: quality score 78.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6uVp6b7rCgQyVtMn2LMUnu7rpmXcYcVdTvioWCHZ4YRh
+- AMZNx: quality score 73.83/100. Why not bought yet: quality score 73.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - c7XYoqmtQvDGiFEwZVHGewNeZptqHgVwgqYQjaBNH5m
 
-## What happened this run (run number 1977)
-- New coins found: 29
+## What happened this run (run number 1978)
+- New coins found: 27
 - COULD NOT SELL (practice) wwwbtc: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING AMZNx: quality score 73.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+19.39% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+857.65%), so it is probably too late; 
-- WATCHING MERKLE: price is spiking (+22.32% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+2780.51%), so it is probably too late; price is already 2786% above its lowest recent level, so the bot does not chase it
-- WATCHING ETCHY: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Wow: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING QRL: quality score 77.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.19
+- WATCHING AMZNx: quality score 73.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+722.85%), so it is probably too late; price is already 1198% above its lowest recent level, so the bot does not chase it
+- WATCHING MERKLE: price is spiking (+21.63% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1780.86%), so it is probably too late; price is already 3479% above its lowest recent level, so the bot does not chase it
+- WATCHING ETCHY: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 41% above 
+- WATCHING QRL: quality score 78.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW MATOKY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW OTTER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CASPER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $WIN9: too little trading in the last hour (volume): $202.23, the bot needs at least $2,000
-- SKIPPED FOR NOW POINTLESS: quality score 63.12/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW POINTLESS: quality score 64.11/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW ARCH: too little trading in the last hour (volume): $630.79, the bot needs at least $2,000
-- SKIPPED FOR NOW COK: quality score 55.05/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD AGI: 10 wallets hold 83.5% of all coins (limit 45%)
+- SKIPPED FOR NOW COK: quality score 51.84/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Wow: 10 wallets hold 98.9% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
