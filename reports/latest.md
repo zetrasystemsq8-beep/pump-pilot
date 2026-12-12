@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 16:30 UTC. The bot has run 2036 times so far.
+Last run: 2026-12-12 16:35 UTC. The bot has run 2037 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9065**. You started with $1.00, so that is -9.35%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
+- This run found **36 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
 - The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
-- **No problems** were reported this run.
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -34,13 +34,13 @@ Last run: 2026-12-12 16:30 UTC. The bot has run 2036 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3708 over 24 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2788, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3706 over 24 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2786, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-171.25% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.04%
+- Expectancy (average result per trade): -$0.0154 (-171.18% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -182.96%
 - Per-trade Sharpe-like ratio: -5.81
 - Biggest fall in value from finished trades: 37.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,8 +52,8 @@ Last run: 2026-12-12 16:30 UTC. The bot has run 2036 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3385, win rate 0%
-  - no-chase-v1: 2 trades, net -$0.0323, win rate 0%
+  - baseline: 22 trades, net -$0.3384, win rate 0%
+  - no-chase-v1: 2 trades, net -$0.0322, win rate 0%
 
 ## Finished trades (newest first)
 - 9 of 24 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -84,22 +84,25 @@ Last run: 2026-12-12 16:30 UTC. The bot has run 2036 times so far.
 - NBR: price +0.13% since the buy, spent $0.0103, paper profit or loss -$0.0012, quality score 58.85/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- NEX Ai: quality score 80.13/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - BV7P5WUsCCX1pRmNZD7xWhb3Dnrn2xWjEuXLffWvMHsK
-- Miami G20: quality score 72.55/100. Why not bought yet: quality score 72.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6Pb1H4jnwh9Hpj2ydzgHsK4xqTvFRV6Ni51WRggJhUHW
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- NEX Ai: quality score 81.48/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - BV7P5WUsCCX1pRmNZD7xWhb3Dnrn2xWjEuXLffWvMHsK
+- who: quality score 68.22/100. Why not bought yet: quality score 68.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - H6qC9Ym1tiQCn48G1nwrCZcoiRWRAtjHsmJqGm51obSy
 
-## What happened this run (run number 2036)
-- New coins found: 35
+## What happened this run (run number 2037)
+- New coins found: 36
 - HOLDING NBR: keeping it: +0.13% since the buy, quality score 58.85/100
-- WATCHING Miami G20: quality score 72.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.55
-- WATCHING NEX Ai: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.02% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING NEX Ai: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.53% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING who: quality score 68.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW plan: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW fg: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW BOGLINS: too little money in the pool (liquidity): $6,498, the bot needs at least $8,000
+- SKIPPED FOR NOW BOGLINS: too little money in the pool (liquidity): $6,493, the bot needs at least $8,000
 - SKIPPED FOR NOW fun: too little trading in the last hour (volume): $497.76, the bot needs at least $2,000
-- SKIPPED FOR NOW STAKE: too little money in the pool (liquidity): $6,098, the bot needs at least $8,000
-- REJECTED FOR GOOD FAUCAT: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD PROMPTOOR: the creator still holds 16.8% of all coins (limit 10%)
+- SKIPPED FOR NOW STAKE: too little money in the pool (liquidity): $6,096, the bot needs at least $8,000
+- SKIPPED FOR NOW Haaland: quality score 48.48/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Miami G20: money in the pool (liquidity) is down 100% from its recent high
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
