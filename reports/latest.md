@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 07:05 UTC. The bot has run 1922 times so far.
+Last run: 2026-12-12 07:10 UTC. The bot has run 1923 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9109**. You started with $1.00, so that is -8.91%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **34 new coins** and made 8 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 0 on the watch list, 7 said no.
-- The most common reasons for saying no: quality score too low (5); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
+- This run found **20 new coins** and made 8 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 5 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (2); too little trading (volume) (1); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -40,7 +40,7 @@ Last run: 2026-12-12 07:05 UTC. The bot has run 1922 times so far.
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
 - Expectancy (average result per trade): -$0.0154 (-171.74% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.44%
+- Cautious estimate of that average (95% sure it is at least this): -184.45%
 - Per-trade Sharpe-like ratio: -5.65
 - Biggest fall in value from finished trades: 33.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -78,22 +78,23 @@ Last run: 2026-12-12 07:05 UTC. The bot has run 1922 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 53.22/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+- wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 50.32/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- empty
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- MOMMALIEN: quality score 65.64/100. Why not bought yet: quality score 65.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump
+- BEAT: quality score 65.32/100. Why not bought yet: quality score 65.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - 3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump
 
-## What happened this run (run number 1922)
-- New coins found: 34
+## What happened this run (run number 1923)
+- New coins found: 20
 - COULD NOT SELL (practice) wwwbtc: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- SKIPPED FOR NOW USFF: too little trading in the last hour (volume): $3.81, the bot needs at least $2,000
-- SKIPPED FOR NOW BEAT: quality score 63.14/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW BRUCE: quality score 38.07/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW BEAT: quality score 63.33/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SHLONG: quality score 61.75/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW MOMMALIEN: quality score 64.67/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD BURN: money in the pool (liquidity) is down 100% from its recent high
+- WATCHING BEAT: quality score 65.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet); pri
+- WATCHING MOMMALIEN: quality score 65.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+72.50
+- SKIPPED FOR NOW USFF: too little trading in the last hour (volume): $9.61, the bot needs at least $2,000
+- SKIPPED FOR NOW BRUCE: quality score 37.82/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD BEAT: 10 wallets hold 46.6% of all coins (limit 45%)
+- REJECTED FOR GOOD SHLONG: money in the pool (liquidity) is down 78% from its recent high
+- REJECTED FOR GOOD BURN: money in the pool (liquidity) is down 40% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
