@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 09:25 UTC. The bot has run 1951 times so far.
+Last run: 2026-12-12 09:30 UTC. The bot has run 1952 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9077**. You started with $1.00, so that is -9.23%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 23 trades finished so far: **4 won, 19 lost**. Profit or loss locked in: -$0.0806.
-- This run found **38 new coins** and made 9 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 4 said no.
-- The most common reasons for saying no: quality score too low (2); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
+- This run found **35 new coins** and made 9 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 5 said no.
+- The most common reasons for saying no: quality score too low (3); too little trading (volume) (1); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 23 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -81,26 +81,25 @@ Last run: 2026-12-12 09:25 UTC. The bot has run 1951 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 21.93/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+- wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 21.92/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
 - 2026: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Bty4ihHpFub6Sz6n53Gn1PrthrDWDz9JVZmy3XbCT6Xv
-- NEX Ai: quality score 78.36/100. Why not bought yet: quality score 78.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DvknbbdqE6vZXYGPxFYvZQVNGukv1xPzzu8uYtxyCbat
-- Democat: quality score 76.51/100. Why not bought yet: quality score 76.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EUZGQ5xk7LZzNUnEimcQ1BnEm68W5TnX1zAkzR1CZoZC
-- GOAT: quality score 67/100. Why not bought yet: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8kiQhxZiS14CSn4RBEQkYsrYHbrojDkMZNu9CBLELJiV
+- NEX Ai: quality score 78.79/100. Why not bought yet: quality score 78.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DvknbbdqE6vZXYGPxFYvZQVNGukv1xPzzu8uYtxyCbat
+- Democat: quality score 76.88/100. Why not bought yet: quality score 76.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EUZGQ5xk7LZzNUnEimcQ1BnEm68W5TnX1zAkzR1CZoZC
 
-## What happened this run (run number 1951)
-- New coins found: 38
+## What happened this run (run number 1952)
+- New coins found: 35
 - COULD NOT SELL (practice) wwwbtc: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING GOAT: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+152.50% 
 - WATCHING 2026: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING NEX Ai: quality score 78.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Democat: quality score 76.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING NEX Ai: quality score 78.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Democat: quality score 76.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW 100001: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW ghosti: quality score 57.04/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Hashco: quality score 64.75/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Hashcover: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW GOAT: quality score 62.9/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ghosti: too little money in the pool (liquidity): $6,927, the bot needs at least $8,000
+- SKIPPED FOR NOW Hashco: quality score 64.51/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Inuposter: quality score 62.64/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
