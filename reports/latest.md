@@ -2,28 +2,28 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 05:20 UTC. The bot has run 1901 times so far.
+Last run: 2026-12-12 05:25 UTC. The bot has run 1902 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9215**. You started with $1.00, so that is -7.85%.
+- Your pretend money is **$0.9214**. You started with $1.00, so that is -7.86%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **26 new coins** and made 14 decisions: 0 bought, 0 sold, 6 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); a few wallets own too much (2); too little trading (volume) (1).
+- This run found **33 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (2); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9215 (-7.85%)
+- Total value if everything were sold now: $0.9214 (-7.86%)
 - Cash: $0.9109. The bot may spend $0.4109 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 22.
 - Books check: start $1.00 plus locked-in result -$0.0775 should equal cash $0.9109 plus $0.0117 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0113 at today's prices, about $0.0106 after the cost of selling.
+- Value of the coins held: $0.0112 at today's prices, about $0.0105 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0775
-- Profit or loss only on paper (coins not sold yet): -$0.0010. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0012. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0248 (platform fees $0.0042, network fees $0.0142, price slippage $0.0065)
 - Trades won / lost: 4 / 18 (18% won)
 - Average result per finished trade: -38.14%
@@ -34,15 +34,15 @@ Last run: 2026-12-12 05:20 UTC. The bot has run 1901 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3381 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2610, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3385 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2614, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-171.71% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.41%
+- Expectancy (average result per trade): -$0.0154 (-171.92% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -184.64%
 - Per-trade Sharpe-like ratio: -5.65
-- Biggest fall in value from finished trades: 33.8%
+- Biggest fall in value from finished trades: 33.9%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,39 +72,33 @@ Last run: 2026-12-12 05:20 UTC. The bot has run 1901 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2837, leaving -$0.3611 locked in.
-- Each coin also needs a refundable deposit of about $0.1183 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1185 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- wwwbtc: price +2.14% since the buy, spent $0.0117, paper profit or loss -$0.0010, quality score 91.5/100 - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+- wwwbtc: price +0.98% since the buy, spent $0.0117, paper profit or loss -$0.0012, quality score 91.35/100 - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
-- HORSE: quality score 92.19/100. Why not bought yet: price is already 127% above its lowest recent level, so the bot does not chase it - 7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump
-- GPT-6.3: quality score 81/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5WRWVnMCMFWKBaMoMCuZLLFgFULUTUgb9sqkQ28SFdaS
-- METH: quality score 79.61/100. Why not bought yet: quality score 79.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Gkyorh6cMwuhJaRq8kzVkj56LXmGvZXpqHXcXBsx8XV5
-- UOF: quality score 79.56/100. Why not bought yet: quality score 79.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ag35SaNG2GG1RM7mm59fjPuYjM3ZJ95jQHUaENELk9T
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- GPT-6.3: quality score 81.33/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5WRWVnMCMFWKBaMoMCuZLLFgFULUTUgb9sqkQ28SFdaS
+- UOF: quality score 80.11/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - ag35SaNG2GG1RM7mm59fjPuYjM3ZJ95jQHUaENELk9T
 - SirCat: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 76mhGvU95i5Ww2Hp6SXoXx14mnnro2bx8E7vgBHGXkhn
-- QEPE: quality score 78.31/100. Why not bought yet: quality score 78.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Bfy37LNpbR4BKBG3awRPb5nzV6nB472Q9z8VsfKjRWNo
 
-## What happened this run (run number 1901)
-- New coins found: 26
-- HOLDING wwwbtc: keeping it: +2.14% since the buy, quality score 91.5/100
-- WATCHING HORSE: price is already 127% above its lowest recent level, so the bot does not chase it
-- WATCHING QEPE: quality score 78.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.30
-- WATCHING UOF: quality score 79.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.29
+## What happened this run (run number 1902)
+- New coins found: 33
+- HOLDING wwwbtc: keeping it: +0.98% since the buy, quality score 91.35/100
+- WATCHING UOF: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+188.48%), so it is probably too late; price is already 161% above its lowest
 - WATCHING SirCat: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING METH: quality score 79.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.09
-- WATCHING GPT-6.3: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+151.62%), so it is probably too late; price is already 46% above its lowest 
+- WATCHING GPT-6.3: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+156.65%), so it is probably too late; price is already 46% above its lowest 
 - SKIPPED FOR NOW $GOAT: too little money in the pool (liquidity): $7,576, the bot needs at least $8,000
 - SKIPPED FOR NOW YOUWORLD: too little trading in the last hour (volume): $143.00, the bot needs at least $2,000
 - SKIPPED FOR NOW Dog Think: too little money in the pool (liquidity): $5,307, the bot needs at least $8,000
 - SKIPPED FOR NOW ROOTS: too little money in the pool (liquidity): $5,734, the bot needs at least $8,000
-- REJECTED FOR GOOD Democat: 10 wallets hold 77.6% of all coins (limit 45%)
-- REJECTED FOR GOOD UOF: 10 wallets hold 95.3% of all coins (limit 45%)
-- REJECTED FOR GOOD 404K: money in the pool (liquidity) is down 55% from its recent high
+- REJECTED FOR GOOD HORSE: money in the pool (liquidity) is down 97% from its recent high
+- REJECTED FOR GOOD QEPE: 10 wallets hold 72.9% of all coins (limit 45%)
+- REJECTED FOR GOOD METH: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
