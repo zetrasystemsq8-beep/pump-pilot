@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 12:10 UTC. The bot has run 1984 times so far.
+Last run: 2026-12-12 12:15 UTC. The bot has run 1985 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9065**. You started with $1.00, so that is -9.35%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 23 trades finished so far: **4 won, 19 lost**. Profit or loss locked in: -$0.0806.
-- This run found **38 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (1); money drained out of the pool (liquidity) (1).
+- This run found **31 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (4); quality score too low (2); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 23 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,8 +39,8 @@ Last run: 2026-12-12 12:10 UTC. The bot has run 1984 times so far.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-172.25% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -184.42%
+- Expectancy (average result per trade): -$0.0154 (-172.27% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -184.44%
 - Per-trade Sharpe-like ratio: -5.78
 - Biggest fall in value from finished trades: 35.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-12 12:10 UTC. The bot has run 1984 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3386, win rate 0%
+  - baseline: 22 trades, net -$0.3387, win rate 0%
   - no-chase-v1: 1 trades, net -$0.0148, win rate 0%
 
 ## Finished trades (newest first)
@@ -81,32 +81,31 @@ Last run: 2026-12-12 12:10 UTC. The bot has run 1984 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 21.63/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+- wwwbtc: price -2.88% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 21.62/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 - NBR: price +0.15% since the buy, spent $0.0103, paper profit or loss -$0.0012, quality score 85.73/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- AMZNx: quality score 80.38/100. Why not bought yet: price already rose a lot in the last hour (+284.33%), so it is probably too late - c7XYoqmtQvDGiFEwZVHGewNeZptqHgVwgqYQjaBNH5m
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- 梁杰财: quality score 79.19/100. Why not bought yet: quality score 79.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AUjwFbBSFWT6rXcLsXhX1XkXvyyLdzcnzrbxQ6gxWzrm
 - PARTNER: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8wFaUQ1mKoTusLqza7gn6HKJfDgiRVeNhEDnekFkCmMW
-- 梁杰财: quality score 78.69/100. Why not bought yet: quality score 78.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AUjwFbBSFWT6rXcLsXhX1XkXvyyLdzcnzrbxQ6gxWzrm
-- 我的币好羊: quality score 65.6/100. Why not bought yet: quality score 65.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HtBxGHPj3FGhABDK8G3o1qBjmaLW4ZRshbLvkWtM8dvC
+- AMZNx: quality score 74.59/100. Why not bought yet: quality score 74.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - c7XYoqmtQvDGiFEwZVHGewNeZptqHgVwgqYQjaBNH5m
+- 我的币好羊: quality score 67.17/100. Why not bought yet: quality score 67.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HtBxGHPj3FGhABDK8G3o1qBjmaLW4ZRshbLvkWtM8dvC
 
-## What happened this run (run number 1984)
-- New coins found: 38
+## What happened this run (run number 1985)
+- New coins found: 31
 - COULD NOT SELL (practice) wwwbtc: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - HOLDING NBR: keeping it: +0.15% since the buy, quality score 85.73/100
-- WATCHING AMZNx: price already rose a lot in the last hour (+284.33%), so it is probably too late; price is already 2166% above its lowest recent level, so the bot does not chase it
-- WATCHING 梁杰财: quality score 78.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.84
-- WATCHING 我的币好羊: quality score 65.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING AMZNx: quality score 74.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+272.47%), so it is probably too late; price is already 2251% above its lowest recent level, so the bot does not chase it
+- WATCHING 梁杰财: quality score 79.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING 我的币好羊: quality score 67.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14182
 - WATCHING PARTNER: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW MATOKY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CASPER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ARCH: too little trading in the last hour (volume): $22.23, the bot needs at least $2,000
 - SKIPPED FOR NOW WEIRDCAT: too little trading in the last hour (volume): $1,535, the bot needs at least $2,000
 - SKIPPED FOR NOW Gãto: too little trading in the last hour (volume): $682.48, the bot needs at least $2,000
-- SKIPPED FOR NOW GOATFACE: quality score 54.12/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SATOSHI: too little money in the pool (liquidity): $6,910, the bot needs at least $8,000
-- REJECTED FOR GOOD Miami G20: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW GOATFACE: quality score 54.11/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SATOSHI: quality score 62.78/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD 我羊你啊: money in the pool (liquidity) is down 40% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
