@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 02:10 UTC. The bot has run 1863 times so far.
+Last run: 2026-12-12 02:15 UTC. The bot has run 1864 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **31 new coins** and made 13 decisions: 0 bought, 0 sold, 7 on the watch list, 6 said no.
+- This run found **38 new coins** and made 13 decisions: 0 bought, 0 sold, 7 on the watch list, 6 said no.
 - The most common reasons for saying no: too little trading (volume) (3); quality score too low (1); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -34,15 +34,15 @@ Last run: 2026-12-12 02:10 UTC. The bot has run 1863 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3367 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2595, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3363 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2592, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0153 (-170.97% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.60%
+- Expectancy (average result per trade): -$0.0153 (-170.79% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.41%
 - Per-trade Sharpe-like ratio: -5.66
-- Biggest fall in value from finished trades: 33.7%
+- Biggest fall in value from finished trades: 33.6%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,7 +72,7 @@ Last run: 2026-12-12 02:10 UTC. The bot has run 1863 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1176 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1174 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -82,29 +82,29 @@ Last run: 2026-12-12 02:10 UTC. The bot has run 1863 times so far.
 
 ## Watch list
 7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- wwwbtc: quality score 93.11/100. Why not bought yet: price is already 129% above its lowest recent level, so the bot does not chase it - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
-- AGI: quality score 77.3/100. Why not bought yet: quality score 77.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2yR1XeCY5dm93hpHhDy2Jkjv1Fkc6cJ6tP5GV3Qbdowd
-- 黄仁勋: quality score 75.38/100. Why not bought yet: quality score 75.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 44F2LeVvKy5VeFAyWneGjhBuC31hvBqDDC86fmvWMMZE
-- CALYPSO: quality score 74.13/100. Why not bought yet: quality score 74.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6Eg5vkt7x5RXpG6Ytxm4uqEgcriV5dCTHAWqKntBz9wc
+- wwwbtc: quality score 93.15/100. Why not bought yet: price is already 121% above its lowest recent level, so the bot does not chase it - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+- babytrump: quality score 80.57/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - WFBotdjxaJco1gXYmeLzHp4bze4E2jEbSHZNn2xpump
+- AGI: quality score 78.06/100. Why not bought yet: quality score 78.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2yR1XeCY5dm93hpHhDy2Jkjv1Fkc6cJ6tP5GV3Qbdowd
+- CALYPSO: quality score 77.04/100. Why not bought yet: quality score 77.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6Eg5vkt7x5RXpG6Ytxm4uqEgcriV5dCTHAWqKntBz9wc
+- 黄仁勋: quality score 75.82/100. Why not bought yet: quality score 75.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 44F2LeVvKy5VeFAyWneGjhBuC31hvBqDDC86fmvWMMZE
 - HATCAT: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8cfKKXCZ954GQBcro8EF1JE1A5R2qeBJ5J2DKFjWqdSR
-- GOAT: quality score 69.11/100. Why not bought yet: quality score 69.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HhDwud26L3NJtH8Hsnym2WxMuuG8rB2DHzsYbdtLckV5
-- EMZMEQ: quality score 65.33/100. Why not bought yet: quality score 65.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 62xuMzLPm7nrvQ8QKecYYuuv3VwLGVzFjkWjNgdGpump
+- GOAT: quality score 72.22/100. Why not bought yet: quality score 72.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HhDwud26L3NJtH8Hsnym2WxMuuG8rB2DHzsYbdtLckV5
 
-## What happened this run (run number 1863)
-- New coins found: 31
-- WATCHING wwwbtc: price is already 129% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 1864)
+- New coins found: 38
+- WATCHING wwwbtc: price is already 121% above its lowest recent level, so the bot does not chase it
 - WATCHING HATCAT: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING AGI: quality score 77.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING GOAT: quality score 69.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.79
-- WATCHING CALYPSO: quality score 74.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 56% abo
-- WATCHING EMZMEQ: quality score 65.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING 黄仁勋: quality score 75.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 54% abo
-- SKIPPED FOR NOW $AURA: too little trading in the last hour (volume): $0.9810, the bot needs at least $2,000
-- SKIPPED FOR NOW FERSPE: too little trading in the last hour (volume): $129.85, the bot needs at least $2,000
-- SKIPPED FOR NOW Glyph: quality score 61.37/100 is below the 65 needed to be watched
+- WATCHING AGI: quality score 78.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.51
+- WATCHING GOAT: quality score 72.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+30.18
+- WATCHING CALYPSO: quality score 77.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+51.45
+- WATCHING 黄仁勋: quality score 75.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.77
+- WATCHING babytrump: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.27% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- SKIPPED FOR NOW $AURA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW FERSPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW Glyph: quality score 64.02/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW BABYTRUMP: too few different buyers in the last hour: 11, the bot needs at least 20
-- SKIPPED FOR NOW Trilo: too little trading in the last hour (volume): $945.64, the bot needs at least $2,000
-- REJECTED FOR GOOD CI: money in the pool (liquidity) is down 97% from its recent high
+- SKIPPED FOR NOW Trilo: too little trading in the last hour (volume): $965.85, the bot needs at least $2,000
+- REJECTED FOR GOOD EMZMEQ: money in the pool (liquidity) is down 46% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
