@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 14:45 UTC. The bot has run 2015 times so far.
+Last run: 2026-12-12 14:50 UTC. The bot has run 2016 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9064**. You started with $1.00, so that is -9.36%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **32 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
+- This run found **34 new coins** and made 10 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
 - The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (1); quality score too low (1).
 - **No problems** were reported this run.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -39,8 +39,8 @@ Last run: 2026-12-12 14:45 UTC. The bot has run 2015 times so far.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-171.66% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.49%
+- Expectancy (average result per trade): -$0.0155 (-171.65% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.48%
 - Per-trade Sharpe-like ratio: -5.81
 - Biggest fall in value from finished trades: 37.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -84,24 +84,23 @@ Last run: 2026-12-12 14:45 UTC. The bot has run 2015 times so far.
 - NBR: price -1.20% since the buy, spent $0.0103, paper profit or loss -$0.0014, quality score 58.85/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- USFF: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Fr3Lp4D8cZeHknTWuSaVDCTE3Cazd1zVxwPH8WmoTmT
-- crazy baby: quality score 80.55/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - AB424Twr9RhEnHgVPmE3ePUcaCmNoF5BLuTwRPNMtLWw
-- GPT6: quality score 72.84/100. Why not bought yet: quality score 72.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DF7GKMdKW6AR4SqaygjULFb8Y51rUmviMa5xuuSeNW9L
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- crazy baby: quality score 79.06/100. Why not bought yet: quality score 79.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AB424Twr9RhEnHgVPmE3ePUcaCmNoF5BLuTwRPNMtLWw
+- USFF: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fr3Lp4D8cZeHknTWuSaVDCTE3Cazd1zVxwPH8WmoTmT
+- GPT6: quality score 75.07/100. Why not bought yet: quality score 75.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DF7GKMdKW6AR4SqaygjULFb8Y51rUmviMa5xuuSeNW9L
 
-## What happened this run (run number 2015)
-- New coins found: 32
+## What happened this run (run number 2016)
+- New coins found: 34
 - HOLDING NBR: keeping it: -1.20% since the buy, quality score 58.85/100
-- WATCHING crazy baby: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.52% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING GPT6: quality score 72.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.92
-- WATCHING USFF: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING crazy baby: quality score 79.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.58
+- WATCHING GPT6: quality score 75.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.56
+- WATCHING USFF: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW DOG: too little money in the pool (liquidity): $7,921, the bot needs at least $8,000
 - SKIPPED FOR NOW SONIKFOX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CRAZYKOA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Jesus: too little trading in the last hour (volume): $0.8768, the bot needs at least $2,000
 - SKIPPED FOR NOW TATE: too little trading in the last hour (volume): $226.68, the bot needs at least $2,000
-- SKIPPED FOR NOW モエ: quality score 54.74/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD MAN: the creator still holds 12.5% of all coins (limit 10%)
+- SKIPPED FOR NOW モエ: quality score 55.75/100 is below the 65 needed to be watched
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
