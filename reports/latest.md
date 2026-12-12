@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 20:45 UTC. The bot has run 2087 times so far.
+Last run: 2026-12-12 20:50 UTC. The bot has run 2088 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9066**. You started with $1.00, so that is -9.34%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **36 new coins** and made 11 decisions: 0 bought, 0 sold, 0 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (4); quality score too low (1).
+- This run found **37 new coins** and made 10 decisions: 0 bought, 0 sold, 0 on the watch list, 9 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (3); money drained out of the pool (liquidity) (2).
 - **No problems** were reported this run.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -19,7 +19,7 @@ Last run: 2026-12-12 20:45 UTC. The bot has run 2087 times so far.
 - Cash: $0.8974. The bot may spend $0.3974 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 24.
 - Books check: start $1.00 plus locked-in result -$0.0923 should equal cash $0.8974 plus $0.0103 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0098 at today's prices, about $0.0092 after the cost of selling.
+- Value of the coins held: $0.0099 at today's prices, about $0.0093 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0923
@@ -81,25 +81,24 @@ Last run: 2026-12-12 20:45 UTC. The bot has run 2087 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +1.35% since the buy, spent $0.0103, paper profit or loss -$0.0011, quality score 58.58/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price +1.76% since the buy, spent $0.0103, paper profit or loss -$0.0011, quality score 58.84/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - empty
 
-## What happened this run (run number 2087)
-- New coins found: 36
-- HOLDING NBR: keeping it: +1.35% since the buy, quality score 58.58/100
-- SKIPPED FOR NOW PIXELHOU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+## What happened this run (run number 2088)
+- New coins found: 37
+- HOLDING NBR: keeping it: +1.76% since the buy, quality score 58.84/100
 - SKIPPED FOR NOW $NOBODY: too little money in the pool (liquidity): $5,041, the bot needs at least $8,000
 - SKIPPED FOR NOW $AURA: too little money in the pool (liquidity): $5,711, the bot needs at least $8,000
 - SKIPPED FOR NOW Ozone: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW PUMP: too little money in the pool (liquidity): $7,696, the bot needs at least $8,000
+- SKIPPED FOR NOW PUMP: too little money in the pool (liquidity): $7,701, the bot needs at least $8,000
 - SKIPPED FOR NOW police: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Python: quality score 63.24/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW dogbaton: too little money in the pool (liquidity): $3,001, the bot needs at least $8,000
-- SKIPPED FOR NOW DOUBLE: too little money in the pool (liquidity): $7,930, the bot needs at least $8,000
 - SKIPPED FOR NOW GETPAID: too little trading in the last hour (volume): $234.32, the bot needs at least $2,000
+- SKIPPED FOR NOW BAGS: quality score 60.09/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Python: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD DOUBLE: money in the pool (liquidity) is down 45% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
