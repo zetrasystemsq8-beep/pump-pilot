@@ -2,35 +2,35 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 06:35 UTC. The bot has run 1916 times so far.
+Last run: 2026-12-12 06:40 UTC. The bot has run 1917 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9213**. You started with $1.00, so that is -7.87%.
+- Your pretend money is **$0.9109**. You started with $1.00, so that is -8.91%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **24 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (2).
-- **No problems** were reported this run.
+- This run found **10 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 11 said no.
+- The most common reasons for saying no: information is missing (7); quality score too low (3); too little money in the pool (liquidity) (1).
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9213 (-7.87%)
+- Total value if everything were sold now: $0.9109 (-8.91%)
 - Cash: $0.9109. The bot may spend $0.4109 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 22.
 - Books check: start $1.00 plus locked-in result -$0.0775 should equal cash $0.9109 plus $0.0117 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0110 at today's prices, about $0.0104 after the cost of selling.
+- Value of the coins held: $0.0107 at today's prices, about $0.0000 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0775
-- Profit or loss only on paper (coins not sold yet): -$0.0013. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0117. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0248 (platform fees $0.0042, network fees $0.0142, price slippage $0.0065)
 - Trades won / lost: 4 / 18 (18% won)
 - Average result per finished trade: -38.14%
-- Biggest fall from the highest value: 7.99%
-- Trades that failed to go through: 8
+- Biggest fall from the highest value: 9.01%
+- Trades that failed to go through: 9
 - Best coin: Blip +21.63% (written off, could not be sold)
-- Worst coin: NOAF -100.00% (written off, could not be sold)
+- Worst coin: wwwbtc -100.00% (still held, not locked in)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -78,27 +78,34 @@ Last run: 2026-12-12 06:35 UTC. The bot has run 1916 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- wwwbtc: price -0.13% since the buy, spent $0.0117, paper profit or loss -$0.0013, quality score 91.21/100 - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+- wwwbtc: price -2.97% since the buy, spent $0.0117, paper profit or loss -$0.0117, quality score 48.77/100 (selling is being retried) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- BEAT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Q581bz1vKwQS8RBGNs9uKnvxEPj4aMh2yvLwj17JeMq
-- ADAM: quality score 65.22/100. Why not bought yet: quality score 65.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Cg3vzDt3k5RZKJxSpSDaVwsZ8xnrdfnKmqsuq9q3Fcft
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- USFF: quality score 74.91/100. Why not bought yet: quality score 74.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 86%) - s5ZwJFFpYTr4Ao76zvqjgjAsLw3yqKSwiQrehQTpump
+- BEAT: quality score 68.5/100. Why not bought yet: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - Q581bz1vKwQS8RBGNs9uKnvxEPj4aMh2yvLwj17JeMq
 
-## What happened this run (run number 1916)
-- New coins found: 24
-- HOLDING wwwbtc: keeping it: -0.13% since the buy, quality score 91.21/100
-- WATCHING ADAM: quality score 65.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+43.95
-- WATCHING BEAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW YOUWORLD: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW FROSTYBR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW USFF: too few different buyers in the last hour: 11, the bot needs at least 20
-- SKIPPED FOR NOW $CAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW VIBES: too little trading in the last hour (volume): $238.44, the bot needs at least $2,000
-- SKIPPED FOR NOW punch: too little money in the pool (liquidity): $5,298, the bot needs at least $8,000
-- SKIPPED FOR NOW Ansem: too little money in the pool (liquidity): $4,516, the bot needs at least $8,000
-- REJECTED FOR GOOD MOONCAT: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD BEAT: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 1917)
+- New coins found: 10
+- COULD NOT SELL (practice) wwwbtc: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
+- WATCHING USFF: quality score 74.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 86%); no price-movement data yet
+- WATCHING BEAT: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW YOUWORLD: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW FROSTYBR: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW $CAT: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW VIBES: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW punch: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Ansem: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW ADAM: quality score 57.07/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW song: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW BRUCE: quality score 34.74/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BEAT: quality score 55.78/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW doge64: too little money in the pool (liquidity): $2,691, the bot needs at least $8,000
+
+## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
