@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 00:15 UTC. The bot has run 1840 times so far.
+Last run: 2026-12-12 00:20 UTC. The bot has run 1841 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9225**. You started with $1.00, so that is -7.75%.
 - The bot is **not holding any coins** right now.
 - 22 trades finished so far: **4 won, 18 lost**. Profit or loss locked in: -$0.0775.
-- This run found **16 new coins** and made 10 decisions: 0 bought, 0 sold, 1 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (4).
+- This run found **38 new coins** and made 13 decisions: 0 bought, 0 sold, 2 on the watch list, 11 said no.
+- The most common reasons for saying no: too little trading (volume) (4); quality score too low (4); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-12 00:15 UTC. The bot has run 1840 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 22 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3353 over 22 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2582, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3364 over 22 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0772. Those extra fees alone cost $0.2592, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0152
-- Expectancy (average result per trade): -$0.0152 (-170.27% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -182.85%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0153
+- Expectancy (average result per trade): -$0.0153 (-170.82% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.44%
 - Per-trade Sharpe-like ratio: -5.66
-- Biggest fall in value from finished trades: 33.5%
+- Biggest fall in value from finished trades: 33.6%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (22 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -72,7 +72,7 @@ Last run: 2026-12-12 00:15 UTC. The bot has run 1840 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.2779, leaving -$0.3554 locked in.
-- Each coin also needs a refundable deposit of about $0.1170 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1175 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
@@ -81,21 +81,25 @@ Last run: 2026-12-12 00:15 UTC. The bot has run 1840 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- wwwbtc: quality score 81.42/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- CALYPSO: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 37RgajE7n2SyMAE92SpnLJfnb9ysEf7GhVvRcee5Q5eg
+- wwwbtc: quality score 82.27/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 2Wof1yG9e8pocov1TRoRAqhbUHcbPGsghve2sZyGxpSq
 
-## What happened this run (run number 1840)
-- New coins found: 16
-- WATCHING wwwbtc: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+75.37%), so it is probably too late; price is already 292% above its lowest 
+## What happened this run (run number 1841)
+- New coins found: 38
+- WATCHING wwwbtc: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+74.78%), so it is probably too late; price is already 304% above its lowest 
+- WATCHING CALYPSO: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW CATE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SLAYER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GM: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW LMAO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW BITPE: quality score 58.11/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QBTC: quality score 48.58/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW CRYPTO: quality score 63.33/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BITPE: quality score 58.23/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QBTC: quality score 52.98/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW CRYPTO: quality score 63.35/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW 짤코인: quality score 64.57/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW SXSN: too little trading in the last hour (volume): $603.86, the bot needs at least $2,000
+- SKIPPED FOR NOW cayenne: too little money in the pool (liquidity): $3,500, the bot needs at least $8,000
+- REJECTED FOR GOOD Optimus: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD CHIP LOCK: the creator still holds 24.6% of all coins (limit 10%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
