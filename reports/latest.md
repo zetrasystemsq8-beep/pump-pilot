@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-12 15:35 UTC. The bot has run 2025 times so far.
+Last run: 2026-12-12 15:40 UTC. The bot has run 2026 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9065**. You started with $1.00, so that is -9.35%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **35 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2); too few buyers (1).
-- **No problems** were reported this run.
+- This run found **32 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (2); a few wallets own too much (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -84,26 +84,28 @@ Last run: 2026-12-12 15:35 UTC. The bot has run 2025 times so far.
 - NBR: price +0.13% since the buy, spent $0.0103, paper profit or loss -$0.0012, quality score 58.85/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- SCAT: quality score 79.51/100. Why not bought yet: quality score 79.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HyPox3q8kR2SGZpPKTqw4n2ByYbzbDcStiv59ea5p1AU
-- USFF: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fr3Lp4D8cZeHknTWuSaVDCTE3Cazd1zVxwPH8WmoTmT
-- JENSEN: quality score 76.83/100. Why not bought yet: quality score 76.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7wCJ5eupu2S1jvvtQocU28NEdXNyAh59pXZc94e3qKEi
-- FFM: quality score 75.31/100. Why not bought yet: quality score 75.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2AvM1ktUr3hqVNGXyj9jJUTkHc3QZ1F9XuyYgpWHDJqs
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- SCAT: quality score 80.09/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HyPox3q8kR2SGZpPKTqw4n2ByYbzbDcStiv59ea5p1AU
+- JENSEN: quality score 76.82/100. Why not bought yet: quality score 76.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7wCJ5eupu2S1jvvtQocU28NEdXNyAh59pXZc94e3qKEi
+- FFM: quality score 68.12/100. Why not bought yet: quality score 68.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2AvM1ktUr3hqVNGXyj9jJUTkHc3QZ1F9XuyYgpWHDJqs
 
-## What happened this run (run number 2025)
-- New coins found: 35
+## What happened this run (run number 2026)
+- New coins found: 32
 - HOLDING NBR: keeping it: +0.13% since the buy, quality score 58.85/100
-- WATCHING USFF: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 64% above 
-- WATCHING FFM: quality score 75.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING SCAT: quality score 79.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.56
-- WATCHING JENSEN: quality score 76.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING FFM: quality score 68.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING SCAT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+126.05%), so it is probably too late; price is already 100% above its lowest
+- WATCHING JENSEN: quality score 76.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW CRAZYKOA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Jesus: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW TATE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW plan: too few different buyers in the last hour: 10, the bot needs at least 20
-- SKIPPED FOR NOW fg: too little trading in the last hour (volume): $1,180, the bot needs at least $2,000
-- SKIPPED FOR NOW BOGLINS: too little money in the pool (liquidity): $7,092, the bot needs at least $8,000
-- SKIPPED FOR NOW Rudolph: too little money in the pool (liquidity): $4,782, the bot needs at least $8,000
+- SKIPPED FOR NOW plan: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW fg: too little trading in the last hour (volume): $747.81, the bot needs at least $2,000
+- SKIPPED FOR NOW BOGLINS: too little money in the pool (liquidity): $7,071, the bot needs at least $8,000
+- SKIPPED FOR NOW Rudolph: too little money in the pool (liquidity): $4,779, the bot needs at least $8,000
+- REJECTED FOR GOOD USFF: 10 wallets hold 94.7% of all coins (limit 45%)
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
