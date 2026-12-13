@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 00:30 UTC. The bot has run 2133 times so far.
+Last run: 2026-12-13 00:35 UTC. The bot has run 2134 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9078**. You started with $1.00, so that is -9.22%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **36 new coins** and made 8 decisions: 0 bought, 0 sold, 2 on the watch list, 5 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); a few wallets own too much (1); quality score too low (1).
+- This run found **38 new coins** and made 6 decisions: 0 bought, 0 sold, 3 on the watch list, 2 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (2).
 - **No problems** were reported this run.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -19,7 +19,7 @@ Last run: 2026-12-13 00:30 UTC. The bot has run 2133 times so far.
 - Cash: $0.8974. The bot may spend $0.3974 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 24.
 - Books check: start $1.00 plus locked-in result -$0.0923 should equal cash $0.8974 plus $0.0103 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0111 at today's prices, about $0.0104 after the cost of selling.
+- Value of the coins held: $0.0111 at today's prices, about $0.0105 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0923
@@ -81,23 +81,22 @@ Last run: 2026-12-13 00:30 UTC. The bot has run 2133 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +14.06% since the buy, spent $0.0103, paper profit or loss $0.0001, quality score 59.57/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price +14.39% since the buy, spent $0.0103, paper profit or loss $0.0001, quality score 59.58/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- Ł: quality score 95.63/100. Why not bought yet: price is spiking (+10.11% in 5 minutes), and the bot does not chase sudden jumps - 9L2uHFA1nz1TNCbGagFdotNLAW3wtu4w475Vo98apump
-- BEATCAT: quality score 90.2/100. Why not bought yet: price has been weak over the last hour (-13.12%) - 3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- Ł: quality score 94.68/100. Why not bought yet: price is spiking (+29.75% in 5 minutes), and the bot does not chase sudden jumps - 9L2uHFA1nz1TNCbGagFdotNLAW3wtu4w475Vo98apump
+- BEATCAT: quality score 91.17/100. Why not bought yet: price is already 82% above its lowest recent level, so the bot does not chase it - 3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump
+- BODEN: quality score 76.27/100. Why not bought yet: quality score 76.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - H23kPzKkvf3g6T44odPNQnrt43scakB9neWG97F6pump
 
-## What happened this run (run number 2133)
-- New coins found: 36
-- HOLDING NBR: keeping it: +14.06% since the buy, quality score 59.57/100
-- WATCHING Ł: price is spiking (+10.11% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+78.53%), so it is probably too late; price is already 1902% above its lowest recent level, so the bot does not chase it
-- WATCHING BEATCAT: price has been weak over the last hour (-13.12%); price is already 83% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $3,385, the bot needs at least $8,000
-- SKIPPED FOR NOW drinkcat: too little money in the pool (liquidity): $3,378, the bot needs at least $8,000
-- SKIPPED FOR NOW att: too little money in the pool (liquidity): $6,835, the bot needs at least $8,000
-- SKIPPED FOR NOW BODEN: quality score 64.58/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD CRAP: 10 wallets hold 86.9% of all coins (limit 45%)
+## What happened this run (run number 2134)
+- New coins found: 38
+- HOLDING NBR: keeping it: +14.39% since the buy, quality score 59.58/100
+- WATCHING Ł: price is spiking (+29.75% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+116.42%), so it is probably too late; price jumped since the last check; price is already 2447% above its lowest recent level, so the 
+- WATCHING BEATCAT: price is already 82% above its lowest recent level, so the bot does not chase it
+- WATCHING BODEN: quality score 76.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+56.80% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+415.29%), so it is probably too late; 
+- SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $3,378, the bot needs at least $8,000
+- SKIPPED FOR NOW att: too little money in the pool (liquidity): $6,824, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
