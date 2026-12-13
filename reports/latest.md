@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 06:35 UTC. The bot has run 2206 times so far.
+Last run: 2026-12-13 06:40 UTC. The bot has run 2207 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9102**. You started with $1.00, so that is -8.98%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 25 trades finished so far: **5 won, 20 lost**. Profit or loss locked in: -$0.0920.
-- This run found **35 new coins** and made 9 decisions: 0 bought, 0 sold, 1 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); quality score too low (2).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **32 new coins** and made 11 decisions: 0 bought, 0 sold, 2 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (2); quality score too low (2).
+- **No problems** were reported this run.
 - **Too early to judge: 25 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -81,26 +81,26 @@ Last run: 2026-12-13 06:35 UTC. The bot has run 2206 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +36.56% since the buy, spent $0.0103, paper profit or loss $0.0022, quality score 58.41/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price +36.56% since the buy, spent $0.0103, paper profit or loss $0.0022, quality score 58.15/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- ZK256: quality score 71.77/100. Why not bought yet: quality score 71.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- ZK256: quality score 74.72/100. Why not bought yet: quality score 74.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9jwUvTCC7RvDDZ35fin8bCcH3aSZ2AgxTgFmd72KRaF
+- GTAVI: quality score 70.81/100. Why not bought yet: quality score 70.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5qPbSaTb4FQCT7dMyRUW2K3PRsN1XRxoRGz2sRCHGvq9
 
-## What happened this run (run number 2206)
-- New coins found: 35
-- HOLDING NBR: keeping it: +36.56% since the buy, quality score 58.41/100
-- WATCHING ZK256: quality score 71.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-36.09% in the last 5 minutes); price has been weak over the last hour (-29.87%); price is already 608% above its lowest recent level, s
-- SKIPPED FOR NOW X-Miss$: too little money in the pool (liquidity): $6,304, the bot needs at least $8,000
+## What happened this run (run number 2207)
+- New coins found: 32
+- HOLDING NBR: keeping it: +36.56% since the buy, quality score 58.15/100
+- WATCHING GTAVI: quality score 70.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING ZK256: quality score 74.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 40% abo
 - SKIPPED FOR NOW PK: too little money in the pool (liquidity): $6,252, the bot needs at least $8,000
-- SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $709.81, the bot needs at least $2,000
+- SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW VOLUMIZER: too little trading in the last hour (volume): $1,003, the bot needs at least $2,000
 - SKIPPED FOR NOW cap: too little trading in the last hour (volume): $401.44, the bot needs at least $2,000
-- SKIPPED FOR NOW QTC: quality score 42.12/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QBTC: quality score 53.48/100 is below the 65 needed to be watched
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW QTC: quality score 44.11/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QBTC: quality score 56.29/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD ZK256: money in the pool (liquidity) is down 32% from its recent high
+- REJECTED FOR GOOD CALYPSO: money in the pool (liquidity) is down 91% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
