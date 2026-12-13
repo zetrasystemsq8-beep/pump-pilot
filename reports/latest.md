@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 19:35 UTC. The bot has run 2363 times so far.
+Last run: 2026-12-13 19:40 UTC. The bot has run 2364 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9114**. You started with $1.00, so that is -8.86%.
 - The bot is **not holding any coins** right now.
 - 26 trades finished so far: **6 won, 20 lost**. Profit or loss locked in: -$0.0886.
-- This run found **35 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too little money in the pool (liquidity) (2).
+- This run found **31 new coins** and made 10 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (2); money drained out of the pool (liquidity) (2); too little money in the pool (liquidity) (2).
 - **No problems** were reported this run.
 - **Too early to judge: 26 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-13 19:35 UTC. The bot has run 2363 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 26 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4011 over 26 finished trades
+- Net result after realistic costs: -$0.4012 over 26 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.0883. Those extra fees alone cost $0.3128, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-169.69% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.85%
+- Expectancy (average result per trade): -$0.0154 (-169.70% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.86%
 - Per-trade Sharpe-like ratio: -5.84
 - Biggest fall in value from finished trades: 40.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-13 19:35 UTC. The bot has run 2363 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3378, win rate 0%
+  - baseline: 22 trades, net -$0.3379, win rate 0%
   - no-chase-v1: 4 trades, net -$0.0633, win rate 0%
 
 ## Finished trades (newest first)
@@ -89,19 +89,18 @@ Last run: 2026-12-13 19:35 UTC. The bot has run 2363 times so far.
 - ORDILINK: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GNjNTqDQYECiATSt6K7Xx5HgrY7AwyGHLAasCXKTqbTe
 - TOKEN: quality score 67/100. Why not bought yet: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9XNz2NEeDm5QLaMhgiwek5GUWyjAwTBuiFkoY9Topump
 
-## What happened this run (run number 2363)
-- New coins found: 35
+## What happened this run (run number 2364)
+- New coins found: 31
 - WATCHING TOKEN: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over th
 - WATCHING ORDILINK: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING ORDILINK: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.81% i
-- SKIPPED FOR NOW GOLDCAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- WATCHING ORDILINK: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW LOWBATT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW MIND: quality score 56.91/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PENGUIN: quality score 59.21/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW F: too little money in the pool (liquidity): $3,766, the bot needs at least $8,000
-- SKIPPED FOR NOW Dog Think: too little money in the pool (liquidity): $4,501, the bot needs at least $8,000
-- REJECTED FOR GOOD ZERGING: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW PENGUIN: quality score 59.81/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW F: too little money in the pool (liquidity): $3,772, the bot needs at least $8,000
+- SKIPPED FOR NOW Dog Think: too little money in the pool (liquidity): $4,508, the bot needs at least $8,000
+- REJECTED FOR GOOD MIND: money in the pool (liquidity) is down 49% from its recent high
+- REJECTED FOR GOOD ZERO: money in the pool (liquidity) is down 92% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
