@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 08:05 UTC. The bot has run 2224 times so far.
+Last run: 2026-12-13 08:10 UTC. The bot has run 2225 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9106**. You started with $1.00, so that is -8.94%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 25 trades finished so far: **5 won, 20 lost**. Profit or loss locked in: -$0.0920.
-- This run found **23 new coins** and made 8 decisions: 0 bought, 0 sold, 0 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); a few wallets own too much (2); money drained out of the pool (liquidity) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **36 new coins** and made 6 decisions: 0 bought, 0 sold, 0 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (1); quality score too low (1).
+- **No problems** were reported this run.
 - **Too early to judge: 25 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -29,7 +29,7 @@ Last run: 2026-12-13 08:05 UTC. The bot has run 2224 times so far.
 - Average result per finished trade: -38.97%
 - Biggest fall from the highest value: 9.46%
 - Trades that failed to go through: 9
-- Best coin: NBR +25.36% (still held, not locked in)
+- Best coin: NBR +25.48% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
@@ -81,25 +81,20 @@ Last run: 2026-12-13 08:05 UTC. The bot has run 2224 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +41.10% since the buy, spent $0.0103, paper profit or loss $0.0026, quality score 58.45/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price +41.23% since the buy, spent $0.0103, paper profit or loss $0.0026, quality score 58.1/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
 - empty
 
-## What happened this run (run number 2224)
-- New coins found: 23
-- HOLDING NBR: keeping it: +41.10% since the buy, quality score 58.45/100
+## What happened this run (run number 2225)
+- New coins found: 36
+- HOLDING NBR: keeping it: +41.23% since the buy, quality score 58.1/100
 - SKIPPED FOR NOW WEEDLEDIK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW bond: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW DilBitcoin: quality score 57.13/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW SLEEPYUN: too little trading in the last hour (volume): $1,482, the bot needs at least $2,000
-- REJECTED FOR GOOD GRO: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD TYPEPIC: 10 wallets hold 80.3% of all coins (limit 45%)
-- REJECTED FOR GOOD 金羊: 10 wallets hold 97.3% of all coins (limit 45%)
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW BANK: quality score 52.04/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD DilBitcoin: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
