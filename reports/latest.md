@@ -2,34 +2,34 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 04:05 UTC. The bot has run 2176 times so far.
+Last run: 2026-12-13 04:10 UTC. The bot has run 2177 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9136**. You started with $1.00, so that is -8.64%.
+- Your pretend money is **$0.9137**. You started with $1.00, so that is -8.63%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0902.
-- This run found **35 new coins** and made 13 decisions: 0 bought, 0 sold, 1 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (3); a few wallets own too much (1).
+- This run found **37 new coins** and made 12 decisions: 0 bought, 0 sold, 0 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (3); a few wallets own too much (2).
 - **No problems** were reported this run.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9136 (-8.64%)
+- Total value if everything were sold now: $0.9137 (-8.63%)
 - Cash: $0.8946. The bot may spend $0.3946 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 24.
 - Books check: start $1.00 plus locked-in result -$0.0902 should equal cash $0.8946 plus $0.0152 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0202 at today's prices, about $0.0190 after the cost of selling.
+- Value of the coins held: $0.0204 at today's prices, about $0.0192 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0902
-- Profit or loss only on paper (coins not sold yet): $0.0038. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0039. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0276 (platform fees $0.0047, network fees $0.0156, price slippage $0.0073)
 - Trades won / lost: 4 / 20 (17% won)
 - Average result per finished trade: -40.72%
 - Biggest fall from the highest value: 9.46%
 - Trades that failed to go through: 9
-- Best coin: BEATCAT +48.33% (still held, not locked in)
+- Best coin: BEATCAT +49.54% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
@@ -39,8 +39,8 @@ Last run: 2026-12-13 04:05 UTC. The bot has run 2176 times so far.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-170.54% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -182.26%
+- Expectancy (average result per trade): -$0.0154 (-170.52% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -182.24%
 - Per-trade Sharpe-like ratio: -5.82
 - Biggest fall in value from finished trades: 36.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-13 04:05 UTC. The bot has run 2176 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3371, win rate 0%
+  - baseline: 22 trades, net -$0.3370, win rate 0%
   - no-chase-v1: 2 trades, net -$0.0322, win rate 0%
 
 ## Finished trades (newest first)
@@ -81,28 +81,27 @@ Last run: 2026-12-13 04:05 UTC. The bot has run 2176 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +25.29% since the buy, spent $0.0103, paper profit or loss $0.0011, quality score 58.43/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
-- BEATCAT: price +74.59% since the buy, spent $0.0049, paper profit or loss $0.0026, quality score 89.94/100 - 3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump
+- NBR: price +25.69% since the buy, spent $0.0103, paper profit or loss $0.0012, quality score 58.49/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- BEATCAT: price +77.23% since the buy, spent $0.0049, paper profit or loss $0.0027, quality score 90.01/100 - 3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- XMAS PEPE: quality score 80.21/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - ExpzxPRGSS6DfdV99WCrDqNZ9XrEQy5ivGRSQUTPHdKs
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- empty
 
-## What happened this run (run number 2176)
-- New coins found: 35
-- HOLDING NBR: keeping it: +25.29% since the buy, quality score 58.43/100
-- HOLDING BEATCAT: keeping it: +74.59% since the buy, quality score 89.94/100
-- WATCHING XMAS PEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+104.96%), so it is probably too late; price is already 88% above its lowest 
+## What happened this run (run number 2177)
+- New coins found: 37
+- HOLDING NBR: keeping it: +25.69% since the buy, quality score 58.49/100
+- HOLDING BEATCAT: keeping it: +77.23% since the buy, quality score 90.01/100
 - SKIPPED FOR NOW cate: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW catmask: too little money in the pool (liquidity): $4,662, the bot needs at least $8,000
 - SKIPPED FOR NOW NVRS: too little money in the pool (liquidity): $3,654, the bot needs at least $8,000
 - SKIPPED FOR NOW CTO: too little money in the pool (liquidity): $5,817, the bot needs at least $8,000
 - SKIPPED FOR NOW bob: too little money in the pool (liquidity): $5,613, the bot needs at least $8,000
 - SKIPPED FOR NOW OTTER: too little trading in the last hour (volume): $662.30, the bot needs at least $2,000
-- SKIPPED FOR NOW melania: too little money in the pool (liquidity): $2,960, the bot needs at least $8,000
 - SKIPPED FOR NOW K.O.d: too little trading in the last hour (volume): $827.89, the bot needs at least $2,000
-- SKIPPED FOR NOW QOGE: quality score 41.71/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD VELOR: 10 wallets hold 87.4% of all coins (limit 45%)
+- REJECTED FOR GOOD QOGE: 10 wallets hold 88.7% of all coins (limit 45%)
+- REJECTED FOR GOOD XMAS PEPE: 10 wallets hold 78.7% of all coins (limit 45%)
+- REJECTED FOR GOOD Anthropic: money in the pool (liquidity) is down 90% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
