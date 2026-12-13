@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 22:55 UTC. The bot has run 2403 times so far.
+Last run: 2026-12-13 23:00 UTC. The bot has run 2404 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9054**. You started with $1.00, so that is -9.46%.
 - The bot is **not holding any coins** right now.
 - 27 trades finished so far: **6 won, 21 lost**. Profit or loss locked in: -$0.0946.
-- This run found **36 new coins** and made 8 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (3).
+- This run found **34 new coins** and made 9 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (3); quality score too low (1).
 - **No problems** were reported this run.
 - **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-13 22:55 UTC. The bot has run 2403 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4178 over 27 finished trades
+- Net result after realistic costs: -$0.4177 over 27 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3234, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-169.95% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.75%
+- Expectancy (average result per trade): -$0.0155 (-169.92% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.71%
 - Per-trade Sharpe-like ratio: -5.94
 - Biggest fall in value from finished trades: 41.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-13 22:55 UTC. The bot has run 2403 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3371, win rate 0%
+  - baseline: 22 trades, net -$0.3370, win rate 0%
   - no-chase-v1: 5 trades, net -$0.0807, win rate 0%
 
 ## Finished trades (newest first)
@@ -86,18 +86,19 @@ Last run: 2026-12-13 22:55 UTC. The bot has run 2403 times so far.
 ## Watch list
 2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - BROK: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3BVDaju7n65qKFiJABiVfENVgk3JAX2nDUxP68zaqUwo
-- DREAMOOR: quality score 74.81/100. Why not bought yet: quality score 74.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4aqxYGoRSPMR1hSW3cgRnEQEPtJqn2h641boppkHoR2s
+- DREAMOOR: quality score 76/100. Why not bought yet: quality score 76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4aqxYGoRSPMR1hSW3cgRnEQEPtJqn2h641boppkHoR2s
 
-## What happened this run (run number 2403)
-- New coins found: 36
-- WATCHING DREAMOOR: quality score 74.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.65
+## What happened this run (run number 2404)
+- New coins found: 34
+- WATCHING DREAMOOR: quality score 76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.69% i
 - WATCHING BROK: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW CHESHIRE: too little money in the pool (liquidity): $6,296, the bot needs at least $8,000
-- SKIPPED FOR NOW SQINU: too little money in the pool (liquidity): $5,549, the bot needs at least $8,000
-- SKIPPED FOR NOW Myhm: too little money in the pool (liquidity): $4,066, the bot needs at least $8,000
+- SKIPPED FOR NOW CHESHIRE: too little money in the pool (liquidity): $6,214, the bot needs at least $8,000
+- SKIPPED FOR NOW SQINU: too little money in the pool (liquidity): $5,582, the bot needs at least $8,000
+- SKIPPED FOR NOW Myhm: too little money in the pool (liquidity): $4,081, the bot needs at least $8,000
 - SKIPPED FOR NOW HALLU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW RAM: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW X-Miss$: too little trading in the last hour (volume): $62.22, the bot needs at least $2,000
+- SKIPPED FOR NOW X-Miss$: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW CYLO: quality score 48.94/100 is below the 65 needed to be watched
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
