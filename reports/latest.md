@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 13:15 UTC. The bot has run 2286 times so far.
+Last run: 2026-12-13 13:20 UTC. The bot has run 2287 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9114**. You started with $1.00, so that is -8.86%.
 - The bot is **not holding any coins** right now.
 - 26 trades finished so far: **6 won, 20 lost**. Profit or loss locked in: -$0.0886.
-- This run found **39 new coins** and made 11 decisions: 0 bought, 0 sold, 7 on the watch list, 4 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (1).
+- This run found **36 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (2); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 26 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -84,28 +84,28 @@ Last run: 2026-12-13 13:15 UTC. The bot has run 2286 times so far.
 - none
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- WHITE HOUS: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - BkHfP54Jro2wwZQUKz4rNG4xtbnZWSNLWrjVLrC1apAP
-- 白雪公猪: quality score 80.75/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HADQzVNiUqyRFm8gjXFTK5WYT3ho7GpKQKkwihx2vED3
-- XPAY: quality score 78.15/100. Why not bought yet: quality score 78.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F7Gk2MmYS7StQn5EwQURcJCAA5t51TsEPKDPoRkkApAy
-- Democat: quality score 72.82/100. Why not bought yet: quality score 72.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6z8VjnaVMRuZLS556AEUaz2jaahJkPTTDhaqyoSdwXjQ
-- CALYPSO: quality score 70.96/100. Why not bought yet: quality score 70.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J9dPwKPDoTuuodXX79Z6i1M1YDJSHEdGrkFyc7nmBYYF
-- HORSES: quality score 67.72/100. Why not bought yet: quality score 67.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8rSEYrUmPw2kfSMxeMjfo2Kthp5XxUWhCa2vuNiRZGDD
-- ZK256: quality score 65.83/100. Why not bought yet: quality score 65.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CkoX4ZbLBq4MjXfrUJfwX89i4Vz3y5mPCmvgnLXjRimy
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+- 白雪公猪: quality score 81.2/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HADQzVNiUqyRFm8gjXFTK5WYT3ho7GpKQKkwihx2vED3
+- WHITE HOUS: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BkHfP54Jro2wwZQUKz4rNG4xtbnZWSNLWrjVLrC1apAP
+- XPAY: quality score 78.11/100. Why not bought yet: quality score 78.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F7Gk2MmYS7StQn5EwQURcJCAA5t51TsEPKDPoRkkApAy
+- CALYPSO: quality score 75.78/100. Why not bought yet: quality score 75.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J9dPwKPDoTuuodXX79Z6i1M1YDJSHEdGrkFyc7nmBYYF
+- Democat: quality score 72.84/100. Why not bought yet: quality score 72.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6z8VjnaVMRuZLS556AEUaz2jaahJkPTTDhaqyoSdwXjQ
+- HORSES: quality score 67.71/100. Why not bought yet: quality score 67.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8rSEYrUmPw2kfSMxeMjfo2Kthp5XxUWhCa2vuNiRZGDD
 
-## What happened this run (run number 2286)
-- New coins found: 39
-- WATCHING XPAY: quality score 78.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Democat: quality score 72.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING 白雪公猪: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+159.50%), so it is probably too late; price is already 145% above its lowest
-- WATCHING ZK256: quality score 65.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+43.12
-- WATCHING HORSES: quality score 67.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING CALYPSO: quality score 70.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+63.03
-- WATCHING WHITE HOUS: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 2287)
+- New coins found: 36
+- WATCHING XPAY: quality score 78.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Democat: quality score 72.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING 白雪公猪: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+177.97%), so it is probably too late; price is already 174% above its lowest
+- WATCHING HORSES: quality score 67.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING CALYPSO: quality score 75.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+52.29
+- WATCHING WHITE HOUS: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW ELIZABETH: too little trading in the last hour (volume): $161.14, the bot needs at least $2,000
 - SKIPPED FOR NOW Bang: too little trading in the last hour (volume): $510.40, the bot needs at least $2,000
-- SKIPPED FOR NOW TA: quality score 49.06/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TA: quality score 51.06/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW Yogurt: too little trading in the last hour (volume): $140.45, the bot needs at least $2,000
+- REJECTED FOR GOOD ZK256: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD HDG: money in the pool (liquidity) is down 37% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
