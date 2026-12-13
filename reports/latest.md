@@ -2,34 +2,34 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 07:40 UTC. The bot has run 2219 times so far.
+Last run: 2026-12-13 07:45 UTC. The bot has run 2220 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9105**. You started with $1.00, so that is -8.95%.
+- Your pretend money is **$0.9104**. You started with $1.00, so that is -8.96%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 25 trades finished so far: **5 won, 20 lost**. Profit or loss locked in: -$0.0920.
 - This run found **37 new coins** and made 11 decisions: 0 bought, 0 sold, 2 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (4); quality score too low (2); too few buyers (1).
+- The most common reasons for saying no: too little trading (volume) (4); quality score too low (3); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 25 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9105 (-8.95%)
+- Total value if everything were sold now: $0.9104 (-8.96%)
 - Cash: $0.8977. The bot may spend $0.3977 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 25.
 - Books check: start $1.00 plus locked-in result -$0.0920 should equal cash $0.8977 plus $0.0103 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0135 at today's prices, about $0.0128 after the cost of selling.
+- Value of the coins held: $0.0135 at today's prices, about $0.0127 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0920
-- Profit or loss only on paper (coins not sold yet): $0.0025. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0024. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0280 (platform fees $0.0047, network fees $0.0159, price slippage $0.0073)
 - Trades won / lost: 5 / 20 (20% won)
 - Average result per finished trade: -38.97%
 - Biggest fall from the highest value: 9.46%
 - Trades that failed to go through: 9
-- Best coin: NBR +23.97% (still held, not locked in)
+- Best coin: NBR +23.13% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
@@ -39,8 +39,8 @@ Last run: 2026-12-13 07:40 UTC. The bot has run 2219 times so far.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0156
-- Expectancy (average result per trade): -$0.0156 (-171.95% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.30%
+- Expectancy (average result per trade): -$0.0156 (-171.96% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.32%
 - Per-trade Sharpe-like ratio: -5.93
 - Biggest fall in value from finished trades: 38.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,26 +81,26 @@ Last run: 2026-12-13 07:40 UTC. The bot has run 2219 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +39.57% since the buy, spent $0.0103, paper profit or loss $0.0025, quality score 57.91/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price +38.65% since the buy, spent $0.0103, paper profit or loss $0.0024, quality score 58.38/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- Reindeer: quality score 80.47/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5KX8zmL9G2kdCg44kXfPJBAUBzqNSgERET15hXc72nT8
-- ZKOIN: quality score 77.9/100. Why not bought yet: quality score 77.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9NSpqLGSQAumfrTfDmvrz7wRVbqhbNypjeY6K5XiPH8F
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- Reindeer: quality score 81.65/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5KX8zmL9G2kdCg44kXfPJBAUBzqNSgERET15hXc72nT8
+- ZKOIN: quality score 78.28/100. Why not bought yet: quality score 78.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9NSpqLGSQAumfrTfDmvrz7wRVbqhbNypjeY6K5XiPH8F
 
-## What happened this run (run number 2219)
+## What happened this run (run number 2220)
 - New coins found: 37
-- HOLDING NBR: keeping it: +39.57% since the buy, quality score 57.91/100
-- WATCHING ZKOIN: quality score 77.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right no
-- WATCHING Reindeer: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+115.90%), so it is probably too late; price is already 119% above its lowest
+- HOLDING NBR: keeping it: +38.65% since the buy, quality score 58.38/100
+- WATCHING ZKOIN: quality score 78.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Reindeer: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.61% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW VOLUMIZER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW cap: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW WEEDLEDIK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW bond: too few different buyers in the last hour: 16, the bot needs at least 20
-- SKIPPED FOR NOW GRO: quality score 52.45/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW TYPEPIC: quality score 59.15/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD blah: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW GRO: quality score 52.48/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TYPEPIC: quality score 59.13/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 金羊: quality score 57.09/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
