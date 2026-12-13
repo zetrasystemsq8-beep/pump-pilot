@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 09:10 UTC. The bot has run 2237 times so far.
+Last run: 2026-12-13 09:15 UTC. The bot has run 2238 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9109**. You started with $1.00, so that is -8.91%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 25 trades finished so far: **5 won, 20 lost**. Profit or loss locked in: -$0.0920.
-- This run found **15 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 8 said no.
-- The most common reasons for saying no: quality score too low (3); too little money in the pool (liquidity) (3); too little trading (volume) (1).
-- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **34 new coins** and made 12 decisions: 0 bought, 0 sold, 5 on the watch list, 6 said no.
+- The most common reasons for saying no: quality score too low (3); too little money in the pool (liquidity) (2); too little trading (volume) (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 25 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -19,7 +19,7 @@ Last run: 2026-12-13 09:10 UTC. The bot has run 2237 times so far.
 - Cash: $0.8977. The bot may spend $0.3977 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 25.
 - Books check: start $1.00 plus locked-in result -$0.0920 should equal cash $0.8977 plus $0.0103 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0140 at today's prices, about $0.0132 after the cost of selling.
+- Value of the coins held: $0.0140 at today's prices, about $0.0133 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0920
@@ -29,18 +29,18 @@ Last run: 2026-12-13 09:10 UTC. The bot has run 2237 times so far.
 - Average result per finished trade: -38.97%
 - Biggest fall from the highest value: 9.46%
 - Trades that failed to go through: 9
-- Best coin: NBR +27.80% (still held, not locked in)
+- Best coin: NBR +28.32% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 25 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3871 over 25 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0917. Those extra fees alone cost $0.2954, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3875 over 25 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0917. Those extra fees alone cost $0.2958, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-171.06% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -182.35%
+- Expectancy (average result per trade): -$0.0155 (-171.20% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -182.50%
 - Per-trade Sharpe-like ratio: -5.94
 - Biggest fall in value from finished trades: 38.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-13 09:10 UTC. The bot has run 2237 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3378, win rate 0%
+  - baseline: 22 trades, net -$0.3381, win rate 0%
   - no-chase-v1: 3 trades, net -$0.0493, win rate 0%
 
 ## Finished trades (newest first)
@@ -75,39 +75,38 @@ Last run: 2026-12-13 09:10 UTC. The bot has run 2237 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.3184, leaving -$0.4104 locked in.
-- Each coin also needs a refundable deposit of about $0.1181 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1183 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +43.77% since the buy, spent $0.0103, paper profit or loss $0.0029, quality score 64.06/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price +44.34% since the buy, spent $0.0103, paper profit or loss $0.0029, quality score 57.88/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- Optimus: quality score 73.53/100. Why not bought yet: quality score 73.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - HL1HDEQ68dVGcwDZpdn9SR4RhcSRgnaP9xcRRKC8L5Tv
-- FAUCAT: quality score 67/100. Why not bought yet: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 67%) - G4zGFCkFZppztHs1Z2bLomURXaFWri6WJKCrPfduWEm
-- ZK256: quality score 66.58/100. Why not bought yet: quality score 66.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 2XfHpvR9z9vMFz6Pczo8YgtohP6LbpePP9oRm4DnF3UL
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- Optimus: quality score 84.36/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HL1HDEQ68dVGcwDZpdn9SR4RhcSRgnaP9xcRRKC8L5Tv
+- FAUCAT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - G4zGFCkFZppztHs1Z2bLomURXaFWri6WJKCrPfduWEm
+- ZK256: quality score 77.17/100. Why not bought yet: quality score 77.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2XfHpvR9z9vMFz6Pczo8YgtohP6LbpePP9oRm4DnF3UL
+- Democat: quality score 69.66/100. Why not bought yet: quality score 69.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - BL2GrZzhEk7vV74jZXt9Tc33PcSq3v145KaJCojh1zh4
+- MEMES: quality score 65.12/100. Why not bought yet: quality score 65.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FcGbscwTQaz75RiKnj4v3e6dBy2SBaA7bwrc8SavDCQJ
 
-## What happened this run (run number 2237)
-- New coins found: 15
-- HOLDING NBR: keeping it: +43.77% since the buy, quality score 64.06/100
-- WATCHING Optimus: quality score 73.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING ZK256: quality score 66.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING FAUCAT: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 67%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $6.75, the bot needs at least $2,000
-- SKIPPED FOR NOW MEMES: quality score 53.04/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Cryptillion: quality score 43.83/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Koresin: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW 我羊你啊: quality score 46.49/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Tuzki: too little money in the pool (liquidity): $2,643, the bot needs at least $8,000
-- SKIPPED FOR NOW VOID: too little money in the pool (liquidity): $4,039, the bot needs at least $8,000
-- SKIPPED FOR NOW MMM: too little money in the pool (liquidity): $1,485, the bot needs at least $8,000
+## What happened this run (run number 2238)
+- New coins found: 34
+- HOLDING NBR: keeping it: +44.34% since the buy, quality score 57.88/100
+- WATCHING Optimus: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+85.80%), so it is probably too late; price is already 81% above its lowest r
+- WATCHING MEMES: quality score 65.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+28.19
+- WATCHING ZK256: quality score 77.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING FAUCAT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Democat: quality score 69.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet); pri
+- SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $4.83, the bot needs at least $2,000
+- SKIPPED FOR NOW Cryptillion: quality score 51.55/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 我羊你啊: quality score 57.77/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PEAK: quality score 60.58/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Tuzki: too little money in the pool (liquidity): $2,462, the bot needs at least $8,000
+- SKIPPED FOR NOW VOID: too little money in the pool (liquidity): $4,218, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
-- discovery: geckoterminal: HTTP 429
-- market data: geckoterminal: rate limited, skipped for this run
-- enrichment: geckoterminal: rate limited, skipped for this run
 - enrichment: goplus: too many requests
 
 ## Words explained
