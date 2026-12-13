@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 00:00 UTC. The bot has run 2126 times so far.
+Last run: 2026-12-13 00:05 UTC. The bot has run 2127 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9076**. You started with $1.00, so that is -9.24%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **38 new coins** and made 7 decisions: 0 bought, 0 sold, 2 on the watch list, 4 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1); a few wallets own too much (1).
+- This run found **37 new coins** and made 9 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (5); money drained out of the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,15 +34,15 @@ Last run: 2026-12-13 00:00 UTC. The bot has run 2126 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3665 over 24 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2745, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3664 over 24 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2744, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0153 (-169.26% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.87%
+- Expectancy (average result per trade): -$0.0153 (-169.21% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.81%
 - Per-trade Sharpe-like ratio: -5.83
-- Biggest fall in value from finished trades: 36.7%
+- Biggest fall in value from finished trades: 36.6%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (24 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -52,7 +52,7 @@ Last run: 2026-12-13 00:00 UTC. The bot has run 2126 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3345, win rate 0%
+  - baseline: 22 trades, net -$0.3344, win rate 0%
   - no-chase-v1: 2 trades, net -$0.0320, win rate 0%
 
 ## Finished trades (newest first)
@@ -81,22 +81,24 @@ Last run: 2026-12-13 00:00 UTC. The bot has run 2126 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +11.69% since the buy, spent $0.0103, paper profit or loss -$0.0001, quality score 58.89/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price +11.69% since the buy, spent $0.0103, paper profit or loss -$0.0001, quality score 58.99/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- BEATCAT: quality score 95.04/100. Why not bought yet: price is falling right now (-25.66% in the last 5 minutes) - 3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump
-- Ł: quality score 89.47/100. Why not bought yet: price is spiking (+27.22% in 5 minutes), and the bot does not chase sudden jumps - 9L2uHFA1nz1TNCbGagFdotNLAW3wtu4w475Vo98apump
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- BEATCAT: quality score 94.66/100. Why not bought yet: price is falling right now (-9.59% in the last 5 minutes) - 3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump
+- Ł: quality score 89.47/100. Why not bought yet: price is spiking (+14.54% in 5 minutes), and the bot does not chase sudden jumps - 9L2uHFA1nz1TNCbGagFdotNLAW3wtu4w475Vo98apump
 
-## What happened this run (run number 2126)
-- New coins found: 38
-- HOLDING NBR: keeping it: +11.69% since the buy, quality score 58.89/100
-- WATCHING Ł: price is spiking (+27.22% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1875.22%), so it is probably too late; price jumped since the last check; price is already 1808% above its lowest recent level, so the
-- WATCHING BEATCAT: price is falling right now (-25.66% in the last 5 minutes); price already rose a lot in the last hour (+92.55%), so it is probably too late; price is already 95% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW dck: too little money in the pool (liquidity): $2,942, the bot needs at least $8,000
-- SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $3,364, the bot needs at least $8,000
-- REJECTED FOR GOOD BUDDY: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD CONCENTRIC: 10 wallets hold 94.5% of all coins (limit 45%)
+## What happened this run (run number 2127)
+- New coins found: 37
+- HOLDING NBR: keeping it: +11.69% since the buy, quality score 58.99/100
+- WATCHING Ł: price is spiking (+14.54% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1266.98%), so it is probably too late; price is already 2116% above its lowest recent level, so the bot does not chase it
+- WATCHING BEATCAT: price is falling right now (-9.59% in the last 5 minutes); price already rose a lot in the last hour (+107.80%), so it is probably too late; price is already 110% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW dck: too little money in the pool (liquidity): $2,943, the bot needs at least $8,000
+- SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $3,366, the bot needs at least $8,000
+- SKIPPED FOR NOW PS6SX2: too little money in the pool (liquidity): $6,450, the bot needs at least $8,000
+- SKIPPED FOR NOW UNI: too little money in the pool (liquidity): $3,269, the bot needs at least $8,000
+- SKIPPED FOR NOW AGI: too little money in the pool (liquidity): $2,729, the bot needs at least $8,000
+- REJECTED FOR GOOD UNICORN: money in the pool (liquidity) is down 48% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
