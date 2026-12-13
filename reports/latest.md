@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 19:50 UTC. The bot has run 2366 times so far.
+Last run: 2026-12-13 19:55 UTC. The bot has run 2367 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9114**. You started with $1.00, so that is -8.86%.
 - The bot is **not holding any coins** right now.
 - 26 trades finished so far: **6 won, 20 lost**. Profit or loss locked in: -$0.0886.
-- This run found **36 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); quality score too low (1).
-- **No problems** were reported this run.
+- This run found **38 new coins** and made 10 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); quality score too low (2).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 26 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -35,12 +35,12 @@ Last run: 2026-12-13 19:50 UTC. The bot has run 2366 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 26 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$0.4012 over 26 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0883. Those extra fees alone cost $0.3128, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.0883. Those extra fees alone cost $0.3129, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-169.70% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.87%
+- Expectancy (average result per trade): -$0.0154 (-169.71% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.88%
 - Per-trade Sharpe-like ratio: -5.84
 - Biggest fall in value from finished trades: 40.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -84,22 +84,26 @@ Last run: 2026-12-13 19:50 UTC. The bot has run 2366 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - ORDILINK: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HfQKGKwAKwqzmuzVh7nkHwXyRtN4V6k4ATcjKXPQCNpm
 - ORDILINK: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GNjNTqDQYECiATSt6K7Xx5HgrY7AwyGHLAasCXKTqbTe
-- TOKEN: quality score 66.8/100. Why not bought yet: quality score 66.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9XNz2NEeDm5QLaMhgiwek5GUWyjAwTBuiFkoY9Topump
+- TOKEN: quality score 72.49/100. Why not bought yet: quality score 72.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9XNz2NEeDm5QLaMhgiwek5GUWyjAwTBuiFkoY9Topump
 
-## What happened this run (run number 2366)
-- New coins found: 36
-- WATCHING TOKEN: quality score 66.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over 
+## What happened this run (run number 2367)
+- New coins found: 38
+- WATCHING TOKEN: quality score 72.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
 - WATCHING ORDILINK: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING ORDILINK: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW LOWBATT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW PENGUIN: quality score 60.34/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PENGUIN: quality score 60.44/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW F: too little money in the pool (liquidity): $3,768, the bot needs at least $8,000
 - SKIPPED FOR NOW Dog Think: too little money in the pool (liquidity): $4,503, the bot needs at least $8,000
-- SKIPPED FOR NOW long: too little money in the pool (liquidity): $7,612, the bot needs at least $8,000
+- SKIPPED FOR NOW long: too little money in the pool (liquidity): $6,649, the bot needs at least $8,000
+- SKIPPED FOR NOW FMUSK: quality score 56.13/100 is below the 65 needed to be watched
+
+## Warnings (problems the bot ran into)
+- enrichment: geckoterminal: HTTP 429
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
