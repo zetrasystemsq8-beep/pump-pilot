@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 08:20 UTC. The bot has run 2227 times so far.
+Last run: 2026-12-13 08:25 UTC. The bot has run 2228 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9107**. You started with $1.00, so that is -8.93%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 25 trades finished so far: **5 won, 20 lost**. Profit or loss locked in: -$0.0920.
-- This run found **20 new coins** and made 6 decisions: 0 bought, 0 sold, 0 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (3); a few wallets own too much (1); too few buyers (1).
+- This run found **24 new coins** and made 7 decisions: 0 bought, 0 sold, 0 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too few buyers (1); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **Too early to judge: 25 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -29,18 +29,18 @@ Last run: 2026-12-13 08:20 UTC. The bot has run 2227 times so far.
 - Average result per finished trade: -38.97%
 - Biggest fall from the highest value: 9.46%
 - Trades that failed to go through: 9
-- Best coin: NBR +25.87% (still held, not locked in)
+- Best coin: NBR +25.90% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 25 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3883 over 25 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0917. Those extra fees alone cost $0.2966, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3881 over 25 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0917. Those extra fees alone cost $0.2964, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-171.60% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -182.93%
+- Expectancy (average result per trade): -$0.0155 (-171.49% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -182.81%
 - Per-trade Sharpe-like ratio: -5.94
 - Biggest fall in value from finished trades: 38.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-13 08:20 UTC. The bot has run 2227 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3389, win rate 0%
+  - baseline: 22 trades, net -$0.3387, win rate 0%
   - no-chase-v1: 3 trades, net -$0.0494, win rate 0%
 
 ## Finished trades (newest first)
@@ -75,26 +75,27 @@ Last run: 2026-12-13 08:20 UTC. The bot has run 2227 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.3184, leaving -$0.4104 locked in.
-- Each coin also needs a refundable deposit of about $0.1186 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1185 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +41.66% since the buy, spent $0.0103, paper profit or loss $0.0027, quality score 58.36/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- NBR: price +41.68% since the buy, spent $0.0103, paper profit or loss $0.0027, quality score 58.48/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - empty
 
-## What happened this run (run number 2227)
-- New coins found: 20
-- HOLDING NBR: keeping it: +41.66% since the buy, quality score 58.36/100
+## What happened this run (run number 2228)
+- New coins found: 24
+- HOLDING NBR: keeping it: +41.68% since the buy, quality score 58.48/100
 - SKIPPED FOR NOW WEEDLEDIK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW bond: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SLEEPYUN: too little trading in the last hour (volume): $1,482, the bot needs at least $2,000
 - SKIPPED FOR NOW UGR: too few different buyers in the last hour: 14, the bot needs at least 20
-- REJECTED FOR GOOD Reindeer: 10 wallets hold 81.7% of all coins (limit 45%)
+- REJECTED FOR GOOD 中国羊能飞: 10 wallets hold 86.3% of all coins (limit 45%)
+- REJECTED FOR GOOD VOID: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
