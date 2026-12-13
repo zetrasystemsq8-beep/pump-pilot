@@ -2,28 +2,28 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 03:05 UTC. The bot has run 2164 times so far.
+Last run: 2026-12-13 03:10 UTC. The bot has run 2165 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9082**. You started with $1.00, so that is -9.18%.
+- Your pretend money is **$0.9084**. You started with $1.00, so that is -9.16%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0923.
-- This run found **39 new coins** and made 8 decisions: 0 bought, 0 sold, 3 on the watch list, 3 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (2); too little trading (volume) (1).
-- **No problems** were reported this run.
+- This run found **24 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 4 said no.
+- The most common reasons for saying no: quality score too low (2); too little money in the pool (liquidity) (1); too little trading (volume) (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9082 (-9.18%)
+- Total value if everything were sold now: $0.9084 (-9.16%)
 - Cash: $0.8876. The bot may spend $0.3876 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 24.
 - Books check: start $1.00 plus locked-in result -$0.0923 should equal cash $0.8876 plus $0.0201 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0219 at today's prices, about $0.0206 after the cost of selling.
+- Value of the coins held: $0.0221 at today's prices, about $0.0208 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0923
-- Profit or loss only on paper (coins not sold yet): $0.0005. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0007. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0271 (platform fees $0.0046, network fees $0.0153, price slippage $0.0072)
 - Trades won / lost: 4 / 20 (17% won)
 - Average result per finished trade: -40.72%
@@ -34,13 +34,13 @@ Last run: 2026-12-13 03:05 UTC. The bot has run 2164 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3697 over 24 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2777, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.3698 over 24 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2778, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-170.75% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -182.50%
+- Expectancy (average result per trade): -$0.0154 (-170.79% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -182.54%
 - Per-trade Sharpe-like ratio: -5.82
 - Biggest fall in value from finished trades: 37.0%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-13 03:05 UTC. The bot has run 2164 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3375, win rate 0%
+  - baseline: 22 trades, net -$0.3376, win rate 0%
   - no-chase-v1: 2 trades, net -$0.0322, win rate 0%
 
 ## Finished trades (newest first)
@@ -81,25 +81,29 @@ Last run: 2026-12-13 03:05 UTC. The bot has run 2164 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +23.46% since the buy, spent $0.0103, paper profit or loss $0.0010, quality score 59.04/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
-- BEATCAT: price +7.44% since the buy, spent $0.0098, paper profit or loss -$0.0005, quality score 84.4/100 - 3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump
+- NBR: price +23.45% since the buy, spent $0.0103, paper profit or loss $0.0010, quality score 58.7/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
+- BEATCAT: price +9.22% since the buy, spent $0.0098, paper profit or loss -$0.0003, quality score 86.02/100 - 3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump
 
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- TESLA: quality score 78.43/100. Why not bought yet: quality score 78.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3onqNs9cWsndT8q5Eo6ydnbUGehYN2uwdD5MmSqLpwvP
-- Floor: quality score 71.2/100. Why not bought yet: quality score 71.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM
-- RAGEPROMPT: quality score 66.68/100. Why not bought yet: quality score 66.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump
+- UOF: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 792kd5Uc9Rwm6mRijZVb2qPyVEjJ1DyxWjku2JZfQT4D
+- TESLA: quality score 78.19/100. Why not bought yet: quality score 78.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3onqNs9cWsndT8q5Eo6ydnbUGehYN2uwdD5MmSqLpwvP
+- Floor: quality score 70.99/100. Why not bought yet: quality score 70.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM
 
-## What happened this run (run number 2164)
-- New coins found: 39
-- HOLDING NBR: keeping it: +23.46% since the buy, quality score 59.04/100
-- HOLDING BEATCAT: keeping it: +7.44% since the buy, quality score 84.4/100
-- WATCHING RAGEPROMPT: quality score 66.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price has been weak over the last hour (-21.13%); price is already 125% above its lowest recent level, so the bot does not chase it
-- WATCHING Floor: quality score 71.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+459.31%), so it is probably too late; price is already 125% above its lowest recent level, so the bot does not chase it
-- WATCHING TESLA: quality score 78.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.26
+## What happened this run (run number 2165)
+- New coins found: 24
+- HOLDING NBR: keeping it: +23.45% since the buy, quality score 58.7/100
+- HOLDING BEATCAT: keeping it: +9.22% since the buy, quality score 86.02/100
+- WATCHING Floor: quality score 70.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-7.53% in the last 5 minutes); price already rose a lot in the last hour (+436.61%), so it is probably too late; price is already 113% a
+- WATCHING TESLA: quality score 78.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING UOF: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW PumpCat: too little money in the pool (liquidity): $5,516, the bot needs at least $8,000
+- SKIPPED FOR NOW RAGEPROMPT: quality score 60.47/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW cate: too little trading in the last hour (volume): $23.73, the bot needs at least $2,000
-- SKIPPED FOR NOW SMB: too little money in the pool (liquidity): $2,634, the bot needs at least $8,000
+- SKIPPED FOR NOW STOKER: quality score 51.78/100 is below the 65 needed to be watched
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
