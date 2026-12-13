@@ -2,49 +2,49 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-13 05:10 UTC. The bot has run 2189 times so far.
+Last run: 2026-12-13 05:15 UTC. The bot has run 2190 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9143**. You started with $1.00, so that is -8.57%.
-- The bot is holding **2 coins** right now (see "Coins held" below).
-- 24 trades finished so far: **4 won, 20 lost**. Profit or loss locked in: -$0.0902.
-- This run found **21 new coins** and made 14 decisions: 0 bought, 0 sold, 0 on the watch list, 12 said no.
+- Your pretend money is **$0.9098**. You started with $1.00, so that is -9.02%.
+- The bot is holding **1 coin** right now (see "Coins held" below).
+- 25 trades finished so far: **5 won, 20 lost**. Profit or loss locked in: -$0.0920.
+- This run found **22 new coins** and made 14 decisions: 0 bought, 1 sold, 1 on the watch list, 11 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (8); too little trading (volume) (2); quality score too low (1).
 - **No problems** were reported this run.
-- **Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
+- **Too early to judge: 25 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9143 (-8.57%)
-- Cash: $0.8946. The bot may spend $0.3946 of it; $0.5000 is kept back as a safety reserve.
-- Coins held: 2. Coins sold completely: 24.
-- Books check: start $1.00 plus locked-in result -$0.0902 should equal cash $0.8946 plus $0.0152 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0210 at today's prices, about $0.0197 after the cost of selling.
+- Total value if everything were sold now: $0.9098 (-9.02%)
+- Cash: $0.8977. The bot may spend $0.3977 of it; $0.5000 is kept back as a safety reserve.
+- Coins held: 1. Coins sold completely: 25.
+- Books check: start $1.00 plus locked-in result -$0.0920 should equal cash $0.8977 plus $0.0103 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0128 at today's prices, about $0.0121 after the cost of selling.
 
 ## How the trades went
-- Profit or loss locked in (after costs): -$0.0902
-- Profit or loss only on paper (coins not sold yet): $0.0045. This is not real profit until the coin is sold.
-- Costs paid so far: $0.0276 (platform fees $0.0047, network fees $0.0156, price slippage $0.0073)
-- Trades won / lost: 4 / 20 (17% won)
-- Average result per finished trade: -40.72%
+- Profit or loss locked in (after costs): -$0.0920
+- Profit or loss only on paper (coins not sold yet): $0.0018. This is not real profit until the coin is sold.
+- Costs paid so far: $0.0280 (platform fees $0.0047, network fees $0.0159, price slippage $0.0073)
+- Trades won / lost: 5 / 20 (20% won)
+- Average result per finished trade: -38.97%
 - Biggest fall from the highest value: 9.46%
 - Trades that failed to go through: 9
-- Best coin: BEATCAT +50.23% (still held, not locked in)
+- Best coin: Blip +21.63% (written off, could not be sold)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
-**Too early to judge: 24 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.3725 over 24 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0920. Those extra fees alone cost $0.2805, which is why trades this small could never work with real money.
+**Too early to judge: 25 finished trades so far, and at least 100 are needed before the results mean anything.**
+- Net result after realistic costs: -$0.3899 over 25 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0917. Those extra fees alone cost $0.2982, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-172.07% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -183.93%
-- Per-trade Sharpe-like ratio: -5.80
-- Biggest fall in value from finished trades: 37.3%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0156
+- Expectancy (average result per trade): -$0.0156 (-172.28% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -183.67%
+- Per-trade Sharpe-like ratio: -5.93
+- Biggest fall in value from finished trades: 39.0%
 - Checks that must all pass before the strategy counts as proven:
-  - not yet: enough finished trades (24 of the 100 needed)
+  - not yet: enough finished trades (25 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
   - not yet: still positive in a bad-luck case (the cautious (95%) estimate of the average is above zero)
   - not yet: wins outweigh losses (profit factor at least 1.3)
@@ -52,11 +52,12 @@ Last run: 2026-12-13 05:10 UTC. The bot has run 2189 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3401, win rate 0%
-  - no-chase-v1: 2 trades, net -$0.0324, win rate 0%
+  - baseline: 22 trades, net -$0.3403, win rate 0%
+  - no-chase-v1: 3 trades, net -$0.0496, win rate 0%
 
 ## Finished trades (newest first)
-- 9 of 24 finished trades lost almost everything (the coin crashed or its pool was emptied).
+- 9 of 25 finished trades lost almost everything (the coin crashed or its pool was emptied).
+- BEATCAT: bought with a quality score of 86.54/100 and $62,904 in the pool, held 4.0 hours. Result +3.00% ($0.0003). Highest price reached: +94.56% against the buy price. How it ended: trailing stop: the price fell 61.4% from its highest point since the buy
 - wwwbtc: bought with a quality score of 92.64/100 and $55,485 in the pool, held 9.3 hours. Result -100.00% (-$0.0117). Highest price reached: +2.74% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
 - BEAT: bought with a quality score of 81.24/100 and $68,434 in the pool, held 40 minutes. Result -38.17% (-$0.0032). Highest price reached: +5.80% against the buy price. How it ended: stop-loss: the price fell 27.2% below the buy price
 - TOWN: bought with a quality score of 83.43/100 and $101,840 in the pool, held 18.3 hours. Result -35.64% (-$0.0030). Highest price reached: +66.42% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
@@ -71,39 +72,37 @@ Last run: 2026-12-13 05:10 UTC. The bot has run 2189 times so far.
 - Buffett: bought with a quality score of 87.09/100 and $39,187 in the pool, held 6.6 hours. Result -100.00% (-$0.0096). Highest price reached: +1857.76% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
 - Blip: bought with a quality score of 81.03/100 and $27,585 in the pool, held 11.8 hours. Result +21.63% ($0.0017). Highest price reached: +175.10% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
 - MEMESTONK: bought with a quality score of 87.92/100 and $38,147 in the pool, held 12.9 hours. Result -34.03% (-$0.0034). Highest price reached: +77.30% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
-- PJ.2.1: bought with a quality score of 80.85/100 and $19,278 in the pool, held 15 minutes. Result -41.69% (-$0.0032). Highest price reached: +0.00% against the buy price. How it ended: stop-loss: the price fell 31.4% below the buy price
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.3126, leaving -$0.4028 locked in.
+- Real trades pay extra network fees. Here that would add about $0.3184, leaving -$0.4104 locked in.
 - Each coin also needs a refundable deposit of about $0.1192 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- NBR: price +31.09% since the buy, spent $0.0103, paper profit or loss $0.0017, quality score 59.06/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
-- BEATCAT: price +78.81% since the buy, spent $0.0049, paper profit or loss $0.0028, quality score 87.96/100 - 3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump
+- NBR: price +32.34% since the buy, spent $0.0103, paper profit or loss $0.0018, quality score 59.22/100 - L64YWhJF63BgqDF6AVL572NX7Qqm2Wk2hqVF3Q2pump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- empty
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- NBR: quality score 77.89/100. Why not bought yet: quality score 77.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EKUUhKkCxx3Y8M18ZUmLtKRog2dm45qDvT4Nw3HND1dJ
 
-## What happened this run (run number 2189)
-- New coins found: 21
-- HOLDING NBR: keeping it: +31.09% since the buy, quality score 59.06/100
-- HOLDING BEATCAT: keeping it: +78.81% since the buy, quality score 87.96/100
+## What happened this run (run number 2190)
+- New coins found: 22
+- SOLD (practice) BEATCAT: trailing stop: the price fell 61.4% from its highest point since the buy
+- HOLDING NBR: keeping it: +32.34% since the buy, quality score 59.22/100
+- WATCHING NBR: quality score 77.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW catmask: too little money in the pool (liquidity): $4,678, the bot needs at least $8,000
 - SKIPPED FOR NOW NVRS: too little money in the pool (liquidity): $3,666, the bot needs at least $8,000
 - SKIPPED FOR NOW CTO: too little money in the pool (liquidity): $5,836, the bot needs at least $8,000
 - SKIPPED FOR NOW bob: too little money in the pool (liquidity): $5,636, the bot needs at least $8,000
 - SKIPPED FOR NOW OTTER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW K.O.d: too little trading in the last hour (volume): $1,726, the bot needs at least $2,000
+- SKIPPED FOR NOW K.O.d: too little trading in the last hour (volume): $1,728, the bot needs at least $2,000
 - SKIPPED FOR NOW WEEDLEDIK: too little money in the pool (liquidity): $4,955, the bot needs at least $8,000
-- SKIPPED FOR NOW ZK256: quality score 59.74/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW X-Miss$: too little money in the pool (liquidity): $6,333, the bot needs at least $8,000
-- SKIPPED FOR NOW PK: too little money in the pool (liquidity): $6,290, the bot needs at least $8,000
-- SKIPPED FOR NOW Fox: too little money in the pool (liquidity): $4,282, the bot needs at least $8,000
-- REJECTED FOR GOOD UOF: 10 wallets hold 97.4% of all coins (limit 45%)
+- SKIPPED FOR NOW ZK256: quality score 58.14/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW X-Miss$: too little money in the pool (liquidity): $6,334, the bot needs at least $8,000
+- SKIPPED FOR NOW PK: too little money in the pool (liquidity): $6,280, the bot needs at least $8,000
+- SKIPPED FOR NOW Fox: too little money in the pool (liquidity): $4,283, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
