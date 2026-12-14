@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 03:10 UTC. The bot has run 2454 times so far.
+Last run: 2026-12-14 03:15 UTC. The bot has run 2455 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9124**. You started with $1.00, so that is -8.76%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 27 trades finished so far: **6 won, 21 lost**. Profit or loss locked in: -$0.0917.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 1 on the watch list, 11 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (5).
+- This run found **23 new coins** and made 13 decisions: 0 bought, 0 sold, 1 on the watch list, 11 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (5); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -29,7 +29,7 @@ Last run: 2026-12-14 03:10 UTC. The bot has run 2454 times so far.
 - Average result per finished trade: -37.24%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 10
-- Best coin: UGR +58.91% (still held, not locked in)
+- Best coin: UGR +59.21% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
@@ -39,8 +39,8 @@ Last run: 2026-12-14 03:10 UTC. The bot has run 2454 times so far.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-170.01% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.80%
+- Expectancy (average result per trade): -$0.0155 (-170.02% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.82%
 - Per-trade Sharpe-like ratio: -5.94
 - Biggest fall in value from finished trades: 41.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,27 +81,27 @@ Last run: 2026-12-14 03:10 UTC. The bot has run 2454 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +88.82% since the buy, spent $0.0060, paper profit or loss $0.0041, quality score 65.47/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- UGR: price +89.48% since the buy, spent $0.0060, paper profit or loss $0.0041, quality score 65.37/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- XMAS PEPE: quality score 74.96/100. Why not bought yet: quality score 74.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - 3ejdbsbaLQjB2Zgtmco1trqtp1sZfrU2BXfbdu4Qm1gh
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- XMAS PEPE: quality score 81.69/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GV8cukJE7nDXuExhb7DZSYkCknFxgkHvmjyYmExLzLAB
 
-## What happened this run (run number 2454)
-- New coins found: 36
-- HOLDING UGR: keeping it: +88.82% since the buy, quality score 65.47/100
-- WATCHING XMAS PEPE: quality score 74.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet); pri
+## What happened this run (run number 2455)
+- New coins found: 23
+- HOLDING UGR: keeping it: +89.48% since the buy, quality score 65.37/100
+- WATCHING XMAS PEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+33.81% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
 - SKIPPED FOR NOW HAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW RIVHER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GOOPER: too little money in the pool (liquidity): $7,067, the bot needs at least $8,000
 - SKIPPED FOR NOW USAR: too little trading in the last hour (volume): $7.89, the bot needs at least $2,000
-- SKIPPED FOR NOW FGZ: too little money in the pool (liquidity): $4,141, the bot needs at least $8,000
-- SKIPPED FOR NOW CASGAZ: too little money in the pool (liquidity): $4,463, the bot needs at least $8,000
-- SKIPPED FOR NOW FOMO: too little money in the pool (liquidity): $7,521, the bot needs at least $8,000
-- SKIPPED FOR NOW goonman: too little money in the pool (liquidity): $5,185, the bot needs at least $8,000
+- SKIPPED FOR NOW FGZ: too little money in the pool (liquidity): $4,144, the bot needs at least $8,000
+- SKIPPED FOR NOW CASGAZ: too little money in the pool (liquidity): $4,472, the bot needs at least $8,000
+- SKIPPED FOR NOW FOMO: too little money in the pool (liquidity): $7,545, the bot needs at least $8,000
+- SKIPPED FOR NOW goonman: too little money in the pool (liquidity): $5,188, the bot needs at least $8,000
 - SKIPPED FOR NOW $LA BEAST: too little trading in the last hour (volume): $339.24, the bot needs at least $2,000
 - SKIPPED FOR NOW TOAD: too little trading in the last hour (volume): $1,097, the bot needs at least $2,000
-- SKIPPED FOR NOW Donut: too little money in the pool (liquidity): $3,777, the bot needs at least $8,000
+- REJECTED FOR GOOD XMAS PEPE: 10 wallets hold 77.2% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
