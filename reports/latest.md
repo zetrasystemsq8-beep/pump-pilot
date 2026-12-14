@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 07:45 UTC. The bot has run 2510 times so far.
+Last run: 2026-12-14 07:50 UTC. The bot has run 2511 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9242**. You started with $1.00, so that is -7.58%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 27 trades finished so far: **6 won, 21 lost**. Profit or loss locked in: -$0.0876.
-- This run found **21 new coins** and made 16 decisions: 0 bought, 0 sold, 8 on the watch list, 6 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (3); quality score too low (2); too little trading (volume) (1).
+- This run found **19 new coins** and made 14 decisions: 0 bought, 0 sold, 9 on the watch list, 3 said no.
+- The most common reasons for saying no: quality score too low (2); too little trading (volume) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -23,24 +23,24 @@ Last run: 2026-12-14 07:45 UTC. The bot has run 2510 times so far.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0876
-- Profit or loss only on paper (coins not sold yet): $0.0118. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0117. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0332 (platform fees $0.0056, network fees $0.0188, price slippage $0.0088)
 - Trades won / lost: 6 / 21 (22% won)
 - Average result per finished trade: -37.24%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 10
-- Best coin: BCAT +97.62% (still held, not locked in)
+- Best coin: BCAT +96.47% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4182 over 27 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3239, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.4183 over 27 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3240, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-170.12% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.93%
+- Expectancy (average result per trade): -$0.0155 (-170.17% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.98%
 - Per-trade Sharpe-like ratio: -5.94
 - Biggest fall in value from finished trades: 41.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-14 07:45 UTC. The bot has run 2510 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3374, win rate 0%
+  - baseline: 22 trades, net -$0.3375, win rate 0%
   - no-chase-v1: 5 trades, net -$0.0808, win rate 0%
 
 ## Finished trades (newest first)
@@ -75,44 +75,43 @@ Last run: 2026-12-14 07:45 UTC. The bot has run 2510 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.3763, leaving -$0.4638 locked in.
-- Each coin also needs a refundable deposit of about $0.1179 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1180 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +148.34% since the buy, spent $0.0060, paper profit or loss $0.0074, quality score 92.65/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
-- BCAT: price +248.04% since the buy, spent $0.0022, paper profit or loss $0.0044, quality score 92.83/100 - 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump
+- UGR: price +149.64% since the buy, spent $0.0060, paper profit or loss $0.0074, quality score 92.68/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- BCAT: price +242.97% since the buy, spent $0.0022, paper profit or loss $0.0043, quality score 94/100 - 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump
 
 ## Watch list
-8 coins on the watch list (passed the first checks, waiting for a good moment to buy). 9 more are still being checked.
-- XMAS PEPE: quality score 81.89/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CGnrnguUXUoCrW1qy4kLdtokNN4gvdiGMwL5kCD8Jy8A
-- XMAS PEPE: quality score 81.23/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - dEAtzQvj2iiCwtEJxjwEGJJZyXWWbpXxttQyrBJ4nYe
+9 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
+- XMAS PEPE: quality score 82.42/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CGnrnguUXUoCrW1qy4kLdtokNN4gvdiGMwL5kCD8Jy8A
+- XMAS PEPE: quality score 82.39/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - dEAtzQvj2iiCwtEJxjwEGJJZyXWWbpXxttQyrBJ4nYe
 - WEIGHTS: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3UVXWWjMKydtjJ8v3xvRW6dtzma7gKbLzJ64EkbZGihX
-- OSCAR: quality score 78.44/100. Why not bought yet: quality score 78.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GUcT63KggyH6p6Pap6ughuKkTn7JZB6h6UTv3Hkq7tKv
-- NEX Ai: quality score 78.13/100. Why not bought yet: quality score 78.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5DaZ7mcFgzT2YJ1Lsw5Qm3xytvb7UKHzNggQ4xb1VrFe
-- LEAN: quality score 77.95/100. Why not bought yet: quality score 77.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8yNLV5s4hva2pe4AYJrjuvodEe1YhaJknimDzt84mDge
-- ETCHY: quality score 72.27/100. Why not bought yet: quality score 72.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GYPZPUnYc9Fqh5YbGirrzsTTbHab33tnNFNsHyfK6RW5
-- CATE: quality score 66.21/100. Why not bought yet: quality score 66.21/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AeCMe5PzcpCN6EpVyannpQ174uNw2wjiF6MTDwJiLwN6
+- LEAN: quality score 78.82/100. Why not bought yet: quality score 78.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8yNLV5s4hva2pe4AYJrjuvodEe1YhaJknimDzt84mDge
+- OSCAR: quality score 77.92/100. Why not bought yet: quality score 77.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GUcT63KggyH6p6Pap6ughuKkTn7JZB6h6UTv3Hkq7tKv
+- NEX Ai: quality score 77.75/100. Why not bought yet: quality score 77.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5DaZ7mcFgzT2YJ1Lsw5Qm3xytvb7UKHzNggQ4xb1VrFe
+- REX: quality score 77.4/100. Why not bought yet: quality score 77.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BaVSFXZeN27eBud3VyBoAz1zQYWapihT5SRMhKhRb3py
+- ETCHY: quality score 72.15/100. Why not bought yet: quality score 72.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GYPZPUnYc9Fqh5YbGirrzsTTbHab33tnNFNsHyfK6RW5
+- CATE: quality score 67.35/100. Why not bought yet: quality score 67.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AeCMe5PzcpCN6EpVyannpQ174uNw2wjiF6MTDwJiLwN6
 
-## What happened this run (run number 2510)
-- New coins found: 21
-- HOLDING UGR: keeping it: +148.34% since the buy, quality score 92.65/100
-- HOLDING BCAT: keeping it: +248.04% since the buy, quality score 92.83/100
-- WATCHING CATE: quality score 66.21/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING XMAS PEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+184.32%), so it is probably too late; price is already 181% above its lowest
-- WATCHING OSCAR: quality score 78.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 2511)
+- New coins found: 19
+- HOLDING UGR: keeping it: +149.64% since the buy, quality score 92.68/100
+- HOLDING BCAT: keeping it: +242.97% since the buy, quality score 94/100
+- WATCHING CATE: quality score 67.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING XMAS PEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+163.05%), so it is probably too late; price is already 157% above its lowest
+- WATCHING OSCAR: quality score 77.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING WEIGHTS: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING XMAS PEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+133.35%), so it is probably too late; price is already 93% above its lowest 
-- WATCHING NEX Ai: quality score 78.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.94
-- WATCHING LEAN: quality score 77.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING ETCHY: quality score 72.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- SKIPPED FOR NOW testicle: quality score 50.19/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW RUNE: quality score 57.51/100 is below the 65 needed to be watched
+- WATCHING XMAS PEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.29% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING NEX Ai: quality score 77.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING LEAN: quality score 78.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING ETCHY: quality score 72.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING REX: quality score 77.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.32%
+- SKIPPED FOR NOW testicle: quality score 51.17/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW RUNE: quality score 57.42/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW HYPERFOX: too little trading in the last hour (volume): $317.88, the bot needs at least $2,000
-- REJECTED FOR GOOD QBTC: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD ZEC: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD SUPERTRUMP: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
