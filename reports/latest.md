@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 08:40 UTC. The bot has run 2521 times so far.
+Last run: 2026-12-14 08:45 UTC. The bot has run 2522 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9231**. You started with $1.00, so that is -7.69%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 27 trades finished so far: **6 won, 21 lost**. Profit or loss locked in: -$0.0839.
-- This run found **38 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
-- The most common reasons for saying no: quality score too low (4); too little trading (volume) (1); a few wallets own too much (1).
+- This run found **29 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
+- The most common reasons for saying no: quality score too low (4); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -19,7 +19,7 @@ Last run: 2026-12-14 08:40 UTC. The bot has run 2521 times so far.
 - Cash: $0.9109. The bot may spend $0.4109 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 27.
 - Books check: start $1.00 plus locked-in result -$0.0839 should equal cash $0.9109 plus $0.0052 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0132 at today's prices, about $0.0122 after the cost of selling.
+- Value of the coins held: $0.0131 at today's prices, about $0.0121 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0839
@@ -29,18 +29,18 @@ Last run: 2026-12-14 08:40 UTC. The bot has run 2521 times so far.
 - Average result per finished trade: -37.24%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 10
-- Best coin: UGR +86.54% (still held, not locked in)
+- Best coin: UGR +87.06% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4159 over 27 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3216, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.4160 over 27 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3217, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-169.21% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -179.95%
+- Expectancy (average result per trade): -$0.0154 (-169.24% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -179.99%
 - Per-trade Sharpe-like ratio: -5.94
 - Biggest fall in value from finished trades: 41.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,8 +52,8 @@ Last run: 2026-12-14 08:40 UTC. The bot has run 2521 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3356, win rate 0%
-  - no-chase-v1: 5 trades, net -$0.0803, win rate 0%
+  - baseline: 22 trades, net -$0.3357, win rate 0%
+  - no-chase-v1: 5 trades, net -$0.0804, win rate 0%
 
 ## Finished trades (newest first)
 - 10 of 27 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -75,34 +75,36 @@ Last run: 2026-12-14 08:40 UTC. The bot has run 2521 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.3821, leaving -$0.4659 locked in.
-- Each coin also needs a refundable deposit of about $0.1171 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1172 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +155.04% since the buy, spent $0.0030, paper profit or loss $0.0037, quality score 91.63/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
-- BCAT: price +190.47% since the buy, spent $0.0022, paper profit or loss $0.0033, quality score 86.29/100 - 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump
+- UGR: price +157.31% since the buy, spent $0.0030, paper profit or loss $0.0038, quality score 89.81/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- BCAT: price +186.03% since the buy, spent $0.0022, paper profit or loss $0.0032, quality score 85.71/100 - 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
 - Pikku: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - k8DaP7qgbKwxpmzLFqdSnTi3XrMEkPjeCPCXvhMkojR
+- WEIGHTS: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - RvVcKAmdg3yhBmZAwk7TJ4uN9MuBjG3zeSEnDVcL67e
 - WEIGHTS: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EduzdvEdEydhXVahuvCsw6oKJVP7LkjdnGcUUFVHkuQ
 - BROK: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6yAbHCk3yUp7tbAAK6NK8JgmjGAHA8RtCsa879pjU9xB
 
-## What happened this run (run number 2521)
-- New coins found: 38
-- HOLDING UGR: keeping it: +155.04% since the buy, quality score 91.63/100
-- HOLDING BCAT: keeping it: +190.47% since the buy, quality score 86.29/100
+## What happened this run (run number 2522)
+- New coins found: 29
+- HOLDING UGR: keeping it: +157.31% since the buy, quality score 89.81/100
+- HOLDING BCAT: keeping it: +186.03% since the buy, quality score 85.71/100
 - WATCHING WEIGHTS: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING Pikku: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING BROK: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING WEIGHTS: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW HYPERFOX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CCB: quality score 56.75/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PIKKU: quality score 52.34/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QRL: quality score 53.26/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW GCAT: quality score 51.17/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD REX: 10 wallets hold 78.5% of all coins (limit 45%)
+- SKIPPED FOR NOW QRL: quality score 55.03/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW GCAT: quality score 52.82/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW RAUMVEX: quality score 48.95/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD PIKKU: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
