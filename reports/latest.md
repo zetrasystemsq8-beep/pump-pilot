@@ -2,28 +2,28 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 23:15 UTC. The bot has run 2697 times so far.
+Last run: 2026-12-14 23:20 UTC. The bot has run 2698 times so far.
 
 ## In plain words
-- Your pretend money is **$213.37**. You started with $1.00, so that is +21236.79%.
+- Your pretend money is **$213.37**. You started with $1.00, so that is +21236.80%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 37 trades finished so far: **10 won, 27 lost**. Profit or loss locked in: $212.37.
-- This run found **29 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (2); quality score too low (2).
+- This run found **22 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (5); quality score too low (2); too little money in the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 37 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $213.37 (+21236.79%)
+- Total value if everything were sold now: $213.37 (+21236.80%)
 - Cash: $213.36. The bot may spend $107.17 of it; $106.18 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 37.
 - Books check: start $1.00 plus locked-in result $212.37 should equal cash $213.36 plus $0.0139 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $104.54 at today's prices, about $0.0124 after the cost of selling.
+- Value of the coins held: $104.54 at today's prices, about $0.0126 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $212.37
-- Profit or loss only on paper (coins not sold yet): -$0.0015. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0013. This is not real profit until the coin is sold.
 - Costs paid so far: $7.72 (platform fees $2.70, network fees $0.0248, price slippage $5.00)
 - Trades won / lost: 10 / 27 (27% won)
 - Average result per finished trade: +49074.87%
@@ -35,14 +35,14 @@ Last run: 2026-12-14 23:15 UTC. The bot has run 2697 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 37 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: $211.93 over 37 finished trades
-- The same trades before the extra fees a real wallet would pay: $212.36. Those extra fees alone cost $0.4320, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: $212.36. Those extra fees alone cost $0.4331, which is why trades this small could never work with real money.
 - Win rate: 5% (counted after the extra real-wallet fees, so it can be lower than the win count above)
-- Profit factor: 402.05 (profit made for every $1 lost; it must be well above 1)
+- Profit factor: 401.25 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $106.23. Average losing trade: -$0.0151
-- Expectancy (average result per trade): $5.73 (+48949.96% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -18387.20%
+- Expectancy (average result per trade): $5.73 (+48949.64% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -18387.53%
 - Per-trade Sharpe-like ratio: 0.23
-- Biggest fall in value from finished trades: 52.8%
+- Biggest fall in value from finished trades: 52.9%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (37 of the 100 needed)
   - passed: average trade makes money after costs (average result per trade is above zero)
@@ -52,7 +52,7 @@ Last run: 2026-12-14 23:15 UTC. The bot has run 2697 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3264, win rate 0%
+  - baseline: 22 trades, net -$0.3270, win rate 0%
   - no-chase-v1: 15 trades, net $212.26, win rate 13%
 
 ## Finished trades (newest first)
@@ -75,37 +75,37 @@ Last run: 2026-12-14 23:15 UTC. The bot has run 2697 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.4957, leaving $211.87 locked in.
-- Each coin also needs a refundable deposit of about $0.1129 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1132 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $106.18. Protected reserve: $63.71. Running costs: $42.47.
 
 ## Coins held right now
-- UGR: price +362.82% since the buy, spent $0.0030, paper profit or loss $0.0094, quality score 95.68/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- UGR: price +369.37% since the buy, spent $0.0030, paper profit or loss $0.0096, quality score 95.79/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
 - WEIGHTS: price +1017872.63% since the buy, spent $0.0110, paper profit or loss -$0.0110, quality score 53.25/100 (selling is being retried) - Peem9hadExVGxLV3y7t2wsn5VK99mCKu5Kqg1fu2gxu
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- TWO: quality score 82.98/100. Why not bought yet: price is already 184% above its lowest recent level, so the bot does not chase it - 7RDGy2jQ7GK1zk7cgDHPpGxRhnJrFpSktx9kToEQEQdz
-- HAMX: quality score 78.96/100. Why not bought yet: quality score 78.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DDBvQzc8hiAqcUqqvJhbwFLLR4GS2HKpj16aBpyhSPfR
-- HAMX: quality score 69.69/100. Why not bought yet: quality score 69.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - EeFM8N5DynudAdwULgTt3zzVuKBNyLLZVRyYyg57dvFi
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- TWO: quality score 83.28/100. Why not bought yet: price is already 179% above its lowest recent level, so the bot does not chase it - 7RDGy2jQ7GK1zk7cgDHPpGxRhnJrFpSktx9kToEQEQdz
+- HAMX: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DDBvQzc8hiAqcUqqvJhbwFLLR4GS2HKpj16aBpyhSPfR
+- HAMX: quality score 70.96/100. Why not bought yet: quality score 70.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - EeFM8N5DynudAdwULgTt3zzVuKBNyLLZVRyYyg57dvFi
 
-## What happened this run (run number 2697)
-- New coins found: 29
+## What happened this run (run number 2698)
+- New coins found: 22
 - COULD NOT SELL (practice) WEIGHTS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING UGR: keeping it: +362.82% since the buy, quality score 95.68/100
-- WATCHING TWO: price is already 184% above its lowest recent level, so the bot does not chase it
-- WATCHING HAMX: quality score 69.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+137.38%), so it is probably too late; price is already 133% above its lowest recent level, so the bot does not chase it
-- WATCHING HAMX: quality score 78.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.17
+- HOLDING UGR: keeping it: +369.37% since the buy, quality score 95.79/100
+- WATCHING TWO: price is already 179% above its lowest recent level, so the bot does not chase it
+- WATCHING HAMX: quality score 70.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+151.78%), so it is probably too late; price is already 148% above its lowest recent level, so the bot does not chase it
+- WATCHING HAMX: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.83% i
 - SKIPPED FOR NOW $LA BEAST: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CRAZYPOS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Queen: too little money in the pool (liquidity): $7,250, the bot needs at least $8,000
 - SKIPPED FOR NOW Win: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Comeandsee: too little trading in the last hour (volume): $468.53, the bot needs at least $2,000
 - SKIPPED FOR NOW FERSPE: too little trading in the last hour (volume): $312.64, the bot needs at least $2,000
-- SKIPPED FOR NOW HamX: quality score 59.65/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Edward: too little money in the pool (liquidity): $2,356, the bot needs at least $8,000
-- SKIPPED FOR NOW WEIGHTS: quality score 52.56/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW WEIGHTS: quality score 61.73/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LANE: quality score 52.52/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD HamX: money in the pool (liquidity) is down 87% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
