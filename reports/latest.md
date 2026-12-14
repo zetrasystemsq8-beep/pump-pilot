@@ -2,45 +2,45 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 11:35 UTC. The bot has run 2556 times so far.
+Last run: 2026-12-14 11:40 UTC. The bot has run 2557 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9137**. You started with $1.00, so that is -8.63%.
+- Your pretend money is **$0.9150**. You started with $1.00, so that is -8.50%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
-- 28 trades finished so far: **7 won, 21 lost**. Profit or loss locked in: -$0.0811.
-- This run found **23 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 0 on the watch list, 10 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); too few buyers (1).
+- 28 trades finished so far: **7 won, 21 lost**. Profit or loss locked in: -$0.0784.
+- This run found **26 new coins** and made 15 decisions: 0 bought, 1 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (4); too few buyers (1).
 - **No problems** were reported this run.
 - **Too early to judge: 28 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9137 (-8.63%)
-- Cash: $0.8758. The bot may spend $0.3758 of it; $0.5000 is kept back as a safety reserve.
+- Total value if everything were sold now: $0.9150 (-8.50%)
+- Cash: $0.8855. The bot may spend $0.3855 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 4. Coins sold completely: 28.
-- Books check: start $1.00 plus locked-in result -$0.0811 should equal cash $0.8758 plus $0.0431 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $139.19 at today's prices, about $0.0379 after the cost of selling.
+- Books check: start $1.00 plus locked-in result -$0.0784 should equal cash $0.8855 plus $0.0361 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $139.18 at today's prices, about $0.0295 after the cost of selling.
 
 ## How the trades went
-- Profit or loss locked in (after costs): -$0.0811
-- Profit or loss only on paper (coins not sold yet): -$0.0053. This is not real profit until the coin is sold.
-- Costs paid so far: $0.0364 (platform fees $0.0062, network fees $0.0202, price slippage $0.0099)
+- Profit or loss locked in (after costs): -$0.0784
+- Profit or loss only on paper (coins not sold yet): -$0.0067. This is not real profit until the coin is sold.
+- Costs paid so far: $0.0370 (platform fees $0.0063, network fees $0.0205, price slippage $0.0102)
 - Trades won / lost: 7 / 21 (25% won)
 - Average result per finished trade: -33.07%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 11
-- Best coin: UGR +98.00% (still held, not locked in)
+- Best coin: UGR +98.20% (still held, not locked in)
 - Worst coin: GTA 6 -100.00% (still held, not locked in)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 28 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4321 over 28 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0874. Those extra fees alone cost $0.3447, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.4324 over 28 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0874. Those extra fees alone cost $0.3450, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-169.78% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.19%
+- Expectancy (average result per trade): -$0.0154 (-169.89% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.30%
 - Per-trade Sharpe-like ratio: -6.04
 - Biggest fall in value from finished trades: 43.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,8 +52,8 @@ Last run: 2026-12-14 11:35 UTC. The bot has run 2556 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3357, win rate 0%
-  - no-chase-v1: 6 trades, net -$0.0964, win rate 0%
+  - baseline: 22 trades, net -$0.3359, win rate 0%
+  - no-chase-v1: 6 trades, net -$0.0965, win rate 0%
 
 ## Finished trades (newest first)
 - 10 of 28 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -74,38 +74,39 @@ Last run: 2026-12-14 11:35 UTC. The bot has run 2556 times so far.
 - Shitcoin: bought with a quality score of 81.83/100 and $24,744 in the pool, held 20 minutes. Result -48.54% (-$0.0040). Highest price reached: +0.00% against the buy price. How it ended: stop-loss: the price fell 39.6% below the buy price
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.4050, leaving -$0.4861 locked in.
-- Each coin also needs a refundable deposit of about $0.1172 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Real trades pay extra network fees. Here that would add about $0.4107, leaving -$0.4891 locked in.
+- Each coin also needs a refundable deposit of about $0.1173 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +204.92% since the buy, spent $0.0030, paper profit or loss $0.0051, quality score 82.39/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- UGR: price +205.79% since the buy, spent $0.0030, paper profit or loss $0.0051, quality score 88.51/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
 - GTA 6: price +1015327.03% since the buy, spent $0.0144, paper profit or loss -$0.0144, quality score 63/100 (selling is being retried) - 6b5de61K7qnwGhvzNUb6L1T2c9puz2snxtSwEMxtvmr
-- PHman: price +47.05% since the buy, spent $0.0140, paper profit or loss $0.0044, quality score 99.19/100 - NDWgSn3g6m6ix2gPV2oVZWraUXRvvE6kozAzy1hJLkj
-- NBR: price +8.56% since the buy, spent $0.0117, paper profit or loss -$0.0004, quality score 94/100 - CQg3dm7BRWkvToP6YG8URH2kP21BG1tKE93jTFFw328u
+- PHman: price +57.44% since the buy, spent $0.0070, paper profit or loss $0.0027, quality score 98.86/100 - NDWgSn3g6m6ix2gPV2oVZWraUXRvvE6kozAzy1hJLkj
+- NBR: price +11.08% since the buy, spent $0.0117, paper profit or loss -$0.0001, quality score 94/100 - CQg3dm7BRWkvToP6YG8URH2kP21BG1tKE93jTFFw328u
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- empty
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- QC: quality score 78.79/100. Why not bought yet: quality score 78.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E3dD1NAFYmmMjrMcYg4EtTtA72hEmpdn4nd3sSRGdFyC
 
-## What happened this run (run number 2556)
-- New coins found: 23
+## What happened this run (run number 2557)
+- New coins found: 26
+- SOLD (practice) PHman: take-profit level 1: the price is +57.44% above the buy price, so part is sold to lock in the gain
 - COULD NOT SELL (practice) GTA 6: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING UGR: keeping it: +204.92% since the buy, quality score 82.39/100
-- HOLDING PHman: keeping it: +47.05% since the buy, quality score 99.19/100
-- HOLDING NBR: keeping it: +8.56% since the buy, quality score 94/100
+- HOLDING UGR: keeping it: +205.79% since the buy, quality score 88.51/100
+- HOLDING NBR: keeping it: +11.08% since the buy, quality score 94/100
+- WATCHING QC: quality score 78.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.33
 - SKIPPED FOR NOW USOV: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ESHRINCS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW IOF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DOOYET: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ABR: too few different buyers in the last hour: 12, the bot needs at least 20
-- SKIPPED FOR NOW SOOTS: too little money in the pool (liquidity): $3,542, the bot needs at least $8,000
-- SKIPPED FOR NOW QEYS: too little money in the pool (liquidity): $3,282, the bot needs at least $8,000
-- SKIPPED FOR NOW LIQBALL: quality score 38.19/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW MCH: too little money in the pool (liquidity): $3,037, the bot needs at least $8,000
-- REJECTED FOR GOOD WEIGHTS: 10 wallets hold 83.5% of all coins (limit 45%)
+- SKIPPED FOR NOW SOOTS: too little money in the pool (liquidity): $3,545, the bot needs at least $8,000
+- SKIPPED FOR NOW QEYS: too little money in the pool (liquidity): $3,281, the bot needs at least $8,000
+- SKIPPED FOR NOW LIQBALL: quality score 38.18/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MCH: too little money in the pool (liquidity): $3,036, the bot needs at least $8,000
+- SKIPPED FOR NOW NFL: too little money in the pool (liquidity): $2,840, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
