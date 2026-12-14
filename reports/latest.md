@@ -2,20 +2,20 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 19:15 UTC. The bot has run 2648 times so far.
+Last run: 2026-12-14 19:20 UTC. The bot has run 2649 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9047**. You started with $1.00, so that is -9.53%.
+- Your pretend money is **$0.9048**. You started with $1.00, so that is -9.52%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 30 trades finished so far: **7 won, 23 lost**. Profit or loss locked in: -$0.0979.
-- This run found **34 new coins** and made 9 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 4 said no.
-- The most common reasons for saying no: too little trading (volume) (1); too little money in the pool (liquidity) (1); quality score too low (1).
+- This run found **37 new coins** and made 11 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (1); quality score too low (1).
 - **No problems** were reported this run.
 - **Too early to judge: 30 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9047 (-9.53%)
+- Total value if everything were sold now: $0.9048 (-9.52%)
 - Cash: $0.8932. The bot may spend $0.3932 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 30.
 - Books check: start $1.00 plus locked-in result -$0.0979 should equal cash $0.8932 plus $0.0088 still tied up in coins at their buy cost. It balances.
@@ -23,26 +23,26 @@ Last run: 2026-12-14 19:15 UTC. The bot has run 2648 times so far.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0979
-- Profit or loss only on paper (coins not sold yet): $0.0026. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0027. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0376 (platform fees $0.0064, network fees $0.0208, price slippage $0.0104)
 - Trades won / lost: 7 / 23 (23% won)
 - Average result per finished trade: -35.23%
 - Biggest fall from the highest value: 9.90%
 - Trades that failed to go through: 13
-- Best coin: UGR +126.40% (still held, not locked in)
+- Best coin: UGR +126.69% (still held, not locked in)
 - Worst coin: GTA 6 -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 30 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4660 over 30 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1061. Those extra fees alone cost $0.3598, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.4665 over 30 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1061. Those extra fees alone cost $0.3604, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-166.10% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -176.59%
-- Per-trade Sharpe-like ratio: -5.67
-- Biggest fall in value from finished trades: 46.6%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0156
+- Expectancy (average result per trade): -$0.0156 (-166.31% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -176.81%
+- Per-trade Sharpe-like ratio: -5.66
+- Biggest fall in value from finished trades: 46.7%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (30 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -52,8 +52,8 @@ Last run: 2026-12-14 19:15 UTC. The bot has run 2648 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3342, win rate 0%
-  - no-chase-v1: 8 trades, net -$0.1318, win rate 0%
+  - baseline: 22 trades, net -$0.3346, win rate 0%
+  - no-chase-v1: 8 trades, net -$0.1319, win rate 0%
 
 ## Finished trades (newest first)
 - 12 of 30 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -75,32 +75,34 @@ Last run: 2026-12-14 19:15 UTC. The bot has run 2648 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.4165, leaving -$0.5144 locked in.
-- Each coin also needs a refundable deposit of about $0.1165 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1167 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +328.39% since the buy, spent $0.0030, paper profit or loss $0.0085, quality score 77.43/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
-- NBR: price +10151.20% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 37.35/100 (selling is being retried) - CQg3dm7BRWkvToP6YG8URH2kP21BG1tKE93jTFFw328u
+- UGR: price +329.66% since the buy, spent $0.0030, paper profit or loss $0.0085, quality score 83.36/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- NBR: price +10151.20% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 37.34/100 (selling is being retried) - CQg3dm7BRWkvToP6YG8URH2kP21BG1tKE93jTFFw328u
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- UPDUCK: quality score 85.86/100. Why not bought yet: price already rose a lot in the last hour (+62.87%), so it is probably too late - Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump
-- TENEO: quality score 84.91/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5oMdRofgwyv4xpvjxVt7P1SQU7FtwVdFz3nxNbKRAY2R
-- CALLING: quality score 83.82/100. Why not bought yet: price is already 48% above its lowest recent level, so the bot does not chase it - F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- CALLING: quality score 86.81/100. Why not bought yet: price is already 61% above its lowest recent level, so the bot does not chase it - F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump
+- UPDUCK: quality score 86.12/100. Why not bought yet: price is spiking (+13.87% in 5 minutes), and the bot does not chase sudden jumps - Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump
+- TENEO: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5oMdRofgwyv4xpvjxVt7P1SQU7FtwVdFz3nxNbKRAY2R
 
-## What happened this run (run number 2648)
-- New coins found: 34
+## What happened this run (run number 2649)
+- New coins found: 37
 - COULD NOT SELL (practice) NBR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING UGR: keeping it: +328.39% since the buy, quality score 77.43/100
-- WATCHING CALLING: price is already 48% above its lowest recent level, so the bot does not chase it
-- WATCHING UPDUCK: price already rose a lot in the last hour (+62.87%), so it is probably too late; price is already 64% above its lowest recent level, so the bot does not chase it
+- HOLDING UGR: keeping it: +329.66% since the buy, quality score 83.36/100
+- WATCHING CALLING: price is already 61% above its lowest recent level, so the bot does not chase it
+- WATCHING UPDUCK: price is spiking (+13.87% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+74.95%), so it is probably too late; price is already 92% above its lowest recent level, so the bot does not chase it
 - WATCHING TENEO: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW UNCENSORED: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW LUCKYBAL: too little money in the pool (liquidity): $7,953, the bot needs at least $8,000
-- SKIPPED FOR NOW TWO: quality score 52.42/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD HOMELESS: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW TWO: quality score 60.89/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SANTAFUN: too little money in the pool (liquidity): $4,290, the bot needs at least $8,000
+- SKIPPED FOR NOW uinhim: too little money in the pool (liquidity): $4,753, the bot needs at least $8,000
+- SKIPPED FOR NOW SANTAFUN: too little money in the pool (liquidity): $4,580, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
