@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 14:55 UTC. The bot has run 2596 times so far.
+Last run: 2026-12-14 15:00 UTC. The bot has run 2597 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9025**. You started with $1.00, so that is -9.75%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
 - 28 trades finished so far: **7 won, 21 lost**. Profit or loss locked in: -$0.0765.
-- This run found **38 new coins** and made 15 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 6 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (1); quality score too low (1).
+- This run found **22 new coins** and made 16 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 6 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 28 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -19,7 +19,7 @@ Last run: 2026-12-14 14:55 UTC. The bot has run 2596 times so far.
 - Cash: $0.8932. The bot may spend $0.3932 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 4. Coins sold completely: 28.
 - Books check: start $1.00 plus locked-in result -$0.0765 should equal cash $0.8932 plus $0.0303 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $140.60 at today's prices, about $0.0092 after the cost of selling.
+- Value of the coins held: $140.60 at today's prices, about $0.0093 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0765
@@ -29,7 +29,7 @@ Last run: 2026-12-14 14:55 UTC. The bot has run 2596 times so far.
 - Average result per finished trade: -33.07%
 - Biggest fall from the highest value: 9.90%
 - Trades that failed to go through: 13
-- Best coin: UGR +107.69% (still held, not locked in)
+- Best coin: UGR +108.17% (still held, not locked in)
 - Worst coin: GTA 6 -100.00% (still held, not locked in)
 
 ## Scorecard: is the strategy any good?
@@ -39,8 +39,8 @@ Last run: 2026-12-14 14:55 UTC. The bot has run 2596 times so far.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-170.21% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.64%
+- Expectancy (average result per trade): -$0.0155 (-170.19% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.63%
 - Per-trade Sharpe-like ratio: -6.04
 - Biggest fall in value from finished trades: 43.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,37 +81,38 @@ Last run: 2026-12-14 14:55 UTC. The bot has run 2596 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +247.08% since the buy, spent $0.0030, paper profit or loss $0.0063, quality score 91.63/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- UGR: price +249.16% since the buy, spent $0.0030, paper profit or loss $0.0063, quality score 91.56/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
 - GTA 6: price +1015327.03% since the buy, spent $0.0144, paper profit or loss -$0.0144, quality score 26.35/100 (selling is being retried) - 6b5de61K7qnwGhvzNUb6L1T2c9puz2snxtSwEMxtvmr
 - PHman: price +13256.63% since the buy, spent $0.0070, paper profit or loss -$0.0070, quality score 37.6/100 (selling is being retried) - NDWgSn3g6m6ix2gPV2oVZWraUXRvvE6kozAzy1hJLkj
 - NBR: price +10151.20% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 37.6/100 (selling is being retried) - CQg3dm7BRWkvToP6YG8URH2kP21BG1tKE93jTFFw328u
 
 ## Watch list
 6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- Hi Sri: quality score 80.97/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GmXDQSY7xaRmGgJkT5mYvYCpf5dGkVBt9y8NJpBXEFs7
-- Inscribe: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7ZyP9hgiVnWq69v9seHqw4GrGqdFwUrocUMNnC6MnMNy
+- Hi Sri: quality score 79.24/100. Why not bought yet: quality score 79.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GmXDQSY7xaRmGgJkT5mYvYCpf5dGkVBt9y8NJpBXEFs7
+- Inscribe: quality score 79.2/100. Why not bought yet: quality score 79.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7ZyP9hgiVnWq69v9seHqw4GrGqdFwUrocUMNnC6MnMNy
 - BUNKER: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 12PxV6JFfoMThMubgjqZ6XcP4iu4sF9ycuyurXUXDMdc
-- JENSEN: quality score 73.44/100. Why not bought yet: quality score 73.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E3iwPLSUyn7tAeh8eCkBskNiYt1A2ukKZEsXYTKD67NC
-- XPAY: quality score 71.41/100. Why not bought yet: quality score 71.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AiHALUYvxHsCHZupanAhFmPbRGVvoV4kJp37V3Ejpump
-- Datacat: quality score 68.23/100. Why not bought yet: quality score 68.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DQVD76P9WQvG6pn5FhBhoZmgCP7M94MBEbHWqtoRAH1z
+- XPAY: quality score 71.78/100. Why not bought yet: quality score 71.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AiHALUYvxHsCHZupanAhFmPbRGVvoV4kJp37V3Ejpump
+- Datacat: quality score 69.95/100. Why not bought yet: quality score 69.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DQVD76P9WQvG6pn5FhBhoZmgCP7M94MBEbHWqtoRAH1z
+- NIXY: quality score 66.25/100. Why not bought yet: quality score 66.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw
 
-## What happened this run (run number 2596)
-- New coins found: 38
+## What happened this run (run number 2597)
+- New coins found: 22
 - COULD NOT SELL (practice) GTA 6: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) PHman: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) NBR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING UGR: keeping it: +247.08% since the buy, quality score 91.63/100
-- WATCHING XPAY: quality score 71.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING JENSEN: quality score 73.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Inscribe: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+- HOLDING UGR: keeping it: +249.16% since the buy, quality score 91.56/100
+- WATCHING XPAY: quality score 71.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Inscribe: quality score 79.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
 - WATCHING BUNKER: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Hi Sri: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.14% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING Datacat: quality score 68.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.19
+- WATCHING Hi Sri: quality score 79.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.60
+- WATCHING Datacat: quality score 69.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.71
+- WATCHING NIXY: quality score 66.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.24
 - SKIPPED FOR NOW FRDOG: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW mayhem: too little trading in the last hour (volume): $0.6016, the bot needs at least $2,000
 - SKIPPED FOR NOW ROCKET: too little trading in the last hour (volume): $119.10, the bot needs at least $2,000
-- SKIPPED FOR NOW NIXY: quality score 54.77/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD BROK: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW XTC: quality score 32.58/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NIXY: quality score 60.13/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD JENSEN: money in the pool (liquidity) is down 48% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
