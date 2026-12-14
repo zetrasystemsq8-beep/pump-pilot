@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 05:45 UTC. The bot has run 2486 times so far.
+Last run: 2026-12-14 05:50 UTC. The bot has run 2487 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9137**. You started with $1.00, so that is -8.63%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 27 trades finished so far: **6 won, 21 lost**. Profit or loss locked in: -$0.0917.
-- This run found **23 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); a few wallets own too much (1).
+- This run found **29 new coins** and made 15 decisions: 0 bought, 0 sold, 5 on the watch list, 9 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (3); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -23,24 +23,24 @@ Last run: 2026-12-14 05:45 UTC. The bot has run 2486 times so far.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0917
-- Profit or loss only on paper (coins not sold yet): $0.0054. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0055. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0317 (platform fees $0.0053, network fees $0.0179, price slippage $0.0084)
 - Trades won / lost: 6 / 21 (22% won)
 - Average result per finished trade: -37.24%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 10
-- Best coin: UGR +69.95% (still held, not locked in)
+- Best coin: UGR +70.17% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4182 over 27 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3239, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.4181 over 27 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3238, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-170.13% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.94%
+- Expectancy (average result per trade): -$0.0155 (-170.10% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.91%
 - Per-trade Sharpe-like ratio: -5.94
 - Biggest fall in value from finished trades: 41.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -81,27 +81,33 @@ Last run: 2026-12-14 05:45 UTC. The bot has run 2486 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +112.85% since the buy, spent $0.0060, paper profit or loss $0.0054, quality score 65.72/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- UGR: price +113.31% since the buy, spent $0.0060, paper profit or loss $0.0055, quality score 65.64/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- OSCAR: quality score 78.34/100. Why not bought yet: quality score 78.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FT8ekum8YgA5zF8r2yyYT3NKvq3T3A9FkMq6d61smMWL
-- BCAT: quality score 78.17/100. Why not bought yet: quality score 78.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump
-- 爱情杀手: quality score 76.98/100. Why not bought yet: quality score 76.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9snwnDTyKyZFKrZPpV9Gxuex5HdBhxYHm7fwVKkkEGUr
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- CURSE: quality score 84.36/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - tu9UU7KtbU8QtjthNESwrTTWKH5xxg3vUyZVJaRRsS5
+- BCAT: quality score 79.5/100. Why not bought yet: quality score 79.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump
+- 爱情杀手: quality score 78.05/100. Why not bought yet: quality score 78.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9snwnDTyKyZFKrZPpV9Gxuex5HdBhxYHm7fwVKkkEGUr
+- OSCAR: quality score 77.79/100. Why not bought yet: quality score 77.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FT8ekum8YgA5zF8r2yyYT3NKvq3T3A9FkMq6d61smMWL
+- Blackcat: quality score 65.1/100. Why not bought yet: quality score 65.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BTzsY3FDE56UqRbH8FsC6ELguRQGVDKRwJx7cPba9Msc
 
-## What happened this run (run number 2486)
-- New coins found: 23
-- HOLDING UGR: keeping it: +112.85% since the buy, quality score 65.72/100
-- WATCHING BCAT: quality score 78.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-7.26% in the last 5 minutes); price is already 263% above its lowest recent level, so the bot does not chase it
-- WATCHING OSCAR: quality score 78.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.28
-- WATCHING 爱情杀手: quality score 76.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 2487)
+- New coins found: 29
+- HOLDING UGR: keeping it: +113.31% since the buy, quality score 65.64/100
+- WATCHING BCAT: quality score 79.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is already 270% above its lowest recent level, so the bot does not chase it
+- WATCHING OSCAR: quality score 77.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.01
+- WATCHING 爱情杀手: quality score 78.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING CURSE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Blackcat: quality score 65.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.40%
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DOGE PAID: too little money in the pool (liquidity): $6,808, the bot needs at least $8,000
 - SKIPPED FOR NOW ULTRA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW $HEEHEE$: too little money in the pool (liquidity): $6,112, the bot needs at least $8,000
+- SKIPPED FOR NOW $HEEHEE$: too little money in the pool (liquidity): $6,110, the bot needs at least $8,000
 - SKIPPED FOR NOW trench: too little trading in the last hour (volume): $802.46, the bot needs at least $2,000
-- SKIPPED FOR NOW WEIGHTS: quality score 58.41/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD INSCRIBE: 10 wallets hold 90.3% of all coins (limit 45%)
+- SKIPPED FOR NOW WEIGHTS: quality score 60.59/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ULTRA: too little money in the pool (liquidity): $5,597, the bot needs at least $8,000
+- SKIPPED FOR NOW MIM: too little money in the pool (liquidity): $6,896, the bot needs at least $8,000
+- REJECTED FOR GOOD cap: money in the pool (liquidity) is down 30% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
