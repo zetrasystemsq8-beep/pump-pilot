@@ -2,34 +2,34 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 19:45 UTC. The bot has run 2654 times so far.
+Last run: 2026-12-14 19:50 UTC. The bot has run 2655 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9031**. You started with $1.00, so that is -9.69%.
+- Your pretend money is **$0.9027**. You started with $1.00, so that is -9.73%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 31 trades finished so far: **7 won, 24 lost**. Profit or loss locked in: -$0.1038.
-- This run found **30 new coins** and made 13 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (6); quality score too low (2); too little trading (volume) (1).
-- **No problems** were reported this run.
+- This run found **7 new coins** and made 13 decisions: 0 bought, 0 sold, 1 on the watch list, 10 said no.
+- The most common reasons for saying no: information is missing (5); quality score too low (4); money drained out of the pool (liquidity) (1).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 31 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9031 (-9.69%)
+- Total value if everything were sold now: $0.9027 (-9.73%)
 - Cash: $0.8845. The bot may spend $0.3845 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 31.
 - Books check: start $1.00 plus locked-in result -$0.1038 should equal cash $0.8845 plus $0.0117 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0198 at today's prices, about $0.0186 after the cost of selling.
+- Value of the coins held: $0.0194 at today's prices, about $0.0182 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.1038
-- Profit or loss only on paper (coins not sold yet): $0.0069. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0065. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0382 (platform fees $0.0065, network fees $0.0211, price slippage $0.0105)
 - Trades won / lost: 7 / 24 (23% won)
 - Average result per finished trade: -35.18%
 - Biggest fall from the highest value: 9.90%
 - Trades that failed to go through: 13
-- Best coin: UGR +127.22% (still held, not locked in)
+- Best coin: UGR +127.04% (still held, not locked in)
 - Worst coin: GTA 6 -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
@@ -81,29 +81,34 @@ Last run: 2026-12-14 19:45 UTC. The bot has run 2654 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +331.97% since the buy, spent $0.0030, paper profit or loss $0.0086, quality score 86.64/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
-- CALLING: price -7.85% since the buy, spent $0.0088, paper profit or loss -$0.0017, quality score 79.03/100 - F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump
+- UGR: price +331.20% since the buy, spent $0.0030, paper profit or loss $0.0086, quality score 81.79/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- CALLING: price -12.20% since the buy, spent $0.0088, paper profit or loss -$0.0021, quality score 68.18/100 - F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- UPDUCK: quality score 78.49/100. Why not bought yet: quality score 78.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump
-- Skydive: quality score 66.9/100. Why not bought yet: quality score 66.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4nfGEnJLuB84RaaALgt4vgj6QqjNq41Yd3Fv1Fh2ox7a
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- UPDUCK: quality score 75.23/100. Why not bought yet: quality score 75.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 86%) - Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump
 
-## What happened this run (run number 2654)
-- New coins found: 30
-- HOLDING UGR: keeping it: +331.97% since the buy, quality score 86.64/100
-- HOLDING CALLING: keeping it: -7.85% since the buy, quality score 79.03/100
-- WATCHING UPDUCK: quality score 78.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-21.94% in the last 5 minutes); price has been weak over the last hour (-14.04%)
-- WATCHING Skydive: quality score 66.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- SKIPPED FOR NOW UNCENSORED: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW LUCKYBAL: too little money in the pool (liquidity): $7,947, the bot needs at least $8,000
-- SKIPPED FOR NOW SANTAFUN: too little money in the pool (liquidity): $4,289, the bot needs at least $8,000
-- SKIPPED FOR NOW uinhim: too little money in the pool (liquidity): $4,752, the bot needs at least $8,000
-- SKIPPED FOR NOW SANTAFUN: too little money in the pool (liquidity): $4,579, the bot needs at least $8,000
-- SKIPPED FOR NOW nova: too little money in the pool (liquidity): $3,890, the bot needs at least $8,000
-- SKIPPED FOR NOW PQC: quality score 58.32/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Korestien: too little money in the pool (liquidity): $7,252, the bot needs at least $8,000
-- SKIPPED FOR NOW JBILLY: quality score 60.7/100 is below the 65 needed to be watched
+## What happened this run (run number 2655)
+- New coins found: 7
+- HOLDING UGR: keeping it: +331.20% since the buy, quality score 81.79/100
+- HOLDING CALLING: keeping it: -12.20% since the buy, quality score 68.18/100
+- WATCHING UPDUCK: quality score 75.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 86%); price is spiking (+12.16% in 5 minutes), and the bot does not chase sudden jumps; price jumped since the last check; price is already 79% above its lowest recent le
+- SKIPPED FOR NOW LUCKYBAL: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SANTAFUN: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW uinhim: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SANTAFUN: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Skydive: quality score 56.74/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PQC: quality score 47.92/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Korestien: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW WEIGHTS: quality score 40.44/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SI: quality score 52.58/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD UNCENSORED: money in the pool (liquidity) is down 100% from its recent high
+
+## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
