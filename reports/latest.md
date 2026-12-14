@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 00:25 UTC. The bot has run 2421 times so far.
+Last run: 2026-12-14 00:30 UTC. The bot has run 2422 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9054**. You started with $1.00, so that is -9.46%.
 - The bot is **not holding any coins** right now.
 - 27 trades finished so far: **6 won, 21 lost**. Profit or loss locked in: -$0.0946.
-- This run found **32 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (2); quality score too low (2).
+- This run found **37 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (2); quality score too low (2).
 - **No problems** were reported this run.
 - **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -34,13 +34,13 @@ Last run: 2026-12-14 00:25 UTC. The bot has run 2421 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4190 over 27 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3247, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.4188 over 27 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3245, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0155 (-170.46% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -181.29%
+- Expectancy (average result per trade): -$0.0155 (-170.37% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -181.20%
 - Per-trade Sharpe-like ratio: -5.94
 - Biggest fall in value from finished trades: 41.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-14 00:25 UTC. The bot has run 2421 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3381, win rate 0%
+  - baseline: 22 trades, net -$0.3379, win rate 0%
   - no-chase-v1: 5 trades, net -$0.0809, win rate 0%
 
 ## Finished trades (newest first)
@@ -84,26 +84,26 @@ Last run: 2026-12-14 00:25 UTC. The bot has run 2421 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - BROK: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E7NBUti96fZdjH38h5MfswBF2dUQzyRVy4ov7XrisRE
 - BROK: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J8E7mwvv1wnF9THX9877DXvhe4M3dLShWinR7GBDKu27
-- softbank: quality score 78.53/100. Why not bought yet: quality score 78.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 4wQk4tTthMxiuDYnkRQ9n4QEm8rE8eYNgq4zzJnFpump
+- NBR: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - LiYXUtboh9BaUPX5T3eCzDmhejT5pLUbb9iTLvHJsPH
 
-## What happened this run (run number 2421)
-- New coins found: 32
-- WATCHING softbank: quality score 78.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-23.30% in the last 5 minutes); price already rose a lot in the last hour (+157.60%), so it is probably too late; price is already 717% 
+## What happened this run (run number 2422)
+- New coins found: 37
 - WATCHING BROK: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - WATCHING BROK: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW SX: too little money in the pool (liquidity): $4,809, the bot needs at least $8,000
+- WATCHING NBR: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW SX: too little money in the pool (liquidity): $4,844, the bot needs at least $8,000
 - SKIPPED FOR NOW GLOOB: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ch: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SPD: too little money in the pool (liquidity): $4,564, the bot needs at least $8,000
-- SKIPPED FOR NOW BROK: too little money in the pool (liquidity): $4,831, the bot needs at least $8,000
+- SKIPPED FOR NOW BROK: too little money in the pool (liquidity): $4,865, the bot needs at least $8,000
 - SKIPPED FOR NOW SPD: too little money in the pool (liquidity): $5,495, the bot needs at least $8,000
-- SKIPPED FOR NOW TRFUT: too little money in the pool (liquidity): $5,666, the bot needs at least $8,000
-- SKIPPED FOR NOW EVIL: too little money in the pool (liquidity): $4,817, the bot needs at least $8,000
-- SKIPPED FOR NOW CATE: quality score 58.46/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW RUNEX: quality score 49.61/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TRFUT: too little money in the pool (liquidity): $5,674, the bot needs at least $8,000
+- SKIPPED FOR NOW EVIL: too little money in the pool (liquidity): $4,827, the bot needs at least $8,000
+- SKIPPED FOR NOW CATE: quality score 60.95/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW RUNEX: quality score 49.57/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD softbank: money in the pool (liquidity) is down 94% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
