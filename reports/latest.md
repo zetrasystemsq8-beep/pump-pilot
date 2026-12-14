@@ -2,45 +2,45 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 03:40 UTC. The bot has run 2460 times so far.
+Last run: 2026-12-14 03:45 UTC. The bot has run 2461 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9125**. You started with $1.00, so that is -8.75%.
+- Your pretend money is **$0.9127**. You started with $1.00, so that is -8.73%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 27 trades finished so far: **6 won, 21 lost**. Profit or loss locked in: -$0.0917.
-- This run found **19 new coins** and made 12 decisions: 0 bought, 0 sold, 1 on the watch list, 10 said no.
-- The most common reasons for saying no: information is missing (5); quality score too low (3); too little trading (volume) (1).
-- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **37 new coins** and made 9 decisions: 0 bought, 0 sold, 6 on the watch list, 2 said no.
+- The most common reasons for saying no: too little trading (volume) (1); quality score too low (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9125 (-8.75%)
+- Total value if everything were sold now: $0.9127 (-8.73%)
 - Cash: $0.9023. The bot may spend $0.4023 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 27.
 - Books check: start $1.00 plus locked-in result -$0.0917 should equal cash $0.9023 plus $0.0060 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0108 at today's prices, about $0.0102 after the cost of selling.
+- Value of the coins held: $0.0110 at today's prices, about $0.0103 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0917
-- Profit or loss only on paper (coins not sold yet): $0.0042. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0044. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0317 (platform fees $0.0053, network fees $0.0179, price slippage $0.0084)
 - Trades won / lost: 6 / 21 (22% won)
 - Average result per finished trade: -37.24%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 10
-- Best coin: UGR +60.03% (still held, not locked in)
+- Best coin: UGR +61.04% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4171 over 27 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3228, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.4172 over 27 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3229, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-169.70% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.47%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0155
+- Expectancy (average result per trade): -$0.0155 (-169.74% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.52%
 - Per-trade Sharpe-like ratio: -5.94
 - Biggest fall in value from finished trades: 41.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-14 03:40 UTC. The bot has run 2460 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3366, win rate 0%
+  - baseline: 22 trades, net -$0.3367, win rate 0%
   - no-chase-v1: 5 trades, net -$0.0806, win rate 0%
 
 ## Finished trades (newest first)
@@ -81,31 +81,30 @@ Last run: 2026-12-14 03:40 UTC. The bot has run 2460 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +91.24% since the buy, spent $0.0060, paper profit or loss $0.0042, quality score 69.86/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- UGR: price +93.43% since the buy, spent $0.0060, paper profit or loss $0.0044, quality score 65.96/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- ARBION: quality score 67.7/100. Why not bought yet: quality score 67.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - F41kVJTLaiTtJU4QcnuriuARYRhPnXbniW4QyAQbZg13
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- GORP: quality score 79.52/100. Why not bought yet: quality score 79.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DZXtkfm54zt3ZWUxa99QPoyH8jf9gwhyfgAUScsY4eQ7
+- ARBION: quality score 79.43/100. Why not bought yet: quality score 79.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F41kVJTLaiTtJU4QcnuriuARYRhPnXbniW4QyAQbZg13
+- WEIGHTS: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FwofdeSQD6g8o3tmVp6qqWgpTf57w3HaTrsrHUULnwgk
+- Win: quality score 76.03/100. Why not bought yet: quality score 76.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5TQjfhQ7ptBvy3g2xVA4FwWCWvx94Rt2wTeawGst5RBj
+- WEIGHTS: quality score 71.5/100. Why not bought yet: quality score 71.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - 4AkXv5EnMdJbhAtE6cstMtFAk1cHapiXE4a52GnMbzTP
+- WEIGHTS: quality score 68.05/100. Why not bought yet: quality score 68.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - BZG3hAh3qfvS4KNU2Yyju8U921KGskETsGHh5nUCV1eW
 
-## What happened this run (run number 2460)
-- New coins found: 19
-- HOLDING UGR: keeping it: +91.24% since the buy, quality score 69.86/100
-- WATCHING ARBION: quality score 67.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.60%
-- SKIPPED FOR NOW RIVHER: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW GOOPER: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW USAR: too little trading in the last hour (volume): $178.84, the bot needs at least $2,000
-- SKIPPED FOR NOW FOMO: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW $LA BEAST: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW TOAD: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW Win: quality score 64.74/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW WEIGHTS: quality score 59.6/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW WEIGHTS: quality score 56.61/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Quantleak: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 2461)
+- New coins found: 37
+- HOLDING UGR: keeping it: +93.43% since the buy, quality score 65.96/100
+- WATCHING ARBION: quality score 79.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Win: quality score 76.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.75
+- WATCHING WEIGHTS: quality score 71.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING WEIGHTS: quality score 68.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING GORP: quality score 79.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING WEIGHTS: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW USAR: too little trading in the last hour (volume): $178.72, the bot needs at least $2,000
+- SKIPPED FOR NOW WEIGHTS: quality score 63.16/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
-- discovery: geckoterminal: HTTP 429
-- market data: geckoterminal: rate limited, skipped for this run
-- enrichment: geckoterminal: rate limited, skipped for this run
 - enrichment: goplus: too many requests
 
 ## Words explained
