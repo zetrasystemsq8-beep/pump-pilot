@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 10:05 UTC. The bot has run 2538 times so far.
+Last run: 2026-12-14 10:10 UTC. The bot has run 2539 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9233**. You started with $1.00, so that is -7.67%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 28 trades finished so far: **7 won, 21 lost**. Profit or loss locked in: -$0.0811.
-- This run found **30 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too few buyers (2); a few wallets own too much (1).
+- This run found **34 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too few buyers (2); quality score too low (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 28 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -29,18 +29,18 @@ Last run: 2026-12-14 10:05 UTC. The bot has run 2538 times so far.
 - Average result per finished trade: -33.07%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 10
-- Best coin: UGR +91.96% (still held, not locked in)
+- Best coin: UGR +92.20% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 28 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4326 over 28 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0874. Those extra fees alone cost $0.3452, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.4327 over 28 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0874. Those extra fees alone cost $0.3453, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-169.95% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.37%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0155
+- Expectancy (average result per trade): -$0.0155 (-170.02% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.44%
 - Per-trade Sharpe-like ratio: -6.04
 - Biggest fall in value from finished trades: 43.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,8 +52,8 @@ Last run: 2026-12-14 10:05 UTC. The bot has run 2538 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3360, win rate 0%
-  - no-chase-v1: 6 trades, net -$0.0965, win rate 0%
+  - baseline: 22 trades, net -$0.3362, win rate 0%
+  - no-chase-v1: 6 trades, net -$0.0966, win rate 0%
 
 ## Finished trades (newest first)
 - 10 of 28 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -75,31 +75,31 @@ Last run: 2026-12-14 10:05 UTC. The bot has run 2538 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.3878, leaving -$0.4689 locked in.
-- Each coin also needs a refundable deposit of about $0.1173 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1174 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +178.63% since the buy, spent $0.0030, paper profit or loss $0.0044, quality score 92.86/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- UGR: price +179.69% since the buy, spent $0.0030, paper profit or loss $0.0044, quality score 92.82/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- snowball: quality score 74.22/100. Why not bought yet: quality score 74.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump
-- AI: quality score 65.72/100. Why not bought yet: quality score 65.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ExiNRxjESh9tEkb8W5ZyfbXTAUPGJLgfc83KiFgcLY8R
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- snowball: quality score 68.44/100. Why not bought yet: quality score 68.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump
+- AI: quality score 66.18/100. Why not bought yet: quality score 66.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ExiNRxjESh9tEkb8W5ZyfbXTAUPGJLgfc83KiFgcLY8R
 
-## What happened this run (run number 2538)
-- New coins found: 30
-- HOLDING UGR: keeping it: +178.63% since the buy, quality score 92.86/100
-- WATCHING snowball: quality score 74.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is already 274% above its lowest recent level, so the bot does not chase it
-- WATCHING AI: quality score 65.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 2539)
+- New coins found: 34
+- HOLDING UGR: keeping it: +179.69% since the buy, quality score 92.82/100
+- WATCHING snowball: quality score 68.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-21.90% in the last 5 minutes); price is already 211% above its lowest recent level, so the bot does not chase it
+- WATCHING AI: quality score 66.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.42
 - SKIPPED FOR NOW GCAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BROK: too little trading in the last hour (volume): $35.75, the bot needs at least $2,000
 - SKIPPED FOR NOW USOV: too few different buyers in the last hour: 19, the bot needs at least 20
-- SKIPPED FOR NOW ESHRINCS: quality score 60.01/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ESHRINCS: quality score 60.02/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW IOF: too few different buyers in the last hour: 11, the bot needs at least 20
 - SKIPPED FOR NOW ELLLA96: too little trading in the last hour (volume): $819.78, the bot needs at least $2,000
-- REJECTED FOR GOOD Pikku: 10 wallets hold 79.0% of all coins (limit 45%)
+- SKIPPED FOR NOW TWENIGHT: quality score 48.16/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
