@@ -2,45 +2,45 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 06:20 UTC. The bot has run 2493 times so far.
+Last run: 2026-12-14 06:25 UTC. The bot has run 2494 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9133**. You started with $1.00, so that is -8.67%.
+- Your pretend money is **$0.9145**. You started with $1.00, so that is -8.55%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 27 trades finished so far: **6 won, 21 lost**. Profit or loss locked in: -$0.0917.
-- This run found **36 new coins** and made 14 decisions: 0 bought, 0 sold, 0 on the watch list, 12 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (3); a few wallets own too much (2).
+- This run found **15 new coins** and made 14 decisions: 0 bought, 0 sold, 1 on the watch list, 11 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (7); too little trading (volume) (3); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9133 (-8.67%)
+- Total value if everything were sold now: $0.9145 (-8.55%)
 - Cash: $0.8936. The bot may spend $0.3936 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 27.
 - Books check: start $1.00 plus locked-in result -$0.0917 should equal cash $0.8936 plus $0.0147 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0209 at today's prices, about $0.0197 after the cost of selling.
+- Value of the coins held: $0.0222 at today's prices, about $0.0209 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0917
-- Profit or loss only on paper (coins not sold yet): $0.0050. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): $0.0062. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0322 (platform fees $0.0054, network fees $0.0182, price slippage $0.0086)
 - Trades won / lost: 6 / 21 (22% won)
 - Average result per finished trade: -37.24%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 10
-- Best coin: UGR +74.99% (still held, not locked in)
+- Best coin: UGR +74.96% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4206 over 27 finished trades
+- Net result after realistic costs: -$0.4207 over 27 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3263, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0156
-- Expectancy (average result per trade): -$0.0156 (-171.11% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -181.99%
+- Expectancy (average result per trade): -$0.0156 (-171.14% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -182.02%
 - Per-trade Sharpe-like ratio: -5.93
 - Biggest fall in value from finished trades: 42.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-14 06:20 UTC. The bot has run 2493 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3393, win rate 0%
+  - baseline: 22 trades, net -$0.3394, win rate 0%
   - no-chase-v1: 5 trades, net -$0.0813, win rate 0%
 
 ## Finished trades (newest first)
@@ -81,29 +81,29 @@ Last run: 2026-12-14 06:20 UTC. The bot has run 2493 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +123.84% since the buy, spent $0.0060, paper profit or loss $0.0060, quality score 91.25/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
-- BCAT: price +0.80% since the buy, spent $0.0087, paper profit or loss -$0.0011, quality score 80.89/100 - 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump
+- UGR: price +123.78% since the buy, spent $0.0060, paper profit or loss $0.0060, quality score 91.38/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- BCAT: price +16.08% since the buy, spent $0.0087, paper profit or loss $0.0001, quality score 83.94/100 - 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- empty
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- PHman: quality score 84.94/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FT4afpY6E2UP45k9YBA4g7axQCGxAHoUtZwyajhFUSkJ
 
-## What happened this run (run number 2493)
-- New coins found: 36
-- HOLDING UGR: keeping it: +123.84% since the buy, quality score 91.25/100
-- HOLDING BCAT: keeping it: +0.80% since the buy, quality score 80.89/100
-- SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+## What happened this run (run number 2494)
+- New coins found: 15
+- HOLDING UGR: keeping it: +123.78% since the buy, quality score 91.38/100
+- HOLDING BCAT: keeping it: +16.08% since the buy, quality score 83.94/100
+- WATCHING PHman: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW DOGE PAID: too little money in the pool (liquidity): $6,817, the bot needs at least $8,000
 - SKIPPED FOR NOW ULTRA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $HEEHEE$: too little money in the pool (liquidity): $6,119, the bot needs at least $8,000
 - SKIPPED FOR NOW trench: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW WEIGHTS: quality score 54.78/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ULTRA: too little money in the pool (liquidity): $5,676, the bot needs at least $8,000
-- SKIPPED FOR NOW MIM: too little money in the pool (liquidity): $6,994, the bot needs at least $8,000
+- SKIPPED FOR NOW ULTRA: too little money in the pool (liquidity): $5,660, the bot needs at least $8,000
+- SKIPPED FOR NOW MIM: too little money in the pool (liquidity): $6,978, the bot needs at least $8,000
 - SKIPPED FOR NOW narhin: too little money in the pool (liquidity): $7,485, the bot needs at least $8,000
-- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $5,479, the bot needs at least $8,000
-- REJECTED FOR GOOD CURSE: 10 wallets hold 96.6% of all coins (limit 45%)
-- REJECTED FOR GOOD PANIC: the creator still holds 26.6% of all coins (limit 10%)
+- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $5,466, the bot needs at least $8,000
+- SKIPPED FOR NOW 100001: too little trading in the last hour (volume): $135.91, the bot needs at least $2,000
+- SKIPPED FOR NOW WAVE: too little money in the pool (liquidity): $6,098, the bot needs at least $8,000
+- REJECTED FOR GOOD WEIGHTS: 10 wallets hold 91.3% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
