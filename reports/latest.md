@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 03:25 UTC. The bot has run 2457 times so far.
+Last run: 2026-12-14 03:30 UTC. The bot has run 2458 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9125**. You started with $1.00, so that is -8.75%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 27 trades finished so far: **6 won, 21 lost**. Profit or loss locked in: -$0.0917.
-- This run found **34 new coins** and made 10 decisions: 0 bought, 0 sold, 1 on the watch list, 8 said no.
+- This run found **32 new coins** and made 11 decisions: 0 bought, 0 sold, 1 on the watch list, 9 said no.
 - The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2); quality score too low (2).
 - **No problems** were reported this run.
 - **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -29,20 +29,20 @@ Last run: 2026-12-14 03:25 UTC. The bot has run 2457 times so far.
 - Average result per finished trade: -37.24%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 10
-- Best coin: UGR +59.59% (still held, not locked in)
+- Best coin: UGR +59.78% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4170 over 27 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3226, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.4162 over 27 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0943. Those extra fees alone cost $0.3219, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-169.63% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -180.40%
+- Expectancy (average result per trade): -$0.0154 (-169.30% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -180.05%
 - Per-trade Sharpe-like ratio: -5.94
-- Biggest fall in value from finished trades: 41.7%
+- Biggest fall in value from finished trades: 41.6%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (27 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -52,8 +52,8 @@ Last run: 2026-12-14 03:25 UTC. The bot has run 2457 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3364, win rate 0%
-  - no-chase-v1: 5 trades, net -$0.0805, win rate 0%
+  - baseline: 22 trades, net -$0.3358, win rate 0%
+  - no-chase-v1: 5 trades, net -$0.0804, win rate 0%
 
 ## Finished trades (newest first)
 - 10 of 27 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -75,30 +75,31 @@ Last run: 2026-12-14 03:25 UTC. The bot has run 2457 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.3588, leaving -$0.4505 locked in.
-- Each coin also needs a refundable deposit of about $0.1175 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1172 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +90.29% since the buy, spent $0.0060, paper profit or loss $0.0042, quality score 64.78/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- UGR: price +90.67% since the buy, spent $0.0060, paper profit or loss $0.0042, quality score 64.8/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- XMAS PEPE: quality score 80.61/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - GV8cukJE7nDXuExhb7DZSYkCknFxgkHvmjyYmExLzLAB
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- ARBION: quality score 75.74/100. Why not bought yet: quality score 75.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F41kVJTLaiTtJU4QcnuriuARYRhPnXbniW4QyAQbZg13
 
-## What happened this run (run number 2457)
-- New coins found: 34
-- HOLDING UGR: keeping it: +90.29% since the buy, quality score 64.78/100
-- WATCHING XMAS PEPE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.64% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+## What happened this run (run number 2458)
+- New coins found: 32
+- HOLDING UGR: keeping it: +90.67% since the buy, quality score 64.8/100
+- WATCHING ARBION: quality score 75.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.16
 - SKIPPED FOR NOW RIVHER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW GOOPER: too little money in the pool (liquidity): $7,067, the bot needs at least $8,000
-- SKIPPED FOR NOW USAR: too little trading in the last hour (volume): $7.89, the bot needs at least $2,000
+- SKIPPED FOR NOW GOOPER: too little money in the pool (liquidity): $7,027, the bot needs at least $8,000
+- SKIPPED FOR NOW USAR: too little trading in the last hour (volume): $178.72, the bot needs at least $2,000
 - SKIPPED FOR NOW FOMO: too little money in the pool (liquidity): $7,504, the bot needs at least $8,000
 - SKIPPED FOR NOW $LA BEAST: too little trading in the last hour (volume): $339.24, the bot needs at least $2,000
 - SKIPPED FOR NOW TOAD: too little trading in the last hour (volume): $1,097, the bot needs at least $2,000
-- SKIPPED FOR NOW Quantleak: quality score 43.87/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW WEIGHTS: quality score 60.36/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Quantleak: quality score 46.41/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW WEIGHTS: quality score 62.21/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD XMAS PEPE: 10 wallets hold 65.9% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
