@@ -19,11 +19,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0.0066048289,
    "failedFeesUsd": 0.0002882196,
-   "lastPriceUsd": 1.6438229629861365,
-   "lastLiquidityUsd": 2581018.1123,
-   "peakPriceUsd": 1.6438229629861365,
-   "lastScore": 85.4,
-   "lastSeenAt": 1797246020216,
+   "lastPriceUsd": 1.649328998840285,
+   "lastLiquidityUsd": 2582169.1784,
+   "peakPriceUsd": 1.649328998840285,
+   "lastScore": 79.15,
+   "lastSeenAt": 1797246314602,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -48,13 +48,6 @@
     "similarHolderCluster": null
    },
    "history": [
-    {
-     "time": 1797239123166,
-     "poolAddress": "26cP8Hj5g7B6MzNriuK8XVDm9eMLnbEQBGjfKihh3XqX",
-     "priceUsd": 1.4443152595558095,
-     "liquidityUsd": 2418576.0674,
-     "score": 88.76
-    },
     {
      "time": 1797239418588,
      "poolAddress": "26cP8Hj5g7B6MzNriuK8XVDm9eMLnbEQBGjfKihh3XqX",
@@ -215,6 +208,91 @@
      "priceUsd": 1.6438229629861365,
      "liquidityUsd": 2581018.1123,
      "score": 85.4
+    },
+    {
+     "time": 1797246315619,
+     "poolAddress": "26cP8Hj5g7B6MzNriuK8XVDm9eMLnbEQBGjfKihh3XqX",
+     "priceUsd": 1.649328998840285,
+     "liquidityUsd": 2582169.1784,
+     "score": 79.15
+    }
+   ]
+  },
+  {
+   "id": "c2550-buy-6b5de61K7qnwGhvzNUb6L1T2c9puz2snxtSwEMxtvmr",
+   "mint": "6b5de61K7qnwGhvzNUb6L1T2c9puz2snxtSwEMxtvmr",
+   "symbol": "GTA 6",
+   "name": "GTA 6 Intel",
+   "poolAddress": "9PSngbG6NeaFfZnCe6YmkghvZJXYSFQLz7yhu7atXdg6",
+   "dex": "pumpswap",
+   "openedAt": 1797246314602,
+   "entryPriceUsd": 0.00004864847433241387,
+   "entryFillPriceUsd": 0.00004949574635652071,
+   "entryLiquidityUsd": 84250.0779,
+   "entryScore": 100,
+   "initialQuantity": 281.6807711025301,
+   "quantity": 281.6807711025301,
+   "initialCostUsd": 0.0144030783,
+   "costBasisUsd": 0.0144030783,
+   "rentUsd": 0,
+   "realisedPnlUsd": 0,
+   "failedFeesUsd": 0,
+   "lastPriceUsd": 0.00004864847433241387,
+   "lastLiquidityUsd": 84250.0779,
+   "peakPriceUsd": 0.00004864847433241387,
+   "lastScore": 100,
+   "lastSeenAt": 1797246314602,
+   "missedCycles": 0,
+   "lowScoreCycles": 0,
+   "unknownLiquidityCycles": 0,
+   "takeProfitDone": 0,
+   "momentumTrimmed": false,
+   "pendingExit": null,
+   "strategy": "no-chase-v1",
+   "security": {
+    "source": "goplus",
+    "fetchedAt": 1797246316283,
+    "top10Pct": 11.164710348463698,
+    "holderGap": null,
+    "largestHolderPct": 2.6428534719307004,
+    "creatorPct": 0.5195439448598,
+    "creator": "97FHi6THFfWhAzu2xY5Ue75Aqvm7ySGUUDBZDPymjr3x",
+    "holderCount": 573,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "rugged": null,
+    "insidersDetected": null,
+    "risks": [],
+    "similarHolderCluster": 3
+   },
+   "history": [
+    {
+     "time": 1797245414413,
+     "poolAddress": "9PSngbG6NeaFfZnCe6YmkghvZJXYSFQLz7yhu7atXdg6",
+     "priceUsd": 0.00004131730831568002,
+     "liquidityUsd": 74765.0798,
+     "score": null
+    },
+    {
+     "time": 1797245713464,
+     "poolAddress": "9PSngbG6NeaFfZnCe6YmkghvZJXYSFQLz7yhu7atXdg6",
+     "priceUsd": 0.00004471895898084124,
+     "liquidityUsd": 78948.9491,
+     "score": null
+    },
+    {
+     "time": 1797246021019,
+     "poolAddress": "9PSngbG6NeaFfZnCe6YmkghvZJXYSFQLz7yhu7atXdg6",
+     "priceUsd": 0.00004726523223935993,
+     "liquidityUsd": 81654.5753,
+     "score": null
+    },
+    {
+     "time": 1797246315619,
+     "poolAddress": "9PSngbG6NeaFfZnCe6YmkghvZJXYSFQLz7yhu7atXdg6",
+     "priceUsd": 0.00004864847433241387,
+     "liquidityUsd": 84250.0779,
+     "score": 100
     }
    ]
   }
