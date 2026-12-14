@@ -2,45 +2,45 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 13:00 UTC. The bot has run 2573 times so far.
+Last run: 2026-12-14 13:05 UTC. The bot has run 2574 times so far.
 
 ## In plain words
-- Your pretend money is **$0.9093**. You started with $1.00, so that is -9.07%.
+- Your pretend money is **$0.9096**. You started with $1.00, so that is -9.04%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
 - 28 trades finished so far: **7 won, 21 lost**. Profit or loss locked in: -$0.0784.
-- This run found **20 new coins** and made 14 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 0 on the watch list, 10 said no.
-- The most common reasons for saying no: information is missing (9); quality score too low (1).
-- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **24 new coins** and made 8 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 2 on the watch list, 2 said no.
+- The most common reasons for saying no: too little trading (volume) (1); quality score too low (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 28 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $0.9093 (-9.07%)
+- Total value if everything were sold now: $0.9096 (-9.04%)
 - Cash: $0.8855. The bot may spend $0.3855 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 4. Coins sold completely: 28.
 - Books check: start $1.00 plus locked-in result -$0.0784 should equal cash $0.8855 plus $0.0361 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $139.80 at today's prices, about $0.0238 after the cost of selling.
+- Value of the coins held: $140.05 at today's prices, about $0.0241 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0784
-- Profit or loss only on paper (coins not sold yet): -$0.0123. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0120. This is not real profit until the coin is sold.
 - Costs paid so far: $0.0370 (platform fees $0.0063, network fees $0.0205, price slippage $0.0102)
 - Trades won / lost: 7 / 21 (25% won)
 - Average result per finished trade: -33.07%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 12
-- Best coin: UGR +101.74% (still held, not locked in)
+- Best coin: UGR +102.32% (still held, not locked in)
 - Worst coin: GTA 6 -100.00% (still held, not locked in)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 28 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.4314 over 28 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.0874. Those extra fees alone cost $0.3440, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.4309 over 28 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.0874. Those extra fees alone cost $0.3435, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-169.49% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -179.87%
+- Expectancy (average result per trade): -$0.0154 (-169.27% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -179.64%
 - Per-trade Sharpe-like ratio: -6.05
 - Biggest fall in value from finished trades: 43.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,8 +52,8 @@ Last run: 2026-12-14 13:00 UTC. The bot has run 2573 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3352, win rate 0%
-  - no-chase-v1: 6 trades, net -$0.0962, win rate 0%
+  - baseline: 22 trades, net -$0.3348, win rate 0%
+  - no-chase-v1: 6 trades, net -$0.0961, win rate 0%
 
 ## Finished trades (newest first)
 - 10 of 28 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -75,42 +75,34 @@ Last run: 2026-12-14 13:00 UTC. The bot has run 2573 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.4107, leaving -$0.4891 locked in.
-- Each coin also needs a refundable deposit of about $0.1169 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1167 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +221.15% since the buy, spent $0.0030, paper profit or loss $0.0055, quality score 81.01/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
-- GTA 6: price +1013498.08% since the buy, spent $0.0144, paper profit or loss -$0.0144, quality score 15.25/100 (selling is being retried) - 6b5de61K7qnwGhvzNUb6L1T2c9puz2snxtSwEMxtvmr
-- PHman: price +13213.87% since the buy, spent $0.0070, paper profit or loss -$0.0070, quality score 57.01/100 (selling is being retried) - NDWgSn3g6m6ix2gPV2oVZWraUXRvvE6kozAzy1hJLkj
-- NBR: price +45.65% since the buy, spent $0.0117, paper profit or loss $0.0036, quality score 83.5/100 - CQg3dm7BRWkvToP6YG8URH2kP21BG1tKE93jTFFw328u
+- UGR: price +223.65% since the buy, spent $0.0030, paper profit or loss $0.0056, quality score 91.88/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- GTA 6: price +1015327.03% since the buy, spent $0.0144, paper profit or loss -$0.0144, quality score 18.85/100 (selling is being retried) - 6b5de61K7qnwGhvzNUb6L1T2c9puz2snxtSwEMxtvmr
+- PHman: price +13256.63% since the buy, spent $0.0070, paper profit or loss -$0.0070, quality score 46.06/100 (selling is being retried) - NDWgSn3g6m6ix2gPV2oVZWraUXRvvE6kozAzy1hJLkj
+- NBR: price +48.13% since the buy, spent $0.0117, paper profit or loss $0.0038, quality score 88/100 - CQg3dm7BRWkvToP6YG8URH2kP21BG1tKE93jTFFw328u
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
-- empty
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- Inscribe: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8N1WP1Tr6QiA4WSe4moDnsRqw4Saqm7H1sEt4exRsMf
+- Inscribe: quality score 74.85/100. Why not bought yet: quality score 74.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump
 
-## What happened this run (run number 2573)
-- New coins found: 20
+## What happened this run (run number 2574)
+- New coins found: 24
 - COULD NOT SELL (practice) GTA 6: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) PHman: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING UGR: keeping it: +221.15% since the buy, quality score 81.01/100
-- HOLDING NBR: keeping it: +45.65% since the buy, quality score 83.5/100
-- SKIPPED FOR NOW ABR: cannot see how much of the coin was traded in the last hour (volume)
-- SKIPPED FOR NOW ALBINOMAS: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW dog retard: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW SXSN: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW COSMICAX: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW GETPAID: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW Inscribe: quality score 61.3/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW COFFEE: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW HEPE: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW Donut Inu: cannot see how much money is in the coin's pool (liquidity)
+- HOLDING UGR: keeping it: +223.65% since the buy, quality score 91.88/100
+- HOLDING NBR: keeping it: +48.13% since the buy, quality score 88/100
+- WATCHING Inscribe: quality score 74.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+39.27% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+805.00%), so it is probably too late; 
+- WATCHING Inscribe: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW ABR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW MONO: quality score 64.11/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
-- discovery: geckoterminal: HTTP 429
-- market data: geckoterminal: rate limited, skipped for this run
-- enrichment: geckoterminal: rate limited, skipped for this run
 - enrichment: goplus: too many requests
 
 ## Words explained
