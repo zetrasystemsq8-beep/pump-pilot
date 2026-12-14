@@ -19,11 +19,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0.0066048289,
    "failedFeesUsd": 0.0002882196,
-   "lastPriceUsd": 2.567843741851679,
-   "lastLiquidityUsd": 3153069.6652,
-   "peakPriceUsd": 2.567843741851679,
-   "lastScore": 95.39,
-   "lastSeenAt": 1797289512366,
+   "lastPriceUsd": 2.5769146113942956,
+   "lastLiquidityUsd": 3176647.9454,
+   "peakPriceUsd": 2.5769146113942956,
+   "lastScore": 95.64,
+   "lastSeenAt": 1797289821134,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -48,13 +48,6 @@
     "similarHolderCluster": 0
    },
    "history": [
-    {
-     "time": 1797282919439,
-     "poolAddress": "26cP8Hj5g7B6MzNriuK8XVDm9eMLnbEQBGjfKihh3XqX",
-     "priceUsd": 2.448010475196982,
-     "liquidityUsd": 3121417.7209,
-     "score": 87.08
-    },
     {
      "time": 1797283216560,
      "poolAddress": "26cP8Hj5g7B6MzNriuK8XVDm9eMLnbEQBGjfKihh3XqX",
@@ -215,6 +208,13 @@
      "priceUsd": 2.567843741851679,
      "liquidityUsd": 3153069.6652,
      "score": 95.39
+    },
+    {
+     "time": 1797289822024,
+     "poolAddress": "26cP8Hj5g7B6MzNriuK8XVDm9eMLnbEQBGjfKihh3XqX",
+     "priceUsd": 2.5769146113942956,
+     "liquidityUsd": 3176647.9454,
+     "score": 95.64
     }
    ]
   },
@@ -237,17 +237,20 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.000059132266232040485,
-   "lastLiquidityUsd": 100070.8923,
-   "peakPriceUsd": 0.000059132266232040485,
-   "lastScore": 84.25,
-   "lastSeenAt": 1797289512366,
+   "lastPriceUsd": 0.4639147545112219,
+   "lastLiquidityUsd": 0.001726596858,
+   "peakPriceUsd": 0.4639147545112219,
+   "lastScore": 53.25,
+   "lastSeenAt": 1797289821134,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "liquidity",
+    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus",
@@ -356,8 +359,16 @@
      "priceUsd": 0.000059132266232040485,
      "liquidityUsd": 100070.8923,
      "score": 84.25
+    },
+    {
+     "time": 1797289822024,
+     "poolAddress": "AfYQ9BUJV5pYMgqQNXk8cWvEwQRsrtJLVcgLQjuu7PbU",
+     "priceUsd": 0.4639147545112219,
+     "liquidityUsd": 0.001726596858,
+     "score": 53.25
     }
-   ]
+   ],
+   "unsellableSince": 1797289821134
   }
  ],
  "closed": [
