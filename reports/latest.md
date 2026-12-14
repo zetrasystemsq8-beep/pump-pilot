@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-14 05:15 UTC. The bot has run 2480 times so far.
+Last run: 2026-12-14 05:20 UTC. The bot has run 2481 times so far.
 
 ## In plain words
 - Your pretend money is **$0.9135**. You started with $1.00, so that is -8.65%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 27 trades finished so far: **6 won, 21 lost**. Profit or loss locked in: -$0.0917.
-- This run found **31 new coins** and made 16 decisions: 0 bought, 0 sold, 4 on the watch list, 11 said no.
-- The most common reasons for saying no: quality score too low (4); too little money in the pool (liquidity) (3); too little trading (volume) (2).
+- This run found **37 new coins** and made 14 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (3); too little money in the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 27 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -19,7 +19,7 @@ Last run: 2026-12-14 05:15 UTC. The bot has run 2480 times so far.
 - Cash: $0.9023. The bot may spend $0.4023 of it; $0.5000 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 27.
 - Books check: start $1.00 plus locked-in result -$0.0917 should equal cash $0.9023 plus $0.0060 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0118 at today's prices, about $0.0112 after the cost of selling.
+- Value of the coins held: $0.0118 at today's prices, about $0.0111 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): -$0.0917
@@ -29,7 +29,7 @@ Last run: 2026-12-14 05:15 UTC. The bot has run 2480 times so far.
 - Average result per finished trade: -37.24%
 - Biggest fall from the highest value: 9.68%
 - Trades that failed to go through: 10
-- Best coin: UGR +67.93% (still held, not locked in)
+- Best coin: UGR +67.73% (still held, not locked in)
 - Worst coin: wwwbtc -100.00% (written off, could not be sold)
 
 ## Scorecard: is the strategy any good?
@@ -81,33 +81,30 @@ Last run: 2026-12-14 05:15 UTC. The bot has run 2480 times so far.
 - Reinvested: $0.0000. Protected reserve: $0.0000. Running costs: $0.0000.
 
 ## Coins held right now
-- UGR: price +108.46% since the buy, spent $0.0060, paper profit or loss $0.0052, quality score 66/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
+- UGR: price +108.03% since the buy, spent $0.0060, paper profit or loss $0.0052, quality score 66.07/100 - wS74KapwKzgAJKR3uTA4dCDAVAbK5u4VTTiecDppump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- BCAT: quality score 89.49/100. Why not bought yet: the information on who owns the coin is too old - 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump
-- QH Dog: quality score 80.36/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - BBEgPw5k8riSRQArVesRCMDj6KVER3ShhtziCUF9Jjhn
-- WEIGHTS: quality score 78.34/100. Why not bought yet: quality score 78.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump
-- RIZZMAS: quality score 65.36/100. Why not bought yet: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 48EoKdy4FU2uGY8e89EAq15EHkTirv7v9XQJ9RsJpump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- BCAT: quality score 87.23/100. Why not bought yet: price is already 272% above its lowest recent level, so the bot does not chase it - 8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump
+- QH Dog: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BBEgPw5k8riSRQArVesRCMDj6KVER3ShhtziCUF9Jjhn
+- WEIGHTS: quality score 73.04/100. Why not bought yet: quality score 73.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump
 
-## What happened this run (run number 2480)
-- New coins found: 31
-- HOLDING UGR: keeping it: +108.46% since the buy, quality score 66/100
-- WATCHING BCAT: the information on who owns the coin is too old; price is already 263% above its lowest recent level, so the bot does not chase it
-- WATCHING WEIGHTS: quality score 78.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-6.14% in the last 5 minutes); price already rose a lot in the last hour (+64.80%), so it is probably too late; price is already 611% ab
-- WATCHING QH Dog: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+245.72%), so it is probably too late; price is already 220% above its lowest
-- WATCHING RIZZMAS: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+24.46% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+72.03%), so it is probably too late; p
+## What happened this run (run number 2481)
+- New coins found: 37
+- HOLDING UGR: keeping it: +108.03% since the buy, quality score 66.07/100
+- WATCHING BCAT: price is already 272% above its lowest recent level, so the bot does not chase it
+- WATCHING WEIGHTS: quality score 73.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+15.26% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+78.83%), so it is probably too late; p
+- WATCHING QH Dog: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.89% i
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW DOGE PAID: too little money in the pool (liquidity): $6,822, the bot needs at least $8,000
+- SKIPPED FOR NOW DOGE PAID: too little money in the pool (liquidity): $6,835, the bot needs at least $8,000
 - SKIPPED FOR NOW ULTRA: too little trading in the last hour (volume): $242.67, the bot needs at least $2,000
-- SKIPPED FOR NOW $HEEHEE$: too little money in the pool (liquidity): $6,124, the bot needs at least $8,000
-- SKIPPED FOR NOW IPT: quality score 54.9/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW CATE: quality score 59.99/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW BROK: quality score 60.4/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW INSCRIBE: quality score 64.15/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW margin: too little money in the pool (liquidity): $5,315, the bot needs at least $8,000
-- REJECTED FOR GOOD ELON: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD HANGCAT: 10 wallets hold 62.0% of all coins (limit 45%)
+- SKIPPED FOR NOW $HEEHEE$: too little money in the pool (liquidity): $6,136, the bot needs at least $8,000
+- SKIPPED FOR NOW CATE: quality score 62.52/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BROK: quality score 63.25/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW INSCRIBE: quality score 64.35/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW trench: too little trading in the last hour (volume): $802.46, the bot needs at least $2,000
+- REJECTED FOR GOOD IPT: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD RIZZMAS: money in the pool (liquidity) is down 91% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
