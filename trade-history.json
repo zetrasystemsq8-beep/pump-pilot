@@ -2007,6 +2007,37 @@
    "slippageCostUsd": 5.3975764535,
    "partialFill": true,
    "closed": false
+  },
+  {
+   "id": "c2712-sell-Peem9hadExVGxLV3y7t2wsn5VK99mCKu5Kqg1fu2gxu",
+   "time": 1797294625316,
+   "side": "sell",
+   "status": "failed",
+   "mint": "Peem9hadExVGxLV3y7t2wsn5VK99mCKu5Kqg1fu2gxu",
+   "symbol": "WEIGHTS",
+   "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "failure": "insufficient liquidity to sell",
+   "networkFeeUsd": 0,
+   "realisedPnlUsd": 0
+  },
+  {
+   "id": "c2712-buy-13vH16cMRE6sQ3vVpAUB8CJNi45YRDit29MKLPgxb3fK",
+   "time": 1797294625316,
+   "side": "buy",
+   "status": "filled",
+   "mint": "13vH16cMRE6sQ3vVpAUB8CJNi45YRDit29MKLPgxb3fK",
+   "symbol": "SKYNET",
+   "reason": "quality score 94/100; buying and selling is expected to cost about 11.2% in fees and slippage",
+   "quantity": 242.8970339962431,
+   "midPriceUsd": 0.000047684375431470044,
+   "fillPriceUsd": 0.000048975484814623124,
+   "notionalUsd": 0.011896,
+   "cashOutUsd": 0.0123237023,
+   "rentUsd": 0,
+   "platformFeeUsd": 0.0001487,
+   "networkFeeUsd": 0.0002790023,
+   "slippageCostUsd": 0.0003136066,
+   "score": 94
   }
  ]
 }
