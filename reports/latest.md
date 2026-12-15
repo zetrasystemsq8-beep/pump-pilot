@@ -2,15 +2,15 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 10:15 UTC. The bot has run 2829 times so far.
+Last run: 2026-12-15 10:20 UTC. The bot has run 2830 times so far.
 
 ## In plain words
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is **not holding any coins** right now.
 - 41 trades finished so far: **12 won, 29 lost**. Profit or loss locked in: $253.30.
-- This run found **23 new coins** and made 12 decisions: 0 bought, 0 sold, 0 on the watch list, 12 said no.
-- The most common reasons for saying no: information is missing (5); quality score too low (5); money drained out of the pool (liquidity) (2).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **38 new coins** and made 8 decisions: 0 bought, 0 sold, 4 on the watch list, 4 said no.
+- The most common reasons for saying no: quality score too low (3); too little trading (volume) (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 41 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -37,10 +37,10 @@ Last run: 2026-12-15 10:15 UTC. The bot has run 2829 times so far.
 - Net result after realistic costs: $252.82 over 41 finished trades
 - The same trades before the extra fees a real wallet would pay: $253.30. Those extra fees alone cost $0.4829, which is why trades this small could never work with real money.
 - Win rate: 7% (counted after the extra real-wallet fees, so it can be lower than the win count above)
-- Profit factor: 437.57 (profit made for every $1 lost; it must be well above 1)
+- Profit factor: 437.55 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $84.47. Average losing trade: -$0.0152
 - Expectancy (average result per trade): $6.17 (+53272.58% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -9533.45%
+- Cautious estimate of that average (95% sure it is at least this): -9533.46%
 - Per-trade Sharpe-like ratio: 0.26
 - Biggest fall in value from finished trades: 52.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -84,27 +84,24 @@ Last run: 2026-12-15 10:15 UTC. The bot has run 2829 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- STEVE: quality score 67.6/100. Why not bought yet: quality score 67.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3NbtvJyp6AVQgkDvKHxPAfLrM43qCGPRKTkcimizW8re
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- NOVA: quality score 79.83/100. Why not bought yet: quality score 79.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FQWxtqr2ovrPBsGEEC9nBwXCAhcgazuwM1o21X3wCNsT
+- nori: quality score 75.84/100. Why not bought yet: quality score 75.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GHwNPxEvEPQ4URUHk8oD6qDzdgGmzYjYFMWYLAwPoBCz
+- BEAT: quality score 73.11/100. Why not bought yet: quality score 73.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 1439UtSAQU1dvPAmKsErGK4U2itZZDCarFy9uZyRNmCz
+- Skydive: quality score 72.07/100. Why not bought yet: quality score 72.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GNoD8M8CZuviaCPoMUNBVuWgLD9QJKJEvV7tYrjG6yTC
 
-## What happened this run (run number 2829)
-- New coins found: 23
-- SKIPPED FOR NOW pruple: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW pumpi: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW PUNCH: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW MCU: cannot see how much of the coin was traded in the last hour (volume)
-- SKIPPED FOR NOW NOVA: quality score 64.24/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Skydive: quality score 59.95/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW nori: quality score 64.56/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Coin: quality score 42.2/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ORDILINK: quality score 34.26/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW GHOST: cannot see how much money is in the coin's pool (liquidity)
-- REJECTED FOR GOOD NOVA: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD 圣诞帽: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 2830)
+- New coins found: 38
+- WATCHING NOVA: quality score 79.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.40
+- WATCHING Skydive: quality score 72.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.50
+- WATCHING nori: quality score 75.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.18
+- WATCHING BEAT: quality score 73.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 45% abo
+- SKIPPED FOR NOW MCU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW STEVE: quality score 59.57/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Coin: quality score 54.71/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ORDILINK: quality score 47.51/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
-- market data: geckoterminal: timed out
-- enrichment: geckoterminal: per-run request budget used up
 - enrichment: goplus: too many requests
 
 ## Words explained
