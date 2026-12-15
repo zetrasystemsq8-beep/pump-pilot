@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 23:00 UTC. The bot has run 2982 times so far.
+Last run: 2026-12-15 23:05 UTC. The bot has run 2983 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-15 23:00 UTC. The bot has run 2982 times so far.
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is **not holding any coins** right now.
 - 41 trades finished so far: **12 won, 29 lost**. Profit or loss locked in: $253.30.
-- This run found **34 new coins** and made 16 decisions: 0 bought, 0 sold, 3 on the watch list, 13 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (4); quality score too low (2).
+- This run found **25 new coins** and made 14 decisions: 0 bought, 0 sold, 3 on the watch list, 11 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (4); quality score too low (2).
 - **No problems** were reported this run.
 - **Too early to judge: 38 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-15 23:00 UTC. The bot has run 2982 times so far.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0153 (-160.87% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -169.22%
+- Expectancy (average result per trade): -$0.0153 (-160.86% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -169.21%
 - Per-trade Sharpe-like ratio: -6.12
 - Biggest fall in value from finished trades: 58.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,18 +89,16 @@ Last run: 2026-12-15 23:00 UTC. The bot has run 2982 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
 - G20: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4rHxvcRowPbAoPqfwPu4v2HbDigC1WuYwjyfPaDyXvuE
-- Hugo: quality score 75.5/100. Why not bought yet: quality score 75.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GRdKN3gh6Mm5hFS1ySrtsBTfD5jZDP7R6SoehEBpCvRp
-- wifmas: quality score 67.55/100. Why not bought yet: quality score 67.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump
+- Hugo: quality score 77.3/100. Why not bought yet: quality score 77.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GRdKN3gh6Mm5hFS1ySrtsBTfD5jZDP7R6SoehEBpCvRp
+- wifmas: quality score 67.39/100. Why not bought yet: quality score 67.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump
 
-## What happened this run (run number 2982)
-- New coins found: 34
+## What happened this run (run number 2983)
+- New coins found: 25
 - WATCHING G20: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING wifmas: quality score 67.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Hugo: quality score 75.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.13%
-- SKIPPED FOR NOW SXSN: too little money in the pool (liquidity): $5,097, the bot needs at least $8,000
-- SKIPPED FOR NOW CHIPS: too little money in the pool (liquidity): $7,372, the bot needs at least $8,000
+- WATCHING wifmas: quality score 67.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Hugo: quality score 77.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.39%
 - SKIPPED FOR NOW DMR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Brain: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ELON: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
@@ -108,10 +106,10 @@ Last run: 2026-12-15 23:00 UTC. The bot has run 2982 times so far.
 - SKIPPED FOR NOW HC: too little money in the pool (liquidity): $7,468, the bot needs at least $8,000
 - SKIPPED FOR NOW ALBERT: quality score 54.42/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW ALBERT: quality score 57.27/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SXSN: too little money in the pool (liquidity): $7,540, the bot needs at least $8,000
+- SKIPPED FOR NOW SXSN: too little money in the pool (liquidity): $7,534, the bot needs at least $8,000
 - SKIPPED FOR NOW gambul: too few different buyers in the last hour: 3, the bot needs at least 20
-- SKIPPED FOR NOW CHARLOT: too little money in the pool (liquidity): $5,470, the bot needs at least $8,000
-- SKIPPED FOR NOW MSTR: too little money in the pool (liquidity): $5,188, the bot needs at least $8,000
+- SKIPPED FOR NOW CHARLOT: too little money in the pool (liquidity): $5,465, the bot needs at least $8,000
+- SKIPPED FOR NOW MSTR: too little money in the pool (liquidity): $5,126, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
