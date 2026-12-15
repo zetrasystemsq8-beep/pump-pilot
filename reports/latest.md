@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 09:25 UTC. The bot has run 2819 times so far.
+Last run: 2026-12-15 09:30 UTC. The bot has run 2820 times so far.
 
 ## In plain words
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is **not holding any coins** right now.
 - 41 trades finished so far: **12 won, 29 lost**. Profit or loss locked in: $253.30.
-- This run found **32 new coins** and made 11 decisions: 0 bought, 0 sold, 0 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too few buyers (2); money drained out of the pool (liquidity) (2).
+- This run found **31 new coins** and made 11 decisions: 0 bought, 0 sold, 1 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (6); quality score too low (3); too few buyers (1).
 - **No problems** were reported this run.
 - **Too early to judge: 41 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -37,9 +37,9 @@ Last run: 2026-12-15 09:25 UTC. The bot has run 2819 times so far.
 - Net result after realistic costs: $252.82 over 41 finished trades
 - The same trades before the extra fees a real wallet would pay: $253.30. Those extra fees alone cost $0.4854, which is why trades this small could never work with real money.
 - Win rate: 7% (counted after the extra real-wallet fees, so it can be lower than the win count above)
-- Profit factor: 435.80 (profit made for every $1 lost; it must be well above 1)
+- Profit factor: 435.79 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $84.47. Average losing trade: -$0.0153
-- Expectancy (average result per trade): $6.17 (+53271.94% of the amount spent)
+- Expectancy (average result per trade): $6.17 (+53271.93% of the amount spent)
 - Cautious estimate of that average (95% sure it is at least this): -9534.11%
 - Per-trade Sharpe-like ratio: 0.26
 - Biggest fall in value from finished trades: 53.1%
@@ -84,22 +84,22 @@ Last run: 2026-12-15 09:25 UTC. The bot has run 2819 times so far.
 - none
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- empty
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+- SANTAHAT: quality score 75.6/100. Why not bought yet: quality score 75.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HoM6MeWCUj2j24RrqfJjyoJUhyZEMXJMVbE37yYL1LJQ
 
-## What happened this run (run number 2819)
-- New coins found: 32
+## What happened this run (run number 2820)
+- New coins found: 31
+- WATCHING SANTAHAT: quality score 75.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.50%
 - SKIPPED FOR NOW BitBalls: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HEARTBEAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW pruple: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW pumpi: too little trading in the last hour (volume): $0.0930, the bot needs at least $2,000
-- SKIPPED FOR NOW PUNCH: too few different buyers in the last hour: 12, the bot needs at least 20
+- SKIPPED FOR NOW PUNCH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MCU: too few different buyers in the last hour: 17, the bot needs at least 20
-- SKIPPED FOR NOW ORDILINK: quality score 51.32/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ORDILINK: quality score 42.59/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW SNOWHEEL: quality score 53.8/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD BEAT: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD AgentNFTs: 10 wallets hold 92.1% of all coins (limit 45%)
-- REJECTED FOR GOOD ROCKET: money in the pool (liquidity) is down 42% from its recent high
+- SKIPPED FOR NOW kittylick: too little trading in the last hour (volume): $43.48, the bot needs at least $2,000
+- SKIPPED FOR NOW HAMX: quality score 40.87/100 is below the 65 needed to be watched
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
