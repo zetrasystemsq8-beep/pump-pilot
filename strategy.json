@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797332112299,
+ "updatedAt": 1797332424250,
  "settings": {
   "initialBalanceUsd": 1,
   "seed": "pumppilot",
@@ -227,6 +227,13 @@
   "recording": {
    "enabled": false,
    "retainDays": 7
+  },
+  "sanity": {
+   "maxJumpFactor": 20,
+   "maxGainFactor": 1000,
+   "maxMarketCapUsd": 2000000000,
+   "maxMarketCapToLiquidity": 150,
+   "suspectReturnPct": 100000
   },
   "tracking": {
    "enabled": true,
