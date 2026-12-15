@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 19:55 UTC. The bot has run 2945 times so far.
+Last run: 2026-12-15 20:00 UTC. The bot has run 2946 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-15 19:55 UTC. The bot has run 2945 times so far.
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is **not holding any coins** right now.
 - 41 trades finished so far: **12 won, 29 lost**. Profit or loss locked in: $253.30.
-- This run found **28 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 8 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); quality score too low (2); too little trading (volume) (2).
+- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 9 said no.
+- The most common reasons for saying no: quality score too low (3); too little money in the pool (liquidity) (3); too little trading (volume) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 38 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,15 +39,15 @@ Last run: 2026-12-15 19:55 UTC. The bot has run 2945 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 38 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5857 over 38 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1295. Those extra fees alone cost $0.4561, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5844 over 38 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1295. Those extra fees alone cost $0.4549, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-162.12% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -170.55%
-- Per-trade Sharpe-like ratio: -6.11
-- Biggest fall in value from finished trades: 58.6%
+- Expectancy (average result per trade): -$0.0154 (-161.76% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -170.17%
+- Per-trade Sharpe-like ratio: -6.12
+- Biggest fall in value from finished trades: 58.4%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (38 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-15 19:55 UTC. The bot has run 2945 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3306, win rate 0%
-  - no-chase-v1: 16 trades, net -$0.2551, win rate 0%
+  - baseline: 22 trades, net -$0.3299, win rate 0%
+  - no-chase-v1: 16 trades, net -$0.2545, win rate 0%
 
 ## Finished trades (newest first)
 - 16 of 41 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,7 +80,7 @@ Last run: 2026-12-15 19:55 UTC. The bot has run 2945 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.5235, leaving $252.78 locked in.
-- Each coin also needs a refundable deposit of about $0.1148 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1145 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -91,24 +91,25 @@ Last run: 2026-12-15 19:55 UTC. The bot has run 2945 times so far.
 ## Watch list
 4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
 - Optimus: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 29AWUECopbvpU9z42sWZYer6pVdfZjpEBAxPScy3j6BZ
-- G20: quality score 78.29/100. Why not bought yet: quality score 78.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3vNzx3vdtkvbPXDp7rj7BLhjFZnsop91wF7oKUm8eqNt
-- NEURON: quality score 76.4/100. Why not bought yet: quality score 76.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7Z5aDamBmaoaxzBwZJtBRYs2dxZRjoLGfx9iPfdJd5G6
-- Bobby: quality score 66.17/100. Why not bought yet: quality score 66.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - YhtksEQaFB7LGGFMqjJJ324UasNUDRyCSgKUdHtpump
+- NEURON: quality score 77.1/100. Why not bought yet: quality score 77.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7Z5aDamBmaoaxzBwZJtBRYs2dxZRjoLGfx9iPfdJd5G6
+- G20: quality score 72.16/100. Why not bought yet: quality score 72.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3vNzx3vdtkvbPXDp7rj7BLhjFZnsop91wF7oKUm8eqNt
+- Bobby: quality score 66.88/100. Why not bought yet: quality score 66.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - YhtksEQaFB7LGGFMqjJJ324UasNUDRyCSgKUdHtpump
 
-## What happened this run (run number 2945)
-- New coins found: 28
-- WATCHING G20: quality score 78.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Optimus: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 42% above 
-- WATCHING NEURON: quality score 76.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 50% abov
-- WATCHING Bobby: quality score 66.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+55.93
-- SKIPPED FOR NOW GEN: quality score 57.18/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Archive: quality score 61.03/100 is below the 65 needed to be watched
+## What happened this run (run number 2946)
+- New coins found: 36
+- WATCHING G20: quality score 72.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Optimus: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 49% above 
+- WATCHING NEURON: quality score 77.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 53% abov
+- WATCHING Bobby: quality score 66.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.50
+- SKIPPED FOR NOW GEN: quality score 57.15/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW LAMELO: too little trading in the last hour (volume): $195.64, the bot needs at least $2,000
 - SKIPPED FOR NOW sendone: too little money in the pool (liquidity): $3,829, the bot needs at least $8,000
 - SKIPPED FOR NOW Clanker: too little money in the pool (liquidity): $3,860, the bot needs at least $8,000
 - SKIPPED FOR NOW MERRY: too little trading in the last hour (volume): $207.61, the bot needs at least $2,000
 - SKIPPED FOR NOW whewsmall: too little money in the pool (liquidity): $3,597, the bot needs at least $8,000
-- REJECTED FOR GOOD Up: money in the pool (liquidity) is down 92% from its recent high
+- SKIPPED FOR NOW SOYBEAN: quality score 40.36/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TWOMPT: quality score 56.58/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Archive: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
