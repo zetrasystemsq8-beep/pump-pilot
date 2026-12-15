@@ -1,7 +1,8 @@
 import { summarise } from './portfolio.js';
 import { costsFor } from './config.js';
 import { glossaryLines } from './glossary.js';
-import { evaluate } from './evaluation.js';
+import { evaluate, suspectTrades } from './evaluation.js';
+import { isSuspectTrade } from './sanity.js';
 import { plainUsd as money, pct, cleanText, cleanSentence, dayKey, sum } from './util.js';
 
 const WARNING_LIMIT = 15;
@@ -37,9 +38,9 @@ export function reasonGroup(reason) {
   return GROUPS.find(([pattern]) => pattern.test(text))?.[1] ?? 'other reasons';
 }
 
-function ranked(state, summary) {
+function ranked(state, summary, config) {
   const all = [
-    ...state.positions.closed.map((p) => ({
+    ...state.positions.closed.filter((p) => !isSuspectTrade(p, config)).map((p) => ({
       symbol: p.symbol,
       returnPct: p.returnPct,
       // A coin that could not be sold was written off, not sold.
@@ -175,11 +176,25 @@ function inPlainWords(state, config, s, result) {
   return lines;
 }
 
+function suspectWarning(state, config, s) {
+  const bad = suspectTrades(state, config);
+  if (!bad.length) return [];
+  const fake = sum(bad, (x) => x.pnlUsd);
+  const names = bad.slice(0, 5).map((x) => `${cleanText(x.symbol, 16)} ${pct(x.returnPct)}`).join(', ');
+  return [
+    '',
+    '## WARNING: some profits look fake',
+    `- ${plural(bad.length, 'finished trade')} show gains that are impossible (${names}), worth ${money(fake)} on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".`,
+    `- Without them, the pretend money would be about ${money(s.equityUsd - fake)}. The big total above still includes them because the old history is never rewritten.`,
+    '- From now on the bot ignores impossible prices for coins it holds.',
+  ];
+}
+
 export function buildReport(state, config, { title = 'PumpPilot report', result = null } = {}) {
   const s = summarise(state, config);
   const p = state.portfolio;
   const t = p.totals;
-  const { best, worst } = ranked(state, s);
+  const { best, worst } = ranked(state, s, config);
   const reserve = Math.max(0, s.cashUsd - s.spendableCashUsd);
   const lines = [
     `# ${title}`,
@@ -187,6 +202,7 @@ export function buildReport(state, config, { title = 'PumpPilot report', result 
     '**PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.',
     `Cost setting: **${config.costProfile}**. ${costsFor(config).description}`,
     ...(p.lastRunAt ? [`Last run: ${new Date(p.lastRunAt).toISOString().slice(0, 16).replace('T', ' ')} UTC. The bot has run ${plural(p.cycle, 'time')} so far.`] : []),
+    ...suspectWarning(state, config, s),
     '',
     '## In plain words',
     ...inPlainWords(state, config, s, result),

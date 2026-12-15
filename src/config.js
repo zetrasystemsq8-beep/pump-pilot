@@ -97,6 +97,7 @@ const SCHEMA = {
   },
   recording: { enabled: bool, retainDays: int(1, 365) },
   tracking: { enabled: bool, retainDays: int(1, 365) },
+  sanity: { maxJumpFactor: n(1.5), maxGainFactor: n(2), maxMarketCapUsd: n(1000), maxMarketCapToLiquidity: n(2), suspectReturnPct: n(100) },
   evaluation: {
     minTrades: int(10, 100000), minLaterTrades: int(1, 100000), minProfitFactor: n(1),
     maxDrawdownPct: n(1, 100), outOfSampleFraction: n(0.1, 0.9),

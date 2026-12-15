@@ -3,6 +3,7 @@
 // a strategy proven until the evidence is strong enough.
 import { costsFor } from './config.js';
 import { sum } from './util.js';
+import { isSuspectTrade } from './sanity.js';
 
 const finite = (v) => typeof v === 'number' && Number.isFinite(v);
 const mean = (xs) => (xs.length ? sum(xs, (x) => x) / xs.length : null);
@@ -30,7 +31,7 @@ export function finishedTrades(state, config) {
     if (t.status === 'filled' && (t.side === 'buy' || t.side === 'sell')) fills.set(t.mint, (fills.get(t.mint) ?? 0) + 1);
   }
   return [...state.positions.closed]
-    .filter((p) => finite(p.realisedPnlUsd) && p.initialCostUsd > 0)
+    .filter((p) => finite(p.realisedPnlUsd) && p.initialCostUsd > 0 && !isSuspectTrade(p, config))
     .sort((a, b) => a.closedAt - b.closedAt)
     .map((p) => {
       const pnlUsd = p.realisedPnlUsd - (fills.get(p.mint) ?? 0) * extraPerTransaction;
@@ -39,6 +40,13 @@ export function finishedTrades(state, config) {
         pnlUsd, rawPnlUsd: p.realisedPnlUsd, returnPct: (pnlUsd / p.initialCostUsd) * 100,
       };
     });
+}
+
+/** Closed trades whose profit came from an impossible-looking price. They stay in the history but are not counted. */
+export function suspectTrades(state, config) {
+  return state.positions.closed
+    .filter((p) => finite(p.realisedPnlUsd) && isSuspectTrade(p, config))
+    .map((p) => ({ symbol: p.symbol, pnlUsd: p.realisedPnlUsd, returnPct: p.returnPct }));
 }
 
 /** The standard measures for a list of trades. Anything that cannot be worked out is null, never zero. */

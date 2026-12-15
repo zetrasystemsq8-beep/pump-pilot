@@ -10,7 +10,8 @@ import { simulateBuy, simulateSell } from './simulator.js';
 import {
   applyBuy, applySell, applyFailure, writeOff, updateEquity, checkInvariant, dayStats,
 } from './portfolio.js';
-import { isNum, usd, pct } from './util.js';
+import { isNum, usd, pct, cleanText } from './util.js';
+import { checkPrice } from './sanity.js';
 
 const HISTORY = 24;
 const MAX_FAILED_BUYS = 3;
@@ -139,8 +140,8 @@ export async function runCycle({ state, sources, config, now }) {
 
   // 4. Existing positions
   for (const position of [...positions.open]) {
-    const snapshot = data.get(position.mint);
-    if (!snapshot) {
+    const rawSnapshot = data.get(position.mint);
+    if (!rawSnapshot) {
       position.missedCycles += 1;
       if (position.missedCycles >= config.exit.staleAfterMissedCycles
         && now - position.lastSeenAt >= config.exit.writeOffAfterMissedHours * 3600000) {
@@ -156,6 +157,13 @@ export async function runCycle({ state, sources, config, now }) {
       continue;
     }
 
+    // Never believe an upward price that looks impossible; keep the last believable one.
+    const checked = checkPrice({ position, snapshot: rawSnapshot, config });
+    const snapshot = checked.snapshot;
+    if (checked.reason) {
+      position.suspectCycles = (position.suspectCycles ?? 0) + 1;
+      errors.push(`ignored an impossible-looking price for ${cleanText(position.symbol, 16)}: ${checked.reason}`);
+    } else position.suspectCycles = 0;
     position.missedCycles = 0;
     position.lastSeenAt = now;
     position.security = security.get(position.mint) ?? position.security;

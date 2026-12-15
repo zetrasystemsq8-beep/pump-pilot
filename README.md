@@ -338,3 +338,7 @@ Market data by GeckoTerminal and DexScreener. Security data by GoPlus.
 - New buys are tagged `no-chase-v1`, so the scorecard can show them separately from the older trades.
 - Calls to the safety-data service are spaced 1.5 seconds apart, fewer per run (8), and missing facts are asked for again after 10 minutes instead of 5.
 - The report calls a coin that could not be sold "written off" (not "sold"), and explains why the scorecard win rate can be lower than the win count.
+
+## Update 7: impossible-price guard
+- For coins it holds, the bot no longer believes an upward price that looks impossible (a jump of more than 20 times in one check, more than 1,000 times the buy price, a coin value over $2 billion, or a value far beyond the pool's money). It keeps the last believable price and prints a warning. Real drops are always believed.
+- Finished trades with a gain of 100,000% or more are treated as bad data: they are listed in a warning in the report and left out of the scorecard and "best coin". History is never edited. Settings are in `sanity`.
