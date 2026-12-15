@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 10:35 UTC. The bot has run 2833 times so far.
+Last run: 2026-12-15 10:40 UTC. The bot has run 2834 times so far.
 
 ## In plain words
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is **not holding any coins** right now.
 - 41 trades finished so far: **12 won, 29 lost**. Profit or loss locked in: $253.30.
-- This run found **24 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
-- The most common reasons for saying no: quality score too low (5); too little money in the pool (liquidity) (2); too little trading (volume) (1).
+- This run found **34 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 8 said no.
+- The most common reasons for saying no: quality score too low (5); too little trading (volume) (1); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 41 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -35,12 +35,12 @@ Last run: 2026-12-15 10:35 UTC. The bot has run 2833 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 41 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: $252.82 over 41 finished trades
-- The same trades before the extra fees a real wallet would pay: $253.30. Those extra fees alone cost $0.4844, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: $253.30. Those extra fees alone cost $0.4845, which is why trades this small could never work with real money.
 - Win rate: 7% (counted after the extra real-wallet fees, so it can be lower than the win count above)
-- Profit factor: 436.46 (profit made for every $1 lost; it must be well above 1)
+- Profit factor: 436.44 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $84.47. Average losing trade: -$0.0153
-- Expectancy (average result per trade): $6.17 (+53272.18% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -9533.86%
+- Expectancy (average result per trade): $6.17 (+53272.17% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -9533.87%
 - Per-trade Sharpe-like ratio: 0.26
 - Biggest fall in value from finished trades: 53.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-15 10:35 UTC. The bot has run 2833 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3277, win rate 0%
+  - baseline: 22 trades, net -$0.3278, win rate 0%
   - no-chase-v1: 19 trades, net $253.14, win rate 16%
 
 ## Finished trades (newest first)
@@ -84,26 +84,24 @@ Last run: 2026-12-15 10:35 UTC. The bot has run 2833 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- NOVA: quality score 82.09/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FQWxtqr2ovrPBsGEEC9nBwXCAhcgazuwM1o21X3wCNsT
-- BEAT: quality score 77.07/100. Why not bought yet: quality score 77.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 1439UtSAQU1dvPAmKsErGK4U2itZZDCarFy9uZyRNmCz
-- QOGE: quality score 69.6/100. Why not bought yet: quality score 69.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AmvBguSykuFuuZeiBhJUEQBgyKmNEu4qvox3Wh4rpump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- BEAT: quality score 77.36/100. Why not bought yet: quality score 77.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 1439UtSAQU1dvPAmKsErGK4U2itZZDCarFy9uZyRNmCz
+- Skydive: quality score 71.12/100. Why not bought yet: quality score 71.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - GNoD8M8CZuviaCPoMUNBVuWgLD9QJKJEvV7tYrjG6yTC
+- QOGE: quality score 69.93/100. Why not bought yet: quality score 69.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AmvBguSykuFuuZeiBhJUEQBgyKmNEu4qvox3Wh4rpump
 
-## What happened this run (run number 2833)
-- New coins found: 24
-- WATCHING NOVA: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+176.28%), so it is probably too late; price is already 230% above its lowest
-- WATCHING BEAT: quality score 77.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.91
-- WATCHING QOGE: quality score 69.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 2834)
+- New coins found: 34
+- WATCHING Skydive: quality score 71.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+21.31% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1124.19%), so it is probably too late;
+- WATCHING BEAT: quality score 77.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING QOGE: quality score 69.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW MCU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Skydive: quality score 62.65/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Coin: quality score 60.93/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ORDILINK: quality score 54.4/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ACT: quality score 49.25/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW FOMOCAT: too little money in the pool (liquidity): $6,084, the bot needs at least $8,000
+- SKIPPED FOR NOW Coin: quality score 63.37/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ORDILINK: quality score 56.47/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ACT: quality score 51.13/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW FOMOCAT: too little money in the pool (liquidity): $6,082, the bot needs at least $8,000
 - SKIPPED FOR NOW POOL: quality score 62.6/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 1B: too little money in the pool (liquidity): $3,796, the bot needs at least $8,000
-- REJECTED FOR GOOD STEVE: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD ChatGPT: the creator still holds 27.7% of all coins (limit 10%); 10 wallets hold 88.4% of all coins (limit 45%)
+- SKIPPED FOR NOW Pool: quality score 58.4/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD NOVA: 10 wallets hold 97.9% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
