@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 14:45 UTC. The bot has run 2882 times so far.
+Last run: 2026-12-15 14:50 UTC. The bot has run 2883 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-15 14:45 UTC. The bot has run 2882 times so far.
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is **not holding any coins** right now.
 - 41 trades finished so far: **12 won, 29 lost**. Profit or loss locked in: $253.30.
-- This run found **37 new coins** and made 10 decisions: 0 bought, 0 sold, 0 on the watch list, 10 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); quality score too low (1).
+- This run found **35 new coins** and made 9 decisions: 0 bought, 0 sold, 0 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (4); quality score too low (1).
 - **No problems** were reported this run.
 - **Too early to judge: 38 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -89,21 +89,20 @@ Last run: 2026-12-15 14:45 UTC. The bot has run 2882 times so far.
 - none
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
 - empty
 
-## What happened this run (run number 2882)
-- New coins found: 37
-- SKIPPED FOR NOW TWO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+## What happened this run (run number 2883)
+- New coins found: 35
 - SKIPPED FOR NOW INUX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW rugzilla: too little trading in the last hour (volume): $2.92, the bot needs at least $2,000
+- SKIPPED FOR NOW rugzilla: too little trading in the last hour (volume): $0.5543, the bot needs at least $2,000
 - SKIPPED FOR NOW Fox: too little money in the pool (liquidity): $6,494, the bot needs at least $8,000
 - SKIPPED FOR NOW $HAVOC: too little money in the pool (liquidity): $6,628, the bot needs at least $8,000
 - SKIPPED FOR NOW rugzilla: too little trading in the last hour (volume): $348.23, the bot needs at least $2,000
 - SKIPPED FOR NOW GETPAID: too little money in the pool (liquidity): $4,313, the bot needs at least $8,000
-- SKIPPED FOR NOW LUCI: quality score 62.66/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD SANTA: 10 wallets hold 90.2% of all coins (limit 45%)
-- REJECTED FOR GOOD Claude AI: money in the pool (liquidity) is down 90% from its recent high
+- SKIPPED FOR NOW LUCI: quality score 64.07/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW HALH: too little money in the pool (liquidity): $4,576, the bot needs at least $8,000
+- SKIPPED FOR NOW DOG: too little trading in the last hour (volume): $113.22, the bot needs at least $2,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
