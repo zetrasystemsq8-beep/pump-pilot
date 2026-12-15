@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 07:25 UTC. The bot has run 2795 times so far.
+Last run: 2026-12-15 07:30 UTC. The bot has run 2796 times so far.
 
 ## In plain words
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is **not holding any coins** right now.
 - 41 trades finished so far: **12 won, 29 lost**. Profit or loss locked in: $253.30.
-- This run found **36 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (2); money drained out of the pool (liquidity) (2); too few buyers (2).
+- This run found **31 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (4); too little trading (volume) (2); too few buyers (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 41 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -35,12 +35,12 @@ Last run: 2026-12-15 07:25 UTC. The bot has run 2795 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 41 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: $252.82 over 41 finished trades
-- The same trades before the extra fees a real wallet would pay: $253.30. Those extra fees alone cost $0.4813, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: $253.30. Those extra fees alone cost $0.4811, which is why trades this small could never work with real money.
 - Win rate: 7% (counted after the extra real-wallet fees, so it can be lower than the win count above)
-- Profit factor: 438.67 (profit made for every $1 lost; it must be well above 1)
+- Profit factor: 438.80 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $84.47. Average losing trade: -$0.0152
-- Expectancy (average result per trade): $6.17 (+53272.99% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -9533.04%
+- Expectancy (average result per trade): $6.17 (+53273.03% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -9532.99%
 - Per-trade Sharpe-like ratio: 0.26
 - Biggest fall in value from finished trades: 52.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-15 07:25 UTC. The bot has run 2795 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3261, win rate 0%
+  - baseline: 22 trades, net -$0.3260, win rate 0%
   - no-chase-v1: 19 trades, net $253.15, win rate 16%
 
 ## Finished trades (newest first)
@@ -84,26 +84,25 @@ Last run: 2026-12-15 07:25 UTC. The bot has run 2795 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- PHman: quality score 84.41/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - A9YaQPNdjmt3xBnqT3bQKhG1njV15JV1wnsWj8Faioem
-- ELON: quality score 70.11/100. Why not bought yet: quality score 70.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DuMVzmxozizBQWrhfMxvk6kF4RGwPipXGRPkWTk1krda
-- TENEO: quality score 67.34/100. Why not bought yet: quality score 67.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ECxG7jg45eKKout7M9ns2j8qJeJ6Bn5qYxadCCK5pump
-- LUCI: quality score 65.96/100. Why not bought yet: quality score 65.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2eHfQ8d69T2F7JxkiVdBKPJhNVKMjamcqXwXwQX18q48
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- PHman: quality score 84.12/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - A9YaQPNdjmt3xBnqT3bQKhG1njV15JV1wnsWj8Faioem
+- ELON: quality score 73.9/100. Why not bought yet: quality score 73.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DuMVzmxozizBQWrhfMxvk6kF4RGwPipXGRPkWTk1krda
+- TENEO: quality score 67.37/100. Why not bought yet: quality score 67.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ECxG7jg45eKKout7M9ns2j8qJeJ6Bn5qYxadCCK5pump
 
-## What happened this run (run number 2795)
-- New coins found: 36
-- WATCHING LUCI: quality score 65.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING PHman: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+83.52%), so it is probably too late; price is already 81% above its lowest r
-- WATCHING TENEO: quality score 67.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING ELON: quality score 70.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.23
+## What happened this run (run number 2796)
+- New coins found: 31
+- WATCHING PHman: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+95.33%), so it is probably too late; price is already 93% above its lowest r
+- WATCHING TENEO: quality score 67.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING ELON: quality score 73.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+38.15%
 - SKIPPED FOR NOW KOALA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW song: too little trading in the last hour (volume): $347.79, the bot needs at least $2,000
-- SKIPPED FOR NOW LUCI: quality score 60.52/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW song: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HOMELESS: too few different buyers in the last hour: 15, the bot needs at least 20
 - SKIPPED FOR NOW Higher: too few different buyers in the last hour: 14, the bot needs at least 20
-- REJECTED FOR GOOD Anthrobot: 10 wallets hold 76.6% of all coins (limit 45%)
-- REJECTED FOR GOOD monke: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD 比比安慕希: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW FROQ: quality score 51.29/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD LUCI: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD LUCI: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD QRL: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD FROQ: money in the pool (liquidity) is down 44% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
