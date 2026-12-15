@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 20:20 UTC. The bot has run 2950 times so far.
+Last run: 2026-12-15 20:25 UTC. The bot has run 2951 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-15 20:20 UTC. The bot has run 2950 times so far.
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is **not holding any coins** right now.
 - 41 trades finished so far: **12 won, 29 lost**. Profit or loss locked in: $253.30.
-- This run found **15 new coins** and made 7 decisions: 0 bought, 0 sold, 2 on the watch list, 5 said no.
-- The most common reasons for saying no: quality score too low (3); too little trading (volume) (2).
+- This run found **34 new coins** and made 9 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
+- The most common reasons for saying no: quality score too low (5); too little trading (volume) (2).
 - **No problems** were reported this run.
 - **Too early to judge: 38 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,13 +39,13 @@ Last run: 2026-12-15 20:20 UTC. The bot has run 2950 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 38 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5849 over 38 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1295. Those extra fees alone cost $0.4553, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5847 over 38 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1295. Those extra fees alone cost $0.4552, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0154
-- Expectancy (average result per trade): -$0.0154 (-161.89% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -170.31%
+- Expectancy (average result per trade): -$0.0154 (-161.84% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -170.25%
 - Per-trade Sharpe-like ratio: -6.12
 - Biggest fall in value from finished trades: 58.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-15 20:20 UTC. The bot has run 2950 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3301, win rate 0%
+  - baseline: 22 trades, net -$0.3300, win rate 0%
   - no-chase-v1: 16 trades, net -$0.2547, win rate 0%
 
 ## Finished trades (newest first)
@@ -90,18 +90,20 @@ Last run: 2026-12-15 20:20 UTC. The bot has run 2950 times so far.
 
 ## Watch list
 2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- Optimus: quality score 78.28/100. Why not bought yet: quality score 78.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 29AWUECopbvpU9z42sWZYer6pVdfZjpEBAxPScy3j6BZ
+- Optimus: quality score 78.34/100. Why not bought yet: quality score 78.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 29AWUECopbvpU9z42sWZYer6pVdfZjpEBAxPScy3j6BZ
 - G20: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3vNzx3vdtkvbPXDp7rj7BLhjFZnsop91wF7oKUm8eqNt
 
-## What happened this run (run number 2950)
-- New coins found: 15
+## What happened this run (run number 2951)
+- New coins found: 34
 - WATCHING G20: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Optimus: quality score 78.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- SKIPPED FOR NOW GEN: quality score 49.55/100 is below the 65 needed to be watched
+- WATCHING Optimus: quality score 78.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- SKIPPED FOR NOW GEN: quality score 55.56/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW MERRY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW TWOMPT: quality score 56.59/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TWOMPT: quality score 56.6/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW TURTLE: too little trading in the last hour (volume): $110.08, the bot needs at least $2,000
-- SKIPPED FOR NOW TWO: quality score 55.29/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TWO: quality score 57.87/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BROK: quality score 49.01/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW DMR: quality score 62.56/100 is below the 65 needed to be watched
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
