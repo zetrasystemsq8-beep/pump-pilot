@@ -2,13 +2,13 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 02:05 UTC. The bot has run 2731 times so far.
+Last run: 2026-12-15 02:10 UTC. The bot has run 2732 times so far.
 
 ## In plain words
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.45%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 38 trades finished so far: **11 won, 27 lost**. Profit or loss locked in: $253.33.
-- This run found **25 new coins** and made 14 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 2 on the watch list, 10 said no.
+- This run found **39 new coins** and made 16 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 4 on the watch list, 10 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (6); quality score too low (2); too little trading (volume) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 38 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -35,12 +35,12 @@ Last run: 2026-12-15 02:05 UTC. The bot has run 2731 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 38 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: $211.91 over 38 finished trades
-- The same trades before the extra fees a real wallet would pay: $212.37. Those extra fees alone cost $0.4573, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: $212.37. Those extra fees alone cost $0.4571, which is why trades this small could never work with real money.
 - Win rate: 5% (counted after the extra real-wallet fees, so it can be lower than the win count above)
-- Profit factor: 387.19 (profit made for every $1 lost; it must be well above 1)
+- Profit factor: 387.30 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $106.23. Average losing trade: -$0.0152
-- Expectancy (average result per trade): $5.58 (+47657.12% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -17932.98%
+- Expectancy (average result per trade): $5.58 (+47657.17% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -17932.93%
 - Per-trade Sharpe-like ratio: 0.23
 - Biggest fall in value from finished trades: 53.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-15 02:05 UTC. The bot has run 2731 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3281, win rate 0%
+  - baseline: 22 trades, net -$0.3280, win rate 0%
   - no-chase-v1: 16 trades, net $212.24, win rate 13%
 
 ## Finished trades (newest first)
@@ -85,25 +85,29 @@ Last run: 2026-12-15 02:05 UTC. The bot has run 2731 times so far.
 - SKYNET: price +976208.45% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 33.85/100 (selling is being retried) - 13vH16cMRE6sQ3vVpAUB8CJNi45YRDit29MKLPgxb3fK
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- HAMX: quality score 73.96/100. Why not bought yet: quality score 73.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump
-- USMS: quality score 72.31/100. Why not bought yet: quality score 72.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4cprqwq4VjGZpR8KZcxSFgMZGZw5X1hkSX41H6qiwGoS
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- YGGDRASIL: quality score 75.32/100. Why not bought yet: quality score 75.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5yuZKFLhYd2GpUcoNCgh7ZhzHFkfYVi9bzVyJKGfPx9T
+- QRL: quality score 74.49/100. Why not bought yet: quality score 74.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 67JRSD4Tutwyof2BWkPzjwcbMwgbSvzdzd49y9HyYHny
+- USMS: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4cprqwq4VjGZpR8KZcxSFgMZGZw5X1hkSX41H6qiwGoS
+- HAMX: quality score 72.04/100. Why not bought yet: quality score 72.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump
 
-## What happened this run (run number 2731)
-- New coins found: 25
+## What happened this run (run number 2732)
+- New coins found: 39
 - COULD NOT SELL (practice) WEIGHTS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) SKYNET: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING HAMX: quality score 73.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
-- WATCHING USMS: quality score 72.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING HAMX: quality score 72.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
+- WATCHING USMS: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING QRL: quality score 74.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.60
+- WATCHING YGGDRASIL: quality score 75.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.89
 - SKIPPED FOR NOW STENKS: too little money in the pool (liquidity): $3,870, the bot needs at least $8,000
 - SKIPPED FOR NOW DOOYET: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW klokokok: too little money in the pool (liquidity): $4,456, the bot needs at least $8,000
-- SKIPPED FOR NOW TRMP: too little money in the pool (liquidity): $3,842, the bot needs at least $8,000
-- SKIPPED FOR NOW $SLJK: too little money in the pool (liquidity): $3,769, the bot needs at least $8,000
-- SKIPPED FOR NOW HALH: too little money in the pool (liquidity): $4,118, the bot needs at least $8,000
-- SKIPPED FOR NOW QBTC: quality score 60.24/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW LUCKYDIN: too little money in the pool (liquidity): $4,575, the bot needs at least $8,000
-- SKIPPED FOR NOW BI: quality score 50.49/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TRMP: too little money in the pool (liquidity): $3,851, the bot needs at least $8,000
+- SKIPPED FOR NOW $SLJK: too little money in the pool (liquidity): $3,778, the bot needs at least $8,000
+- SKIPPED FOR NOW HALH: too little money in the pool (liquidity): $4,129, the bot needs at least $8,000
+- SKIPPED FOR NOW QBTC: quality score 62.32/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LUCKYDIN: too little money in the pool (liquidity): $4,589, the bot needs at least $8,000
+- SKIPPED FOR NOW BI: quality score 51.81/100 is below the 65 needed to be watched
 - REJECTED FOR GOOD X: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
