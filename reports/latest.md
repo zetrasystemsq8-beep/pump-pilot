@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 06:45 UTC. The bot has run 2787 times so far.
+Last run: 2026-12-15 06:50 UTC. The bot has run 2788 times so far.
 
 ## In plain words
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is **not holding any coins** right now.
 - 41 trades finished so far: **12 won, 29 lost**. Profit or loss locked in: $253.30.
-- This run found **21 new coins** and made 18 decisions: 0 bought, 0 sold, 3 on the watch list, 14 said no.
-- The most common reasons for saying no: quality score too low (5); too little trading (volume) (4); too little money in the pool (liquidity) (3).
+- This run found **34 new coins** and made 14 decisions: 0 bought, 0 sold, 4 on the watch list, 10 said no.
+- The most common reasons for saying no: quality score too low (4); too little trading (volume) (3); too little money in the pool (liquidity) (3).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 41 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -35,12 +35,12 @@ Last run: 2026-12-15 06:45 UTC. The bot has run 2787 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 41 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: $252.82 over 41 finished trades
-- The same trades before the extra fees a real wallet would pay: $253.30. Those extra fees alone cost $0.4782, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: $253.30. Those extra fees alone cost $0.4780, which is why trades this small could never work with real money.
 - Win rate: 7% (counted after the extra real-wallet fees, so it can be lower than the win count above)
-- Profit factor: 440.85 (profit made for every $1 lost; it must be well above 1)
+- Profit factor: 441.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $84.47. Average losing trade: -$0.0151
-- Expectancy (average result per trade): $6.17 (+53273.78% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -9532.24%
+- Expectancy (average result per trade): $6.17 (+53273.84% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -9532.17%
 - Per-trade Sharpe-like ratio: 0.26
 - Biggest fall in value from finished trades: 52.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-15 06:45 UTC. The bot has run 2787 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3245, win rate 0%
+  - baseline: 22 trades, net -$0.3244, win rate 0%
   - no-chase-v1: 19 trades, net $253.15, win rate 16%
 
 ## Finished trades (newest first)
@@ -75,7 +75,7 @@ Last run: 2026-12-15 06:45 UTC. The bot has run 2787 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.5235, leaving $252.78 locked in.
-- Each coin also needs a refundable deposit of about $0.1121 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1120 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -84,31 +84,28 @@ Last run: 2026-12-15 06:45 UTC. The bot has run 2787 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Jesus: quality score 76.82/100. Why not bought yet: quality score 76.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5n6MqHmSBhUDqfZRCByVtXvYwYUYCDUK9kEGuVXqMrVq
-- Anthrobot: quality score 74.55/100. Why not bought yet: quality score 74.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AMFhkrVsoHTYJJmVBDx3EaF2h4gB2P2aAYhDbj7c77kt
-- STEVE: quality score 67.28/100. Why not bought yet: quality score 67.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F6Zti4ayA1i2EJPbeQ2FzjcPzmXxawLNzyyXBhs5FwFx
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- Jesus: quality score 77.14/100. Why not bought yet: quality score 77.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5n6MqHmSBhUDqfZRCByVtXvYwYUYCDUK9kEGuVXqMrVq
+- Anthrobot: quality score 74.81/100. Why not bought yet: quality score 74.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AMFhkrVsoHTYJJmVBDx3EaF2h4gB2P2aAYhDbj7c77kt
+- Skydive: quality score 70.71/100. Why not bought yet: quality score 70.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - D1FgZJ2wgK7YpNEZFXrNhVzfFhWVNspWdHaou5BAVxY6
+- STEVE: quality score 67.26/100. Why not bought yet: quality score 67.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F6Zti4ayA1i2EJPbeQ2FzjcPzmXxawLNzyyXBhs5FwFx
 
-## What happened this run (run number 2787)
-- New coins found: 21
-- WRITTEN OFF SKYNET: money in the pool (liquidity) fell 100%, so the bot is getting out. It could not be sold, so it now counts as a total loss
-- WATCHING STEVE: quality score 67.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Anthrobot: quality score 74.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.86
-- WATCHING Jesus: quality score 76.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.31
-- SKIPPED FOR NOW GTFS: too little trading in the last hour (volume): $5.75, the bot needs at least $2,000
+## What happened this run (run number 2788)
+- New coins found: 34
+- WATCHING Skydive: quality score 70.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.05
+- WATCHING STEVE: quality score 67.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Anthrobot: quality score 74.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Jesus: quality score 77.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW UOX: too little trading in the last hour (volume): $18.97, the bot needs at least $2,000
 - SKIPPED FOR NOW USOV: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Skydive: quality score 62.39/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW LUCI: quality score 60.36/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Anthropic: too little money in the pool (liquidity): $6,017, the bot needs at least $8,000
-- SKIPPED FOR NOW KOALA: quality score 37.26/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $5,398, the bot needs at least $8,000
-- SKIPPED FOR NOW 모두아이: quality score 57.22/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QOGE: quality score 50.74/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LUCI: quality score 62.5/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Anthropic: too little money in the pool (liquidity): $6,011, the bot needs at least $8,000
+- SKIPPED FOR NOW KOALA: quality score 37.23/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $5,392, the bot needs at least $8,000
+- SKIPPED FOR NOW 모두아이: quality score 58.11/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QOGE: quality score 44.85/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW song: too little trading in the last hour (volume): $347.79, the bot needs at least $2,000
-- SKIPPED FOR NOW cayenne: too little money in the pool (liquidity): $5,646, the bot needs at least $8,000
-- REJECTED FOR GOOD STEVE: money in the pool (liquidity) is down 42% from its recent high
-- REJECTED FOR GOOD LUCI: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW cayenne: too little money in the pool (liquidity): $5,620, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
