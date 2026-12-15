@@ -2,14 +2,14 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-15 05:40 UTC. The bot has run 2774 times so far.
+Last run: 2026-12-15 05:45 UTC. The bot has run 2775 times so far.
 
 ## In plain words
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 39 trades finished so far: **11 won, 28 lost**. Profit or loss locked in: $253.32.
-- This run found **36 new coins** and made 15 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 5 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (4); quality score too low (3); too few buyers (1).
+- This run found **36 new coins** and made 17 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 9 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (5); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -35,12 +35,12 @@ Last run: 2026-12-15 05:40 UTC. The bot has run 2774 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: $211.90 over 39 finished trades
-- The same trades before the extra fees a real wallet would pay: $212.36. Those extra fees alone cost $0.4633, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: $212.36. Those extra fees alone cost $0.4630, which is why trades this small could never work with real money.
 - Win rate: 5% (counted after the extra real-wallet fees, so it can be lower than the win count above)
-- Profit factor: 380.46 (profit made for every $1 lost; it must be well above 1)
+- Profit factor: 380.63 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $106.23. Average losing trade: -$0.0151
-- Expectancy (average result per trade): $5.43 (+46432.39% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -17498.94%
+- Expectancy (average result per trade): $5.43 (+46432.46% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -17498.87%
 - Per-trade Sharpe-like ratio: 0.23
 - Biggest fall in value from finished trades: 52.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -52,7 +52,7 @@ Last run: 2026-12-15 05:40 UTC. The bot has run 2774 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3253, win rate 0%
+  - baseline: 22 trades, net -$0.3252, win rate 0%
   - no-chase-v1: 17 trades, net $212.23, win rate 12%
 
 ## Finished trades (newest first)
@@ -75,40 +75,46 @@ Last run: 2026-12-15 05:40 UTC. The bot has run 2774 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.5235, leaving $252.80 locked in.
-- Each coin also needs a refundable deposit of about $0.1125 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1124 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- WEIGHTS: price -18.27% since the buy, spent $0.0110, paper profit or loss -$0.0110, quality score 29.92/100 (selling is being retried) - Peem9hadExVGxLV3y7t2wsn5VK99mCKu5Kqg1fu2gxu
+- WEIGHTS: price -18.27% since the buy, spent $0.0110, paper profit or loss -$0.0110, quality score 29.91/100 (selling is being retried) - Peem9hadExVGxLV3y7t2wsn5VK99mCKu5Kqg1fu2gxu
 - SKYNET: price -59.97% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 33.85/100 (selling is being retried) - 13vH16cMRE6sQ3vVpAUB8CJNi45YRDit29MKLPgxb3fK
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- SKYNET: quality score 80.03/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DCUC8RfAjdj1VGo6uv1kiJn1XtozvQ6yP91q8okasTgu
-- HAMX: quality score 78.6/100. Why not bought yet: quality score 78.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - LjRTcrdvsPqaxWLRYcrktWDEFrJQb9rpmuhE6UJnDE1
-- IQ Cat: quality score 78.05/100. Why not bought yet: quality score 78.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HP1PEcdcyz845qUwgCAW5kjNzTFWWZeKY3fN4T87zZpx
-- Ben: quality score 73.38/100. Why not bought yet: quality score 73.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AVWfVugDVyDsJ39AKEpMwJonk7Mmcv8zA4Y6UoZcfaYM
-- BAIL: quality score 72.68/100. Why not bought yet: quality score 72.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9y4TcHQyHfenAW2DTuH9ijLyCbd22jMFvakQC4V5w6r5
+9 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
+- SKYNET: quality score 80/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DCUC8RfAjdj1VGo6uv1kiJn1XtozvQ6yP91q8okasTgu
+- IQ Cat: quality score 79.87/100. Why not bought yet: quality score 79.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HP1PEcdcyz845qUwgCAW5kjNzTFWWZeKY3fN4T87zZpx
+- HAMX: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - LjRTcrdvsPqaxWLRYcrktWDEFrJQb9rpmuhE6UJnDE1
+- BEAT: quality score 76.04/100. Why not bought yet: quality score 76.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 83EAnzqx9NqsEyxCDBxcgsgZnCpqU7Emswxt6SsgYvt3
+- Ben: quality score 74.27/100. Why not bought yet: quality score 74.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AVWfVugDVyDsJ39AKEpMwJonk7Mmcv8zA4Y6UoZcfaYM
+- LUCI: quality score 69.16/100. Why not bought yet: quality score 69.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 71hDUXqw7LuwmLUkuEJ16Vf5HMP54tr96S9zyHTZtpjM
+- assface: quality score 67/100. Why not bought yet: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4bdx3qVUFaekeqL8mQodoWxgNaVcKezUXAN6bN1aymFc
+- BAIL: quality score 65.61/100. Why not bought yet: quality score 65.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9y4TcHQyHfenAW2DTuH9ijLyCbd22jMFvakQC4V5w6r5
+- VEST: quality score 65.06/100. Why not bought yet: quality score 65.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 78pwnDxGJTMevYwDjV5SpxA4qxFJX68JKUe4XkFF31w
 
-## What happened this run (run number 2774)
+## What happened this run (run number 2775)
 - New coins found: 36
 - COULD NOT SELL (practice) WEIGHTS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) SKYNET: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING BAIL: quality score 72.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.80
-- WATCHING SKYNET: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+131.88%), so it is probably too late; price is already 129% above its lowest
-- WATCHING Ben: quality score 73.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.22
-- WATCHING HAMX: quality score 78.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING IQ Cat: quality score 78.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING BAIL: quality score 65.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING assface: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+66.73% i
+- WATCHING SKYNET: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+122.18%), so it is probably too late; price is already 125% above its lowest
+- WATCHING Ben: quality score 74.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING HAMX: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING IQ Cat: quality score 79.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.49
+- WATCHING VEST: quality score 65.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.92
+- WATCHING BEAT: quality score 76.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING LUCI: quality score 69.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+33.82
 - SKIPPED FOR NOW BEAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GTFS: too little trading in the last hour (volume): $19.36, the bot needs at least $2,000
 - SKIPPED FOR NOW CHAROC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW UOX: too little trading in the last hour (volume): $214.85, the bot needs at least $2,000
-- SKIPPED FOR NOW USOV: too few different buyers in the last hour: 11, the bot needs at least 20
-- SKIPPED FOR NOW Credibly: quality score 51.33/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW assface: quality score 62.03/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW VEST: quality score 64.4/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW UOX: too little trading in the last hour (volume): $16.94, the bot needs at least $2,000
+- SKIPPED FOR NOW USOV: too little trading in the last hour (volume): $41.54, the bot needs at least $2,000
+- SKIPPED FOR NOW Credibly: quality score 54.41/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
