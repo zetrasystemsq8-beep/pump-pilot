@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 17:50 UTC. The bot has run 3209 times so far.
+Last run: 2026-12-16 17:55 UTC. The bot has run 3210 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-16 17:50 UTC. The bot has run 3209 times so far.
 - Your pretend money is **$254.28**. You started with $1.00, so that is +25327.83%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 43 trades finished so far: **12 won, 31 lost**. Profit or loss locked in: $253.29.
-- This run found **33 new coins** and made 16 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 12 said no.
-- The most common reasons for saying no: too little trading (volume) (6); quality score too low (5); too little money in the pool (liquidity) (1).
+- This run found **38 new coins** and made 16 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 12 said no.
+- The most common reasons for saying no: too little trading (volume) (5); quality score too low (4); money drained out of the pool (liquidity) (2).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,15 +39,15 @@ Last run: 2026-12-16 17:50 UTC. The bot has run 3209 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5935 over 40 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4498, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5913 over 40 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4475, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0148
-- Expectancy (average result per trade): -$0.0148 (-155.15% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -162.91%
+- Expectancy (average result per trade): -$0.0148 (-154.55% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -162.29%
 - Per-trade Sharpe-like ratio: -6.19
-- Biggest fall in value from finished trades: 59.4%
+- Biggest fall in value from finished trades: 59.1%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (40 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-16 17:50 UTC. The bot has run 3209 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3181, win rate 0%
-  - no-chase-v1: 18 trades, net -$0.2754, win rate 0%
+  - baseline: 22 trades, net -$0.3169, win rate 0%
+  - no-chase-v1: 18 trades, net -$0.2744, win rate 0%
 
 ## Finished trades (newest first)
 - 17 of 43 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,38 +80,38 @@ Last run: 2026-12-16 17:50 UTC. The bot has run 3209 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.5456, leaving $252.74 locked in.
-- Each coin also needs a refundable deposit of about $0.1092 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1086 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- ORDILINK: price +1.50% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 21.32/100 (selling is being retried) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- ORDILINK: price +1.50% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 21.31/100 (selling is being retried) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- BROK: quality score 77.16/100. Why not bought yet: quality score 77.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4wgeCXvVpaf1EPHB6NDQH9oxofmiTZU97hPFYrLU3qtX
-- TENEO: quality score 73.6/100. Why not bought yet: quality score 73.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump
-- BROK: quality score 65.45/100. Why not bought yet: quality score 65.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HR9bxvwHyWKchfBs7r6qbUGoPqg765bAZKJ5RMzW8Nth
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- rock: quality score 75.68/100. Why not bought yet: quality score 75.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 58hccPWEcJy4A7eZHXhHSwpkpFnuuVNS83ebYhH2Ry7a
+- TENEO: quality score 73.57/100. Why not bought yet: quality score 73.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump
+- BROK: quality score 66/100. Why not bought yet: quality score 66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HR9bxvwHyWKchfBs7r6qbUGoPqg765bAZKJ5RMzW8Nth
 
-## What happened this run (run number 3209)
-- New coins found: 33
+## What happened this run (run number 3210)
+- New coins found: 38
 - COULD NOT SELL (practice) ORDILINK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING TENEO: quality score 73.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING BROK: quality score 65.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING BROK: quality score 77.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+63.57
-- SKIPPED FOR NOW BAIWAN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- WATCHING TENEO: quality score 73.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING BROK: quality score 66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+- WATCHING rock: quality score 75.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW INU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW TI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW gun: quality score 45.07/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW gun: quality score 45.29/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW MOSQ: too little trading in the last hour (volume): $98.71, the bot needs at least $2,000
 - SKIPPED FOR NOW $HAVOC: too little trading in the last hour (volume): $463.11, the bot needs at least $2,000
 - SKIPPED FOR NOW VCF: quality score 61.73/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Coca-Cola: quality score 51.82/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW AgenC: quality score 59.32/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW AgenC: quality score 59.98/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $1,018, the bot needs at least $2,000
 - SKIPPED FOR NOW BRG: too little money in the pool (liquidity): $5,823, the bot needs at least $8,000
-- SKIPPED FOR NOW SBC: quality score 62.18/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SBC: quality score 63.78/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Coca-Cola: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD BROK: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
