@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 18:20 UTC. The bot has run 3216 times so far.
+Last run: 2026-12-16 18:25 UTC. The bot has run 3217 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-16 18:20 UTC. The bot has run 3216 times so far.
 - Your pretend money is **$254.28**. You started with $1.00, so that is +25327.83%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 43 trades finished so far: **12 won, 31 lost**. Profit or loss locked in: $253.29.
-- This run found **26 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 10 said no.
-- The most common reasons for saying no: too little trading (volume) (6); money drained out of the pool (liquidity) (2); quality score too low (1).
+- This run found **33 new coins** and made 11 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (6); quality score too low (1); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,13 +39,13 @@ Last run: 2026-12-16 18:20 UTC. The bot has run 3216 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5905 over 40 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4468, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5907 over 40 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4470, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0148
-- Expectancy (average result per trade): -$0.0148 (-154.35% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -162.08%
+- Expectancy (average result per trade): -$0.0148 (-154.41% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -162.14%
 - Per-trade Sharpe-like ratio: -6.19
 - Biggest fall in value from finished trades: 59.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,8 +57,8 @@ Last run: 2026-12-16 18:20 UTC. The bot has run 3216 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3165, win rate 0%
-  - no-chase-v1: 18 trades, net -$0.2740, win rate 0%
+  - baseline: 22 trades, net -$0.3166, win rate 0%
+  - no-chase-v1: 18 trades, net -$0.2741, win rate 0%
 
 ## Finished trades (newest first)
 - 17 of 43 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -86,28 +86,25 @@ Last run: 2026-12-16 18:20 UTC. The bot has run 3216 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- ORDILINK: price +1.50% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 21.26/100 (selling is being retried) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- ORDILINK: price +1.50% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 21.25/100 (selling is being retried) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- BROK: quality score 76.62/100. Why not bought yet: quality score 76.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ANXnhTY9QQ6NQgxmFexJMRVMYCp9eouLnhMwU4YocWof
-- TENEO: quality score 74.69/100. Why not bought yet: quality score 74.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- TENEO: quality score 74.84/100. Why not bought yet: quality score 74.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump
 
-## What happened this run (run number 3216)
-- New coins found: 26
+## What happened this run (run number 3217)
+- New coins found: 33
 - COULD NOT SELL (practice) ORDILINK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING TENEO: quality score 74.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING BROK: quality score 76.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.06
-- SKIPPED FOR NOW gun: quality score 54.9/100 is below the 65 needed to be watched
+- WATCHING TENEO: quality score 74.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 41% abo
+- SKIPPED FOR NOW gun: quality score 61.76/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW MOSQ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $HAVOC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW VCF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $1,018, the bot needs at least $2,000
-- SKIPPED FOR NOW BRG: too little money in the pool (liquidity): $6,233, the bot needs at least $8,000
+- SKIPPED FOR NOW BRG: too little money in the pool (liquidity): $6,207, the bot needs at least $8,000
 - SKIPPED FOR NOW sparky: too little trading in the last hour (volume): $99.18, the bot needs at least $2,000
 - SKIPPED FOR NOW DEGENCLU: too little trading in the last hour (volume): $451.14, the bot needs at least $2,000
-- REJECTED FOR GOOD BABYROOSTER: money in the pool (liquidity) is down 36% from its recent high
-- REJECTED FOR GOOD SATS: money in the pool (liquidity) is down 51% from its recent high
+- REJECTED FOR GOOD BROK: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for ORDILINK: 1,012 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
