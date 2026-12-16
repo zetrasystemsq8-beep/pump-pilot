@@ -2,19 +2,19 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 15:25 UTC. The bot has run 3180 times so far.
+Last run: 2026-12-16 15:30 UTC. The bot has run 3181 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.8549. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.8550. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
 - Your pretend money is **$254.29**. You started with $1.00, so that is +25328.58%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 43 trades finished so far: **12 won, 31 lost**. Profit or loss locked in: $253.29.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 8 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (3); quality score too low (3); too little trading (volume) (1).
+- This run found **18 new coins** and made 10 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
+- The most common reasons for saying no: quality score too low (3); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -24,11 +24,11 @@ Last run: 2026-12-16 15:25 UTC. The bot has run 3180 times so far.
 - Cash: $254.28. The bot may spend $127.61 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 43.
 - Books check: start $1.00 plus locked-in result $253.29 should equal cash $254.28 plus $0.0085 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0080 at today's prices, about $0.0075 after the cost of selling.
+- Value of the coins held: $0.0081 at today's prices, about $0.0075 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $253.29
-- Profit or loss only on paper (coins not sold yet): -$0.0011. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0010. This is not real profit until the coin is sold.
 - Costs paid so far: $13.64 (platform fees $3.22, network fees $0.0273, price slippage $10.40)
 - Trades won / lost: 12 / 31 (28% won)
 - Average result per finished trade: +50909.88%
@@ -39,13 +39,13 @@ Last run: 2026-12-16 15:25 UTC. The bot has run 3180 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5998 over 40 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4561, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5997 over 40 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4559, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0150
-- Expectancy (average result per trade): -$0.0150 (-156.82% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -164.67%
+- Expectancy (average result per trade): -$0.0150 (-156.79% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -164.64%
 - Per-trade Sharpe-like ratio: -6.19
 - Biggest fall in value from finished trades: 60.0%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-16 15:25 UTC. The bot has run 3180 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3215, win rate 0%
+  - baseline: 22 trades, net -$0.3214, win rate 0%
   - no-chase-v1: 18 trades, net -$0.2783, win rate 0%
 
 ## Finished trades (newest first)
@@ -86,30 +86,26 @@ Last run: 2026-12-16 15:25 UTC. The bot has run 3180 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- ORDILINK: price +0.17% since the buy, spent $0.0085, paper profit or loss -$0.0011, quality score 91.32/100 - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- ORDILINK: price +0.83% since the buy, spent $0.0085, paper profit or loss -$0.0010, quality score 91.28/100 - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
 - Pretti: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 63zjPxv93dpqjZHDhznaz1Ks7PKrEPUMsnC31P16XGPD
-- ANSEM: quality score 80.67/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - AoWZYAE5m49UCQdxBAxxwQDFcFnASa3uemKQUYTWXgTZ
-- Achi: quality score 74.99/100. Why not bought yet: quality score 74.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BC3wgmGUCqGNwS9Z9MvCkCtQNErE3zKiamq5W85syk1f
+- Achi: quality score 76.26/100. Why not bought yet: quality score 76.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BC3wgmGUCqGNwS9Z9MvCkCtQNErE3zKiamq5W85syk1f
 - G20: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8ZjW55JyMvJGRMEzHGZrknfWVJK387RGbbCPdUqCBN6
 
-## What happened this run (run number 3180)
-- New coins found: 36
-- HOLDING ORDILINK: keeping it: +0.17% since the buy, quality score 91.32/100
-- WATCHING Achi: quality score 74.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING G20: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 41% above 
-- WATCHING ANSEM: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+233.40%), so it is probably too late; price is already 220% above its lowest
-- WATCHING Pretti: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 3181)
+- New coins found: 18
+- HOLDING ORDILINK: keeping it: +0.83% since the buy, quality score 91.28/100
+- WATCHING Achi: quality score 76.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING G20: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 42% above 
+- WATCHING Pretti: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 44% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW AGGIE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW AgenC: quality score 62.39/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QBTC: quality score 58.81/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW AgenC: quality score 62.72/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD BROK: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD TROIKA: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD GME: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD GROTLINGS: 10 wallets hold 55.7% of all coins (limit 45%)
+- SKIPPED FOR NOW AgenC: quality score 63.31/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QBTC: quality score 60.06/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW AgenC: quality score 63.97/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD ANSEM: money in the pool (liquidity) is down 39% from its recent high
+- REJECTED FOR GOOD GTA6 Coin: 10 wallets hold 100.0% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
