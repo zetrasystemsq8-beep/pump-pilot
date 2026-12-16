@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 13:55 UTC. The bot has run 3162 times so far.
+Last run: 2026-12-16 14:00 UTC. The bot has run 3163 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-16 13:55 UTC. The bot has run 3162 times so far.
 - Your pretend money is **$254.29**. You started with $1.00, so that is +25328.69%.
 - The bot is **not holding any coins** right now.
 - 43 trades finished so far: **12 won, 31 lost**. Profit or loss locked in: $253.29.
-- This run found **24 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
-- The most common reasons for saying no: quality score too low (3); too few buyers (1); too little trading (volume) (1).
-- **No problems** were reported this run.
+- This run found **35 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
+- The most common reasons for saying no: quality score too low (3); too little trading (volume) (2); too few buyers (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -39,15 +39,15 @@ Last run: 2026-12-16 13:55 UTC. The bot has run 3162 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.6066 over 40 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4629, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.6064 over 40 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4627, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0152
-- Expectancy (average result per trade): -$0.0152 (-158.63% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -166.59%
+- Expectancy (average result per trade): -$0.0152 (-158.58% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -166.53%
 - Per-trade Sharpe-like ratio: -6.18
-- Biggest fall in value from finished trades: 60.7%
+- Biggest fall in value from finished trades: 60.6%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (40 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-16 13:55 UTC. The bot has run 3162 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3251, win rate 0%
-  - no-chase-v1: 18 trades, net -$0.2815, win rate 0%
+  - baseline: 22 trades, net -$0.3250, win rate 0%
+  - no-chase-v1: 18 trades, net -$0.2814, win rate 0%
 
 ## Finished trades (newest first)
 - 17 of 43 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,7 +80,7 @@ Last run: 2026-12-16 13:55 UTC. The bot has run 3162 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.5401, leaving $252.75 locked in.
-- Each coin also needs a refundable deposit of about $0.1124 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1123 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,22 +89,25 @@ Last run: 2026-12-16 13:55 UTC. The bot has run 3162 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- ORDILINK: quality score 91.55/100. Why not bought yet: price is already 78% above its lowest recent level, so the bot does not chase it - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
-- AGGIE: quality score 66.09/100. Why not bought yet: quality score 66.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5P2FiwxtjT9a9phc3qqB1JcigHRbA6zjeNW815T4vJoV
-- AI: quality score 65.73/100. Why not bought yet: quality score 65.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - wEyBHEKTWYzMHz6G1iXMafXqkV2asAZuConTKCgRDhC
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- ORDILINK: quality score 91.57/100. Why not bought yet: price is already 86% above its lowest recent level, so the bot does not chase it - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- AGGIE: quality score 66.1/100. Why not bought yet: quality score 66.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5P2FiwxtjT9a9phc3qqB1JcigHRbA6zjeNW815T4vJoV
+- AI: quality score 65.89/100. Why not bought yet: quality score 65.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - wEyBHEKTWYzMHz6G1iXMafXqkV2asAZuConTKCgRDhC
 
-## What happened this run (run number 3162)
-- New coins found: 24
-- WATCHING ORDILINK: price is already 78% above its lowest recent level, so the bot does not chase it
-- WATCHING AGGIE: quality score 66.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING AI: quality score 65.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 3163)
+- New coins found: 35
+- WATCHING ORDILINK: price is already 86% above its lowest recent level, so the bot does not chase it
+- WATCHING AGGIE: quality score 66.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING AI: quality score 65.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW USQR: too few different buyers in the last hour: 15, the bot needs at least 20
 - SKIPPED FOR NOW 34%: too little trading in the last hour (volume): $334.89, the bot needs at least $2,000
-- SKIPPED FOR NOW AgenC: quality score 57.69/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Wif: quality score 59.76/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW FOLIO: quality score 50.43/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD BROK: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW AgenC: quality score 59.36/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Wif: quality score 58.44/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW FOLIO: quality score 45.98/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ARCH: too little trading in the last hour (volume): $424.49, the bot needs at least $2,000
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
