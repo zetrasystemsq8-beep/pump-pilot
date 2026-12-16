@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 11:10 UTC. The bot has run 3129 times so far.
+Last run: 2026-12-16 11:15 UTC. The bot has run 3130 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-16 11:10 UTC. The bot has run 3129 times so far.
 - Your pretend money is **$254.29**. You started with $1.00, so that is +25329.13%.
 - The bot is **not holding any coins** right now.
 - 42 trades finished so far: **12 won, 30 lost**. Profit or loss locked in: $253.29.
-- This run found **24 new coins** and made 13 decisions: 0 bought, 0 sold, 7 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too few buyers (1); money drained out of the pool (liquidity) (1).
+- This run found **35 new coins** and made 14 decisions: 0 bought, 0 sold, 7 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too few buyers (1); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -90,29 +90,30 @@ Last run: 2026-12-16 11:10 UTC. The bot has run 3129 times so far.
 
 ## Watch list
 7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- QBTC: quality score 91.42/100. Why not bought yet: price is already 54% above its lowest recent level, so the bot does not chase it - 2qzXLFBtcZHy38JDgyoAbbb4DamrkZWjn1cB8oC4sq21
-- GEN: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4NhdxfxoSf2qRD5i5ELYPdameCyZJpDTCM4pEZy2Gq2W
-- ORDILINK: quality score 81.89/100. Why not bought yet: price is spiking (+11.37% in 5 minutes), and the bot does not chase sudden jumps - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- QBTC: quality score 91.49/100. Why not bought yet: price is already 41% above its lowest recent level, so the bot does not chase it - 2qzXLFBtcZHy38JDgyoAbbb4DamrkZWjn1cB8oC4sq21
+- ORDILINK: quality score 82/100. Why not bought yet: price already rose a lot in the last hour (+78.86%), so it is probably too late - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- GEN: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4NhdxfxoSf2qRD5i5ELYPdameCyZJpDTCM4pEZy2Gq2W
 - DMR: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3mEKhVkLtgUJhgR4T86KYd45KWETyodwVWLbhSAk7zuq
-- Achi: quality score 77.02/100. Why not bought yet: quality score 77.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BdYFDosNcEtJpgrcwkQKNUaoaKUD274rrbW7y6d4vJoA
-- CLANKER: quality score 74.98/100. Why not bought yet: quality score 74.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8FtAvv9bkGHcrLCCJEHWcbZQRyzdGyWMmCPPNibWYgbZ
-- dumsday: quality score 67.72/100. Why not bought yet: quality score 67.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7ETsHK99heMtRNg4pupgVZyEV4NvV1a2aNtkaLbuc1sq
+- Achi: quality score 77.32/100. Why not bought yet: quality score 77.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BdYFDosNcEtJpgrcwkQKNUaoaKUD274rrbW7y6d4vJoA
+- CLANKER: quality score 75.66/100. Why not bought yet: quality score 75.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8FtAvv9bkGHcrLCCJEHWcbZQRyzdGyWMmCPPNibWYgbZ
+- dumsday: quality score 67.99/100. Why not bought yet: quality score 67.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7ETsHK99heMtRNg4pupgVZyEV4NvV1a2aNtkaLbuc1sq
 
-## What happened this run (run number 3129)
-- New coins found: 24
-- WATCHING QBTC: price is already 54% above its lowest recent level, so the bot does not chase it
-- WATCHING ORDILINK: price is spiking (+11.37% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+103.09%), so it is probably too late; price is already 319% above its lowest recent level, so the bot does not chase it
-- WATCHING Achi: quality score 77.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING GEN: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 93% above its lowest recent level, so the bot does not chase it
-- WATCHING dumsday: quality score 67.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.50
-- WATCHING DMR: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.73% i
-- WATCHING CLANKER: quality score 74.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.67
+## What happened this run (run number 3130)
+- New coins found: 35
+- WATCHING QBTC: price is already 41% above its lowest recent level, so the bot does not chase it
+- WATCHING ORDILINK: price already rose a lot in the last hour (+78.86%), so it is probably too late; price is already 255% above its lowest recent level, so the bot does not chase it
+- WATCHING Achi: quality score 77.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING GEN: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 96% above 
+- WATCHING dumsday: quality score 67.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 186% ab
+- WATCHING DMR: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.81% i
+- WATCHING CLANKER: quality score 75.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW SCATZ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BootyXmas: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NOAF: too few different buyers in the last hour: 19, the bot needs at least 20
 - SKIPPED FOR NOW MADPAN: too little trading in the last hour (volume): $633.69, the bot needs at least $2,000
-- SKIPPED FOR NOW COLOSSUS: quality score 40.97/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Freefall: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW COLOSSUS: quality score 49.75/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW wApe: too little money in the pool (liquidity): $5,874, the bot needs at least $8,000
+- REJECTED FOR GOOD Joker: the creator still holds 25.5% of all coins (limit 10%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
