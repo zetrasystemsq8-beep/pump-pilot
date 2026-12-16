@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 06:25 UTC. The bot has run 3071 times so far.
+Last run: 2026-12-16 06:30 UTC. The bot has run 3072 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-16 06:25 UTC. The bot has run 3071 times so far.
 - Your pretend money is **$254.29**. You started with $1.00, so that is +25329.13%.
 - The bot is **not holding any coins** right now.
 - 42 trades finished so far: **12 won, 30 lost**. Profit or loss locked in: $253.29.
-- This run found **35 new coins** and made 13 decisions: 0 bought, 0 sold, 2 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (3); quality score too low (2).
+- This run found **32 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (2); quality score too low (2).
 - **No problems** were reported this run.
 - **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -89,25 +89,25 @@ Last run: 2026-12-16 06:25 UTC. The bot has run 3071 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- plague: quality score 78.81/100. Why not bought yet: quality score 78.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2pZoCbjfPuLD3thQdrLLbvNqW7KitWy9wTHgFJNGYhvC
-- AIHulud: quality score 74.48/100. Why not bought yet: quality score 74.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AJWTvbA7meQsugtu1vMNNrNTCN1buPppyZUg6Ws9u9YX
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- GALAXYCOIN: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 88N34qG2Wow46EigxzTzfvC1mUWA6TqjU3fSX8uTJLLR
+- plague: quality score 78.32/100. Why not bought yet: quality score 78.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2pZoCbjfPuLD3thQdrLLbvNqW7KitWy9wTHgFJNGYhvC
+- AIHulud: quality score 76.19/100. Why not bought yet: quality score 76.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AJWTvbA7meQsugtu1vMNNrNTCN1buPppyZUg6Ws9u9YX
 
-## What happened this run (run number 3071)
-- New coins found: 35
-- WATCHING AIHulud: quality score 74.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING plague: quality score 78.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+35.25
+## What happened this run (run number 3072)
+- New coins found: 32
+- WATCHING AIHulud: quality score 76.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.72
+- WATCHING plague: quality score 78.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.01
+- WATCHING GALAXYCOIN: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW MOONPEPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CDZT: too little money in the pool (liquidity): $5,292, the bot needs at least $8,000
 - SKIPPED FOR NOW YAPP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Float: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $MFRG: too little money in the pool (liquidity): $4,696, the bot needs at least $8,000
-- SKIPPED FOR NOW DI: quality score 57.16/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW DI: quality score 56.17/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW $AURA: too little trading in the last hour (volume): $365.26, the bot needs at least $2,000
-- SKIPPED FOR NOW BetOnBlak: too little money in the pool (liquidity): $4,621, the bot needs at least $8,000
 - SKIPPED FOR NOW ☠️: too little trading in the last hour (volume): $764.26, the bot needs at least $2,000
-- SKIPPED FOR NOW DAUNTLESS: quality score 60.76/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD WAVE: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW DAUNTLESS: quality score 64.82/100 is below the 65 needed to be watched
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
