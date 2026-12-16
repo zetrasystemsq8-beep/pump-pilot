@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 07:30 UTC. The bot has run 3084 times so far.
+Last run: 2026-12-16 07:30 UTC. The bot has run 3085 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-16 07:30 UTC. The bot has run 3084 times so far.
 - Your pretend money is **$254.29**. You started with $1.00, so that is +25329.13%.
 - The bot is **not holding any coins** right now.
 - 42 trades finished so far: **12 won, 30 lost**. Profit or loss locked in: $253.29.
-- This run found **29 new coins** and made 13 decisions: 0 bought, 0 sold, 5 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (3); money drained out of the pool (liquidity) (2).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **28 new coins** and made 11 decisions: 0 bought, 0 sold, 5 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (3).
+- **No problems** were reported this run.
 - **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -39,13 +39,13 @@ Last run: 2026-12-16 07:30 UTC. The bot has run 3084 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5937 over 39 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1393. Those extra fees alone cost $0.4544, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5938 over 39 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1393. Those extra fees alone cost $0.4545, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0152
-- Expectancy (average result per trade): -$0.0152 (-159.98% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -168.08%
+- Expectancy (average result per trade): -$0.0152 (-160.02% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -168.11%
 - Per-trade Sharpe-like ratio: -6.21
 - Biggest fall in value from finished trades: 59.4%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,8 +57,8 @@ Last run: 2026-12-16 07:30 UTC. The bot has run 3084 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3265, win rate 0%
-  - no-chase-v1: 17 trades, net -$0.2671, win rate 0%
+  - baseline: 22 trades, net -$0.3266, win rate 0%
+  - no-chase-v1: 17 trades, net -$0.2672, win rate 0%
 
 ## Finished trades (newest first)
 - 17 of 42 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -89,31 +89,26 @@ Last run: 2026-12-16 07:30 UTC. The bot has run 3084 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- DOOMSDAY: quality score 81.98/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CDbU57Z92Wmwqy2D48DWP2aWpnQ9XXCvUKLk2r3NwUnX
-- SONNY: quality score 81.65/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - EMqqxWB3AQwLS3L6yJ69g11R5vzV4RFanTcKAdGqwLtR
-- KEA: quality score 77.56/100. Why not bought yet: quality score 77.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Cg2FfpcjaFSgJjTrVFGNA9kmPifJ9GiscBd7gFbRmpp
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- DOOMSDAY: quality score 82.03/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CDbU57Z92Wmwqy2D48DWP2aWpnQ9XXCvUKLk2r3NwUnX
+- SONNY: quality score 81.63/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - EMqqxWB3AQwLS3L6yJ69g11R5vzV4RFanTcKAdGqwLtR
+- KEA: quality score 77.58/100. Why not bought yet: quality score 77.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Cg2FfpcjaFSgJjTrVFGNA9kmPifJ9GiscBd7gFbRmpp
 - AIHulud: quality score 74.74/100. Why not bought yet: quality score 74.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AJWTvbA7meQsugtu1vMNNrNTCN1buPppyZUg6Ws9u9YX
-- DI: quality score 65.11/100. Why not bought yet: quality score 65.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump
+- DI: quality score 65.2/100. Why not bought yet: quality score 65.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump
 
-## What happened this run (run number 3084)
-- New coins found: 29
-- WATCHING DI: quality score 65.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is already 136% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 3085)
+- New coins found: 28
+- WATCHING DI: quality score 65.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is already 137% above its lowest recent level, so the bot does not chase it
 - WATCHING AIHulud: quality score 74.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING SONNY: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+193.85%), so it is probably too late; price is already 273% above its lowest
-- WATCHING DOOMSDAY: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+180.64%), so it is probably too late; price is already 248% above its lowest
-- WATCHING KEA: quality score 77.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING SONNY: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+194.81%), so it is probably too late; price is already 278% above its lowest
+- WATCHING DOOMSDAY: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+178.99%), so it is probably too late; price is already 256% above its lowest
+- WATCHING KEA: quality score 77.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW MOONPEPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $AURA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW COLOSSUS: quality score 47.8/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW Lone: too little trading in the last hour (volume): $1,030, the bot needs at least $2,000
-- SKIPPED FOR NOW QBTC: quality score 64.41/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QBTC: quality score 64.35/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW GAMEJAM: quality score 53.24/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD kEEPit: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD YAPP: money in the pool (liquidity) is down 52% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
