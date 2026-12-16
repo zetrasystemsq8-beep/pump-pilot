@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 09:35 UTC. The bot has run 3110 times so far.
+Last run: 2026-12-16 09:40 UTC. The bot has run 3111 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-16 09:35 UTC. The bot has run 3110 times so far.
 - Your pretend money is **$254.29**. You started with $1.00, so that is +25329.13%.
 - The bot is **not holding any coins** right now.
 - 42 trades finished so far: **12 won, 30 lost**. Profit or loss locked in: $253.29.
-- This run found **39 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
+- This run found **31 new coins** and made 11 decisions: 0 bought, 0 sold, 5 on the watch list, 6 said no.
 - The most common reasons for saying no: too little trading (volume) (4); quality score too low (1); money drained out of the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -39,13 +39,13 @@ Last run: 2026-12-16 09:35 UTC. The bot has run 3110 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5926 over 39 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1393. Those extra fees alone cost $0.4533, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5928 over 39 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1393. Those extra fees alone cost $0.4535, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0152
-- Expectancy (average result per trade): -$0.0152 (-159.70% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -167.78%
+- Expectancy (average result per trade): -$0.0152 (-159.74% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -167.81%
 - Per-trade Sharpe-like ratio: -6.21
 - Biggest fall in value from finished trades: 59.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-16 09:35 UTC. The bot has run 3110 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3259, win rate 0%
+  - baseline: 22 trades, net -$0.3260, win rate 0%
   - no-chase-v1: 17 trades, net -$0.2667, win rate 0%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-16 09:35 UTC. The bot has run 3110 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.5291, leaving $252.76 locked in.
-- Each coin also needs a refundable deposit of about $0.1127 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1128 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,28 +89,26 @@ Last run: 2026-12-16 09:35 UTC. The bot has run 3110 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- QBTC: quality score 89.29/100. Why not bought yet: price is spiking (+10.57% in 5 minutes), and the bot does not chase sudden jumps - 2qzXLFBtcZHy38JDgyoAbbb4DamrkZWjn1cB8oC4sq21
-- KEA: quality score 83.96/100. Why not bought yet: price is falling right now (-9.77% in the last 5 minutes) - Cg2FfpcjaFSgJjTrVFGNA9kmPifJ9GiscBd7gFbRmpp
-- Calla: quality score 78.08/100. Why not bought yet: quality score 78.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Em1XnAxCuuAh1VhsAuywdMarML2s17ig1MHMdma6Ra5
-- Albert: quality score 73.91/100. Why not bought yet: quality score 73.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fffa5TcBYCU6it8nm4ymfjhoZHyV6e8CqmezFjARZs2B
-- DMR: quality score 73.09/100. Why not bought yet: quality score 73.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9FpsLueeshiEhABueCDoGPy9LFPpm8gAwzPKBFw1Wthg
-- ORDILINK: quality score 65.43/100. Why not bought yet: quality score 65.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- QBTC: quality score 89.53/100. Why not bought yet: price already rose a lot in the last hour (+65.10%), so it is probably too late - 2qzXLFBtcZHy38JDgyoAbbb4DamrkZWjn1cB8oC4sq21
+- KEA: quality score 83.24/100. Why not bought yet: price is falling right now (-7.01% in the last 5 minutes) - Cg2FfpcjaFSgJjTrVFGNA9kmPifJ9GiscBd7gFbRmpp
+- Albert: quality score 74.46/100. Why not bought yet: quality score 74.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fffa5TcBYCU6it8nm4ymfjhoZHyV6e8CqmezFjARZs2B
+- DMR: quality score 74.06/100. Why not bought yet: quality score 74.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9FpsLueeshiEhABueCDoGPy9LFPpm8gAwzPKBFw1Wthg
+- ORDILINK: quality score 65.57/100. Why not bought yet: quality score 65.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
 
-## What happened this run (run number 3110)
-- New coins found: 39
-- WATCHING KEA: price is falling right now (-9.77% in the last 5 minutes); price has been weak over the last hour (-41.09%)
-- WATCHING QBTC: price is spiking (+10.57% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+74.83%), so it is probably too late; price is already 403% above its lowest recent level, so the bot does not chase it
-- WATCHING ORDILINK: quality score 65.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Albert: quality score 73.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.54
-- WATCHING Calla: quality score 78.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING DMR: quality score 73.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.30
+## What happened this run (run number 3111)
+- New coins found: 31
+- WATCHING KEA: price is falling right now (-7.01% in the last 5 minutes); price has been weak over the last hour (-44.96%)
+- WATCHING QBTC: price already rose a lot in the last hour (+65.10%), so it is probably too late; price is already 368% above its lowest recent level, so the bot does not chase it
+- WATCHING ORDILINK: quality score 65.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Albert: quality score 74.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.92
+- WATCHING DMR: quality score 74.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.53
 - SKIPPED FOR NOW AIHulud: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DOOMSDAY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NOBODY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $HEEHEE$: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Achi: quality score 52.83/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD 恩皮西: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW Achi: quality score 54.76/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Calla: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
