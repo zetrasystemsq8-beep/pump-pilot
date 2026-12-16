@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 18:05 UTC. The bot has run 3212 times so far.
+Last run: 2026-12-16 18:10 UTC. The bot has run 3213 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-16 18:05 UTC. The bot has run 3212 times so far.
 - Your pretend money is **$254.28**. You started with $1.00, so that is +25327.83%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 43 trades finished so far: **12 won, 31 lost**. Profit or loss locked in: $253.29.
-- This run found **32 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 12 said no.
-- The most common reasons for saying no: too little trading (volume) (4); quality score too low (4); money drained out of the pool (liquidity) (3).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **29 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (5); quality score too low (3); money drained out of the pool (liquidity) (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -86,31 +86,30 @@ Last run: 2026-12-16 18:05 UTC. The bot has run 3212 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- ORDILINK: price +1.50% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 21.29/100 (selling is being retried) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- ORDILINK: price +1.50% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 21.28/100 (selling is being retried) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- TENEO: quality score 74.18/100. Why not bought yet: quality score 74.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- BROK: quality score 75.2/100. Why not bought yet: quality score 75.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ANXnhTY9QQ6NQgxmFexJMRVMYCp9eouLnhMwU4YocWof
+- TENEO: quality score 74.12/100. Why not bought yet: quality score 74.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump
 
-## What happened this run (run number 3212)
-- New coins found: 32
+## What happened this run (run number 3213)
+- New coins found: 29
 - COULD NOT SELL (practice) ORDILINK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING TENEO: quality score 74.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING TENEO: quality score 74.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING BROK: quality score 75.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW TI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW gun: quality score 47.9/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW gun: quality score 48.16/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW MOSQ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $HAVOC: too little trading in the last hour (volume): $463.11, the bot needs at least $2,000
-- SKIPPED FOR NOW VCF: quality score 61.66/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW AgenC: quality score 61.35/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW VCF: quality score 61.67/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $1,018, the bot needs at least $2,000
-- SKIPPED FOR NOW BRG: too little money in the pool (liquidity): $6,248, the bot needs at least $8,000
-- SKIPPED FOR NOW Earth: quality score 49.66/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD BROK: money in the pool (liquidity) is down 40% from its recent high
-- REJECTED FOR GOOD SBC: money in the pool (liquidity) is down 92% from its recent high
-- REJECTED FOR GOOD rock: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW BRG: too little money in the pool (liquidity): $6,252, the bot needs at least $8,000
+- SKIPPED FOR NOW Earth: quality score 50.85/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW sparky: too little trading in the last hour (volume): $99.18, the bot needs at least $2,000
+- REJECTED FOR GOOD AgenC: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for ORDILINK: 1,012 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 
 ## Words explained
