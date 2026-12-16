@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 16:30 UTC. The bot has run 3193 times so far.
+Last run: 2026-12-16 16:35 UTC. The bot has run 3194 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-16 16:30 UTC. The bot has run 3193 times so far.
 - Your pretend money is **$254.29**. You started with $1.00, so that is +25328.58%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 43 trades finished so far: **12 won, 31 lost**. Profit or loss locked in: $253.29.
-- This run found **18 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
-- The most common reasons for saying no: quality score too low (6); too little trading (volume) (3).
+- This run found **38 new coins** and made 14 decisions: 0 bought, 0 sold, 4 on the watch list, 9 said no.
+- The most common reasons for saying no: quality score too low (4); too little trading (volume) (3); money drained out of the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -28,7 +28,7 @@ Last run: 2026-12-16 16:30 UTC. The bot has run 3193 times so far.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $253.29
-- Profit or loss only on paper (coins not sold yet): -$0.0011. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0010. This is not real profit until the coin is sold.
 - Costs paid so far: $13.64 (platform fees $3.22, network fees $0.0273, price slippage $10.40)
 - Trades won / lost: 12 / 31 (28% won)
 - Average result per finished trade: +50909.88%
@@ -44,8 +44,8 @@ Last run: 2026-12-16 16:30 UTC. The bot has run 3193 times so far.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0148
-- Expectancy (average result per trade): -$0.0148 (-155.05% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -162.81%
+- Expectancy (average result per trade): -$0.0148 (-155.04% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -162.80%
 - Per-trade Sharpe-like ratio: -6.19
 - Biggest fall in value from finished trades: 59.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -86,29 +86,31 @@ Last run: 2026-12-16 16:30 UTC. The bot has run 3193 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- ORDILINK: price +0.03% since the buy, spent $0.0085, paper profit or loss -$0.0011, quality score 88.26/100 - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- ORDILINK: price +0.48% since the buy, spent $0.0085, paper profit or loss -$0.0010, quality score 88.42/100 - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Achi: quality score 84.65/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - BC3wgmGUCqGNwS9Z9MvCkCtQNErE3zKiamq5W85syk1f
-- NEX Ai: quality score 80.2/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - H9PTD5e2Fy3VBekCRtSv2MECq55kvKKbYjmGp245Y9DV
-- TENEO: quality score 69.33/100. Why not bought yet: quality score 69.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- Achi: quality score 84.81/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - BC3wgmGUCqGNwS9Z9MvCkCtQNErE3zKiamq5W85syk1f
+- NEX Ai: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - H9PTD5e2Fy3VBekCRtSv2MECq55kvKKbYjmGp245Y9DV
+- AGEN/V2: quality score 71.09/100. Why not bought yet: quality score 71.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2ijdeQToUUgCD82LKs92fwj664v4owCCjrh2MpjX678D
+- TENEO: quality score 69.78/100. Why not bought yet: quality score 69.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump
 
-## What happened this run (run number 3193)
-- New coins found: 18
-- HOLDING ORDILINK: keeping it: +0.03% since the buy, quality score 88.26/100
-- WATCHING Achi: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+73.86%), so it is probably too late; price is already 346% above its lowest 
-- WATCHING NEX Ai: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.61% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING TENEO: quality score 69.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW AGGIE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW AgenC: quality score 61.82/100 is below the 65 needed to be watched
+## What happened this run (run number 3194)
+- New coins found: 38
+- HOLDING ORDILINK: keeping it: +0.48% since the buy, quality score 88.42/100
+- WATCHING Achi: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+67.57%), so it is probably too late; price is already 300% above its lowest 
+- WATCHING NEX Ai: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.85% i
+- WATCHING TENEO: quality score 69.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING AGEN/V2: quality score 71.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- SKIPPED FOR NOW AgenC: quality score 61.79/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW FOREIGNX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW EXIT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW BAIWAN: quality score 43.58/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW INU: quality score 47.23/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW fomo: quality score 64.14/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ORDYNALS: quality score 53.02/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW TI: quality score 40.36/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BAIWAN: quality score 43.53/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW INU: quality score 47.22/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TI: quality score 40.34/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MOSQ: too little trading in the last hour (volume): $25.50, the bot needs at least $2,000
+- REJECTED FOR GOOD fomo: money in the pool (liquidity) is down 94% from its recent high
+- REJECTED FOR GOOD ORDYNALS: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
