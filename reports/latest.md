@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 20:15 UTC. The bot has run 3239 times so far.
+Last run: 2026-12-16 20:20 UTC. The bot has run 3240 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-16 20:15 UTC. The bot has run 3239 times so far.
 - Your pretend money is **$254.28**. You started with $1.00, so that is +25327.83%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 43 trades finished so far: **12 won, 31 lost**. Profit or loss locked in: $253.29.
-- This run found **33 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 8 said no.
-- The most common reasons for saying no: quality score too low (3); too little money in the pool (liquidity) (2); too little trading (volume) (1).
+- This run found **24 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 0 on the watch list, 9 said no.
+- The most common reasons for saying no: quality score too low (3); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,13 +39,13 @@ Last run: 2026-12-16 20:15 UTC. The bot has run 3239 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5971 over 40 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4533, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5970 over 40 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4532, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0149
-- Expectancy (average result per trade): -$0.0149 (-156.09% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -163.91%
+- Expectancy (average result per trade): -$0.0149 (-156.07% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -163.88%
 - Per-trade Sharpe-like ratio: -6.19
 - Biggest fall in value from finished trades: 59.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -80,30 +80,30 @@ Last run: 2026-12-16 20:15 UTC. The bot has run 3239 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.5456, leaving $252.74 locked in.
-- Each coin also needs a refundable deposit of about $0.1101 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1100 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- ORDILINK: price +1.50% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 21.05/100 (selling is being retried) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- ORDILINK: price +1.50% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 21.04/100 (selling is being retried) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- ONE: quality score 82.88/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4CAr5NRHG2wr8EeAxR278uxVLps8cCNnevY1hmWuJ9FV
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- empty
 
-## What happened this run (run number 3239)
-- New coins found: 33
+## What happened this run (run number 3240)
+- New coins found: 24
 - COULD NOT SELL (practice) ORDILINK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING ONE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW DEGENCLU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW deg: quality score 64.46/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QUOTA: quality score 64.89/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW $HAVOC: too little money in the pool (liquidity): $7,675, the bot needs at least $8,000
-- SKIPPED FOR NOW Achi: quality score 54.82/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW TURTLE: too little money in the pool (liquidity): $7,238, the bot needs at least $8,000
-- SKIPPED FOR NOW $hmpd!: too few different buyers in the last hour: 16, the bot needs at least 20
-- REJECTED FOR GOOD CITEY: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW deg: quality score 62.35/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QUOTA: quality score 60.87/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW $HAVOC: too little money in the pool (liquidity): $7,659, the bot needs at least $8,000
+- SKIPPED FOR NOW Achi: quality score 56.94/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TURTLE: too little money in the pool (liquidity): $7,250, the bot needs at least $8,000
+- SKIPPED FOR NOW $hmpd!: too few different buyers in the last hour: 17, the bot needs at least 20
+- SKIPPED FOR NOW BRIAN: too little money in the pool (liquidity): $6,540, the bot needs at least $8,000
+- REJECTED FOR GOOD ONE: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD BOOPKINS: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for ORDILINK: 1,012 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
