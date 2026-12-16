@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 09:10 UTC. The bot has run 3105 times so far.
+Last run: 2026-12-16 09:15 UTC. The bot has run 3106 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-16 09:10 UTC. The bot has run 3105 times so far.
 - Your pretend money is **$254.29**. You started with $1.00, so that is +25329.13%.
 - The bot is **not holding any coins** right now.
 - 42 trades finished so far: **12 won, 30 lost**. Profit or loss locked in: $253.29.
-- This run found **33 new coins** and made 15 decisions: 0 bought, 0 sold, 7 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (2); too few buyers (1).
+- This run found **35 new coins** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (4); money drained out of the pool (liquidity) (3); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,13 +39,13 @@ Last run: 2026-12-16 09:10 UTC. The bot has run 3105 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5949 over 39 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1393. Those extra fees alone cost $0.4556, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5947 over 39 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1393. Those extra fees alone cost $0.4554, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: not enough data yet. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0153 (-160.32% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -168.43%
+- Average winning trade: not enough data yet. Average losing trade: -$0.0152
+- Expectancy (average result per trade): -$0.0152 (-160.26% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -168.37%
 - Per-trade Sharpe-like ratio: -6.20
 - Biggest fall in value from finished trades: 59.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,8 +57,8 @@ Last run: 2026-12-16 09:10 UTC. The bot has run 3105 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3272, win rate 0%
-  - no-chase-v1: 17 trades, net -$0.2677, win rate 0%
+  - baseline: 22 trades, net -$0.3271, win rate 0%
+  - no-chase-v1: 17 trades, net -$0.2676, win rate 0%
 
 ## Finished trades (newest first)
 - 17 of 42 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -89,32 +89,27 @@ Last run: 2026-12-16 09:10 UTC. The bot has run 3105 times so far.
 - none
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- QBTC: quality score 83.21/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 2qzXLFBtcZHy38JDgyoAbbb4DamrkZWjn1cB8oC4sq21
-- BROK: quality score 81.77/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4VpqWdNsfZMqCXrZbuH7Qv8LfqqWFZFdru6pfBFtgiZJ
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+- QBTC: quality score 87.71/100. Why not bought yet: price is spiking (+12.41% in 5 minutes), and the bot does not chase sudden jumps - 2qzXLFBtcZHy38JDgyoAbbb4DamrkZWjn1cB8oC4sq21
+- DMR: quality score 80.1/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - B1fFSGY1BAqxLFyv5GUSNjCtnENScuF6nyWvkK6hfby2
+- Red Apple: quality score 79.63/100. Why not bought yet: quality score 79.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4StZ9iuNWecL5ZSJtgZQzTaoqxm4YeQ5rPKZBiABsUrm
 - KEA: quality score 79.61/100. Why not bought yet: quality score 79.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - Cg2FfpcjaFSgJjTrVFGNA9kmPifJ9GiscBd7gFbRmpp
-- Red Apple: quality score 79.14/100. Why not bought yet: quality score 79.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4StZ9iuNWecL5ZSJtgZQzTaoqxm4YeQ5rPKZBiABsUrm
-- FOLIO: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2MYRwycMTNZxcnKPWRD8Pz8LV95jg3jqpcXCVqE1pDrZ
-- DMR: quality score 78.54/100. Why not bought yet: quality score 78.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - B1fFSGY1BAqxLFyv5GUSNjCtnENScuF6nyWvkK6hfby2
-- Achi: quality score 74.99/100. Why not bought yet: quality score 74.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HrcuDjv2cBG29URzSyjUCREqyMkW4LqBmiRKtD2tY7SU
 
-## What happened this run (run number 3105)
-- New coins found: 33
-- WATCHING KEA: quality score 79.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price has been weak over the last hour (-19.36%)
-- WATCHING QBTC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+123.62%), so it is probably too late; price is already 579% above its lowest
-- WATCHING BROK: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.72% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING FOLIO: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING Red Apple: quality score 79.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.11
-- WATCHING DMR: quality score 78.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Achi: quality score 74.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 3106)
+- New coins found: 35
+- WATCHING KEA: quality score 79.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price has been weak over the last hour (-23.00%)
+- WATCHING QBTC: price is spiking (+12.41% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+136.70%), so it is probably too late; price is already 561% above its lowest recent level, so the bot does not chase it
+- WATCHING Red Apple: quality score 79.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING DMR: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.05% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
 - SKIPPED FOR NOW AIHulud: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DOOMSDAY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NOBODY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW MCU: too few different buyers in the last hour: 19, the bot needs at least 20
 - SKIPPED FOR NOW $HEEHEE$: too little trading in the last hour (volume): $1,389, the bot needs at least $2,000
-- SKIPPED FOR NOW XPAY: quality score 47.68/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ORDILINK: quality score 59.28/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW WHYTIME: too little trading in the last hour (volume): $305.74, the bot needs at least $2,000
+- SKIPPED FOR NOW ORDILINK: quality score 61.44/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD BROK: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD FOLIO: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD MCU: 10 wallets hold 100.0% of all coins (limit 45%); one wallet holds 99.9% of all coins (limit 15%)
+- REJECTED FOR GOOD Achi: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
