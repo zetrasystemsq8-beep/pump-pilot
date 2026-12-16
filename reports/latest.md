@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 19:20 UTC. The bot has run 3228 times so far.
+Last run: 2026-12-16 19:25 UTC. The bot has run 3229 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-16 19:20 UTC. The bot has run 3228 times so far.
 - Your pretend money is **$254.28**. You started with $1.00, so that is +25327.83%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 43 trades finished so far: **12 won, 31 lost**. Profit or loss locked in: $253.29.
-- This run found **26 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (4); money drained out of the pool (liquidity) (2); quality score too low (2).
+- This run found **33 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); a few wallets own too much (1); money drained out of the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,13 +39,13 @@ Last run: 2026-12-16 19:20 UTC. The bot has run 3228 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5963 over 40 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4526, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5962 over 40 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1437. Those extra fees alone cost $0.4525, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0149
-- Expectancy (average result per trade): -$0.0149 (-155.90% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -163.70%
+- Expectancy (average result per trade): -$0.0149 (-155.86% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -163.67%
 - Per-trade Sharpe-like ratio: -6.19
 - Biggest fall in value from finished trades: 59.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -58,7 +58,7 @@ Last run: 2026-12-16 19:20 UTC. The bot has run 3228 times so far.
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
   - baseline: 22 trades, net -$0.3196, win rate 0%
-  - no-chase-v1: 18 trades, net -$0.2767, win rate 0%
+  - no-chase-v1: 18 trades, net -$0.2766, win rate 0%
 
 ## Finished trades (newest first)
 - 17 of 43 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,34 +80,32 @@ Last run: 2026-12-16 19:20 UTC. The bot has run 3228 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.5456, leaving $252.74 locked in.
-- Each coin also needs a refundable deposit of about $0.1099 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1098 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- ORDILINK: price +1.50% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 21.15/100 (selling is being retried) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- ORDILINK: price +1.50% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 21.14/100 (selling is being retried) - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- WINNA: quality score 83.73/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 83juXVPxxLajHbrr84E5jqkDAVD72k4pxGRwnvhUERZE
-- Xmas: quality score 81.12/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Du64BPcQeh2u1ywGQFNnPqTqzoyy7ZBrKco7iSGypc4P
-- TENEO: quality score 76.87/100. Why not bought yet: quality score 76.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEKw8i912uKz17Mewak4MrYFxoQZhjsowcyPMqxzpump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- WINNA: quality score 77.49/100. Why not bought yet: quality score 77.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 83juXVPxxLajHbrr84E5jqkDAVD72k4pxGRwnvhUERZE
+- Xmas: quality score 77.33/100. Why not bought yet: quality score 77.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Du64BPcQeh2u1ywGQFNnPqTqzoyy7ZBrKco7iSGypc4P
+- LOTH-CAT: quality score 65.37/100. Why not bought yet: quality score 65.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FHDvmA2TWGXs6qUbzwYLWGmjsLDe5tKPb8sy4MRnpump
 
-## What happened this run (run number 3228)
-- New coins found: 26
+## What happened this run (run number 3229)
+- New coins found: 33
 - COULD NOT SELL (practice) ORDILINK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING TENEO: quality score 76.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING WINNA: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+110.61%), so it is probably too late; price is already 90% above its lowest 
-- WATCHING Xmas: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.66% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- SKIPPED FOR NOW VCF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- WATCHING WINNA: quality score 77.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Xmas: quality score 77.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING LOTH-CAT: quality score 65.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.42
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW sparky: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DEGENCLU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW QRL: quality score 62.89/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW LOTH-CAT: quality score 64.24/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD SPACEX GIFT: money in the pool (liquidity) is down 92% from its recent high
-- REJECTED FOR GOOD XmasDragon: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW deg: quality score 64.07/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD TENEO: one wallet holds 15.2% of all coins (limit 15%)
+- REJECTED FOR GOOD QRL: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
