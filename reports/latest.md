@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 14:35 UTC. The bot has run 3170 times so far.
+Last run: 2026-12-16 14:40 UTC. The bot has run 3171 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-16 14:35 UTC. The bot has run 3170 times so far.
 - Your pretend money is **$254.29**. You started with $1.00, so that is +25328.69%.
 - The bot is **not holding any coins** right now.
 - 43 trades finished so far: **12 won, 31 lost**. Profit or loss locked in: $253.29.
-- This run found **21 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (2); too little money in the pool (liquidity) (2).
+- This run found **17 new coins** and made 14 decisions: 0 bought, 0 sold, 4 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (6); too little money in the pool (liquidity) (3); quality score too low (1).
 - **No problems** were reported this run.
 - **Too early to judge: 40 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -47,7 +47,7 @@ Last run: 2026-12-16 14:35 UTC. The bot has run 3170 times so far.
 - Expectancy (average result per trade): -$0.0151 (-157.80% of the amount spent)
 - Cautious estimate of that average (95% sure it is at least this): -165.71%
 - Per-trade Sharpe-like ratio: -6.18
-- Biggest fall in value from finished trades: 60.3%
+- Biggest fall in value from finished trades: 60.4%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (40 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -89,26 +89,28 @@ Last run: 2026-12-16 14:35 UTC. The bot has run 3170 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- ORDILINK: quality score 91.34/100. Why not bought yet: price is already 51% above its lowest recent level, so the bot does not chase it - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- ORDILINK: quality score 91.34/100. Why not bought yet: price is already 52% above its lowest recent level, so the bot does not chase it - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
 - G20: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8ZjW55JyMvJGRMEzHGZrknfWVJK387RGbbCPdUqCBN6
-- BROK: quality score 75.23/100. Why not bought yet: quality score 75.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CDGURu8THWUe3S4SiUS78Kq9TLnn2k917eomEPq1RGki
+- BROK: quality score 76.1/100. Why not bought yet: quality score 76.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CDGURu8THWUe3S4SiUS78Kq9TLnn2k917eomEPq1RGki
+- Achi: quality score 66.05/100. Why not bought yet: quality score 66.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BC3wgmGUCqGNwS9Z9MvCkCtQNErE3zKiamq5W85syk1f
 
-## What happened this run (run number 3170)
-- New coins found: 21
-- WATCHING ORDILINK: price is already 51% above its lowest recent level, so the bot does not chase it
-- WATCHING BROK: quality score 75.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.54
+## What happened this run (run number 3171)
+- New coins found: 17
+- WATCHING ORDILINK: price is already 52% above its lowest recent level, so the bot does not chase it
+- WATCHING Achi: quality score 66.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.32
+- WATCHING BROK: quality score 76.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.54%
 - WATCHING G20: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW USQR: too little trading in the last hour (volume): $10.27, the bot needs at least $2,000
 - SKIPPED FOR NOW AGGIE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW 34%: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW AI: quality score 60.19/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW AI: quality score 61.55/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW ARCH: too little trading in the last hour (volume): $434.30, the bot needs at least $2,000
-- SKIPPED FOR NOW Chaoti91: too little money in the pool (liquidity): $7,590, the bot needs at least $8,000
+- SKIPPED FOR NOW Chaoti91: too little money in the pool (liquidity): $7,564, the bot needs at least $8,000
 - SKIPPED FOR NOW musk: too little trading in the last hour (volume): $267.97, the bot needs at least $2,000
-- SKIPPED FOR NOW Achi: quality score 63.68/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW A2Z: too little money in the pool (liquidity): $4,107, the bot needs at least $8,000
-- REJECTED FOR GOOD PQC: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW A2Z: too little money in the pool (liquidity): $4,093, the bot needs at least $8,000
+- SKIPPED FOR NOW BPCATE: too little trading in the last hour (volume): $1,041, the bot needs at least $2,000
+- SKIPPED FOR NOW STENKS: too little money in the pool (liquidity): $3,486, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
