@@ -20,16 +20,19 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 0.00005994428916701656,
-   "lastLiquidityUsd": 106905.4441,
+   "lastLiquidityUsd": 77.3747,
    "peakPriceUsd": 0.00005994428916701656,
-   "lastScore": 82,
-   "lastSeenAt": 1797463515017,
+   "lastScore": 63,
+   "lastSeenAt": 1797463817755,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "liquidity",
+    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus",
@@ -187,9 +190,17 @@
      "priceUsd": 0.00005994428916701656,
      "liquidityUsd": 106905.4441,
      "score": 82
+    },
+    {
+     "time": 1797463818402,
+     "poolAddress": "BEC81T7LYwpWEgo1YmG4JDkNbLdrcXokSinaJa6ZdMDg",
+     "priceUsd": 0.00005994428916701656,
+     "liquidityUsd": 77.3747,
+     "score": 63
     }
    ],
-   "suspectCycles": 1
+   "suspectCycles": 2,
+   "unsellableSince": 1797463817755
   },
   {
    "id": "c3277-buy-HfYErS9jGNYw5nG4sSwh9yZ68GrFHZRpEEFQ6BZcNCsS",
@@ -210,11 +221,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.00006729173457590854,
-   "lastLiquidityUsd": 94330.5933,
-   "peakPriceUsd": 0.00006729173457590854,
+   "lastPriceUsd": 0.00006760825459629693,
+   "lastLiquidityUsd": 96443.4597,
+   "peakPriceUsd": 0.00006760825459629693,
    "lastScore": 88.38,
-   "lastSeenAt": 1797463515017,
+   "lastSeenAt": 1797463817755,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -266,8 +277,16 @@
      "priceUsd": 0.00006729173457590854,
      "liquidityUsd": 94330.5933,
      "score": 88.38
+    },
+    {
+     "time": 1797463818402,
+     "poolAddress": "E5dUKtFebFz9UTzkdttLUDw48wMw3MjZ8VqLMJzom9Hc",
+     "priceUsd": 0.00006760825459629693,
+     "liquidityUsd": 96443.4597,
+     "score": 88.38
     }
-   ]
+   ],
+   "suspectCycles": 0
   }
  ],
  "closed": [
