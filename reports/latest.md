@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 00:50 UTC. The bot has run 3004 times so far.
+Last run: 2026-12-16 00:55 UTC. The bot has run 3005 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-16 00:50 UTC. The bot has run 3004 times so far.
 - Your pretend money is **$254.30**. You started with $1.00, so that is +25330.11%.
 - The bot is **not holding any coins** right now.
 - 41 trades finished so far: **12 won, 29 lost**. Profit or loss locked in: $253.30.
-- This run found **37 new coins** and made 16 decisions: 0 bought, 0 sold, 6 on the watch list, 10 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (4); too little trading (volume) (3); quality score too low (2).
+- This run found **35 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too few buyers (1); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 38 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,13 +39,13 @@ Last run: 2026-12-16 00:50 UTC. The bot has run 3004 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 38 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.5759 over 38 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.1295. Those extra fees alone cost $0.4463, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.5757 over 38 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.1295. Those extra fees alone cost $0.4462, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: not enough data yet. Average losing trade: -$0.0152
-- Expectancy (average result per trade): -$0.0152 (-159.36% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -167.63%
+- Expectancy (average result per trade): -$0.0152 (-159.33% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -167.59%
 - Per-trade Sharpe-like ratio: -6.13
 - Biggest fall in value from finished trades: 57.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -80,7 +80,7 @@ Last run: 2026-12-16 00:50 UTC. The bot has run 3004 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.5235, leaving $252.78 locked in.
-- Each coin also needs a refundable deposit of about $0.1124 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1123 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,32 +89,28 @@ Last run: 2026-12-16 00:50 UTC. The bot has run 3004 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 10 more are still being checked.
-- wifmas: quality score 87.95/100. Why not bought yet: price is falling right now (-27.33% in the last 5 minutes) - 8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump
-- NEX Ai: quality score 81.74/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5kPAoict7f4rJrSvyQqtwiZ9y8ZhKHfpr2NgALNiqeHn
-- Zach: quality score 80.76/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- wifmas: quality score 89.65/100. Why not bought yet: price is spiking (+19.18% in 5 minutes), and the bot does not chase sudden jumps - 8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump
+- Zach: quality score 81.07/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump
+- NEX Ai: quality score 80.82/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5kPAoict7f4rJrSvyQqtwiZ9y8ZhKHfpr2NgALNiqeHn
 - 🐱哈基咪: quality score 78.7/100. Why not bought yet: quality score 78.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E685gcKsU71drH2MJ3VoBM8aF5AggwGQJQwpDKvvKCps
-- GOAT: quality score 78.45/100. Why not bought yet: quality score 78.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4mBDuva8jKd12eAT528Fxds13AbFpJdh7tabQJudCpqE
-- SUPERBOWL: quality score 73.39/100. Why not bought yet: quality score 73.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DkzXjzTxExZRSmoCbrzetQ5fqcvwme5XSLsStWUpt49X
+- GOAT: quality score 78.19/100. Why not bought yet: quality score 78.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4mBDuva8jKd12eAT528Fxds13AbFpJdh7tabQJudCpqE
+- SUPERBOWL: quality score 75.23/100. Why not bought yet: quality score 75.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DkzXjzTxExZRSmoCbrzetQ5fqcvwme5XSLsStWUpt49X
 
-## What happened this run (run number 3004)
-- New coins found: 37
-- WATCHING wifmas: price is falling right now (-27.33% in the last 5 minutes); price is already 124% above its lowest recent level, so the bot does not chase it
-- WATCHING GOAT: quality score 78.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 3005)
+- New coins found: 35
+- WATCHING wifmas: price is spiking (+19.18% in 5 minutes), and the bot does not chase sudden jumps; price is already 161% above its lowest recent level, so the bot does not chase it
+- WATCHING GOAT: quality score 78.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING 🐱哈基咪: quality score 78.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over 
-- WATCHING NEX Ai: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+190.58%), so it is probably too late; price is already 186% above its lowest
-- WATCHING SUPERBOWL: quality score 73.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Zach: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.09% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING NEX Ai: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.04% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING SUPERBOWL: quality score 75.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.16
+- WATCHING Zach: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+71.38%), so it is probably too late; price is already 89% above its lowest r
 - SKIPPED FOR NOW DBLMN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SOUNDPAY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BPIKKU: too few different buyers in the last hour: 17, the bot needs at least 20
-- SKIPPED FOR NOW NVIDIA: quality score 59.47/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NVIDIA: quality score 59.54/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW MOPAL: too little trading in the last hour (volume): $31.98, the bot needs at least $2,000
-- SKIPPED FOR NOW ANGRYBIRD: quality score 64.83/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Sat: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD FREEFALL: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD Freefall: money in the pool (liquidity) is down 37% from its recent high
-- REJECTED FOR GOOD backrooms: money in the pool (liquidity) is down 37% from its recent high
+- REJECTED FOR GOOD ANGRYBIRD: money in the pool (liquidity) is down 91% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
