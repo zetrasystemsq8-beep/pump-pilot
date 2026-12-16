@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-16 13:25 UTC. The bot has run 3156 times so far.
+Last run: 2026-12-16 13:30 UTC. The bot has run 3157 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.8579. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.8571. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$254.29**. You started with $1.00, so that is +25328.88%.
+- Your pretend money is **$254.29**. You started with $1.00, so that is +25328.80%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 42 trades finished so far: **12 won, 30 lost**. Profit or loss locked in: $253.29.
-- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 4 on the watch list, 5 said no.
-- The most common reasons for saying no: quality score too low (2); too little trading (volume) (1); too few buyers (1).
+- This run found **33 new coins** and made 10 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (2); too little trading (volume) (1); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 39 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $254.29 (+25328.88%)
+- Total value if everything were sold now: $254.29 (+25328.80%)
 - Cash: $254.28. The bot may spend $127.62 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 42.
 - Books check: start $1.00 plus locked-in result $253.29 should equal cash $254.28 plus $0.0117 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0098 at today's prices, about $0.0092 after the cost of selling.
+- Value of the coins held: $0.0089 at today's prices, about $0.0083 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $253.29
-- Profit or loss only on paper (coins not sold yet): -$0.0025. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0033. This is not real profit until the coin is sold.
 - Costs paid so far: $13.64 (platform fees $3.22, network fees $0.0267, price slippage $10.40)
 - Trades won / lost: 12 / 30 (29% won)
 - Average result per finished trade: +52122.93%
@@ -86,27 +86,26 @@ Last run: 2026-12-16 13:25 UTC. The bot has run 3156 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- QBTC: price -11.02% since the buy, spent $0.0117, paper profit or loss -$0.0025, quality score 86.64/100 - 2qzXLFBtcZHy38JDgyoAbbb4DamrkZWjn1cB8oC4sq21
+- QBTC: price -18.92% since the buy, spent $0.0117, paper profit or loss -$0.0033, quality score 84.17/100 - 2qzXLFBtcZHy38JDgyoAbbb4DamrkZWjn1cB8oC4sq21
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- ORDILINK: quality score 91.26/100. Why not bought yet: price is already 100% above its lowest recent level, so the bot does not chase it - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
-- BROK: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8GPM4tAi6JHtU7CVvhR8XSoLvmaVhHw74TQWM2fnhzQw
-- XPAY: quality score 70.5/100. Why not bought yet: quality score 70.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7zDh91WY8AL6JG6NQyEeTFAjJeMYSK84wYPb9yzipump
-- FOLIO: quality score 69.42/100. Why not bought yet: quality score 69.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 66V2jpgdNsRaw2hukXAb1sTysUHsBkPUqaPNyoQqpump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- ORDILINK: quality score 91.31/100. Why not bought yet: price is already 109% above its lowest recent level, so the bot does not chase it - A8BjyjKKuD9XvCmNKREACmnkjvHLS9qVGyd2kgPddc3e
+- BROK: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8GPM4tAi6JHtU7CVvhR8XSoLvmaVhHw74TQWM2fnhzQw
+- FOLIO: quality score 70.01/100. Why not bought yet: quality score 70.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 66V2jpgdNsRaw2hukXAb1sTysUHsBkPUqaPNyoQqpump
 
-## What happened this run (run number 3156)
-- New coins found: 35
-- HOLDING QBTC: keeping it: -11.02% since the buy, quality score 86.64/100
-- WATCHING ORDILINK: price is already 100% above its lowest recent level, so the bot does not chase it
-- WATCHING XPAY: quality score 70.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING FOLIO: quality score 69.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); more people are selling 
-- WATCHING BROK: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 3157)
+- New coins found: 33
+- HOLDING QBTC: keeping it: -18.92% since the buy, quality score 84.17/100
+- WATCHING ORDILINK: price is already 109% above its lowest recent level, so the bot does not chase it
+- WATCHING FOLIO: quality score 70.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING BROK: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW EDGAR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW nobody: quality score 53.48/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW USQR: too few different buyers in the last hour: 13, the bot needs at least 20
-- SKIPPED FOR NOW Flood: quality score 40.49/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD 摇裤儿: the creator still holds 83.2% of all coins (limit 10%)
+- SKIPPED FOR NOW Flood: quality score 49.44/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD XPAY: 10 wallets hold 75.9% of all coins (limit 45%)
+- REJECTED FOR GOOD nobody: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD AGGIE: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
