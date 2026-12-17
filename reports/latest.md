@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-17 08:00 UTC. The bot has run 3382 times so far.
+Last run: 2026-12-17 08:05 UTC. The bot has run 3383 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-17 08:00 UTC. The bot has run 3382 times so far.
 - Your pretend money is **$254.22**. You started with $1.00, so that is +25322.15%.
 - The bot is holding **10 coins** right now (see "Coins held" below).
 - 47 trades finished so far: **13 won, 34 lost**. Profit or loss locked in: $253.30.
-- This run found **20 new coins** and made 24 decisions: 0 bought, 0 sold, 10 could not be sold (nobody will buy them), 7 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); too few buyers (1).
+- This run found **32 new coins** and made 25 decisions: 0 bought, 0 sold, 10 could not be sold (nobody will buy them), 6 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2); a few wallets own too much (1).
 - **9 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 44 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-17 08:00 UTC. The bot has run 3382 times so far.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.05 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0330. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0144 (-148.20% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -173.19%
+- Expectancy (average result per trade): -$0.0144 (-148.21% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -173.20%
 - Per-trade Sharpe-like ratio: -1.75
 - Biggest fall in value from finished trades: 63.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -86,30 +86,29 @@ Last run: 2026-12-17 08:00 UTC. The bot has run 3382 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- Optimus: price -13.22% since the buy, spent $0.0064, paper profit or loss -$0.0064, quality score 34.47/100 (selling is being retried) - Eu5M91QVi13iFKue3mW9LugygZwan6VJr9i3YsWUKJDk
+- Optimus: price -13.22% since the buy, spent $0.0064, paper profit or loss -$0.0064, quality score 34.46/100 (selling is being retried) - Eu5M91QVi13iFKue3mW9LugygZwan6VJr9i3YsWUKJDk
 - MCU: price +0.00% since the buy, spent $0.0090, paper profit or loss -$0.0090, quality score 37.6/100 (selling is being retried) - nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump
 - Anthropic: price +12.58% since the buy, spent $0.0119, paper profit or loss -$0.0119, quality score 33.85/100 (selling is being retried) - EAXKiCiqtxZU7qwWKWU2RRLssJmL5fmVzviixyNtRzeB
-- FISH: price +88.58% since the buy, spent $0.0057, paper profit or loss -$0.0057, quality score 43.96/100 (selling is being retried) - 8bRzZwnuWiFcCSW3eQeaE1rVNmh8Jm1bLp7XtwhJbSHf
+- FISH: price +88.58% since the buy, spent $0.0057, paper profit or loss -$0.0057, quality score 43.86/100 (selling is being retried) - 8bRzZwnuWiFcCSW3eQeaE1rVNmh8Jm1bLp7XtwhJbSHf
 - POICHONK: price +9.30% since the buy, spent $0.0087, paper profit or loss -$0.0087, quality score 30.1/100 (selling is being retried) - FSvw6UnKJD2rZhLoBNdqkAKQJMGwLsU47btBHYdM9H8J
 - POICHONK: price +4.88% since the buy, spent $0.0099, paper profit or loss -$0.0099, quality score 24.68/100 (selling is being retried) - KbNbzXS7uGQsV9jdwkpLcvpbnXskSQrJAGZyB24bSzq
 - Meme: price -100.00% since the buy, spent $0.0082, paper profit or loss -$0.0082, quality score 27.19/100 (selling is being retried) - BxZzFbB3oGDknyB27GMdAd9kX5wsfh4uwMZJYnURP19n
 - TOYS: price -99.95% since the buy, spent $0.0093, paper profit or loss -$0.0093, quality score 22.6/100 (selling is being retried) - 1qXLQsFtcYArKenSiZ4vUkdH3AvnRRhr4v6h5YKTzAq
-- TOYS: price +4.56% since the buy, spent $0.0075, paper profit or loss -$0.0075, quality score 47.22/100 (selling is being retried) - Fu3p9RBrR4qicMDqv2iNLo5PLVAgvqmZLnEqNoP1wBp8
-- Kuminga: price +82.47% since the buy, spent $0.0052, paper profit or loss -$0.0052, quality score 59.25/100 (selling is being retried) - 2zGAyjeUYjf2AF5N9sviXQbqmaVNT8H5SYfqsA5E7g5z
+- TOYS: price +4.56% since the buy, spent $0.0075, paper profit or loss -$0.0075, quality score 26.03/100 (selling is being retried) - Fu3p9RBrR4qicMDqv2iNLo5PLVAgvqmZLnEqNoP1wBp8
+- Kuminga: price +82.47% since the buy, spent $0.0052, paper profit or loss -$0.0052, quality score 53.25/100 (selling is being retried) - 2zGAyjeUYjf2AF5N9sviXQbqmaVNT8H5SYfqsA5E7g5z
 
 ## Watch list
-8 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
 - 1nu: quality score 91.03/100. Why not bought yet: already holding the maximum of 10 coins - L8PAeqxMDnvEYJkJVsp2Wx26zuQC8UNuJKV7cT8GA7t
-- CATE: quality score 82.86/100. Why not bought yet: price is already 99% above its lowest recent level, so the bot does not chase it - 8QoHNwtTShkSWq2oKJVGT8J65vBbXXSiPn13U9jJdsaz
-- ORDILINK: quality score 81.15/100. Why not bought yet: the information on who owns the coin is too old - 8CoKFA8u8A6jdvtBx9TmfUkHQBrSZtimGR973FAEVLGJ
-- Jesus: quality score 80.09/100. Why not bought yet: the information on who owns the coin is too old - 2srU1SnF6LedEYC2EuMPr8vZfHUfD8JtzHXDP2jET4mw
+- CATE: quality score 83.16/100. Why not bought yet: price is already 102% above its lowest recent level, so the bot does not chase it - 8QoHNwtTShkSWq2oKJVGT8J65vBbXXSiPn13U9jJdsaz
+- ORDILINK: quality score 82.52/100. Why not bought yet: the information on who owns the coin is too old - 8CoKFA8u8A6jdvtBx9TmfUkHQBrSZtimGR973FAEVLGJ
+- Jesus: quality score 80.63/100. Why not bought yet: the information on who owns the coin is too old - 2srU1SnF6LedEYC2EuMPr8vZfHUfD8JtzHXDP2jET4mw
 - Christmas: quality score 77.5/100. Why not bought yet: quality score 77.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 84%) - 2GLjcE2i1KDHcYzse9HCAEGsdZapV1FK6dG5WNfZXJoc
-- 包租 ZU: quality score 76.79/100. Why not bought yet: quality score 76.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - FidUQYjNpvUsLgRddAYmS1J49abkanNjdASVjKXUagRD
-- Pepê: quality score 76.51/100. Why not bought yet: quality score 76.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 28oj6pfWN7EjafLaR1q1sB7JCMTyBzQqGVdsaBTG9Yz8
-- SPCX: quality score 74.25/100. Why not bought yet: quality score 74.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - H6bVEnCDE6oqw2jycmavdfDCzDje3GvPx1YXKYcoMosW
+- Pepê: quality score 76.19/100. Why not bought yet: quality score 76.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 28oj6pfWN7EjafLaR1q1sB7JCMTyBzQqGVdsaBTG9Yz8
+- 包租 ZU: quality score 75.32/100. Why not bought yet: quality score 75.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - FidUQYjNpvUsLgRddAYmS1J49abkanNjdASVjKXUagRD
 
-## What happened this run (run number 3382)
-- New coins found: 20
+## What happened this run (run number 3383)
+- New coins found: 32
 - COULD NOT SELL (practice) Optimus: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) MCU: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Anthropic: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
@@ -120,20 +119,21 @@ Last run: 2026-12-17 08:00 UTC. The bot has run 3382 times so far.
 - COULD NOT SELL (practice) TOYS: stop-loss: the price fell 99.9% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) TOYS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Kuminga: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING CATE: price is already 99% above its lowest recent level, so the bot does not chase it
-- WATCHING ORDILINK: the information on who owns the coin is too old; price is spiking (+11.38% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+165.35%), so it is probably too late; price is already 388% above its lowest recent l
-- WATCHING Jesus: the information on who owns the coin is too old; price already rose a lot in the last hour (+132.54%), so it is probably too late; price is already 289% above its lowest recent level, so the bot does not chase it
-- WATCHING 包租 ZU: quality score 76.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); the information on who owns the coin is too old; price already rose a lot in the last hour (+237.25%), so it is probably too late; price is already 374% above its 
+- WATCHING CATE: price is already 102% above its lowest recent level, so the bot does not chase it
+- WATCHING ORDILINK: the information on who owns the coin is too old; price is spiking (+12.19% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+139.77%), so it is probably too late; price is already 455% above its lowest recent l
+- WATCHING Jesus: the information on who owns the coin is too old; price already rose a lot in the last hour (+110.77%), so it is probably too late; price is already 294% above its lowest recent level, so the bot does not chase it
+- WATCHING 包租 ZU: quality score 75.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); the information on who owns the coin is too old; price is spiking (+1002412.16% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in
 - WATCHING Christmas: quality score 77.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 84%); missing safety facts: share held by the top 10 wallets
-- WATCHING Pepê: quality score 76.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING SPCX: quality score 74.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+47.35% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+510.32%), so it is probably too late;
+- WATCHING Pepê: quality score 76.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - NOT BOUGHT 1nu: already holding the maximum of 10 coins
 - SKIPPED FOR NOW SAVPIR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW XmasDragon: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW BTF: too little money in the pool (liquidity): $6,134, the bot needs at least $8,000
-- SKIPPED FOR NOW 蚁巢: too few different buyers in the last hour: 13, the bot needs at least 20
-- SKIPPED FOR NOW RICK: too little money in the pool (liquidity): $4,429, the bot needs at least $8,000
-- SKIPPED FOR NOW jump on: too little money in the pool (liquidity): $4,501, the bot needs at least $8,000
+- SKIPPED FOR NOW BTF: too little money in the pool (liquidity): $6,112, the bot needs at least $8,000
+- SKIPPED FOR NOW jump on: too little money in the pool (liquidity): $4,484, the bot needs at least $8,000
+- SKIPPED FOR NOW sebas: too little trading in the last hour (volume): $168.71, the bot needs at least $2,000
+- SKIPPED FOR NOW PADIX: too little trading in the last hour (volume): $395.85, the bot needs at least $2,000
+- REJECTED FOR GOOD 蚁巢: 10 wallets hold 99.5% of all coins (limit 45%); one wallet holds 99.5% of all coins (limit 15%)
+- REJECTED FOR GOOD SPCX: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
