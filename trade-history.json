@@ -2575,6 +2575,48 @@
    "failure": "insufficient liquidity to sell",
    "networkFeeUsd": 0,
    "realisedPnlUsd": 0
+  },
+  {
+   "id": "c3363-sell-HfYErS9jGNYw5nG4sSwh9yZ68GrFHZRpEEFQ6BZcNCsS",
+   "time": 1797488716579,
+   "side": "write-off",
+   "status": "filled",
+   "mint": "HfYErS9jGNYw5nG4sSwh9yZ68GrFHZRpEEFQ6BZcNCsS",
+   "symbol": "USQR",
+   "reason": "unable to sell for too long: insufficient liquidity to sell",
+   "realisedPnlUsd": -0.0103011409,
+   "closed": true
+  },
+  {
+   "id": "c3363-sell-8bRzZwnuWiFcCSW3eQeaE1rVNmh8Jm1bLp7XtwhJbSHf",
+   "time": 1797488716579,
+   "side": "sell",
+   "status": "failed",
+   "mint": "8bRzZwnuWiFcCSW3eQeaE1rVNmh8Jm1bLp7XtwhJbSHf",
+   "symbol": "FISH",
+   "reason": "take-profit level 1: the price is +51.51% above the buy price, so part is sold to lock in the gain",
+   "failure": "transaction failed (simulated)",
+   "networkFeeUsd": 0.0002788876,
+   "realisedPnlUsd": -0.0002788876
+  },
+  {
+   "id": "c3363-buy-1qXLQsFtcYArKenSiZ4vUkdH3AvnRRhr4v6h5YKTzAq",
+   "time": 1797488716579,
+   "side": "buy",
+   "status": "filled",
+   "mint": "1qXLQsFtcYArKenSiZ4vUkdH3AvnRRhr4v6h5YKTzAq",
+   "symbol": "TOYS",
+   "reason": "quality score 90.25/100; buying and selling is expected to cost about 12.8% in fees and slippage",
+   "quantity": 202.49631165838636,
+   "midPriceUsd": 0.0000431707397774286,
+   "fillPriceUsd": 0.00004406993849376818,
+   "notionalUsd": 0.008924,
+   "cashOutUsd": 0.0093144376,
+   "rentUsd": 0,
+   "platformFeeUsd": 0.00011155,
+   "networkFeeUsd": 0.0002788876,
+   "slippageCostUsd": 0.0001820844,
+   "score": 90.25
   }
  ]
 }
