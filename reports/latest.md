@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-17 12:40 UTC. The bot has run 3438 times so far.
+Last run: 2026-12-17 12:45 UTC. The bot has run 3439 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-17 12:40 UTC. The bot has run 3438 times so far.
 - Your pretend money is **$254.21**. You started with $1.00, so that is +25321.09%.
 - The bot is holding **5 coins** right now (see "Coins held" below).
 - 53 trades finished so far: **13 won, 40 lost**. Profit or loss locked in: $253.25.
-- This run found **34 new coins** and made 15 decisions: 0 bought, 0 sold, 5 could not be sold (nobody will buy them), 4 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (2); quality score too low (1).
+- This run found **35 new coins** and made 16 decisions: 0 bought, 0 sold, 5 could not be sold (nobody will buy them), 4 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (3); quality score too low (1).
 - **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 50 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -86,36 +86,37 @@ Last run: 2026-12-17 12:40 UTC. The bot has run 3438 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- FISH: price +88.58% since the buy, spent $0.0057, paper profit or loss -$0.0057, quality score 33.91/100 (selling is being retried) - 8bRzZwnuWiFcCSW3eQeaE1rVNmh8Jm1bLp7XtwhJbSHf
-- TOYS: price -99.95% since the buy, spent $0.0093, paper profit or loss -$0.0093, quality score 22.54/100 (selling is being retried) - 1qXLQsFtcYArKenSiZ4vUkdH3AvnRRhr4v6h5YKTzAq
-- TOYS: price +5.38% since the buy, spent $0.0075, paper profit or loss -$0.0075, quality score 15.05/100 (selling is being retried) - Fu3p9RBrR4qicMDqv2iNLo5PLVAgvqmZLnEqNoP1wBp8
+- FISH: price +88.58% since the buy, spent $0.0057, paper profit or loss -$0.0057, quality score 33.9/100 (selling is being retried) - 8bRzZwnuWiFcCSW3eQeaE1rVNmh8Jm1bLp7XtwhJbSHf
+- TOYS: price -99.95% since the buy, spent $0.0093, paper profit or loss -$0.0093, quality score 22.53/100 (selling is being retried) - 1qXLQsFtcYArKenSiZ4vUkdH3AvnRRhr4v6h5YKTzAq
+- TOYS: price +5.38% since the buy, spent $0.0075, paper profit or loss -$0.0075, quality score 15.04/100 (selling is being retried) - Fu3p9RBrR4qicMDqv2iNLo5PLVAgvqmZLnEqNoP1wBp8
 - Kuminga: price +82.47% since the buy, spent $0.0052, paper profit or loss -$0.0052, quality score 33.85/100 (selling is being retried) - 2zGAyjeUYjf2AF5N9sviXQbqmaVNT8H5SYfqsA5E7g5z
 - MONA: price +2.38% since the buy, spent $0.0107, paper profit or loss -$0.0107, quality score 33.85/100 (selling is being retried) - Bcn3gHR644doK29TtRq5e8m2hVMptoEqvajWkLkjebRt
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- AI: quality score 90.66/100. Why not bought yet: price is already 93% above its lowest recent level, so the bot does not chase it - JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump
-- TOYS: quality score 88.94/100. Why not bought yet: price is already 88% above its lowest recent level, so the bot does not chase it - 2E3DgrCnuZTC8suvmxd8amsvzevhvwt8JtqyiYni7Ktd
-- CATE: quality score 81.61/100. Why not bought yet: price already rose a lot in the last hour (+127.44%), so it is probably too late - BS9nRNpQfKWeDDNk3zuLCicqkcnHU7QHfZH7opU1CwzW
-- CATE: quality score 75.21/100. Why not bought yet: quality score 75.21/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - J3zmDhE68U3KPFQAt2pXP7pJmoaLGJpjYhF65QR3tTe2
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- TOYS: quality score 89.37/100. Why not bought yet: price is already 91% above its lowest recent level, so the bot does not chase it - 2E3DgrCnuZTC8suvmxd8amsvzevhvwt8JtqyiYni7Ktd
+- AI: quality score 89.1/100. Why not bought yet: price is falling right now (-10.23% in the last 5 minutes) - JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump
+- CATE: quality score 82.16/100. Why not bought yet: price already rose a lot in the last hour (+118.63%), so it is probably too late - BS9nRNpQfKWeDDNk3zuLCicqkcnHU7QHfZH7opU1CwzW
+- CATE: quality score 75.47/100. Why not bought yet: quality score 75.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - J3zmDhE68U3KPFQAt2pXP7pJmoaLGJpjYhF65QR3tTe2
 
-## What happened this run (run number 3438)
-- New coins found: 34
+## What happened this run (run number 3439)
+- New coins found: 35
 - COULD NOT SELL (practice) FISH: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) TOYS: stop-loss: the price fell 99.9% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) TOYS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Kuminga: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) MONA: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING AI: price is already 93% above its lowest recent level, so the bot does not chase it
-- WATCHING CATE: quality score 75.21/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is already 197% above its lowest recent level, so the bot does not chase it
-- WATCHING TOYS: price is already 88% above its lowest recent level, so the bot does not chase it
-- WATCHING CATE: price already rose a lot in the last hour (+127.44%), so it is probably too late; price is already 289% above its lowest recent level, so the bot does not chase it
+- WATCHING AI: price is falling right now (-10.23% in the last 5 minutes); price is already 89% above its lowest recent level, so the bot does not chase it
+- WATCHING CATE: quality score 75.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is already 212% above its lowest recent level, so the bot does not chase it
+- WATCHING TOYS: price is already 91% above its lowest recent level, so the bot does not chase it
+- WATCHING CATE: price already rose a lot in the last hour (+118.63%), so it is probably too late; price is already 306% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW SI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW AGENC: too little trading in the last hour (volume): $158.90, the bot needs at least $2,000
+- SKIPPED FOR NOW AGENC: too little trading in the last hour (volume): $142.27, the bot needs at least $2,000
 - SKIPPED FOR NOW SHINYHAM: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Farzad: quality score 51.5/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD KINDNESS: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD TBC: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW Farzad: quality score 52.74/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Intismeran: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD Gemini: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD BROK: money in the pool (liquidity) is down 90% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for FISH: 56 times the price one check earlier; a price far bigger than the money in the pool could support
