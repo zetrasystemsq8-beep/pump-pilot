@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-17 19:25 UTC. The bot has run 3521 times so far.
+Last run: 2026-12-17 19:30 UTC. The bot has run 3522 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-17 19:25 UTC. The bot has run 3521 times so far.
 - Your pretend money is **$254.21**. You started with $1.00, so that is +25321.09%.
 - The bot is **not holding any coins** right now.
 - 58 trades finished so far: **13 won, 45 lost**. Profit or loss locked in: $253.21.
-- This run found **24 new coins** and made 16 decisions: 0 bought, 0 sold, 4 on the watch list, 12 said no.
-- The most common reasons for saying no: too little trading (volume) (8); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (1).
+- This run found **35 new coins** and made 16 decisions: 0 bought, 0 sold, 3 on the watch list, 13 said no.
+- The most common reasons for saying no: too little trading (volume) (9); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,13 +39,13 @@ Last run: 2026-12-17 19:25 UTC. The bot has run 3521 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.8171 over 55 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.2194. Those extra fees alone cost $0.5977, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.8168 over 55 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.2194. Those extra fees alone cost $0.5974, which is why trades this small could never work with real money.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.04 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0326. Average losing trade: -$0.0157
-- Expectancy (average result per trade): -$0.0149 (-152.81% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -172.89%
+- Expectancy (average result per trade): -$0.0149 (-152.76% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -172.84%
 - Per-trade Sharpe-like ratio: -2.01
 - Biggest fall in value from finished trades: 81.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,8 +57,8 @@ Last run: 2026-12-17 19:25 UTC. The bot has run 3521 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3383, win rate 0%
-  - no-chase-v1: 33 trades, net -$0.4788, win rate 3%
+  - baseline: 22 trades, net -$0.3382, win rate 0%
+  - no-chase-v1: 33 trades, net -$0.4787, win rate 3%
 
 ## Finished trades (newest first)
 - 31 of 58 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -89,17 +89,15 @@ Last run: 2026-12-17 19:25 UTC. The bot has run 3521 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- X Money: quality score 97.01/100. Why not bought yet: entry candidate - BHF5Z9irpsygdPuFrNLoTUYXh68NdWWBoPJ1rcPVKDJD
-- BABYPINO: quality score 76.29/100. Why not bought yet: quality score 76.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 9tRwwhZF6E183JGM2nvods9qMZjYrwq1a5BvWNGsxaYu
-- AssCoin: quality score 66.53/100. Why not bought yet: quality score 66.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ARrakSkpkG4deLq19RaS9wQGgFzmm76aEZK3x1Mrpump
-- AssCoin: quality score 65.35/100. Why not bought yet: quality score 65.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - J7WQVx196V5bXfY2vL3XsSSjcbKP6NQMVKvXWmos9emX
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- X Money: quality score 96.69/100. Why not bought yet: entry candidate - BHF5Z9irpsygdPuFrNLoTUYXh68NdWWBoPJ1rcPVKDJD
+- BABYPINO: quality score 77.81/100. Why not bought yet: quality score 77.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 9tRwwhZF6E183JGM2nvods9qMZjYrwq1a5BvWNGsxaYu
+- AssCoin: quality score 67.32/100. Why not bought yet: quality score 67.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ARrakSkpkG4deLq19RaS9wQGgFzmm76aEZK3x1Mrpump
 
-## What happened this run (run number 3521)
-- New coins found: 24
-- WATCHING BABYPINO: quality score 76.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+215.83%), so it is probably too late; price is already 220% above its lowest recent level, so the bot does not chase it
-- WATCHING AssCoin: quality score 65.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+38.49
-- WATCHING AssCoin: quality score 66.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.73
+## What happened this run (run number 3522)
+- New coins found: 35
+- WATCHING BABYPINO: quality score 77.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+182.00%), so it is probably too late; price is already 235% above its lowest recent level, so the bot does not chase it
+- WATCHING AssCoin: quality score 67.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.82
 - WATCHING X Money: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW beer: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW OTTER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
@@ -109,9 +107,10 @@ Last run: 2026-12-17 19:25 UTC. The bot has run 3521 times so far.
 - SKIPPED FOR NOW Styflght: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BOTT57: too little trading in the last hour (volume): $1,054, the bot needs at least $2,000
-- SKIPPED FOR NOW ape: too little money in the pool (liquidity): $7,448, the bot needs at least $8,000
+- SKIPPED FOR NOW ape: too little money in the pool (liquidity): $7,437, the bot needs at least $8,000
 - SKIPPED FOR NOW X-Miss$: too little trading in the last hour (volume): $680.31, the bot needs at least $2,000
-- SKIPPED FOR NOW sushiia: too little money in the pool (liquidity): $7,638, the bot needs at least $8,000
+- SKIPPED FOR NOW sushiia: too little money in the pool (liquidity): $7,626, the bot needs at least $8,000
+- SKIPPED FOR NOW Dog Think: too little trading in the last hour (volume): $153.93, the bot needs at least $2,000
 - REJECTED FOR GOOD AssCoin: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
