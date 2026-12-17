@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-17 17:15 UTC. The bot has run 3494 times so far.
+Last run: 2026-12-17 17:20 UTC. The bot has run 3495 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-17 17:15 UTC. The bot has run 3494 times so far.
 - Your pretend money is **$254.21**. You started with $1.00, so that is +25321.09%.
 - The bot is **not holding any coins** right now.
 - 58 trades finished so far: **13 won, 45 lost**. Profit or loss locked in: $253.21.
-- This run found **34 new coins** and made 11 decisions: 0 bought, 0 sold, 5 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
+- This run found **36 new coins** and made 12 decisions: 0 bought, 0 sold, 5 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,15 +39,15 @@ Last run: 2026-12-17 17:15 UTC. The bot has run 3494 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.8194 over 55 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.2194. Those extra fees alone cost $0.6000, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.8195 over 55 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.2194. Those extra fees alone cost $0.6001, which is why trades this small could never work with real money.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.04 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0326. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0149 (-153.25% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -173.34%
+- Expectancy (average result per trade): -$0.0149 (-153.28% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -173.37%
 - Per-trade Sharpe-like ratio: -2.02
-- Biggest fall in value from finished trades: 81.9%
+- Biggest fall in value from finished trades: 82.0%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (55 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-17 17:15 UTC. The bot has run 3494 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3393, win rate 0%
-  - no-chase-v1: 33 trades, net -$0.4801, win rate 3%
+  - baseline: 22 trades, net -$0.3394, win rate 0%
+  - no-chase-v1: 33 trades, net -$0.4802, win rate 3%
 
 ## Finished trades (newest first)
 - 31 of 58 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -90,25 +90,26 @@ Last run: 2026-12-17 17:15 UTC. The bot has run 3494 times so far.
 
 ## Watch list
 5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- X Money: quality score 100/100. Why not bought yet: price is already 50% above its lowest recent level, so the bot does not chase it - BHF5Z9irpsygdPuFrNLoTUYXh68NdWWBoPJ1rcPVKDJD
+- X Money: quality score 99.89/100. Why not bought yet: price is already 43% above its lowest recent level, so the bot does not chase it - BHF5Z9irpsygdPuFrNLoTUYXh68NdWWBoPJ1rcPVKDJD
 - GWEI: quality score 96.63/100. Why not bought yet: entry candidate - FWBXZU2M2QBYsPFKG7p8CbLkzwjsz2xKB46RuNHRkvmu
-- CATE: quality score 89.25/100. Why not bought yet: price is already 89% above its lowest recent level, so the bot does not chase it - J3zmDhE68U3KPFQAt2pXP7pJmoaLGJpjYhF65QR3tTe2
-- MI: quality score 85.11/100. Why not bought yet: price is spiking (+17.54% in 5 minutes), and the bot does not chase sudden jumps - 9JLxASojMg1sqC1guLqhm5E3TtmZnzbopBCDtjcuZcVV
-- CAT: quality score 77.73/100. Why not bought yet: quality score 77.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9thsaCg4NNCA7YFmq6xqwX98RWxzBxG6d9bQS6J4NWby
+- CATE: quality score 89.58/100. Why not bought yet: price is already 94% above its lowest recent level, so the bot does not chase it - J3zmDhE68U3KPFQAt2pXP7pJmoaLGJpjYhF65QR3tTe2
+- MI: quality score 86.82/100. Why not bought yet: price is spiking (+19.57% in 5 minutes), and the bot does not chase sudden jumps - 9JLxASojMg1sqC1guLqhm5E3TtmZnzbopBCDtjcuZcVV
+- CAT: quality score 78.28/100. Why not bought yet: quality score 78.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9thsaCg4NNCA7YFmq6xqwX98RWxzBxG6d9bQS6J4NWby
 
-## What happened this run (run number 3494)
-- New coins found: 34
-- WATCHING CATE: price is already 89% above its lowest recent level, so the bot does not chase it
-- WATCHING X Money: price is already 50% above its lowest recent level, so the bot does not chase it
-- WATCHING MI: price is spiking (+17.54% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+68.79%), so it is probably too late; price is already 61% above its lowest recent level, so the bot does not chase it
-- WATCHING CAT: quality score 77.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 47% abo
+## What happened this run (run number 3495)
+- New coins found: 36
+- WATCHING CATE: price is already 94% above its lowest recent level, so the bot does not chase it
+- WATCHING X Money: price is already 43% above its lowest recent level, so the bot does not chase it
+- WATCHING MI: price is spiking (+19.57% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+102.13%), so it is probably too late; price is already 95% above its lowest recent level, so the bot does not chase it
+- WATCHING CAT: quality score 78.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 50% abo
 - WATCHING GWEI: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW bet: too little money in the pool (liquidity): $5,946, the bot needs at least $8,000
 - SKIPPED FOR NOW Intrntn: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW scam: too little money in the pool (liquidity): $5,650, the bot needs at least $8,000
 - SKIPPED FOR NOW ARCNYKS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Qirwen: too little money in the pool (liquidity): $7,991, the bot needs at least $8,000
-- REJECTED FOR GOOD FLYNGR: money in the pool (liquidity) is down 31% from its recent high
+- SKIPPED FOR NOW TENEO: quality score 53.72/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD VIBE: 10 wallets hold 83.0% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
