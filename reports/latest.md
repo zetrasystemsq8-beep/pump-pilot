@@ -2,34 +2,34 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-17 04:00 UTC. The bot has run 3333 times so far.
+Last run: 2026-12-17 04:05 UTC. The bot has run 3334 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.8221. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.8212. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$254.25**. You started with $1.00, so that is +25325.30%.
-- The bot is holding **5 coins** right now (see "Coins held" below).
+- Your pretend money is **$254.25**. You started with $1.00, so that is +25325.21%.
+- The bot is holding **6 coins** right now (see "Coins held" below).
 - 44 trades finished so far: **12 won, 32 lost**. Profit or loss locked in: $253.28.
-- This run found **38 new coins** and made 19 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 11 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (2); quality score too low (2).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **38 new coins** and made 17 decisions: 1 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 8 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (2); quality score too low (2).
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 41 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $254.25 (+25325.30%)
-- Cash: $254.23. The bot may spend $127.56 of it; $126.66 is kept back as a safety reserve.
-- Coins held: 5. Coins sold completely: 44.
-- Books check: start $1.00 plus locked-in result $253.28 should equal cash $254.23 plus $0.0521 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0472 at today's prices, about $0.0248 after the cost of selling.
+- Total value if everything were sold now: $254.25 (+25325.21%)
+- Cash: $254.22. The bot may spend $127.56 of it; $126.66 is kept back as a safety reserve.
+- Coins held: 6. Coins sold completely: 44.
+- Books check: start $1.00 plus locked-in result $253.28 should equal cash $254.22 plus $0.0609 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0557 at today's prices, about $0.0328 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $253.28
-- Profit or loss only on paper (coins not sold yet): -$0.0273. This is not real profit until the coin is sold.
-- Costs paid so far: $13.65 (platform fees $3.22, network fees $0.0292, price slippage $10.40)
+- Profit or loss only on paper (coins not sold yet): -$0.0282. This is not real profit until the coin is sold.
+- Costs paid so far: $13.65 (platform fees $3.22, network fees $0.0295, price slippage $10.40)
 - Trades won / lost: 12 / 32 (27% won)
 - Average result per finished trade: +49750.56%
 - Biggest fall from the highest value: 10.34%
@@ -39,7 +39,7 @@ Last run: 2026-12-17 04:00 UTC. The bot has run 3333 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 41 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.6244 over 41 finished trades
+- Net result after realistic costs: -$0.6243 over 41 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.1523. Those extra fees alone cost $0.4721, which is why trades this small could never work with real money.
 - Win rate: 0% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.00 (profit made for every $1 lost; it must be well above 1)
@@ -79,50 +79,50 @@ Last run: 2026-12-17 04:00 UTC. The bot has run 3333 times so far.
 - PHman: bought with a quality score of 100/100 and $107,338 in the pool, held 7.2 hours. Result -30.71% (-$0.0043). Highest price reached: +13256.63% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.5840, leaving $252.70 locked in.
+- Real trades pay extra network fees. Here that would add about $0.5895, leaving $252.69 locked in.
 - Each coin also needs a refundable deposit of about $0.1133 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- MSANTA: price -9.83% since the buy, spent $0.0144, paper profit or loss -$0.0144, quality score 31.58/100 (selling is being retried) - 6z8HBTHrBn24L3TZz6945kX1a7ZxdsSB1hDHyyGinKK2
+- MSANTA: price -9.83% since the buy, spent $0.0144, paper profit or loss -$0.0144, quality score 37.57/100 (selling is being retried) - 6z8HBTHrBn24L3TZz6945kX1a7ZxdsSB1hDHyyGinKK2
 - USQR: price -99.95% since the buy, spent $0.0103, paper profit or loss -$0.0103, quality score 30.48/100 (selling is being retried) - HfYErS9jGNYw5nG4sSwh9yZ68GrFHZRpEEFQ6BZcNCsS
-- Optimus: price +122.02% since the buy, spent $0.0064, paper profit or loss $0.0064, quality score 71.45/100 - Eu5M91QVi13iFKue3mW9LugygZwan6VJr9i3YsWUKJDk
-- MCU: price +0.00% since the buy, spent $0.0090, paper profit or loss -$0.0090, quality score 33.26/100 (selling is being retried) - nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump
-- Anthropic: price +12.58% since the buy, spent $0.0119, paper profit or loss -$0.0000, quality score 90.25/100 - EAXKiCiqtxZU7qwWKWU2RRLssJmL5fmVzviixyNtRzeB
+- Optimus: price +125.38% since the buy, spent $0.0064, paper profit or loss $0.0066, quality score 71.13/100 - Eu5M91QVi13iFKue3mW9LugygZwan6VJr9i3YsWUKJDk
+- MCU: price +0.00% since the buy, spent $0.0090, paper profit or loss -$0.0090, quality score 31.82/100 (selling is being retried) - nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump
+- Anthropic: price +12.58% since the buy, spent $0.0119, paper profit or loss -$0.0000, quality score 84.25/100 - EAXKiCiqtxZU7qwWKWU2RRLssJmL5fmVzviixyNtRzeB
+- READTWEET: price +0.00% since the buy, spent $0.0088, paper profit or loss -$0.0010, quality score 86.42/100 - AnmTuq4P839JcHPGsZcBa7obRKQZMCFqPp1LAY8Hc9Qn
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- DMR: quality score 88.49/100. Why not bought yet: price is spiking (+15.88% in 5 minutes), and the bot does not chase sudden jumps - FSZwiMarWXwgkehArgNpQy2igsMrQwYgLwTv4yERzawG
-- READTWEET: quality score 85.84/100. Why not bought yet: price is falling right now (-7.89% in the last 5 minutes) - AnmTuq4P839JcHPGsZcBa7obRKQZMCFqPp1LAY8Hc9Qn
-- whale: quality score 82.31/100. Why not bought yet: price is already 160% above its lowest recent level, so the bot does not chase it - CnDYh5XDLPVLNB7fkYxsFXWkkyRPZ561mDSgDDkCzqE
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- DMR: quality score 88.79/100. Why not bought yet: price already rose a lot in the last hour (+240.51%), so it is probably too late - FSZwiMarWXwgkehArgNpQy2igsMrQwYgLwTv4yERzawG
+- whale: quality score 82.38/100. Why not bought yet: price is already 153% above its lowest recent level, so the bot does not chase it - CnDYh5XDLPVLNB7fkYxsFXWkkyRPZ561mDSgDDkCzqE
+- Jesus: quality score 65.56/100. Why not bought yet: quality score 65.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - FMvHT5THDpEwvgH6emWDVKPEN7aWZPQ7m2n91EDBZS5t
 
-## What happened this run (run number 3333)
+## What happened this run (run number 3334)
 - New coins found: 38
+- BOUGHT (practice) READTWEET: quality score 86.42/100; buying and selling is expected to cost about 13.1% in fees and slippage
 - COULD NOT SELL (practice) MSANTA: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) USQR: stop-loss: the price fell 100.0% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) MCU: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING Optimus: keeping it: +122.02% since the buy, quality score 71.45/100
-- HOLDING Anthropic: keeping it: +12.58% since the buy, quality score 90.25/100
-- WATCHING whale: price is already 160% above its lowest recent level, so the bot does not chase it
-- WATCHING DMR: price is spiking (+15.88% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+209.61%), so it is probably too late; price is already 197% above its lowest recent level, so the bot does not chase it
-- WATCHING READTWEET: price is falling right now (-7.89% in the last 5 minutes)
-- SKIPPED FOR NOW claudia: too little money in the pool (liquidity): $7,935, the bot needs at least $8,000
-- SKIPPED FOR NOW catmask: too little money in the pool (liquidity): $7,472, the bot needs at least $8,000
+- HOLDING Optimus: keeping it: +125.38% since the buy, quality score 71.13/100
+- HOLDING Anthropic: keeping it: +12.58% since the buy, quality score 84.25/100
+- WATCHING whale: price is already 153% above its lowest recent level, so the bot does not chase it
+- WATCHING DMR: price already rose a lot in the last hour (+240.51%), so it is probably too late; price is already 231% above its lowest recent level, so the bot does not chase it
+- WATCHING Jesus: quality score 65.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+10.36% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+83.12%), so it is probably too late; 
+- SKIPPED FOR NOW catmask: too little money in the pool (liquidity): $7,492, the bot needs at least $8,000
 - SKIPPED FOR NOW XERS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW GOON: too little money in the pool (liquidity): $6,791, the bot needs at least $8,000
-- SKIPPED FOR NOW sant58: too little money in the pool (liquidity): $6,409, the bot needs at least $8,000
-- SKIPPED FOR NOW 100001: too little money in the pool (liquidity): $7,477, the bot needs at least $8,000
-- SKIPPED FOR NOW CLAVTOSHI: quality score 64.28/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW GOON: quality score 59.19/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW sant58: too little money in the pool (liquidity): $6,411, the bot needs at least $8,000
+- SKIPPED FOR NOW 100001: too little money in the pool (liquidity): $7,480, the bot needs at least $8,000
+- SKIPPED FOR NOW CLAVTOSHI: quality score 64.29/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW watching: too little trading in the last hour (volume): $1,411, the bot needs at least $2,000
-- SKIPPED FOR NOW Jesus: quality score 61.82/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW $CAT: too little money in the pool (liquidity): $5,091, the bot needs at least $8,000
-- REJECTED FOR GOOD MOSAIC: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW $CAT: too little money in the pool (liquidity): $5,093, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USQR: 6,819 times the price one check earlier; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for MCU: a total coin value of $4 billion; a price far bigger than the money in the pool could support
+- ignored an impossible-looking price for Anthropic: 86 times the price one check earlier
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
