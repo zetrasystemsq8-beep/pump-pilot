@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-17 19:40 UTC. The bot has run 3524 times so far.
+Last run: 2026-12-17 19:45 UTC. The bot has run 3525 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-17 19:40 UTC. The bot has run 3524 times so far.
 - Your pretend money is **$254.21**. You started with $1.00, so that is +25321.09%.
 - The bot is **not holding any coins** right now.
 - 58 trades finished so far: **13 won, 45 lost**. Profit or loss locked in: $253.21.
-- This run found **23 new coins** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (8); too little money in the pool (liquidity) (1).
+- This run found **36 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (7); too little money in the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -89,19 +89,18 @@ Last run: 2026-12-17 19:40 UTC. The bot has run 3524 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- X Money: quality score 96.86/100. Why not bought yet: entry candidate - BHF5Z9irpsygdPuFrNLoTUYXh68NdWWBoPJ1rcPVKDJD
-- じらいや: quality score 92.9/100. Why not bought yet: price is spiking (+29.33% in 5 minutes), and the bot does not chase sudden jumps - 72eHE4txa7PemxmaAGfw9QXYD9nS8mxA9aVVqbikbv8a
-- BABYPINO: quality score 79.41/100. Why not bought yet: quality score 79.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 9tRwwhZF6E183JGM2nvods9qMZjYrwq1a5BvWNGsxaYu
-- AssCoin: quality score 68.63/100. Why not bought yet: quality score 68.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ARrakSkpkG4deLq19RaS9wQGgFzmm76aEZK3x1Mrpump
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- X Money: quality score 96.91/100. Why not bought yet: entry candidate - BHF5Z9irpsygdPuFrNLoTUYXh68NdWWBoPJ1rcPVKDJD
+- じらいや: quality score 91.84/100. Why not bought yet: price is spiking (+23.09% in 5 minutes), and the bot does not chase sudden jumps - 72eHE4txa7PemxmaAGfw9QXYD9nS8mxA9aVVqbikbv8a
+- BABYPINO: quality score 80.92/100. Why not bought yet: price is spiking (+11.41% in 5 minutes), and the bot does not chase sudden jumps - 9tRwwhZF6E183JGM2nvods9qMZjYrwq1a5BvWNGsxaYu
+- AssCoin: quality score 71.13/100. Why not bought yet: quality score 71.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ARrakSkpkG4deLq19RaS9wQGgFzmm76aEZK3x1Mrpump
 
-## What happened this run (run number 3524)
-- New coins found: 23
-- WATCHING BABYPINO: quality score 79.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+137.39%), so it is probably too late; price is already 259% above its lowest recent level, so the bot does not chase it
-- WATCHING AssCoin: quality score 68.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING じらいや: price is spiking (+29.33% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+169.76%), so it is probably too late; price jumped since the last check; price is already 152% above its lowest recent level, so the b
+## What happened this run (run number 3525)
+- New coins found: 36
+- WATCHING BABYPINO: price is spiking (+11.41% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+110.97%), so it is probably too late; price is already 309% above its lowest recent level, so the bot does not chase it
+- WATCHING AssCoin: quality score 71.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.09
+- WATCHING じらいや: price is spiking (+23.09% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+221.70%), so it is probably too late; price is already 202% above its lowest recent level, so the bot does not chase it
 - WATCHING X Money: the loss limit for today is reached, so new buying is paused
-- SKIPPED FOR NOW OTTER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Nthn: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DOOYET: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BRM: too little money in the pool (liquidity): $7,989, the bot needs at least $8,000
