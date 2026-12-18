@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-18 06:25 UTC. The bot has run 3655 times so far.
+Last run: 2026-12-18 06:30 UTC. The bot has run 3656 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.7645. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.7647. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$254.20**. You started with $1.00, so that is +25319.54%.
+- Your pretend money is **$254.20**. You started with $1.00, so that is +25319.56%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 58 trades finished so far: **13 won, 45 lost**. Profit or loss locked in: $253.21.
-- This run found **20 new coins** and made 14 decisions: 1 bought, 0 sold, 2 could not be sold (nobody will buy them), 0 on the watch list, 11 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (3); too few buyers (1).
+- This run found **29 new coins** and made 13 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 0 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (3); too few buyers (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $254.20 (+25319.54%)
+- Total value if everything were sold now: $254.20 (+25319.56%)
 - Cash: $254.19. The bot may spend $127.52 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 3. Coins sold completely: 58.
 - Books check: start $1.00 plus locked-in result $253.21 should equal cash $254.19 plus $0.0266 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0299 at today's prices, about $0.0094 after the cost of selling.
+- Value of the coins held: $0.0301 at today's prices, about $0.0097 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $253.21
-- Profit or loss only on paper (coins not sold yet): -$0.0172. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0169. This is not real profit until the coin is sold.
 - Costs paid so far: $13.66 (platform fees $3.22, network fees $0.0339, price slippage $10.40)
 - Trades won / lost: 13 / 45 (22% won)
 - Average result per finished trade: +37731.54%
@@ -45,7 +45,7 @@ Last run: 2026-12-18 06:25 UTC. The bot has run 3655 times so far.
 - Profit factor: 0.04 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0330. Average losing trade: -$0.0153
 - Expectancy (average result per trade): -$0.0145 (-148.56% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -168.60%
+- Cautious estimate of that average (95% sure it is at least this): -168.59%
 - Per-trade Sharpe-like ratio: -1.96
 - Biggest fall in value from finished trades: 79.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-18 06:25 UTC. The bot has run 3655 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3286, win rate 0%
+  - baseline: 22 trades, net -$0.3285, win rate 0%
   - no-chase-v1: 33 trades, net -$0.4663, win rate 3%
 
 ## Finished trades (newest first)
@@ -88,28 +88,27 @@ Last run: 2026-12-18 06:25 UTC. The bot has run 3655 times so far.
 ## Coins held right now
 - KATAKANA: price +60.49% since the buy, spent $0.0050, paper profit or loss -$0.0050, quality score 26.35/100 (selling is being retried) - Eh585DDuaqFsGz2JkWLY9UkzCy93ZmjGx57UsaDHmv2x
 - DOOMSDAY: price +19.41% since the buy, spent $0.0110, paper profit or loss -$0.0110, quality score 33.85/100 (selling is being retried) - 9YbzCTCRqLJ2CAR9pAmjVVbkTcNgF4hFc92Cp2d4eeLE
-- LENS: price +0.00% since the buy, spent $0.0107, paper profit or loss -$0.0012, quality score 90.25/100 - 7kmbkStkcxNRYfgWguwyYiAHtuM2mmcEXUJGUfCZcWMK
+- LENS: price +2.23% since the buy, spent $0.0107, paper profit or loss -$0.0010, quality score 90.25/100 - 7kmbkStkcxNRYfgWguwyYiAHtuM2mmcEXUJGUfCZcWMK
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
 - empty
 
-## What happened this run (run number 3655)
-- New coins found: 20
-- BOUGHT (practice) LENS: quality score 90.25/100; buying and selling is expected to cost about 11.9% in fees and slippage
+## What happened this run (run number 3656)
+- New coins found: 29
 - COULD NOT SELL (practice) KATAKANA: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) DOOMSDAY: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
+- HOLDING LENS: keeping it: +2.23% since the buy, quality score 90.25/100
 - SKIPPED FOR NOW 61435: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW 😭😭: too little money in the pool (liquidity): $6,089, the bot needs at least $8,000
-- SKIPPED FOR NOW 😭😭: too little money in the pool (liquidity): $6,359, the bot needs at least $8,000
+- SKIPPED FOR NOW 😭😭: too little money in the pool (liquidity): $6,102, the bot needs at least $8,000
+- SKIPPED FOR NOW 😭😭: too little money in the pool (liquidity): $6,373, the bot needs at least $8,000
 - SKIPPED FOR NOW GTFS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW PEPEGROW: too little money in the pool (liquidity): $4,929, the bot needs at least $8,000
+- SKIPPED FOR NOW PEPEGROW: too little money in the pool (liquidity): $4,940, the bot needs at least $8,000
 - SKIPPED FOR NOW USFF: too few different buyers in the last hour: 12, the bot needs at least 20
-- SKIPPED FOR NOW SPP: too little money in the pool (liquidity): $5,267, the bot needs at least $8,000
+- SKIPPED FOR NOW SPP: too little money in the pool (liquidity): $5,275, the bot needs at least $8,000
 - SKIPPED FOR NOW homophobe: too little trading in the last hour (volume): $1,863, the bot needs at least $2,000
-- SKIPPED FOR NOW WIZARD: too little money in the pool (liquidity): $5,573, the bot needs at least $8,000
-- REJECTED FOR GOOD ANOMALY01: money in the pool (liquidity) is down 86% from its recent high
-- REJECTED FOR GOOD NETWORK: 10 wallets hold 99.7% of all coins (limit 45%); one wallet holds 67.5% of all coins (limit 15%)
+- SKIPPED FOR NOW WIZARD: too little money in the pool (liquidity): $5,580, the bot needs at least $8,000
+- SKIPPED FOR NOW FOMOCAT: too little money in the pool (liquidity): $3,938, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for KATAKANA: a price far bigger than the money in the pool could support
