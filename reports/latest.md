@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-18 16:35 UTC. The bot has run 3779 times so far.
+Last run: 2026-12-18 16:40 UTC. The bot has run 3780 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-18 16:35 UTC. The bot has run 3779 times so far.
 - Your pretend money is **$254.15**. You started with $1.00, so that is +25315.32%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
 - 62 trades finished so far: **13 won, 49 lost**. Profit or loss locked in: $253.19.
-- This run found **35 new coins** and made 13 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 2 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (2); too little trading (volume) (2); too few buyers (2).
+- This run found **31 new coins** and made 13 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 2 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); too few buyers (1).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 59 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,13 +39,13 @@ Last run: 2026-12-18 16:35 UTC. The bot has run 3779 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 59 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.8648 over 59 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.2456. Those extra fees alone cost $0.6192, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.8649 over 59 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.2456. Those extra fees alone cost $0.6193, which is why trades this small could never work with real money.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.04 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0329. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0147 (-150.53% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -169.22%
+- Expectancy (average result per trade): -$0.0147 (-150.55% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -169.24%
 - Per-trade Sharpe-like ratio: -2.05
 - Biggest fall in value from finished trades: 86.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -58,7 +58,7 @@ Last run: 2026-12-18 16:35 UTC. The bot has run 3779 times so far.
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
   - baseline: 22 trades, net -$0.3328, win rate 0%
-  - no-chase-v1: 37 trades, net -$0.5320, win rate 3%
+  - no-chase-v1: 37 trades, net -$0.5321, win rate 3%
 
 ## Finished trades (newest first)
 - 35 of 62 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,37 +80,37 @@ Last run: 2026-12-18 16:35 UTC. The bot has run 3779 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.7232, leaving $252.47 locked in.
-- Each coin also needs a refundable deposit of about $0.1158 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1159 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- SECRETWAR: price +118.39% since the buy, spent $0.0067, paper profit or loss -$0.0067, quality score 37.5/100 (selling is being retried) - Nbk2rMBq3eriwNJh7K31K4iHkBfZ9a8sWtAFFENyTyz
-- CatFi: price -30.71% since the buy, spent $0.0095, paper profit or loss -$0.0095, quality score 36.87/100 (selling is being retried) - EmNVCspewXYMkC6xAUcRu6gL5VQotMUQRcnSVvj3WNsJ
+- SECRETWAR: price +118.39% since the buy, spent $0.0067, paper profit or loss -$0.0067, quality score 37.49/100 (selling is being retried) - Nbk2rMBq3eriwNJh7K31K4iHkBfZ9a8sWtAFFENyTyz
+- CatFi: price -30.71% since the buy, spent $0.0095, paper profit or loss -$0.0095, quality score 36.86/100 (selling is being retried) - EmNVCspewXYMkC6xAUcRu6gL5VQotMUQRcnSVvj3WNsJ
 - AGE: price +27.62% since the buy, spent $0.0132, paper profit or loss -$0.0132, quality score 37.6/100 (selling is being retried) - HyeU9oiHogLN6MkaK819zYPLhBH7oQsdUSXQp3WXz442
-- Friday: price +64.15% since the buy, spent $0.0067, paper profit or loss -$0.0067, quality score 46.04/100 (selling is being retried) - 9v2oyfnsvGaCV7cZHVSDRmDfRKSr18SwSP8Dx3XGfmHK
+- Friday: price +64.15% since the buy, spent $0.0067, paper profit or loss -$0.0067, quality score 46.05/100 (selling is being retried) - 9v2oyfnsvGaCV7cZHVSDRmDfRKSr18SwSP8Dx3XGfmHK
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- NEX Ai: quality score 92/100. Why not bought yet: price is spiking (+14.95% in 5 minutes), and the bot does not chase sudden jumps - BSMKbcNoAmPphakh88MRpeRb1kFxbbrbziZVzA8o98Ek
-- ASTRA 6.3: quality score 88.69/100. Why not bought yet: price already rose a lot in the last hour (+122.41%), so it is probably too late - 9uShinH4akNZ83hv6BrqYU1H51tf6bNct4Q68e5wdLWX
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- NEX Ai: quality score 92.73/100. Why not bought yet: price already rose a lot in the last hour (+195.15%), so it is probably too late - BSMKbcNoAmPphakh88MRpeRb1kFxbbrbziZVzA8o98Ek
+- ASTRA 6.3: quality score 90.25/100. Why not bought yet: price is already 99% above its lowest recent level, so the bot does not chase it - 9uShinH4akNZ83hv6BrqYU1H51tf6bNct4Q68e5wdLWX
 
-## What happened this run (run number 3779)
-- New coins found: 35
+## What happened this run (run number 3780)
+- New coins found: 31
 - COULD NOT SELL (practice) SECRETWAR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) CatFi: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) AGE: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Friday: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING ASTRA 6.3: price already rose a lot in the last hour (+122.41%), so it is probably too late; price is already 93% above its lowest recent level, so the bot does not chase it
-- WATCHING NEX Ai: price is spiking (+14.95% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+179.12%), so it is probably too late; price is already 156% above its lowest recent level, so the bot does not chase it
+- WATCHING ASTRA 6.3: price is already 99% above its lowest recent level, so the bot does not chase it
+- WATCHING NEX Ai: price already rose a lot in the last hour (+195.15%), so it is probably too late; price is already 177% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $6,395, the bot needs at least $8,000
 - SKIPPED FOR NOW fg: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NEONWHAL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW GTFS: too few different buyers in the last hour: 13, the bot needs at least 20
-- SKIPPED FOR NOW CAPCLUB: too little money in the pool (liquidity): $6,746, the bot needs at least $8,000
+- SKIPPED FOR NOW GTFS: too little trading in the last hour (volume): $14.21, the bot needs at least $2,000
+- SKIPPED FOR NOW CAPCLUB: too little money in the pool (liquidity): $6,747, the bot needs at least $8,000
 - SKIPPED FOR NOW ducks: too few different buyers in the last hour: 19, the bot needs at least 20
-- REJECTED FOR GOOD 梁杰财: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD CLADE: 10 wallets hold 84.6% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for SECRETWAR: 60 times the price one check earlier; a price far bigger than the money in the pool could support
