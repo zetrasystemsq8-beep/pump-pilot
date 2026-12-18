@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-18 19:30 UTC. The bot has run 3815 times so far.
+Last run: 2026-12-18 19:35 UTC. The bot has run 3816 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-18 19:30 UTC. The bot has run 3815 times so far.
 - Your pretend money is **$254.15**. You started with $1.00, so that is +25315.32%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 65 trades finished so far: **13 won, 52 lost**. Profit or loss locked in: $253.16.
-- This run found **24 new coins** and made 15 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 12 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); quality score too low (3); too little trading (volume) (2).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **37 new coins** and made 17 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 13 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (3); too few buyers (2).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 62 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -39,13 +39,13 @@ Last run: 2026-12-18 19:30 UTC. The bot has run 3815 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 62 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.9265 over 62 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.2727. Those extra fees alone cost $0.6538, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.9266 over 62 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.2727. Those extra fees alone cost $0.6539, which is why trades this small could never work with real money.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0326. Average losing trade: -$0.0157
-- Expectancy (average result per trade): -$0.0149 (-152.03% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -169.87%
+- Expectancy (average result per trade): -$0.0149 (-152.04% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -169.88%
 - Per-trade Sharpe-like ratio: -2.12
 - Biggest fall in value from finished trades: 92.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-18 19:30 UTC. The bot has run 3815 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3375, win rate 0%
+  - baseline: 22 trades, net -$0.3376, win rate 0%
   - no-chase-v1: 40 trades, net -$0.5890, win rate 3%
 
 ## Finished trades (newest first)
@@ -89,30 +89,32 @@ Last run: 2026-12-18 19:30 UTC. The bot has run 3815 times so far.
 - Friday: price +64.15% since the buy, spent $0.0067, paper profit or loss -$0.0067, quality score 37.6/100 (selling is being retried) - 9v2oyfnsvGaCV7cZHVSDRmDfRKSr18SwSP8Dx3XGfmHK
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- ASTRA 6.3: quality score 95.16/100. Why not bought yet: entry candidate - 9uShinH4akNZ83hv6BrqYU1H51tf6bNct4Q68e5wdLWX
-- WALTER: quality score 81.68/100. Why not bought yet: price already rose a lot in the last hour (+66.24%), so it is probably too late - 95vRF25pQZMAbrUi994rHMFd6kLEt39HiW8yFMWUJS2H
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- ASTRA 6.3: quality score 94.93/100. Why not bought yet: entry candidate - 9uShinH4akNZ83hv6BrqYU1H51tf6bNct4Q68e5wdLWX
+- WALTER: quality score 82.54/100. Why not bought yet: price already rose a lot in the last hour (+62.38%), so it is probably too late - 95vRF25pQZMAbrUi994rHMFd6kLEt39HiW8yFMWUJS2H
+- BABYPINO: quality score 67.67/100. Why not bought yet: quality score 67.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7WWTmtWfJ6GzZbicPEaBXn8RmoQRjRShFHQKxVwYkoY6
 
-## What happened this run (run number 3815)
-- New coins found: 24
+## What happened this run (run number 3816)
+- New coins found: 37
 - COULD NOT SELL (practice) Friday: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING WALTER: price already rose a lot in the last hour (+66.24%), so it is probably too late; price is already 204% above its lowest recent level, so the bot does not chase it
+- WATCHING WALTER: price already rose a lot in the last hour (+62.38%), so it is probably too late; price is already 203% above its lowest recent level, so the bot does not chase it
+- WATCHING BABYPINO: quality score 67.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+14.53% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+85.88%), so it is probably too late; 
 - WATCHING ASTRA 6.3: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW mayhm: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GOTF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW ONLYFANS: quality score 42.78/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW BLACKROCK: too little money in the pool (liquidity): $6,937, the bot needs at least $8,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $3,250, the bot needs at least $8,000
+- SKIPPED FOR NOW ONLYFANS: too little trading in the last hour (volume): $1,305, the bot needs at least $2,000
+- SKIPPED FOR NOW BLACKROCK: too little money in the pool (liquidity): $6,613, the bot needs at least $8,000
+- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $3,252, the bot needs at least $8,000
 - SKIPPED FOR NOW mayhm: too few different buyers in the last hour: 19, the bot needs at least 20
-- SKIPPED FOR NOW BADGER: too little money in the pool (liquidity): $7,109, the bot needs at least $8,000
-- SKIPPED FOR NOW scam: too little money in the pool (liquidity): $4,397, the bot needs at least $8,000
-- SKIPPED FOR NOW RATILY: too little money in the pool (liquidity): $4,528, the bot needs at least $8,000
-- SKIPPED FOR NOW E: quality score 52.97/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW BABYPINO: quality score 64.48/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BADGER: too little money in the pool (liquidity): $6,967, the bot needs at least $8,000
+- SKIPPED FOR NOW scam: too little money in the pool (liquidity): $4,400, the bot needs at least $8,000
+- SKIPPED FOR NOW RATILY: too little money in the pool (liquidity): $4,531, the bot needs at least $8,000
+- SKIPPED FOR NOW E: quality score 62.54/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW $WSBK: too few different buyers in the last hour: 14, the bot needs at least 20
+- REJECTED FOR GOOD LYX: 10 wallets hold 45.5% of all coins (limit 45%)
+- REJECTED FOR GOOD BAGWORK: 10 wallets hold 80.5% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for Friday: 70 times the price one check earlier; a price far bigger than the money in the pool could support
 
 ## Words explained
