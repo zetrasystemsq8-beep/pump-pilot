@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-18 11:45 UTC. The bot has run 3720 times so far.
+Last run: 2026-12-18 11:50 UTC. The bot has run 3721 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.7389. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.7391. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$254.17**. You started with $1.00, so that is +25316.98%.
+- Your pretend money is **$254.17**. You started with $1.00, so that is +25317.00%.
 - The bot is holding **5 coins** right now (see "Coins held" below).
 - 60 trades finished so far: **13 won, 47 lost**. Profit or loss locked in: $253.20.
 - This run found **37 new coins** and made 15 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 5 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (2); quality score too low (1); money drained out of the pool (liquidity) (1).
-- **5 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- The most common reasons for saying no: too little trading (volume) (2); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 57 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $254.17 (+25316.98%)
+- Total value if everything were sold now: $254.17 (+25317.00%)
 - Cash: $254.16. The bot may spend $127.49 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 5. Coins sold completely: 60.
 - Books check: start $1.00 plus locked-in result $253.20 should equal cash $254.16 plus $0.0430 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0558 at today's prices, about $0.0121 after the cost of selling.
+- Value of the coins held: $0.0561 at today's prices, about $0.0123 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $253.20
-- Profit or loss only on paper (coins not sold yet): -$0.0309. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0307. This is not real profit until the coin is sold.
 - Costs paid so far: $13.66 (platform fees $3.22, network fees $0.0356, price slippage $10.40)
 - Trades won / lost: 13 / 47 (22% won)
 - Average result per finished trade: +36471.60%
@@ -45,7 +45,7 @@ Last run: 2026-12-18 11:45 UTC. The bot has run 3720 times so far.
 - Profit factor: 0.04 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0331. Average losing trade: -$0.0152
 - Expectancy (average result per trade): -$0.0144 (-147.61% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -166.92%
+- Cautious estimate of that average (95% sure it is at least this): -166.93%
 - Per-trade Sharpe-like ratio: -1.98
 - Biggest fall in value from finished trades: 82.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,37 +89,36 @@ Last run: 2026-12-18 11:45 UTC. The bot has run 3720 times so far.
 - LENS: price +64.10% since the buy, spent $0.0053, paper profit or loss -$0.0053, quality score 27.85/100 (selling is being retried) - 7kmbkStkcxNRYfgWguwyYiAHtuM2mmcEXUJGUfCZcWMK
 - LOVEBENCH: price +18.65% since the buy, spent $0.0083, paper profit or loss -$0.0083, quality score 15.1/100 (selling is being retried) - Dx52tCDrEFkduGjXa1Vrn6wLYyAXmrAckz9BCPwjvwzy
 - SECRETWAR: price +118.39% since the buy, spent $0.0067, paper profit or loss -$0.0067, quality score 46.05/100 (selling is being retried) - Nbk2rMBq3eriwNJh7K31K4iHkBfZ9a8sWtAFFENyTyz
-- CatFi: price +31.75% since the buy, spent $0.0095, paper profit or loss -$0.0095, quality score 54.12/100 (selling is being retried) - EmNVCspewXYMkC6xAUcRu6gL5VQotMUQRcnSVvj3WNsJ
-- AGE: price +3.37% since the buy, spent $0.0132, paper profit or loss -$0.0010, quality score 99.96/100 - HyeU9oiHogLN6MkaK819zYPLhBH7oQsdUSXQp3WXz442
+- CatFi: price +31.75% since the buy, spent $0.0095, paper profit or loss -$0.0095, quality score 59.48/100 (selling is being retried) - EmNVCspewXYMkC6xAUcRu6gL5VQotMUQRcnSVvj3WNsJ
+- AGE: price +5.20% since the buy, spent $0.0132, paper profit or loss -$0.0008, quality score 100/100 - HyeU9oiHogLN6MkaK819zYPLhBH7oQsdUSXQp3WXz442
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- ETCHY: quality score 99.16/100. Why not bought yet: price is already 163% above its lowest recent level, so the bot does not chase it - HsWEH3T37xqncQSG8wVB2z2RiRh1DJXn1roAVFLMFVrN
-- Meme: quality score 95.8/100. Why not bought yet: price is already 99% above its lowest recent level, so the bot does not chase it - BM3nMamCNXWQTSMxecdTW4EU1itjZncxe2GHQNNE78Sn
-- $SUSDUCK: quality score 83.51/100. Why not bought yet: price already rose a lot in the last hour (+128.52%), so it is probably too late - HqWMFnE5Dzucy9CfYixW8adZoeefPPiRz5yDY3wBFfEX
-- pixel: quality score 74.12/100. Why not bought yet: quality score 74.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - VWJZF8eCdm94kjX5Y9XvJfSrnXiKiRoumTxSA1PhZwM
-- STONK: quality score 69.12/100. Why not bought yet: quality score 69.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 9bM6V15ZASr52cAYdKAhaz67dUgLhuKTDiJYCSoCGwLD
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- Meme: quality score 95.37/100. Why not bought yet: price is already 94% above its lowest recent level, so the bot does not chase it - BM3nMamCNXWQTSMxecdTW4EU1itjZncxe2GHQNNE78Sn
+- ETCHY: quality score 91.5/100. Why not bought yet: price is falling right now (-8.90% in the last 5 minutes) - HsWEH3T37xqncQSG8wVB2z2RiRh1DJXn1roAVFLMFVrN
+- $SUSDUCK: quality score 84.1/100. Why not bought yet: price already rose a lot in the last hour (+101.11%), so it is probably too late - HqWMFnE5Dzucy9CfYixW8adZoeefPPiRz5yDY3wBFfEX
+- pixel: quality score 75.12/100. Why not bought yet: quality score 75.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - VWJZF8eCdm94kjX5Y9XvJfSrnXiKiRoumTxSA1PhZwM
+- STONK: quality score 71.94/100. Why not bought yet: quality score 71.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 9bM6V15ZASr52cAYdKAhaz67dUgLhuKTDiJYCSoCGwLD
 
-## What happened this run (run number 3720)
+## What happened this run (run number 3721)
 - New coins found: 37
 - COULD NOT SELL (practice) LENS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) LOVEBENCH: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) SECRETWAR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) CatFi: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING AGE: keeping it: +3.37% since the buy, quality score 99.96/100
-- WATCHING ETCHY: price is already 163% above its lowest recent level, so the bot does not chase it
-- WATCHING $SUSDUCK: price already rose a lot in the last hour (+128.52%), so it is probably too late; price is already 327% above its lowest recent level, so the bot does not chase it
-- WATCHING Meme: price is already 99% above its lowest recent level, so the bot does not chase it
-- WATCHING STONK: quality score 69.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+11.66% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+164.33%), so it is probably too late;
-- WATCHING pixel: quality score 74.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- HOLDING AGE: keeping it: +5.20% since the buy, quality score 100/100
+- WATCHING ETCHY: price is falling right now (-8.90% in the last 5 minutes); price is already 135% above its lowest recent level, so the bot does not chase it
+- WATCHING $SUSDUCK: price already rose a lot in the last hour (+101.11%), so it is probably too late; price is already 342% above its lowest recent level, so the bot does not chase it
+- WATCHING Meme: price is already 94% above its lowest recent level, so the bot does not chase it
+- WATCHING STONK: quality score 71.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+11.02% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+190.14%), so it is probably too late;
+- WATCHING pixel: quality score 75.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.52
 - SKIPPED FOR NOW INUX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW PIMU: too little trading in the last hour (volume): $143.90, the bot needs at least $2,000
-- SKIPPED FOR NOW MaggieCoin: quality score 52.47/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW LLAMA: too little money in the pool (liquidity): $2,788, the bot needs at least $8,000
-- REJECTED FOR GOOD Polsia: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW LLAMA: too little money in the pool (liquidity): $2,792, the bot needs at least $8,000
+- SKIPPED FOR NOW cap: too little money in the pool (liquidity): $5,735, the bot needs at least $8,000
+- REJECTED FOR GOOD MaggieCoin: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for LENS: 63 times the price one check earlier; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for LOVEBENCH: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for SECRETWAR: 60 times the price one check earlier; a price far bigger than the money in the pool could support
