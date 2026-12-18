@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-18 00:30 UTC. The bot has run 3583 times so far.
+Last run: 2026-12-18 00:35 UTC. The bot has run 3584 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-18 00:30 UTC. The bot has run 3583 times so far.
 - Your pretend money is **$254.21**. You started with $1.00, so that is +25321.09%.
 - The bot is **not holding any coins** right now.
 - 58 trades finished so far: **13 won, 45 lost**. Profit or loss locked in: $253.21.
-- This run found **39 new coins** and made 13 decisions: 0 bought, 0 sold, 1 on the watch list, 12 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (7); too little trading (volume) (2); a few wallets own too much (1).
+- This run found **38 new coins** and made 11 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (2); quality score too low (1).
 - **No problems** were reported this run.
 - **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,13 +39,13 @@ Last run: 2026-12-18 00:30 UTC. The bot has run 3583 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.8027 over 55 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.2194. Those extra fees alone cost $0.5832, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.8029 over 55 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.2194. Those extra fees alone cost $0.5835, which is why trades this small could never work with real money.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.04 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0329. Average losing trade: -$0.0155
-- Expectancy (average result per trade): -$0.0146 (-150.05% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -170.11%
+- Expectancy (average result per trade): -$0.0146 (-150.10% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -170.15%
 - Per-trade Sharpe-like ratio: -1.98
 - Biggest fall in value from finished trades: 80.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,8 +57,8 @@ Last run: 2026-12-18 00:30 UTC. The bot has run 3583 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3320, win rate 0%
-  - no-chase-v1: 33 trades, net -$0.4707, win rate 3%
+  - baseline: 22 trades, net -$0.3321, win rate 0%
+  - no-chase-v1: 33 trades, net -$0.4708, win rate 3%
 
 ## Finished trades (newest first)
 - 31 of 58 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -89,24 +89,23 @@ Last run: 2026-12-18 00:30 UTC. The bot has run 3583 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- PINO: quality score 68.75/100. Why not bought yet: quality score 68.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - G91eQLFamsbUkvYptcCTztfXCGSYnjPZ5Mv9zxuhzw4F
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- 善绵绵: quality score 71.19/100. Why not bought yet: quality score 71.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 61r9ePJj7YtiTVgkEjkYGDwLwzj4DVPjZTQorVrMdJjP
+- PINO: quality score 70.74/100. Why not bought yet: quality score 70.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - G91eQLFamsbUkvYptcCTztfXCGSYnjPZ5Mv9zxuhzw4F
 
-## What happened this run (run number 3583)
-- New coins found: 39
-- WATCHING PINO: quality score 68.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+35.07
-- SKIPPED FOR NOW WAYSTONE: too little money in the pool (liquidity): $6,615, the bot needs at least $8,000
+## What happened this run (run number 3584)
+- New coins found: 38
+- WATCHING PINO: quality score 70.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.04
+- WATCHING 善绵绵: quality score 71.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.71
 - SKIPPED FOR NOW Dog quant: too little money in the pool (liquidity): $6,319, the bot needs at least $8,000
-- SKIPPED FOR NOW PIMERUS: too little money in the pool (liquidity): $6,896, the bot needs at least $8,000
-- SKIPPED FOR NOW $HEEHEE: too little money in the pool (liquidity): $6,151, the bot needs at least $8,000
-- SKIPPED FOR NOW PISA: too little trading in the last hour (volume): $106.28, the bot needs at least $2,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,244, the bot needs at least $8,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,934, the bot needs at least $8,000
+- SKIPPED FOR NOW PIMERUS: too little money in the pool (liquidity): $6,904, the bot needs at least $8,000
+- SKIPPED FOR NOW $HEEHEE: too little money in the pool (liquidity): $6,158, the bot needs at least $8,000
+- SKIPPED FOR NOW PISA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,250, the bot needs at least $8,000
+- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,941, the bot needs at least $8,000
 - SKIPPED FOR NOW MEGASTON: too little trading in the last hour (volume): $1,492, the bot needs at least $2,000
-- SKIPPED FOR NOW SI-02: quality score 61.78/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW who: too little money in the pool (liquidity): $6,299, the bot needs at least $8,000
-- REJECTED FOR GOOD FMUSK: 10 wallets hold 99.5% of all coins (limit 45%); one wallet holds 99.3% of all coins (limit 15%)
-- REJECTED FOR GOOD TWO: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW SI-02: quality score 56.98/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW who: too little money in the pool (liquidity): $6,306, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
