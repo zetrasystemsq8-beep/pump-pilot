@@ -22,8 +22,8 @@
    "lastPriceUsd": 0.000024966938463972946,
    "lastLiquidityUsd": 2.948326555e-7,
    "peakPriceUsd": 0.000024966938463972946,
-   "lastScore": 51.49,
-   "lastSeenAt": 1797570914283,
+   "lastScore": 47.3,
+   "lastSeenAt": 1797571220321,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -51,13 +51,6 @@
     "similarHolderCluster": 1
    },
    "history": [
-    {
-     "time": 1797564019760,
-     "poolAddress": "7F6CVvDRpjcu1rjwJH3qTSVPBqMgMyQXg1DH78fB5S3X",
-     "priceUsd": 0.00001670258593338531,
-     "liquidityUsd": 27069.1794,
-     "score": 87.25
-    },
     {
      "time": 1797564332383,
      "poolAddress": "7F6CVvDRpjcu1rjwJH3qTSVPBqMgMyQXg1DH78fB5S3X",
@@ -218,9 +211,16 @@
      "priceUsd": 0.000024966938463972946,
      "liquidityUsd": 2.948326555e-7,
      "score": 51.49
+    },
+    {
+     "time": 1797571220934,
+     "poolAddress": "7F6CVvDRpjcu1rjwJH3qTSVPBqMgMyQXg1DH78fB5S3X",
+     "priceUsd": 0.000024966938463972946,
+     "liquidityUsd": 2.948326555e-7,
+     "score": 47.3
     }
    ],
-   "suspectCycles": 8,
+   "suspectCycles": 9,
    "unsellableSince": 1797568824493
   },
   {
@@ -243,16 +243,19 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 0.00006205368577785414,
-   "lastLiquidityUsd": 104967.9252,
+   "lastLiquidityUsd": 0.001671182806,
    "peakPriceUsd": 0.00006205368577785414,
-   "lastScore": 83.75,
-   "lastSeenAt": 1797570914283,
+   "lastScore": 53.25,
+   "lastSeenAt": 1797571220321,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "liquidity",
+    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus",
@@ -347,9 +350,17 @@
      "priceUsd": 0.00006205368577785414,
      "liquidityUsd": 104967.9252,
      "score": 83.75
+    },
+    {
+     "time": 1797571220934,
+     "poolAddress": "4fucBPz4CzvHEt4sytk8CQavCevi4shgrD3VHsKmjYQj",
+     "priceUsd": 0.00006205368577785414,
+     "liquidityUsd": 0.001671182806,
+     "score": 53.25
     }
    ],
-   "suspectCycles": 0
+   "suspectCycles": 1,
+   "unsellableSince": 1797571220321
   }
  ],
  "closed": [
