@@ -3145,6 +3145,29 @@
    "failure": "insufficient liquidity to sell",
    "networkFeeUsd": 0,
    "realisedPnlUsd": 0
+  },
+  {
+   "id": "c3715-sell-9YbzCTCRqLJ2CAR9pAmjVVbkTcNgF4hFc92Cp2d4eeLE",
+   "time": 1797592841615,
+   "side": "write-off",
+   "status": "filled",
+   "mint": "9YbzCTCRqLJ2CAR9pAmjVVbkTcNgF4hFc92Cp2d4eeLE",
+   "symbol": "DOOMSDAY",
+   "reason": "unable to sell for too long: insufficient liquidity to sell",
+   "realisedPnlUsd": -0.010957359,
+   "closed": true
+  },
+  {
+   "id": "c3715-sell-Nbk2rMBq3eriwNJh7K31K4iHkBfZ9a8sWtAFFENyTyz",
+   "time": 1797592841615,
+   "side": "sell",
+   "status": "failed",
+   "mint": "Nbk2rMBq3eriwNJh7K31K4iHkBfZ9a8sWtAFFENyTyz",
+   "symbol": "SECRETWAR",
+   "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "failure": "insufficient liquidity to sell",
+   "networkFeeUsd": 0,
+   "realisedPnlUsd": 0
   }
  ]
 }
