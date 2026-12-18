@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-18 02:50 UTC. The bot has run 3612 times so far.
+Last run: 2026-12-18 02:55 UTC. The bot has run 3613 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-18 02:50 UTC. The bot has run 3612 times so far.
 - Your pretend money is **$254.21**. You started with $1.00, so that is +25321.09%.
 - The bot is **not holding any coins** right now.
 - 58 trades finished so far: **13 won, 45 lost**. Profit or loss locked in: $253.21.
-- This run found **33 new coins** and made 13 decisions: 0 bought, 0 sold, 1 on the watch list, 12 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); quality score too low (2); too little trading (volume) (2).
-- **No problems** were reported this run.
+- This run found **34 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); quality score too low (2); too little trading (volume) (2).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -45,7 +45,7 @@ Last run: 2026-12-18 02:50 UTC. The bot has run 3612 times so far.
 - Profit factor: 0.04 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0331. Average losing trade: -$0.0152
 - Expectancy (average result per trade): -$0.0144 (-147.66% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -167.69%
+- Cautious estimate of that average (95% sure it is at least this): -167.68%
 - Per-trade Sharpe-like ratio: -1.95
 - Biggest fall in value from finished trades: 79.0%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,24 +89,27 @@ Last run: 2026-12-18 02:50 UTC. The bot has run 3612 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Ollie: quality score 89.11/100. Why not bought yet: price is spiking (+15.70% in 5 minutes), and the bot does not chase sudden jumps - FDTC7JsdLbknhyQobSghy6SgCegS91dEQVo5oGbZTiqa
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- Ollie: quality score 90.25/100. Why not bought yet: price is spiking (+10.91% in 5 minutes), and the bot does not chase sudden jumps - FDTC7JsdLbknhyQobSghy6SgCegS91dEQVo5oGbZTiqa
+- world: quality score 84.39/100. Why not bought yet: price is already 44% above its lowest recent level, so the bot does not chase it - 6tcetahqdixPVAZb9wuMVwYLw8NS5buq6Hm6D9xUiFxv
 
-## What happened this run (run number 3612)
-- New coins found: 33
-- WATCHING Ollie: price is spiking (+15.70% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+306.64%), so it is probably too late; price is already 296% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW song: too little money in the pool (liquidity): $5,587, the bot needs at least $8,000
+## What happened this run (run number 3613)
+- New coins found: 34
+- WATCHING Ollie: price is spiking (+10.91% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+349.52%), so it is probably too late; price is already 336% above its lowest recent level, so the bot does not chase it
+- WATCHING world: price is already 44% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW wind: too little money in the pool (liquidity): $5,485, the bot needs at least $8,000
-- SKIPPED FOR NOW WRAPPED: quality score 39/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW WRAPPED: quality score 39.04/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW fsws: too little money in the pool (liquidity): $6,901, the bot needs at least $8,000
 - SKIPPED FOR NOW BITCAT: too few different buyers in the last hour: 10, the bot needs at least 20
 - SKIPPED FOR NOW lptp: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BRAINROT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW cayenne: too little money in the pool (liquidity): $6,497, the bot needs at least $8,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,864, the bot needs at least $8,000
-- SKIPPED FOR NOW BROK: quality score 64.74/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD NBC: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD DOOMSDAY: 10 wallets hold 100.0% of all coins (limit 45%); one wallet holds 64.1% of all coins (limit 15%)
+- SKIPPED FOR NOW cayenne: too little money in the pool (liquidity): $6,512, the bot needs at least $8,000
+- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,880, the bot needs at least $8,000
+- SKIPPED FOR NOW Gem: quality score 60.88/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD BROK: money in the pool (liquidity) is down 100% from its recent high
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
