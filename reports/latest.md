@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-18 03:15 UTC. The bot has run 3617 times so far.
+Last run: 2026-12-18 03:20 UTC. The bot has run 3618 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.7788. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.7794. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$254.21**. You started with $1.00, so that is +25320.97%.
+- Your pretend money is **$254.21**. You started with $1.00, so that is +25321.03%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 58 trades finished so far: **13 won, 45 lost**. Profit or loss locked in: $253.21.
-- This run found **38 new coins** and made 11 decisions: 1 bought, 0 sold, 1 on the watch list, 9 said no.
-- The most common reasons for saying no: quality score too low (3); too little money in the pool (liquidity) (3); too little trading (volume) (2).
+- This run found **24 new coins** and made 12 decisions: 0 bought, 0 sold, 1 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (2); quality score too low (2).
 - **No problems** were reported this run.
 - **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $254.21 (+25320.97%)
+- Total value if everything were sold now: $254.21 (+25321.03%)
 - Cash: $254.20. The bot may spend $127.54 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 58.
 - Books check: start $1.00 plus locked-in result $253.21 should equal cash $254.20 plus $0.0099 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0092 at today's prices, about $0.0087 after the cost of selling.
+- Value of the coins held: $0.0099 at today's prices, about $0.0093 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $253.21
-- Profit or loss only on paper (coins not sold yet): -$0.0012. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0006. This is not real profit until the coin is sold.
 - Costs paid so far: $13.66 (platform fees $3.22, network fees $0.0331, price slippage $10.40)
 - Trades won / lost: 13 / 45 (22% won)
 - Average result per finished trade: +37731.54%
@@ -86,25 +86,26 @@ Last run: 2026-12-18 03:15 UTC. The bot has run 3617 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- KATAKANA: price +0.00% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 86.36/100 - Eh585DDuaqFsGz2JkWLY9UkzCy93ZmjGx57UsaDHmv2x
+- KATAKANA: price +7.36% since the buy, spent $0.0099, paper profit or loss -$0.0006, quality score 87.25/100 - Eh585DDuaqFsGz2JkWLY9UkzCy93ZmjGx57UsaDHmv2x
 
 ## Watch list
 1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- world: quality score 87.13/100. Why not bought yet: price already rose a lot in the last hour (+97.12%), so it is probably too late - 6tcetahqdixPVAZb9wuMVwYLw8NS5buq6Hm6D9xUiFxv
+- world: quality score 87.69/100. Why not bought yet: price already rose a lot in the last hour (+102.54%), so it is probably too late - 6tcetahqdixPVAZb9wuMVwYLw8NS5buq6Hm6D9xUiFxv
 
-## What happened this run (run number 3617)
-- New coins found: 38
-- BOUGHT (practice) KATAKANA: quality score 86.36/100; buying and selling is expected to cost about 12.3% in fees and slippage
-- WATCHING world: price already rose a lot in the last hour (+97.12%), so it is probably too late; price is already 93% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW WRAPPED: quality score 39.18/100 is below the 65 needed to be watched
+## What happened this run (run number 3618)
+- New coins found: 24
+- HOLDING KATAKANA: keeping it: +7.36% since the buy, quality score 87.25/100
+- WATCHING world: price already rose a lot in the last hour (+102.54%), so it is probably too late; price is already 94% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW fsws: too little money in the pool (liquidity): $6,914, the bot needs at least $8,000
-- SKIPPED FOR NOW BITCAT: too few different buyers in the last hour: 10, the bot needs at least 20
+- SKIPPED FOR NOW BITCAT: too few different buyers in the last hour: 11, the bot needs at least 20
 - SKIPPED FOR NOW lptp: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BRAINROT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW cayenne: too little money in the pool (liquidity): $6,512, the bot needs at least $8,000
 - SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,871, the bot needs at least $8,000
-- SKIPPED FOR NOW Gem: quality score 55.82/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Gem: quality score 59.21/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Gem: quality score 55.81/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Gem: quality score 61.86/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MIRA: too little money in the pool (liquidity): $5,214, the bot needs at least $8,000
+- REJECTED FOR GOOD PARW: 10 wallets hold 51.3% of all coins (limit 45%); one wallet holds 29.4% of all coins (limit 15%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
