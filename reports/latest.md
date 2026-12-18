@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-18 05:30 UTC. The bot has run 3644 times so far.
+Last run: 2026-12-18 05:35 UTC. The bot has run 3645 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-18 05:30 UTC. The bot has run 3644 times so far.
 - Your pretend money is **$254.20**. You started with $1.00, so that is +25319.67%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 58 trades finished so far: **13 won, 45 lost**. Profit or loss locked in: $253.21.
-- This run found **19 new coins** and made 18 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 5 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); a few wallets own too much (2).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **37 new coins** and made 15 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 3 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (2).
+- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -39,15 +39,15 @@ Last run: 2026-12-18 05:30 UTC. The bot has run 3644 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 55 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.7934 over 55 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.2194. Those extra fees alone cost $0.5739, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.7922 over 55 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.2194. Those extra fees alone cost $0.5728, which is why trades this small could never work with real money.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.04 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0331. Average losing trade: -$0.0153
-- Expectancy (average result per trade): -$0.0144 (-148.28% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -168.31%
-- Per-trade Sharpe-like ratio: -1.96
-- Biggest fall in value from finished trades: 79.3%
+- Expectancy (average result per trade): -$0.0144 (-148.06% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -168.09%
+- Per-trade Sharpe-like ratio: -1.95
+- Biggest fall in value from finished trades: 79.2%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (55 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-18 05:30 UTC. The bot has run 3644 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3279, win rate 0%
-  - no-chase-v1: 33 trades, net -$0.4654, win rate 3%
+  - baseline: 22 trades, net -$0.3274, win rate 0%
+  - no-chase-v1: 33 trades, net -$0.4648, win rate 3%
 
 ## Finished trades (newest first)
 - 31 of 58 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,46 +80,40 @@ Last run: 2026-12-18 05:30 UTC. The bot has run 3644 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.6732, leaving $252.54 locked in.
-- Each coin also needs a refundable deposit of about $0.1136 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1134 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- KATAKANA: price +60.49% since the buy, spent $0.0050, paper profit or loss -$0.0050, quality score 48.21/100 (selling is being retried) - Eh585DDuaqFsGz2JkWLY9UkzCy93ZmjGx57UsaDHmv2x
+- KATAKANA: price +60.49% since the buy, spent $0.0050, paper profit or loss -$0.0050, quality score 26.69/100 (selling is being retried) - Eh585DDuaqFsGz2JkWLY9UkzCy93ZmjGx57UsaDHmv2x
 - DOOMSDAY: price +19.41% since the buy, spent $0.0110, paper profit or loss -$0.0110, quality score 59.25/100 (selling is being retried) - 9YbzCTCRqLJ2CAR9pAmjVVbkTcNgF4hFc92Cp2d4eeLE
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- Edgemine: quality score 93.78/100. Why not bought yet: price already rose a lot in the last hour (+213.56%), so it is probably too late - 2H8y4YBaQZiCNeiMcjb9Ld6w1qpCc6FU4AZiar1DY7qh
-- KATAKANA: quality score 90.34/100. Why not bought yet: price is spiking (+13.29% in 5 minutes), and the bot does not chase sudden jumps - GCEynzgVz3rCSpPG4w9GPxera1rSbk7eezcXz9jNd5Ly
-- Coin: quality score 89.32/100. Why not bought yet: price already rose a lot in the last hour (+154.46%), so it is probably too late - CStRvH9ZxVAapF51g5Khf6nQ1y3XGF1NYNBHh3rxAx5j
-- Gem: quality score 88.06/100. Why not bought yet: price already rose a lot in the last hour (+140.50%), so it is probably too late - HnDHwkHrhwHktKmpg5vsoM22CfrWkFGY9TEyX4e8bXhG
-- SAKURA: quality score 82.45/100. Why not bought yet: price is falling right now (-100.00% in the last 5 minutes) - CpXdjiqXwv39VmU2YGuKum1NA4chjem3mLYpJvkAzvcv
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- Edgemine: quality score 93.05/100. Why not bought yet: price is spiking (+11.24% in 5 minutes), and the bot does not chase sudden jumps - 2H8y4YBaQZiCNeiMcjb9Ld6w1qpCc6FU4AZiar1DY7qh
+- KATAKANA: quality score 92.18/100. Why not bought yet: price is spiking (+21.29% in 5 minutes), and the bot does not chase sudden jumps - GCEynzgVz3rCSpPG4w9GPxera1rSbk7eezcXz9jNd5Ly
+- Gem: quality score 88.71/100. Why not bought yet: price already rose a lot in the last hour (+130.48%), so it is probably too late - HnDHwkHrhwHktKmpg5vsoM22CfrWkFGY9TEyX4e8bXhG
 
-## What happened this run (run number 3644)
-- New coins found: 19
+## What happened this run (run number 3645)
+- New coins found: 37
 - COULD NOT SELL (practice) KATAKANA: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) DOOMSDAY: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Gem: price already rose a lot in the last hour (+140.50%), so it is probably too late; price is already 402% above its lowest recent level, so the bot does not chase it
-- WATCHING Coin: price already rose a lot in the last hour (+154.46%), so it is probably too late; price is already 847% above its lowest recent level, so the bot does not chase it
-- WATCHING SAKURA: price is falling right now (-100.00% in the last 5 minutes); price has been weak over the last hour (-99.99%)
-- WATCHING Edgemine: price already rose a lot in the last hour (+213.56%), so it is probably too late; price is already 201% above its lowest recent level, so the bot does not chase it
-- WATCHING KATAKANA: price is spiking (+13.29% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+93.49%), so it is probably too late; price is already 94% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW QSD: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- WATCHING Gem: price already rose a lot in the last hour (+130.48%), so it is probably too late; price is already 405% above its lowest recent level, so the bot does not chase it
+- WATCHING Edgemine: price is spiking (+11.24% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+247.01%), so it is probably too late; price is already 233% above its lowest recent level, so the bot does not chase it
+- WATCHING KATAKANA: price is spiking (+21.29% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+134.32%), so it is probably too late; price is already 134% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW USMS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BRAVECAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HAPPYPEN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW 61435: quality score 52.55/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 😭😭: too little money in the pool (liquidity): $6,059, the bot needs at least $8,000
-- SKIPPED FOR NOW 😭😭: too little money in the pool (liquidity): $6,328, the bot needs at least $8,000
+- SKIPPED FOR NOW 61435: quality score 48.09/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 😭😭: too little money in the pool (liquidity): $6,072, the bot needs at least $8,000
+- SKIPPED FOR NOW 😭😭: too little money in the pool (liquidity): $6,342, the bot needs at least $8,000
 - SKIPPED FOR NOW GTFS: too few different buyers in the last hour: 10, the bot needs at least 20
-- SKIPPED FOR NOW PEPEGROW: too little money in the pool (liquidity): $4,902, the bot needs at least $8,000
-- REJECTED FOR GOOD Zerocoin: 10 wallets hold 82.3% of all coins (limit 45%); one wallet holds 81.3% of all coins (limit 15%)
-- REJECTED FOR GOOD 回首羊: the creator still holds 85.2% of all coins (limit 10%)
+- SKIPPED FOR NOW PEPEGROW: too little money in the pool (liquidity): $4,903, the bot needs at least $8,000
+- REJECTED FOR GOOD Coin: money in the pool (liquidity) is down 71% from its recent high
+- REJECTED FOR GOOD SAKURA: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for KATAKANA: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for DOOMSDAY: 89 times the price one check earlier; a price far bigger than the money in the pool could support
 
