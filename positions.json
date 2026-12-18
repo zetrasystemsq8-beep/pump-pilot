@@ -20,16 +20,19 @@
    "realisedPnlUsd": 0.0016777278,
    "failedFeesUsd": 0,
    "lastPriceUsd": 0.000024966938463972946,
-   "lastLiquidityUsd": 34818.7297,
+   "lastLiquidityUsd": 2.948326555e-7,
    "peakPriceUsd": 0.000024966938463972946,
-   "lastScore": 80.18,
-   "lastSeenAt": 1797568517808,
+   "lastScore": 58.76,
+   "lastSeenAt": 1797568824493,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 1,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "liquidity",
+    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus+geckoterminal-info",
@@ -194,9 +197,95 @@
      "priceUsd": 0.000024966938463972946,
      "liquidityUsd": 34818.7297,
      "score": 80.18
+    },
+    {
+     "time": 1797568825320,
+     "poolAddress": "7F6CVvDRpjcu1rjwJH3qTSVPBqMgMyQXg1DH78fB5S3X",
+     "priceUsd": 0.000024966938463972946,
+     "liquidityUsd": 2.948326555e-7,
+     "score": 58.76
     }
    ],
-   "suspectCycles": 0
+   "suspectCycles": 1,
+   "unsellableSince": 1797568824493
+  },
+  {
+   "id": "c3634-buy-9YbzCTCRqLJ2CAR9pAmjVVbkTcNgF4hFc92Cp2d4eeLE",
+   "mint": "9YbzCTCRqLJ2CAR9pAmjVVbkTcNgF4hFc92Cp2d4eeLE",
+   "symbol": "DOOMSDAY",
+   "name": "Avengers Doomsday",
+   "poolAddress": "4fucBPz4CzvHEt4sytk8CQavCevi4shgrD3VHsKmjYQj",
+   "dex": "pumpswap",
+   "openedAt": 1797568824493,
+   "entryPriceUsd": 0.000051968884531547136,
+   "entryFillPriceUsd": 0.000052591314340881685,
+   "entryLiquidityUsd": 88066.4607,
+   "entryScore": 90.25,
+   "initialQuantity": 200.54642353369223,
+   "quantity": 200.54642353369223,
+   "initialCostUsd": 0.010957359,
+   "costBasisUsd": 0.010957359,
+   "rentUsd": 0,
+   "realisedPnlUsd": 0,
+   "failedFeesUsd": 0,
+   "lastPriceUsd": 0.000051968884531547136,
+   "lastLiquidityUsd": 88066.4607,
+   "peakPriceUsd": 0.000051968884531547136,
+   "lastScore": 90.25,
+   "lastSeenAt": 1797568824493,
+   "missedCycles": 0,
+   "lowScoreCycles": 0,
+   "unknownLiquidityCycles": 0,
+   "takeProfitDone": 0,
+   "momentumTrimmed": false,
+   "pendingExit": null,
+   "strategy": "no-chase-v1",
+   "security": {
+    "source": "goplus",
+    "fetchedAt": 1797568827405,
+    "top10Pct": 13.546184512729802,
+    "holderGap": null,
+    "largestHolderPct": 2.6142712094146,
+    "creatorPct": 0.9388971697281999,
+    "creator": "9mdxZY52u1qFmGiNAcFn1jtYY617dcpQh3bhJqJxBezn",
+    "holderCount": 1,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "rugged": null,
+    "insidersDetected": null,
+    "risks": [],
+    "similarHolderCluster": 3
+   },
+   "history": [
+    {
+     "time": 1797567934178,
+     "poolAddress": "4fucBPz4CzvHEt4sytk8CQavCevi4shgrD3VHsKmjYQj",
+     "priceUsd": 0.000043737790644548264,
+     "liquidityUsd": 74042.6085,
+     "score": null
+    },
+    {
+     "time": 1797568224296,
+     "poolAddress": "4fucBPz4CzvHEt4sytk8CQavCevi4shgrD3VHsKmjYQj",
+     "priceUsd": 0.00004866177331403781,
+     "liquidityUsd": 83406.9166,
+     "score": null
+    },
+    {
+     "time": 1797568518353,
+     "poolAddress": "4fucBPz4CzvHEt4sytk8CQavCevi4shgrD3VHsKmjYQj",
+     "priceUsd": 0.00005087102875252493,
+     "liquidityUsd": 84973.1725,
+     "score": null
+    },
+    {
+     "time": 1797568825320,
+     "poolAddress": "4fucBPz4CzvHEt4sytk8CQavCevi4shgrD3VHsKmjYQj",
+     "priceUsd": 0.000051968884531547136,
+     "liquidityUsd": 88066.4607,
+     "score": 90.25
+    }
+   ]
   }
  ],
  "closed": [
