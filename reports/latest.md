@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-19 23:10 UTC. The bot has run 4149 times so far.
+Last run: 2026-12-19 23:15 UTC. The bot has run 4150 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-19 23:10 UTC. The bot has run 4149 times so far.
 - Your pretend money is **$254.10**. You started with $1.00, so that is +25310.01%.
 - The bot is **not holding any coins** right now.
 - 72 trades finished so far: **13 won, 59 lost**. Profit or loss locked in: $253.10.
-- This run found **38 new coins** and made 10 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (1); too little trading (volume) (1).
+- This run found **39 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (1); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **Too early to judge: 69 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -40,14 +40,14 @@ Last run: 2026-12-19 23:10 UTC. The bot has run 4149 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 69 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$1.07 over 69 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.3297. Those extra fees alone cost $0.7429, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.3297. Those extra fees alone cost $0.7419, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: $0.0321. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0155 (-156.20% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -172.31%
+- Average winning trade: $0.0322. Average losing trade: -$0.0162
+- Expectancy (average result per trade): -$0.0155 (-156.05% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -172.16%
 - Per-trade Sharpe-like ratio: -2.29
-- Biggest fall in value from finished trades: 107.3%
+- Biggest fall in value from finished trades: 107.2%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (69 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-19 23:10 UTC. The bot has run 4149 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3489, win rate 0%
-  - no-chase-v1: 47 trades, net -$0.7236, win rate 2%
+  - baseline: 22 trades, net -$0.3486, win rate 0%
+  - no-chase-v1: 47 trades, net -$0.7230, win rate 2%
 
 ## Finished trades (newest first)
 - 44 of 72 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,7 +80,7 @@ Last run: 2026-12-19 23:10 UTC. The bot has run 4149 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.7832, leaving $252.32 locked in.
-- Each coin also needs a refundable deposit of about $0.1232 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1230 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -91,21 +91,20 @@ Last run: 2026-12-19 23:10 UTC. The bot has run 4149 times so far.
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - SCHRO: quality score 96.25/100. Why not bought yet: entry candidate - 7W4PwsTGjn4ZQejkfpQigZfqXiPYwRxXfgC8GfJVnzyh
-- rovers: quality score 87.97/100. Why not bought yet: price is spiking (+16.79% in 5 minutes), and the bot does not chase sudden jumps - 2uzbAWcBbNVp5rWyu7B4PqUyKJJVjFBsZgf4MeMELMMM
-- CA: quality score 77.86/100. Why not bought yet: quality score 77.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump
+- rovers: quality score 88.98/100. Why not bought yet: price is spiking (+21.91% in 5 minutes), and the bot does not chase sudden jumps - 2uzbAWcBbNVp5rWyu7B4PqUyKJJVjFBsZgf4MeMELMMM
+- CA: quality score 77.74/100. Why not bought yet: quality score 77.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump
 
-## What happened this run (run number 4149)
-- New coins found: 38
-- WATCHING CA: quality score 77.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-38.43% in the last 5 minutes); price already rose a lot in the last hour (+76.13%), so it is probably too late
-- WATCHING rovers: price is spiking (+16.79% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+112.13%), so it is probably too late; price is already 109% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 4150)
+- New coins found: 39
+- WATCHING CA: quality score 77.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+29.80% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+160.87%), so it is probably too late; 
+- WATCHING rovers: price is spiking (+21.91% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+158.23%), so it is probably too late; price is already 146% above its lowest recent level, so the bot does not chase it
 - WATCHING SCHRO: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW $PUTIN: too little trading in the last hour (volume): $470.65, the bot needs at least $2,000
-- SKIPPED FOR NOW THLGLGHL: too little money in the pool (liquidity): $7,914, the bot needs at least $8,000
-- SKIPPED FOR NOW OSTR: quality score 64.55/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW THLGLGHL: too little money in the pool (liquidity): $7,903, the bot needs at least $8,000
 - SKIPPED FOR NOW HAMSTER: too few different buyers in the last hour: 17, the bot needs at least 20
-- SKIPPED FOR NOW Wobly9: too little money in the pool (liquidity): $5,606, the bot needs at least $8,000
-- SKIPPED FOR NOW SATOSHA: too little money in the pool (liquidity): $5,504, the bot needs at least $8,000
-- REJECTED FOR GOOD PUMPTRACK: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW Wobly9: too little money in the pool (liquidity): $5,598, the bot needs at least $8,000
+- SKIPPED FOR NOW SATOSHA: too little money in the pool (liquidity): $5,496, the bot needs at least $8,000
+- REJECTED FOR GOOD OSTR: 10 wallets hold 70.4% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
