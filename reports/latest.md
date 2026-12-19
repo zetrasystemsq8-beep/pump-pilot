@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-19 03:20 UTC. The bot has run 3907 times so far.
+Last run: 2026-12-19 03:25 UTC. The bot has run 3908 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-19 03:20 UTC. The bot has run 3907 times so far.
 - Your pretend money is **$254.14**. You started with $1.00, so that is +25314.21%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 66 trades finished so far: **13 won, 53 lost**. Profit or loss locked in: $253.15.
-- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); too few buyers (1); quality score too low (1).
+- This run found **38 new coins** and made 8 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 6 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (2); a few wallets own too much (2); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 63 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,13 +39,13 @@ Last run: 2026-12-19 03:20 UTC. The bot has run 3907 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 63 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.9618 over 63 finished trades
+- Net result after realistic costs: -$0.9617 over 63 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.2771. Those extra fees alone cost $0.6847, which is why trades this small could never work with real money.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0153 (-154.69% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -172.32%
+- Expectancy (average result per trade): -$0.0153 (-154.68% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -172.31%
 - Per-trade Sharpe-like ratio: -2.17
 - Biggest fall in value from finished trades: 96.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -86,25 +86,22 @@ Last run: 2026-12-19 03:20 UTC. The bot has run 3907 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- TRD: price +25.69% since the buy, spent $0.0111, paper profit or loss -$0.0111, quality score 43.7/100 (selling is being retried) - 12dhUg94YVr16jjBnkJjKufpnDreCw1koWswv5urBWc7
+- TRD: price +25.69% since the buy, spent $0.0111, paper profit or loss -$0.0111, quality score 39.94/100 (selling is being retried) - 12dhUg94YVr16jjBnkJjKufpnDreCw1koWswv5urBWc7
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- RATTLE: quality score 90.93/100. Why not bought yet: price already rose a lot in the last hour (+93.80%), so it is probably too late - 6KYJd1gxQwU9s52hn1TdZwRY1JM1gNNfec4CnHy9eAxH
-- DOOMSDAY: quality score 80.12/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 2USKayoc1ckHYefYsD9quHDnzydhwk18UL6hGgAPQKMR
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- RATTLE: quality score 90.99/100. Why not bought yet: price already rose a lot in the last hour (+95.31%), so it is probably too late - 6KYJd1gxQwU9s52hn1TdZwRY1JM1gNNfec4CnHy9eAxH
 
-## What happened this run (run number 3907)
-- New coins found: 35
+## What happened this run (run number 3908)
+- New coins found: 38
 - COULD NOT SELL (practice) TRD: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING DOOMSDAY: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+132.81%), so it is probably too late; price is already 125% above its lowest
-- WATCHING RATTLE: price already rose a lot in the last hour (+93.80%), so it is probably too late; price is already 66% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW CFC: too little money in the pool (liquidity): $3,764, the bot needs at least $8,000
+- WATCHING RATTLE: price already rose a lot in the last hour (+95.31%), so it is probably too late; price is already 66% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW swag: too little money in the pool (liquidity): $5,911, the bot needs at least $8,000
-- SKIPPED FOR NOW BALU: too little money in the pool (liquidity): $4,530, the bot needs at least $8,000
 - SKIPPED FOR NOW FALCON: too few different buyers in the last hour: 10, the bot needs at least 20
-- SKIPPED FOR NOW SCRVAN: too little money in the pool (liquidity): $5,208, the bot needs at least $8,000
-- SKIPPED FOR NOW RICK: too little money in the pool (liquidity): $3,802, the bot needs at least $8,000
-- SKIPPED FOR NOW Jesus: quality score 59.51/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SCRVAN: too little money in the pool (liquidity): $5,213, the bot needs at least $8,000
+- REJECTED FOR GOOD DOOMSDAY: 10 wallets hold 73.4% of all coins (limit 45%)
+- REJECTED FOR GOOD Jesus: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD QUOTA: 10 wallets hold 99.4% of all coins (limit 45%); one wallet holds 66.0% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for TRD: 8,680 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
