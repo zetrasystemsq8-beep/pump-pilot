@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-19 21:15 UTC. The bot has run 4126 times so far.
+Last run: 2026-12-19 21:20 UTC. The bot has run 4127 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-19 21:15 UTC. The bot has run 4126 times so far.
 - Your pretend money is **$254.10**. You started with $1.00, so that is +25310.01%.
 - The bot is **not holding any coins** right now.
 - 72 trades finished so far: **13 won, 59 lost**. Profit or loss locked in: $253.10.
-- This run found **37 new coins** and made 11 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (4).
+- This run found **39 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (5).
 - **No problems** were reported this run.
 - **Too early to judge: 69 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -91,21 +91,22 @@ Last run: 2026-12-19 21:15 UTC. The bot has run 4126 times so far.
 ## Watch list
 2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - Optimus: quality score 90.25/100. Why not bought yet: entry candidate - EAVGPrwhLBjooFqDC3ykrbZXxjRGzdRRT7KhkwTBUpKS
-- PUMPTRACK: quality score 75.19/100. Why not bought yet: quality score 75.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - AEn3b7mora3hscSBKQNUbbSL7EdnmNB1CeXu5xAxepJs
+- PUMPTRACK: quality score 77.19/100. Why not bought yet: quality score 77.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - AEn3b7mora3hscSBKQNUbbSL7EdnmNB1CeXu5xAxepJs
 
-## What happened this run (run number 4126)
-- New coins found: 37
-- WATCHING PUMPTRACK: quality score 75.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+153.58%), so it is probably too late; price is already 150% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 4127)
+- New coins found: 39
+- WATCHING PUMPTRACK: quality score 77.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+176.27%), so it is probably too late; price is already 172% above its lowest recent level, so the bot does not chase it
 - WATCHING Optimus: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW BASEDBAL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FEMALECL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Grok: too little trading in the last hour (volume): $0.0036, the bot needs at least $2,000
 - SKIPPED FOR NOW LITTLERO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW christ: too little money in the pool (liquidity): $6,357, the bot needs at least $8,000
-- SKIPPED FOR NOW Fanboy: too little money in the pool (liquidity): $6,497, the bot needs at least $8,000
-- SKIPPED FOR NOW frost: too little money in the pool (liquidity): $5,746, the bot needs at least $8,000
+- SKIPPED FOR NOW Fanboy: too little money in the pool (liquidity): $6,485, the bot needs at least $8,000
+- SKIPPED FOR NOW frost: too little money in the pool (liquidity): $5,734, the bot needs at least $8,000
 - SKIPPED FOR NOW kittylick: too little trading in the last hour (volume): $704.47, the bot needs at least $2,000
-- SKIPPED FOR NOW rainforest: too little money in the pool (liquidity): $4,718, the bot needs at least $8,000
+- SKIPPED FOR NOW rainforest: too little money in the pool (liquidity): $4,262, the bot needs at least $8,000
+- SKIPPED FOR NOW BANANA: too little money in the pool (liquidity): $3,416, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
