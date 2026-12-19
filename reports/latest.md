@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-19 04:10 UTC. The bot has run 3917 times so far.
+Last run: 2026-12-19 04:15 UTC. The bot has run 3918 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-19 04:10 UTC. The bot has run 3917 times so far.
 - Your pretend money is **$254.14**. You started with $1.00, so that is +25314.21%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 66 trades finished so far: **13 won, 53 lost**. Profit or loss locked in: $253.15.
-- This run found **38 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (7); too little trading (volume) (2); quality score too low (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **14 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 11 said no.
+- The most common reasons for saying no: information is missing (5); quality score too low (3); too little money in the pool (liquidity) (3).
+- **5 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 63 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -86,29 +86,34 @@ Last run: 2026-12-19 04:10 UTC. The bot has run 3917 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- TRD: price +25.69% since the buy, spent $0.0111, paper profit or loss -$0.0111, quality score 30.1/100 (selling is being retried) - 12dhUg94YVr16jjBnkJjKufpnDreCw1koWswv5urBWc7
+- TRD: price +25.69% since the buy, spent $0.0111, paper profit or loss -$0.0111, quality score 26.5/100 (selling is being retried) - 12dhUg94YVr16jjBnkJjKufpnDreCw1koWswv5urBWc7
 
 ## Watch list
 1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- QCrocodile: quality score 93.8/100. Why not bought yet: price already rose a lot in the last hour (+84.35%), so it is probably too late - 9sk1ukcuU12Tat3x55QrhzYVNN5SX64nsPnBCpeiMfky
+- QCrocodile: quality score 84/100. Why not bought yet: price is spiking (+20.96% in 5 minutes), and the bot does not chase sudden jumps - 9sk1ukcuU12Tat3x55QrhzYVNN5SX64nsPnBCpeiMfky
 
-## What happened this run (run number 3917)
-- New coins found: 38
+## What happened this run (run number 3918)
+- New coins found: 14
 - COULD NOT SELL (practice) TRD: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING QCrocodile: price already rose a lot in the last hour (+84.35%), so it is probably too late; price is already 81% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW swag: too little money in the pool (liquidity): $5,910, the bot needs at least $8,000
-- SKIPPED FOR NOW FALCON: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SCRVAN: too little money in the pool (liquidity): $5,237, the bot needs at least $8,000
-- SKIPPED FOR NOW PTTRND: too little money in the pool (liquidity): $7,930, the bot needs at least $8,000
-- SKIPPED FOR NOW Fox: too little money in the pool (liquidity): $4,466, the bot needs at least $8,000
-- SKIPPED FOR NOW Qlzrgnm: too little trading in the last hour (volume): $836.21, the bot needs at least $2,000
-- SKIPPED FOR NOW DEV23: too little money in the pool (liquidity): $3,214, the bot needs at least $8,000
-- SKIPPED FOR NOW DARKHORSE: quality score 63.71/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PASTA: too little money in the pool (liquidity): $5,655, the bot needs at least $8,000
-- SKIPPED FOR NOW suburbzucc: too little money in the pool (liquidity): $4,842, the bot needs at least $8,000
+- WATCHING QCrocodile: price is spiking (+20.96% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+127.00%), so it is probably too late; price is already 111% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW swag: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW FALCON: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW PTTRND: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Qlzrgnm: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW DARKHORSE: quality score 54.04/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PASTA: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW MrsClaus: quality score 31.09/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Santa: quality score 45.09/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW WTP: too little money in the pool (liquidity): $7,919, the bot needs at least $8,000
+- SKIPPED FOR NOW BULLTRA: too little money in the pool (liquidity): $7,947, the bot needs at least $8,000
+- SKIPPED FOR NOW SHAO: too little money in the pool (liquidity): $5,663, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
-- ignored an impossible-looking price for TRD: 8,680 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- enrichment: goplus: too many requests
+- ignored an impossible-looking price for TRD: 8,681 times the price one check earlier; more than 1,000 times the buy price
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
