@@ -20,10 +20,10 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 0.00004503341404672619,
-   "lastLiquidityUsd": 3.578611906e-7,
+   "lastLiquidityUsd": 0,
    "peakPriceUsd": 0.00004503341404672619,
-   "lastScore": 22.6,
-   "lastSeenAt": 1797682517069,
+   "lastScore": 19,
+   "lastSeenAt": 1797682843892,
    "missedCycles": 0,
    "lowScoreCycles": 49,
    "unknownLiquidityCycles": 0,
@@ -51,13 +51,6 @@
     "similarHolderCluster": null
    },
    "history": [
-    {
-     "time": 1797675621879,
-     "poolAddress": "8K2wmfzypfKWpWk4yuXopxUENBnSLeYyCFirfQ3CNuve",
-     "priceUsd": 0.00004503341404672619,
-     "liquidityUsd": 3.578611906e-7,
-     "score": 22.6
-    },
     {
      "time": 1797675917648,
      "poolAddress": "8K2wmfzypfKWpWk4yuXopxUENBnSLeYyCFirfQ3CNuve",
@@ -218,9 +211,16 @@
      "priceUsd": 0.00004503341404672619,
      "liquidityUsd": 3.578611906e-7,
      "score": 22.6
+    },
+    {
+     "time": 1797682847220,
+     "poolAddress": "8K2wmfzypfKWpWk4yuXopxUENBnSLeYyCFirfQ3CNuve",
+     "priceUsd": 0.00004503341404672619,
+     "liquidityUsd": 0,
+     "score": 19
     }
    ],
-   "suspectCycles": 67,
+   "suspectCycles": 68,
    "unsellableSince": 1797662885106
   },
   {
@@ -242,17 +242,20 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.000022478937432773077,
-   "lastLiquidityUsd": 34028.446,
-   "peakPriceUsd": 0.000024343632752627767,
-   "lastScore": 78.4,
-   "lastSeenAt": 1797682517069,
+   "lastPriceUsd": 0.00009869,
+   "lastLiquidityUsd": 0,
+   "peakPriceUsd": 0.00009869,
+   "lastScore": 54.98,
+   "lastSeenAt": 1797682843892,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "liquidity",
+    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus+geckoterminal-info",
@@ -396,9 +399,17 @@
      "priceUsd": 0.000022478937432773077,
      "liquidityUsd": 34028.446,
      "score": 78.4
+    },
+    {
+     "time": 1797682847220,
+     "poolAddress": "FAcmT1WHBfwoEVxpt4NUxS9WEnUxkBEsE6fsnAJJi6B7",
+     "priceUsd": 0.00009869,
+     "liquidityUsd": 0,
+     "score": 54.98
     }
    ],
-   "suspectCycles": 0
+   "suspectCycles": 0,
+   "unsellableSince": 1797682843892
   },
   {
    "id": "c4009-buy-85oXn2ySVdGwbSE2r9iyZDdM5xi6SM31rNSQc5pPQZLg",
@@ -419,11 +430,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.00008665026487247961,
-   "lastLiquidityUsd": 156609.1937,
-   "peakPriceUsd": 0.00008665026487247961,
-   "lastScore": 87.81,
-   "lastSeenAt": 1797682517069,
+   "lastPriceUsd": 0.00008806,
+   "lastLiquidityUsd": 158927.81,
+   "peakPriceUsd": 0.00008806,
+   "lastScore": 83.31,
+   "lastSeenAt": 1797682843892,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -432,11 +443,12 @@
    "pendingExit": null,
    "strategy": "no-chase-v1",
    "security": {
-    "source": "geckoterminal-info+goplus",
-    "fetchedAt": 1797680723602,
+    "source": "goplus",
+    "fetchedAt": 1797682848017,
     "top10Pct": 4.406340802737399,
+    "holderGap": null,
     "largestHolderPct": 0.6751584440143,
-    "creatorPct": 0,
+    "creatorPct": 0.3241502367626,
     "creator": "38Nmk4gTxmSYR6XZJnHh1Pug6yFmGHK1hNWdT3Yfp9tV",
     "holderCount": 382,
     "mintAuthority": false,
@@ -444,8 +456,7 @@
     "rugged": null,
     "insidersDetected": null,
     "risks": [],
-    "similarHolderCluster": null,
-    "holderGap": null
+    "similarHolderCluster": 2
    },
    "history": [
     {
@@ -538,6 +549,13 @@
      "priceUsd": 0.00008665026487247961,
      "liquidityUsd": 156609.1937,
      "score": 87.81
+    },
+    {
+     "time": 1797682847220,
+     "poolAddress": "CiYGXgWD1agVDRsuWw7uGQfDYRKwZoEnxzjJjL9DW5x6",
+     "priceUsd": 0.00008806,
+     "liquidityUsd": 158927.81,
+     "score": 83.31
     }
    ],
    "suspectCycles": 0
