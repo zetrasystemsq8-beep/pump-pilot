@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-19 19:45 UTC. The bot has run 4107 times so far.
+Last run: 2026-12-19 19:50 UTC. The bot has run 4108 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-19 19:45 UTC. The bot has run 4107 times so far.
 - Your pretend money is **$254.10**. You started with $1.00, so that is +25310.01%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 71 trades finished so far: **13 won, 58 lost**. Profit or loss locked in: $253.11.
-- This run found **34 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (6); money drained out of the pool (liquidity) (3); too little money in the pool (liquidity) (2).
+- This run found **36 new coins** and made 11 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (7); too little money in the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 68 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -57,7 +57,7 @@ Last run: 2026-12-19 19:45 UTC. The bot has run 4107 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3472, win rate 0%
+  - baseline: 22 trades, net -$0.3471, win rate 0%
   - no-chase-v1: 46 trades, net -$0.7049, win rate 2%
 
 ## Finished trades (newest first)
@@ -86,27 +86,25 @@ Last run: 2026-12-19 19:45 UTC. The bot has run 4107 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- SuperGeorg: price +62.78% since the buy, spent $0.0051, paper profit or loss -$0.0051, quality score 37.13/100 (selling is being retried) - 85oXn2ySVdGwbSE2r9iyZDdM5xi6SM31rNSQc5pPQZLg
+- SuperGeorg: price +62.78% since the buy, spent $0.0051, paper profit or loss -$0.0051, quality score 37.12/100 (selling is being retried) - 85oXn2ySVdGwbSE2r9iyZDdM5xi6SM31rNSQc5pPQZLg
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- 𝕏: quality score 89.87/100. Why not bought yet: price already rose a lot in the last hour (+75.08%), so it is probably too late - 2EdQPQiXqZTMXeqnBhN3QCd3Gzm9CTwNYzg7kdYh6ApH
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+- 𝕏: quality score 89.69/100. Why not bought yet: price already rose a lot in the last hour (+82.50%), so it is probably too late - 2EdQPQiXqZTMXeqnBhN3QCd3Gzm9CTwNYzg7kdYh6ApH
 
-## What happened this run (run number 4107)
-- New coins found: 34
+## What happened this run (run number 4108)
+- New coins found: 36
 - COULD NOT SELL (practice) SuperGeorg: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING 𝕏: price already rose a lot in the last hour (+75.08%), so it is probably too late; price is already 58% above its lowest recent level, so the bot does not chase it
+- WATCHING 𝕏: price already rose a lot in the last hour (+82.50%), so it is probably too late; price is already 66% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW USQR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MAYHEM: too little money in the pool (liquidity): $6,473, the bot needs at least $8,000
 - SKIPPED FOR NOW DOVAGLE: too little trading in the last hour (volume): $92.60, the bot needs at least $2,000
 - SKIPPED FOR NOW chillpray: too little trading in the last hour (volume): $834.08, the bot needs at least $2,000
 - SKIPPED FOR NOW YBG: too little trading in the last hour (volume): $110.19, the bot needs at least $2,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $7,284, the bot needs at least $8,000
+- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $7,276, the bot needs at least $8,000
 - SKIPPED FOR NOW BASEDBAL: too little trading in the last hour (volume): $302.74, the bot needs at least $2,000
 - SKIPPED FOR NOW FEMALECL: too little trading in the last hour (volume): $675.71, the bot needs at least $2,000
-- REJECTED FOR GOOD PEPEMAS: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD TESLA SI: money in the pool (liquidity) is down 89% from its recent high
-- REJECTED FOR GOOD Santa Trump: money in the pool (liquidity) is down 92% from its recent high
+- SKIPPED FOR NOW Grok: too little trading in the last hour (volume): $1,917, the bot needs at least $2,000
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for SuperGeorg: 60 times the price one check earlier; a price far bigger than the money in the pool could support
