@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-19 08:00 UTC. The bot has run 3964 times so far.
+Last run: 2026-12-19 08:05 UTC. The bot has run 3965 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-19 08:00 UTC. The bot has run 3964 times so far.
 - Your pretend money is **$254.11**. You started with $1.00, so that is +25311.47%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 67 trades finished so far: **13 won, 54 lost**. Profit or loss locked in: $253.15.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (2); too little money in the pool (liquidity) (2); a few wallets own too much (1).
-- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **24 new coins** and made 11 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 4 on the watch list, 4 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (2); too little trading (volume) (1); quality score too low (1).
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 64 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -39,15 +39,15 @@ Last run: 2026-12-19 08:00 UTC. The bot has run 3964 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 64 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.9854 over 64 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.2807. Those extra fees alone cost $0.7047, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.9862 over 64 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.2807. Those extra fees alone cost $0.7055, which is why trades this small could never work with real money.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0154 (-156.12% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -173.49%
+- Expectancy (average result per trade): -$0.0154 (-156.23% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -173.61%
 - Per-trade Sharpe-like ratio: -2.20
-- Biggest fall in value from finished trades: 98.5%
+- Biggest fall in value from finished trades: 98.6%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (64 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-19 08:00 UTC. The bot has run 3964 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3482, win rate 0%
-  - no-chase-v1: 42 trades, net -$0.6372, win rate 2%
+  - baseline: 22 trades, net -$0.3485, win rate 0%
+  - no-chase-v1: 42 trades, net -$0.6377, win rate 2%
 
 ## Finished trades (newest first)
 - 39 of 67 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,40 +80,38 @@ Last run: 2026-12-19 08:00 UTC. The bot has run 3964 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.7651, leaving $252.38 locked in.
-- Each coin also needs a refundable deposit of about $0.1228 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1230 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- TRD: price -4.28% since the buy, spent $0.0111, paper profit or loss -$0.0111, quality score 33.03/100 (selling is being retried) - 12dhUg94YVr16jjBnkJjKufpnDreCw1koWswv5urBWc7
+- TRD: price -4.28% since the buy, spent $0.0111, paper profit or loss -$0.0111, quality score 33.02/100 (selling is being retried) - 12dhUg94YVr16jjBnkJjKufpnDreCw1koWswv5urBWc7
 - WAJ: price +496.56% since the buy, spent $0.0128, paper profit or loss -$0.0128, quality score 15.1/100 (selling is being retried) - EAAnuHrW1vACGGNngJu5QcWSkaJRkR89NYSgsTyLysES
 - three: price +3.33% since the buy, spent $0.0105, paper profit or loss -$0.0105, quality score 30.1/100 (selling is being retried) - 6gxA9PTFD8cnVXaXGroDgxxnVdQa6Jobg5tFDbVk52a
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- STEVE: quality score 95.54/100. Why not bought yet: price is spiking (+13.11% in 5 minutes), and the bot does not chase sudden jumps - DRwrHhGvUZVk91P5krpMNPKwCHLDQEf7ExGjdBMCER1c
-- TRD: quality score 72.45/100. Why not bought yet: quality score 72.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - EaqHVxE1avS8x6H4VCe5b3QpQMJSX6SegBHQ1VZZ2MQW
-- STEVE: quality score 71.05/100. Why not bought yet: quality score 71.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 9Ezywv8t7Ty6vVM4Nsse3brttVGfZUgT84C9rT6GMVAu
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- STEVE: quality score 95.3/100. Why not bought yet: price already rose a lot in the last hour (+195.13%), so it is probably too late - DRwrHhGvUZVk91P5krpMNPKwCHLDQEf7ExGjdBMCER1c
+- e/opt: quality score 75.39/100. Why not bought yet: quality score 75.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 5ESkE6PZeMoxEyAST4kyhC5o5tehHNq6NDtnSCQUJ2KW
+- TRD: quality score 75.25/100. Why not bought yet: quality score 75.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - EaqHVxE1avS8x6H4VCe5b3QpQMJSX6SegBHQ1VZZ2MQW
+- STEVE: quality score 73.46/100. Why not bought yet: quality score 73.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 9Ezywv8t7Ty6vVM4Nsse3brttVGfZUgT84C9rT6GMVAu
 
-## What happened this run (run number 3964)
-- New coins found: 36
+## What happened this run (run number 3965)
+- New coins found: 24
 - COULD NOT SELL (practice) TRD: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) WAJ: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) three: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING STEVE: price is spiking (+13.11% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+173.01%), so it is probably too late; price is already 165% above its lowest recent level, so the bot does not chase it
-- WATCHING TRD: quality score 72.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+16.27% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+125.45%), so it is probably too late;
-- WATCHING STEVE: quality score 71.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+24.59% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+200.08%), so it is probably too late;
-- SKIPPED FOR NOW e/opt: quality score 60.11/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ToyStory: too little money in the pool (liquidity): $5,211, the bot needs at least $8,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $6,350, the bot needs at least $8,000
+- WATCHING STEVE: price already rose a lot in the last hour (+195.13%), so it is probably too late; price is already 183% above its lowest recent level, so the bot does not chase it
+- WATCHING TRD: quality score 75.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+137.41%), so it is probably too late; price is already 138% above its lowest recent level, so the bot does not chase it
+- WATCHING e/opt: quality score 75.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+13.67% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+178.18%), so it is probably too late;
+- WATCHING STEVE: quality score 73.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+10.59% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+229.08%), so it is probably too late;
+- SKIPPED FOR NOW ToyStory: too little money in the pool (liquidity): $5,204, the bot needs at least $8,000
+- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $6,342, the bot needs at least $8,000
 - SKIPPED FOR NOW sms: too little trading in the last hour (volume): $1,072, the bot needs at least $2,000
-- REJECTED FOR GOOD ARCH: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD Xmas Frog: 10 wallets hold 73.5% of all coins (limit 45%)
-- REJECTED FOR GOOD holidays: money in the pool (liquidity) is down 54% from its recent high
+- SKIPPED FOR NOW Q48: quality score 61.35/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for TRD: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for WAJ: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for three: 10,270 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
