@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-19 20:25 UTC. The bot has run 4116 times so far.
+Last run: 2026-12-19 20:30 UTC. The bot has run 4117 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-19 20:25 UTC. The bot has run 4116 times so far.
 - Your pretend money is **$254.10**. You started with $1.00, so that is +25310.01%.
 - The bot is **not holding any coins** right now.
 - 72 trades finished so far: **13 won, 59 lost**. Profit or loss locked in: $253.10.
-- This run found **27 new coins** and made 10 decisions: 0 bought, 0 sold, 1 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (7); too little money in the pool (liquidity) (2).
+- This run found **35 new coins** and made 11 decisions: 0 bought, 0 sold, 1 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (7); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 69 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -89,21 +89,22 @@ Last run: 2026-12-19 20:25 UTC. The bot has run 4116 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- moin: quality score 89.86/100. Why not bought yet: price is spiking (+11.48% in 5 minutes), and the bot does not chase sudden jumps - 3xGrktBN43RLCyUr961n8wX1QMCC6ypePKNvuvJjSZx5
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- moin: quality score 90.4/100. Why not bought yet: price is spiking (+11.18% in 5 minutes), and the bot does not chase sudden jumps - 3xGrktBN43RLCyUr961n8wX1QMCC6ypePKNvuvJjSZx5
 
-## What happened this run (run number 4116)
-- New coins found: 27
-- WATCHING moin: price is spiking (+11.48% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+220.04%), so it is probably too late; price is already 205% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 4117)
+- New coins found: 35
+- WATCHING moin: price is spiking (+11.18% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+256.01%), so it is probably too late; price is already 246% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW DOVAGLE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW chillpray: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW YBG: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $7,263, the bot needs at least $8,000
+- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $7,275, the bot needs at least $8,000
 - SKIPPED FOR NOW BASEDBAL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW FEMALECL: too little trading in the last hour (volume): $675.71, the bot needs at least $2,000
+- SKIPPED FOR NOW FEMALECL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Grok: too little trading in the last hour (volume): $1,917, the bot needs at least $2,000
 - SKIPPED FOR NOW LITTLERO: too little trading in the last hour (volume): $204.51, the bot needs at least $2,000
-- SKIPPED FOR NOW christ: too little money in the pool (liquidity): $6,338, the bot needs at least $8,000
+- SKIPPED FOR NOW christ: too little money in the pool (liquidity): $6,351, the bot needs at least $8,000
+- REJECTED FOR GOOD INSTAR: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
