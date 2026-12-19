@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-19 03:50 UTC. The bot has run 3913 times so far.
+Last run: 2026-12-19 03:55 UTC. The bot has run 3914 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-19 03:50 UTC. The bot has run 3913 times so far.
 - Your pretend money is **$254.14**. You started with $1.00, so that is +25314.21%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 66 trades finished so far: **13 won, 53 lost**. Profit or loss locked in: $253.15.
-- This run found **24 new coins** and made 11 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 9 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); quality score too low (3); too little trading (volume) (1).
+- This run found **30 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 9 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (2); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 63 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -39,15 +39,15 @@ Last run: 2026-12-19 03:50 UTC. The bot has run 3913 times so far.
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 63 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.9634 over 63 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.2771. Those extra fees alone cost $0.6864, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.9653 over 63 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.2771. Those extra fees alone cost $0.6882, which is why trades this small could never work with real money.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0153 (-154.96% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -172.59%
+- Expectancy (average result per trade): -$0.0153 (-155.26% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -172.90%
 - Per-trade Sharpe-like ratio: -2.17
-- Biggest fall in value from finished trades: 96.3%
+- Biggest fall in value from finished trades: 96.5%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (63 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-19 03:50 UTC. The bot has run 3913 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3457, win rate 0%
-  - no-chase-v1: 41 trades, net -$0.6177, win rate 2%
+  - baseline: 22 trades, net -$0.3465, win rate 0%
+  - no-chase-v1: 41 trades, net -$0.6188, win rate 2%
 
 ## Finished trades (newest first)
 - 39 of 66 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,7 +80,7 @@ Last run: 2026-12-19 03:50 UTC. The bot has run 3913 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.7292, leaving $252.42 locked in.
-- Each coin also needs a refundable deposit of about $0.1217 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1220 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,22 +89,24 @@ Last run: 2026-12-19 03:50 UTC. The bot has run 3913 times so far.
 - TRD: price +25.69% since the buy, spent $0.0111, paper profit or loss -$0.0111, quality score 30.1/100 (selling is being retried) - 12dhUg94YVr16jjBnkJjKufpnDreCw1koWswv5urBWc7
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- QCrocodile: quality score 90.94/100. Why not bought yet: price is already 56% above its lowest recent level, so the bot does not chase it - 9sk1ukcuU12Tat3x55QrhzYVNN5SX64nsPnBCpeiMfky
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- QCrocodile: quality score 92.18/100. Why not bought yet: price already rose a lot in the last hour (+67.47%), so it is probably too late - 9sk1ukcuU12Tat3x55QrhzYVNN5SX64nsPnBCpeiMfky
+- SACK: quality score 90.87/100. Why not bought yet: price already rose a lot in the last hour (+61.32%), so it is probably too late - 7ckza73YndaDT7SWRbRpcyNKS2TPFmD5UEgdU66FYvAh
 
-## What happened this run (run number 3913)
-- New coins found: 24
+## What happened this run (run number 3914)
+- New coins found: 30
 - COULD NOT SELL (practice) TRD: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING QCrocodile: price is already 56% above its lowest recent level, so the bot does not chase it
+- WATCHING QCrocodile: price already rose a lot in the last hour (+67.47%), so it is probably too late; price is already 60% above its lowest recent level, so the bot does not chase it
+- WATCHING SACK: price already rose a lot in the last hour (+61.32%), so it is probably too late; price is already 50% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW swag: too little money in the pool (liquidity): $5,910, the bot needs at least $8,000
 - SKIPPED FOR NOW FALCON: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SCRVAN: too little money in the pool (liquidity): $5,220, the bot needs at least $8,000
+- SKIPPED FOR NOW SCRVAN: too little money in the pool (liquidity): $5,237, the bot needs at least $8,000
 - SKIPPED FOR NOW PTTRND: too little money in the pool (liquidity): $7,898, the bot needs at least $8,000
-- SKIPPED FOR NOW LDR: quality score 57.89/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 2HEARTS: quality score 56.05/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW Fox: too little money in the pool (liquidity): $4,448, the bot needs at least $8,000
-- SKIPPED FOR NOW MERSE: quality score 63.81/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD CLADE: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW MERSE: quality score 63.98/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Qlzrgnm: too little trading in the last hour (volume): $836.21, the bot needs at least $2,000
+- REJECTED FOR GOOD LDR: 10 wallets hold 77.3% of all coins (limit 45%)
+- REJECTED FOR GOOD 2HEARTS: money in the pool (liquidity) is down 92% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for TRD: 8,680 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
