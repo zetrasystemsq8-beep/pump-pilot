@@ -2,50 +2,50 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-19 02:40 UTC. The bot has run 3899 times so far.
+Last run: 2026-12-19 02:45 UTC. The bot has run 3900 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.7237. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.7112. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$254.15**. You started with $1.00, so that is +25315.46%.
+- Your pretend money is **$254.14**. You started with $1.00, so that is +25314.21%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 66 trades finished so far: **13 won, 53 lost**. Profit or loss locked in: $253.15.
-- This run found **39 new coins** and made 8 decisions: 0 bought, 0 sold, 3 on the watch list, 4 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4).
-- **No problems** were reported this run.
+- This run found **37 new coins** and made 7 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 5 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (1); quality score too low (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 63 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $254.15 (+25315.46%)
+- Total value if everything were sold now: $254.14 (+25314.21%)
 - Cash: $254.14. The bot may spend $127.48 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 66.
 - Books check: start $1.00 plus locked-in result $253.15 should equal cash $254.14 plus $0.0111 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0132 at today's prices, about $0.0125 after the cost of selling.
+- Value of the coins held: $0.0132 at today's prices, about $0.0000 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $253.15
-- Profit or loss only on paper (coins not sold yet): $0.0014. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0111. This is not real profit until the coin is sold.
 - Costs paid so far: $13.66 (platform fees $3.22, network fees $0.0365, price slippage $10.41)
 - Trades won / lost: 13 / 53 (20% won)
 - Average result per finished trade: +33149.95%
 - Biggest fall from the highest value: 10.34%
-- Trades that failed to go through: 40
+- Trades that failed to go through: 41
 - Best coin: READTWEET +503.03% (sold)
-- Worst coin: AGE -100.00% (written off, could not be sold)
+- Worst coin: TRD -100.00% (still held, not locked in)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 63 finished trades so far, and at least 100 are needed before the results mean anything.**
-- Net result after realistic costs: -$0.9616 over 63 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.2771. Those extra fees alone cost $0.6846, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$0.9621 over 63 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.2771. Those extra fees alone cost $0.6850, which is why trades this small could never work with real money.
 - Win rate: 2% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0153 (-154.67% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -172.30%
+- Expectancy (average result per trade): -$0.0153 (-154.74% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -172.37%
 - Per-trade Sharpe-like ratio: -2.17
 - Biggest fall in value from finished trades: 96.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,8 +57,8 @@ Last run: 2026-12-19 02:40 UTC. The bot has run 3899 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3450, win rate 0%
-  - no-chase-v1: 41 trades, net -$0.6166, win rate 2%
+  - baseline: 22 trades, net -$0.3452, win rate 0%
+  - no-chase-v1: 41 trades, net -$0.6169, win rate 2%
 
 ## Finished trades (newest first)
 - 39 of 66 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,30 +80,30 @@ Last run: 2026-12-19 02:40 UTC. The bot has run 3899 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.7292, leaving $252.42 locked in.
-- Each coin also needs a refundable deposit of about $0.1214 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1215 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- TRD: price +25.69% since the buy, spent $0.0111, paper profit or loss $0.0014, quality score 84.25/100 - 12dhUg94YVr16jjBnkJjKufpnDreCw1koWswv5urBWc7
+- TRD: price +25.69% since the buy, spent $0.0111, paper profit or loss -$0.0111, quality score 53.25/100 (selling is being retried) - 12dhUg94YVr16jjBnkJjKufpnDreCw1koWswv5urBWc7
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- ai: quality score 92.57/100. Why not bought yet: price already rose a lot in the last hour (+113.95%), so it is probably too late - Cgxc3YAueof6AqTWSAhGpNwhQeWmWRjH2VFDCBF9ePMc
-- SHAO: quality score 67.4/100. Why not bought yet: quality score 67.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 512n7LpyVBhw1ZgkLN1qRzzCEPpr1CioMguznsu37fgM
-- TRD: quality score 65.93/100. Why not bought yet: quality score 65.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9kkWh13Gsc5ZihdVMrndqQdXiyXeHK9oWfSpay9apump
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- ai: quality score 91.44/100. Why not bought yet: price is falling right now (-11.64% in the last 5 minutes) - Cgxc3YAueof6AqTWSAhGpNwhQeWmWRjH2VFDCBF9ePMc
 
-## What happened this run (run number 3899)
-- New coins found: 39
-- HOLDING TRD: keeping it: +25.69% since the buy, quality score 84.25/100
-- WATCHING ai: price already rose a lot in the last hour (+113.95%), so it is probably too late; price is already 93% above its lowest recent level, so the bot does not chase it
-- WATCHING SHAO: quality score 67.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+168.14%), so it is probably too late; price is already 117% above its lowest recent level, so the bot does not chase it
-- WATCHING TRD: quality score 65.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets; price is falling right now (-6.12% in the last 5 minutes)
-- SKIPPED FOR NOW SANTAP: too little money in the pool (liquidity): $2,828, the bot needs at least $8,000
-- SKIPPED FOR NOW CFC: too little money in the pool (liquidity): $3,767, the bot needs at least $8,000
-- SKIPPED FOR NOW swag: too little money in the pool (liquidity): $5,915, the bot needs at least $8,000
-- SKIPPED FOR NOW FERSPE: too little money in the pool (liquidity): $2,930, the bot needs at least $8,000
+## What happened this run (run number 3900)
+- New coins found: 37
+- COULD NOT SELL (practice) TRD: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
+- WATCHING ai: price is falling right now (-11.64% in the last 5 minutes); price already rose a lot in the last hour (+85.14%), so it is probably too late; price is already 73% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW TRD: quality score 60.96/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW CFC: too little money in the pool (liquidity): $3,765, the bot needs at least $8,000
+- SKIPPED FOR NOW swag: too little money in the pool (liquidity): $5,912, the bot needs at least $8,000
+- SKIPPED FOR NOW FERSPE: too little money in the pool (liquidity): $2,928, the bot needs at least $8,000
+- REJECTED FOR GOOD SHAO: money in the pool (liquidity) is down 100% from its recent high
+
+## Warnings (problems the bot ran into)
+- ignored an impossible-looking price for TRD: 8,680 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
