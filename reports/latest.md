@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-20 07:35 UTC. The bot has run 4252 times so far.
+Last run: 2026-12-20 07:40 UTC. The bot has run 4253 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-20 07:35 UTC. The bot has run 4252 times so far.
 - Your pretend money is **$254.06**. You started with $1.00, so that is +25306.15%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 73 trades finished so far: **13 won, 60 lost**. Profit or loss locked in: $253.10.
-- This run found **30 new coins** and made 13 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 1 on the watch list, 9 said no.
+- This run found **21 new coins** and made 15 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 2 on the watch list, 10 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (3); quality score too low (1).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 70 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -40,14 +40,14 @@ Last run: 2026-12-20 07:35 UTC. The bot has run 4252 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 70 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$1.08 over 70 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.3321. Those extra fees alone cost $0.7463, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.3321. Those extra fees alone cost $0.7464, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0154 (-154.56% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -170.44%
+- Expectancy (average result per trade): -$0.0154 (-154.57% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -170.45%
 - Per-trade Sharpe-like ratio: -2.28
-- Biggest fall in value from finished trades: 107.8%
+- Biggest fall in value from finished trades: 107.9%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (70 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-20 07:35 UTC. The bot has run 4252 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3458, win rate 0%
-  - no-chase-v1: 48 trades, net -$0.7326, win rate 2%
+  - baseline: 22 trades, net -$0.3459, win rate 0%
+  - no-chase-v1: 48 trades, net -$0.7327, win rate 2%
 
 ## Finished trades (newest first)
 - 45 of 73 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -91,26 +91,30 @@ Last run: 2026-12-20 07:35 UTC. The bot has run 4252 times so far.
 - INSTAR: price -99.93% since the buy, spent $0.0104, paper profit or loss -$0.0104, quality score 22.6/100 (selling is being retried) - CGKUX6swfeJZvMSzEemAYgb7dreFdcKfRRXXP2LbB2g
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- Xmas Bear: quality score 92.29/100. Why not bought yet: price already rose a lot in the last hour (+108.15%), so it is probably too late - C6Gtd4o5a3JbyYHvJiooz5E1R75JQ4dNNbHVkPxjGbAn
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- Xmas Bear: quality score 93.79/100. Why not bought yet: price is spiking (+19.96% in 5 minutes), and the bot does not chase sudden jumps - C6Gtd4o5a3JbyYHvJiooz5E1R75JQ4dNNbHVkPxjGbAn
+- Larpmas: quality score 88.46/100. Why not bought yet: price is already 47% above its lowest recent level, so the bot does not chase it - HA57YoViLybaKej3TUKKEnyd1fke66rJpBVyg4eDnQBB
 
-## What happened this run (run number 4252)
-- New coins found: 30
+## What happened this run (run number 4253)
+- New coins found: 21
 - COULD NOT SELL (practice) SCHRO: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) USPR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) INSTAR: stop-loss: the price fell 99.9% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Xmas Bear: price already rose a lot in the last hour (+108.15%), so it is probably too late; price is already 97% above its lowest recent level, so the bot does not chase it
+- WATCHING Xmas Bear: price is spiking (+19.96% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+148.53%), so it is probably too late; price is already 135% above its lowest recent level, so the bot does not chase it
+- WATCHING Larpmas: price is already 47% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW WHOSRIGHT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW RIPBIDEN: too little trading in the last hour (volume): $1.21, the bot needs at least $2,000
-- SKIPPED FOR NOW NIKUMARU: quality score 31.93/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NIKUMARU: quality score 31.75/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW NEONVIBE: too little trading in the last hour (volume): $0.0234, the bot needs at least $2,000
-- SKIPPED FOR NOW FERSPE: too little money in the pool (liquidity): $4,512, the bot needs at least $8,000
-- SKIPPED FOR NOW shrimp: too little money in the pool (liquidity): $6,798, the bot needs at least $8,000
-- SKIPPED FOR NOW GrenCAT: too little money in the pool (liquidity): $3,967, the bot needs at least $8,000
-- SKIPPED FOR NOW KOKO: too little money in the pool (liquidity): $4,213, the bot needs at least $8,000
-- SKIPPED FOR NOW GNB: too little money in the pool (liquidity): $4,143, the bot needs at least $8,000
+- SKIPPED FOR NOW FERSPE: too little money in the pool (liquidity): $4,516, the bot needs at least $8,000
+- SKIPPED FOR NOW shrimp: too little money in the pool (liquidity): $6,809, the bot needs at least $8,000
+- SKIPPED FOR NOW GrenCAT: too little money in the pool (liquidity): $3,973, the bot needs at least $8,000
+- SKIPPED FOR NOW KOKO: too little money in the pool (liquidity): $4,220, the bot needs at least $8,000
+- SKIPPED FOR NOW GNB: too little money in the pool (liquidity): $4,150, the bot needs at least $8,000
+- REJECTED FOR GOOD DIP: 10 wallets hold 82.0% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 - ignored an impossible-looking price for SCHRO: 8,138 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for INSTAR: 1,743 times the price one check earlier; a price far bigger than the money in the pool could support
 
