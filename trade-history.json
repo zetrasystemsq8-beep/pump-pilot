@@ -3891,6 +3891,36 @@
    "slippageCostUsd": 0.0000928338,
    "partialFill": false,
    "closed": false
+  },
+  {
+   "id": "c4284-sell-GxofSnk7T3HBaDrdG4BZXNTGEghUE5WnX831sBbEJf5",
+   "time": 1797761422601,
+   "side": "write-off",
+   "status": "filled",
+   "mint": "GxofSnk7T3HBaDrdG4BZXNTGEghUE5WnX831sBbEJf5",
+   "symbol": "SCHRO",
+   "reason": "unable to sell for too long: insufficient liquidity to sell",
+   "realisedPnlUsd": -0.0129325487,
+   "closed": true
+  },
+  {
+   "id": "c4284-buy-5GCfUXTCJGqaF6CJFcavQ4on1SFAnT9DJ6qibSx3waDT",
+   "time": 1797761422601,
+   "side": "buy",
+   "status": "filled",
+   "mint": "5GCfUXTCJGqaF6CJFcavQ4on1SFAnT9DJ6qibSx3waDT",
+   "symbol": "CHRISTMAS",
+   "reason": "quality score 90.25/100; buying and selling is expected to cost about 12.8% in fees and slippage",
+   "quantity": 131.05600301909917,
+   "midPriceUsd": 0.0000712838214500531,
+   "fillPriceUsd": 0.00007222103361889221,
+   "notionalUsd": 0.009465,
+   "cashOutUsd": 0.0098821604,
+   "rentUsd": 0,
+   "platformFeeUsd": 0.0001183125,
+   "networkFeeUsd": 0.0002988479,
+   "slippageCostUsd": 0.0001228273,
+   "score": 90.25
   }
  ]
 }
