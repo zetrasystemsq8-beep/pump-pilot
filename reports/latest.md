@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-20 05:30 UTC. The bot has run 4227 times so far.
+Last run: 2026-12-20 05:35 UTC. The bot has run 4228 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-20 05:30 UTC. The bot has run 4227 times so far.
 - Your pretend money is **$254.06**. You started with $1.00, so that is +25306.15%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
 - 72 trades finished so far: **13 won, 59 lost**. Profit or loss locked in: $253.10.
-- This run found **32 new coins** and made 10 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 3 on the watch list, 3 said no.
-- The most common reasons for saying no: too little trading (volume) (3).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **36 new coins** and made 12 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 3 on the watch list, 5 said no.
+- The most common reasons for saying no: a few wallets own too much (3); too little trading (volume) (2).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 69 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -40,12 +40,12 @@ Last run: 2026-12-20 05:30 UTC. The bot has run 4227 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 69 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$1.06 over 69 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.3297. Those extra fees alone cost $0.7293, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.3297. Those extra fees alone cost $0.7290, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0153 (-154.17% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -170.26%
+- Expectancy (average result per trade): -$0.0153 (-154.12% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -170.21%
 - Per-trade Sharpe-like ratio: -2.26
 - Biggest fall in value from finished trades: 105.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,8 +57,8 @@ Last run: 2026-12-20 05:30 UTC. The bot has run 4227 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3440, win rate 0%
-  - no-chase-v1: 47 trades, net -$0.7150, win rate 2%
+  - baseline: 22 trades, net -$0.3439, win rate 0%
+  - no-chase-v1: 47 trades, net -$0.7148, win rate 2%
 
 ## Finished trades (newest first)
 - 44 of 72 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -88,29 +88,32 @@ Last run: 2026-12-20 05:30 UTC. The bot has run 4227 times so far.
 ## Coins held right now
 - CIF: price +137.81% since the buy, spent $0.0056, paper profit or loss -$0.0056, quality score 25.88/100 (selling is being retried) - 5MS1XtGtBRm1emqgtPhfwiHTYWRego8S2Tir3NeLjUzk
 - SCHRO: price +37.02% since the buy, spent $0.0129, paper profit or loss -$0.0129, quality score 30.1/100 (selling is being retried) - GxofSnk7T3HBaDrdG4BZXNTGEghUE5WnX831sBbEJf5
-- USPR: price -99.75% since the buy, spent $0.0127, paper profit or loss -$0.0127, quality score 41.91/100 (selling is being retried) - 6mwbj6m4y5BfTiwrAeVpkVND3JiPep7k24kVr8hHMiVi
-- INSTAR: price -99.93% since the buy, spent $0.0104, paper profit or loss -$0.0104, quality score 59.24/100 (selling is being retried) - CGKUX6swfeJZvMSzEemAYgb7dreFdcKfRRXXP2LbB2g
+- USPR: price -99.75% since the buy, spent $0.0127, paper profit or loss -$0.0127, quality score 41.95/100 (selling is being retried) - 6mwbj6m4y5BfTiwrAeVpkVND3JiPep7k24kVr8hHMiVi
+- INSTAR: price -99.93% since the buy, spent $0.0104, paper profit or loss -$0.0104, quality score 57.86/100 (selling is being retried) - CGKUX6swfeJZvMSzEemAYgb7dreFdcKfRRXXP2LbB2g
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- WHOSRIGHT: quality score 92.48/100. Why not bought yet: price is spiking (+15.60% in 5 minutes), and the bot does not chase sudden jumps - 5JsxLEkekWiPSEAssDwQVmW5S2AfMcjLrhKrZknyGFnc
-- BNI: quality score 75.81/100. Why not bought yet: quality score 75.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - FHvQgd61Epy3VHWVxRwc4KfFRxrzNZCUEf1wjQ7UpWuK
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- WHOSRIGHT: quality score 93.04/100. Why not bought yet: price is spiking (+11.51% in 5 minutes), and the bot does not chase sudden jumps - 5JsxLEkekWiPSEAssDwQVmW5S2AfMcjLrhKrZknyGFnc
+- BNI: quality score 76.5/100. Why not bought yet: quality score 76.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - FHvQgd61Epy3VHWVxRwc4KfFRxrzNZCUEf1wjQ7UpWuK
 - SANTA: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CpCwEPvm6mvS3s39FEt8JMNqbuLUYHc2bqDzKZjevNj
 
-## What happened this run (run number 4227)
-- New coins found: 32
+## What happened this run (run number 4228)
+- New coins found: 36
 - COULD NOT SELL (practice) CIF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) SCHRO: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) USPR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) INSTAR: stop-loss: the price fell 99.9% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING SANTA: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets; price is already 49% above its lowest recent level, so the bot does not chase it
-- WATCHING WHOSRIGHT: price is spiking (+15.60% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+147.29%), so it is probably too late; price is already 122% above its lowest recent level, so the bot does not chase it
-- WATCHING BNI: quality score 75.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+21.46% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+104.55%), so it is probably too late;
+- WATCHING SANTA: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets; price is already 53% above its lowest recent level, so the bot does not chase it
+- WATCHING WHOSRIGHT: price is spiking (+11.51% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+175.25%), so it is probably too late; price is already 144% above its lowest recent level, so the bot does not chase it
+- WATCHING BNI: quality score 76.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+15.04% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+135.02%), so it is probably too late; 
 - SKIPPED FOR NOW GrenCAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW LAS: too little trading in the last hour (volume): $274.89, the bot needs at least $2,000
-- SKIPPED FOR NOW nekocat: too little trading in the last hour (volume): $825.56, the bot needs at least $2,000
+- REJECTED FOR GOOD TOGI: 10 wallets hold 80.8% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
+- REJECTED FOR GOOD INSTAR: 10 wallets hold 99.3% of all coins (limit 45%); one wallet holds 99.2% of all coins (limit 15%)
+- REJECTED FOR GOOD LAMPORT: 10 wallets hold 91.5% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 - ignored an impossible-looking price for CIF: 10,742 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for SCHRO: 8,138 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for INSTAR: 1,743 times the price one check earlier; a price far bigger than the money in the pool could support
