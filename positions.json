@@ -23,9 +23,9 @@
    "lastLiquidityUsd": 4.305678295e-7,
    "peakPriceUsd": 0.000051812196980960383,
    "lastScore": 25.88,
-   "lastSeenAt": 1797741316214,
+   "lastSeenAt": 1797741617841,
    "missedCycles": 0,
-   "lowScoreCycles": 30,
+   "lowScoreCycles": 31,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 1,
    "momentumTrimmed": false,
@@ -51,13 +51,6 @@
     "similarHolderCluster": 1
    },
    "history": [
-    {
-     "time": 1797734419038,
-     "poolAddress": "2y5LyvUh7vNBqCXrzExeJ9h6tGKE9shYNYpPytNiJB9e",
-     "priceUsd": 0.000051812196980960383,
-     "liquidityUsd": 4.305678295e-7,
-     "score": 25.88
-    },
     {
      "time": 1797734722555,
      "poolAddress": "2y5LyvUh7vNBqCXrzExeJ9h6tGKE9shYNYpPytNiJB9e",
@@ -218,9 +211,16 @@
      "priceUsd": 0.000051812196980960383,
      "liquidityUsd": 4.305678295e-7,
      "score": 25.88
+    },
+    {
+     "time": 1797741618428,
+     "poolAddress": "2y5LyvUh7vNBqCXrzExeJ9h6tGKE9shYNYpPytNiJB9e",
+     "priceUsd": 0.000051812196980960383,
+     "liquidityUsd": 4.305678295e-7,
+     "score": 25.88
     }
    ],
-   "suspectCycles": 43,
+   "suspectCycles": 44,
    "unsellableSince": 1797729017215
   },
   {
@@ -245,8 +245,8 @@
    "lastPriceUsd": 0.000058732395909258095,
    "lastLiquidityUsd": 4.642167001e-7,
    "peakPriceUsd": 0.000058732395909258095,
-   "lastScore": 52.94,
-   "lastSeenAt": 1797741316214,
+   "lastScore": 43.44,
+   "lastSeenAt": 1797741617841,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -420,9 +420,16 @@
      "priceUsd": 0.000058732395909258095,
      "liquidityUsd": 4.642167001e-7,
      "score": 52.94
+    },
+    {
+     "time": 1797741618428,
+     "poolAddress": "4QTCC46kamexyGAwZYei7kLMNNqs5agmedhHLjDKAyNk",
+     "priceUsd": 0.000058732395909258095,
+     "liquidityUsd": 4.642167001e-7,
+     "score": 43.44
     }
    ],
-   "suspectCycles": 6,
+   "suspectCycles": 7,
    "unsellableSince": 1797739818050
   },
   {
@@ -445,16 +452,19 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 0.00007966119141227729,
-   "lastLiquidityUsd": 128098.2863,
+   "lastLiquidityUsd": 0.0119,
    "peakPriceUsd": 0.00007966119141227729,
-   "lastScore": 90.33,
-   "lastSeenAt": 1797741316214,
+   "lastScore": 59.51,
+   "lastSeenAt": 1797741617841,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "liquidity",
+    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus",
@@ -549,9 +559,17 @@
      "priceUsd": 0.00007966119141227729,
      "liquidityUsd": 128098.2863,
      "score": 90.33
+    },
+    {
+     "time": 1797741618428,
+     "poolAddress": "87sw23kDpbd6sBR3HVLJNHTwAdY1m7KmJEyJhsRpTxP4",
+     "priceUsd": 0.00007966119141227729,
+     "liquidityUsd": 0.0119,
+     "score": 59.51
     }
    ],
-   "suspectCycles": 0
+   "suspectCycles": 1,
+   "unsellableSince": 1797741617841
   },
   {
    "id": "c4213-buy-CGKUX6swfeJZvMSzEemAYgb7dreFdcKfRRXXP2LbB2g",
@@ -572,11 +590,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.00005368845572700424,
-   "lastLiquidityUsd": 94524.6495,
-   "peakPriceUsd": 0.00005368845572700424,
+   "lastPriceUsd": 0.000054905178797626577,
+   "lastLiquidityUsd": 96202.3938,
+   "peakPriceUsd": 0.000054905178797626577,
    "lastScore": 90.25,
-   "lastSeenAt": 1797741316214,
+   "lastSeenAt": 1797741617841,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -648,6 +666,13 @@
      "poolAddress": "8ihxWMCWbCK2nJ88PE4GpvDRzcfX85jSfYH83pKFYSGq",
      "priceUsd": 0.00005368845572700424,
      "liquidityUsd": 94524.6495,
+     "score": 90.25
+    },
+    {
+     "time": 1797741618428,
+     "poolAddress": "8ihxWMCWbCK2nJ88PE4GpvDRzcfX85jSfYH83pKFYSGq",
+     "priceUsd": 0.000054905178797626577,
+     "liquidityUsd": 96202.3938,
      "score": 90.25
     }
    ],
