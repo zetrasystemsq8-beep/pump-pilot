@@ -3986,6 +3986,18 @@
    "reason": "unable to sell for too long: insufficient liquidity to sell",
    "realisedPnlUsd": -0.0104281036,
    "closed": true
+  },
+  {
+   "id": "c4319-sell-5GCfUXTCJGqaF6CJFcavQ4on1SFAnT9DJ6qibSx3waDT",
+   "time": 1797771933505,
+   "side": "sell",
+   "status": "failed",
+   "mint": "5GCfUXTCJGqaF6CJFcavQ4on1SFAnT9DJ6qibSx3waDT",
+   "symbol": "CHRISTMAS",
+   "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "failure": "insufficient liquidity to sell",
+   "networkFeeUsd": 0,
+   "realisedPnlUsd": 0
   }
  ]
 }
