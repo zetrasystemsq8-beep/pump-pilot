@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-20 16:55 UTC. The bot has run 4365 times so far.
+Last run: 2026-12-20 17:00 UTC. The bot has run 4366 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-20 16:55 UTC. The bot has run 4365 times so far.
 - Your pretend money is **$254.03**. You started with $1.00, so that is +25303.29%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 80 trades finished so far: **15 won, 65 lost**. Profit or loss locked in: $253.04.
-- This run found **15 new coins** and made 7 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 5 said no.
-- The most common reasons for saying no: quality score too low (2); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **20 new coins** and made 6 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 3 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (2); a few wallets own too much (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 77 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -86,24 +86,23 @@ Last run: 2026-12-20 16:55 UTC. The bot has run 4365 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- INSTAR: price +30.37% since the buy, spent $0.0113, paper profit or loss -$0.0113, quality score 30/100 (selling is being retried) - 78WZwipUkawTSPK2ma3M6iduZo5RhwqRP2fCwCR9p6i
+- INSTAR: price +30.37% since the buy, spent $0.0113, paper profit or loss -$0.0113, quality score 29.99/100 (selling is being retried) - 78WZwipUkawTSPK2ma3M6iduZo5RhwqRP2fCwCR9p6i
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- ZC: quality score 82.67/100. Why not bought yet: price is spiking (+11.74% in 5 minutes), and the bot does not chase sudden jumps - C7eSt4n6HXxHTnpwRvE7voZNUKFM9shUKqupEJjJL8qX
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- ZC: quality score 84.25/100. Why not bought yet: price is spiking (+16.58% in 5 minutes), and the bot does not chase sudden jumps - C7eSt4n6HXxHTnpwRvE7voZNUKFM9shUKqupEJjJL8qX
+- SOLA: quality score 65.9/100. Why not bought yet: quality score 65.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump
 
-## What happened this run (run number 4365)
-- New coins found: 15
+## What happened this run (run number 4366)
+- New coins found: 20
 - COULD NOT SELL (practice) INSTAR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING ZC: price is spiking (+11.74% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1062.84%), so it is probably too late; price is already 927% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW SI: quality score 54.44/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SOLA: quality score 55.93/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW STC: too little money in the pool (liquidity): $1,698, the bot needs at least $8,000
-- SKIPPED FOR NOW Akame: too little money in the pool (liquidity): $7,830, the bot needs at least $8,000
-- REJECTED FOR GOOD MEMEMAS: money in the pool (liquidity) is down 100% from its recent high
+- WATCHING ZC: price is spiking (+16.58% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1162.12%), so it is probably too late; price is already 1125% above its lowest recent level, so the bot does not chase it
+- WATCHING SOLA: quality score 65.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+19.53% in 5 minutes), and the bot does not chase sudden jumps
+- SKIPPED FOR NOW STC: too little money in the pool (liquidity): $1,648, the bot needs at least $8,000
+- SKIPPED FOR NOW Akame: too little money in the pool (liquidity): $7,590, the bot needs at least $8,000
+- REJECTED FOR GOOD SI: 10 wallets hold 83.4% of all coins (limit 45%); one wallet holds 80.0% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for INSTAR: a price far bigger than the money in the pool could support
 
 ## Words explained
