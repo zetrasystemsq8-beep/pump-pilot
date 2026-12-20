@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-20 13:15 UTC. The bot has run 4321 times so far.
+Last run: 2026-12-20 13:20 UTC. The bot has run 4322 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-20 13:15 UTC. The bot has run 4321 times so far.
 - Your pretend money is **$254.03**. You started with $1.00, so that is +25303.29%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
 - 77 trades finished so far: **14 won, 63 lost**. Profit or loss locked in: $253.07.
-- This run found **37 new coins** and made 17 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 7 on the watch list, 6 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (2); quality score too low (2); too little money in the pool (liquidity) (2).
+- This run found **22 new coins** and made 14 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 5 on the watch list, 5 said no.
+- The most common reasons for saying no: quality score too low (2); money drained out of the pool (liquidity) (2); too little money in the pool (liquidity) (1).
 - **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 74 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -40,14 +40,14 @@ Last run: 2026-12-20 13:15 UTC. The bot has run 4321 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 74 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$1.16 over 74 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.3650. Those extra fees alone cost $0.7935, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.3650. Those extra fees alone cost $0.7955, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0157 (-155.89% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -171.05%
-- Per-trade Sharpe-like ratio: -2.34
-- Biggest fall in value from finished trades: 115.9%
+- Expectancy (average result per trade): -$0.0157 (-156.16% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -171.32%
+- Per-trade Sharpe-like ratio: -2.35
+- Biggest fall in value from finished trades: 116.1%
 - Checks that must all pass before the strategy counts as proven:
   - not yet: enough finished trades (74 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-20 13:15 UTC. The bot has run 4321 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3519, win rate 0%
-  - no-chase-v1: 52 trades, net -$0.8067, win rate 2%
+  - baseline: 22 trades, net -$0.3525, win rate 0%
+  - no-chase-v1: 52 trades, net -$0.8080, win rate 2%
 
 ## Finished trades (newest first)
 - 48 of 77 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,7 +80,7 @@ Last run: 2026-12-20 13:15 UTC. The bot has run 4321 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.8609, leaving $252.21 locked in.
-- Each coin also needs a refundable deposit of about $0.1245 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1248 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -92,34 +92,29 @@ Last run: 2026-12-20 13:15 UTC. The bot has run 4321 times so far.
 - INSTAR: price +333.28% since the buy, spent $0.0113, paper profit or loss -$0.0113, quality score 30.1/100 (selling is being retried) - 78WZwipUkawTSPK2ma3M6iduZo5RhwqRP2fCwCR9p6i
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
-- HUG: quality score 94.42/100. Why not bought yet: price already rose a lot in the last hour (+64.84%), so it is probably too late - 2K4wBVRizEGL19w8FUSq6aVUaUTnMuhGb7xAzF8oAYzc
-- RENTR: quality score 90.49/100. Why not bought yet: price is spiking (+15.04% in 5 minutes), and the bot does not chase sudden jumps - VvnT7r68Xng3DimYcPMV8xEH6KureeN87bedZDSQfe9
-- Xmas Bear: quality score 88/100. Why not bought yet: price already rose a lot in the last hour (+602.80%), so it is probably too late - 8sHgnMpNDtt7G4zdMQprwQtsn5YpHsn6groSiDA9Xzse
-- Pois: quality score 76.24/100. Why not bought yet: quality score 76.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - F5kpMTbC8zgxMFS2p6QQubxeWtfLJ2tPx4tF1McAmDAh
-- e/opt: quality score 70.3/100. Why not bought yet: quality score 70.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2XzH6iSGKF6FCY4MVxtHg5k6pMTuCFGrJVH3m7GrH8Gy
-- SO: quality score 69.97/100. Why not bought yet: quality score 69.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - DZoeLbkdVGJduBQCT11b3wgXmBvLMyXUz2NvFXrM2TdQ
-- USFF: quality score 68.42/100. Why not bought yet: quality score 68.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- HUG: quality score 94.35/100. Why not bought yet: price already rose a lot in the last hour (+67.70%), so it is probably too late - 2K4wBVRizEGL19w8FUSq6aVUaUTnMuhGb7xAzF8oAYzc
+- RENTR: quality score 90.77/100. Why not bought yet: the information on who owns the coin is too old - VvnT7r68Xng3DimYcPMV8xEH6KureeN87bedZDSQfe9
+- Xmas Bear: quality score 88/100. Why not bought yet: price already rose a lot in the last hour (+427.44%), so it is probably too late - 8sHgnMpNDtt7G4zdMQprwQtsn5YpHsn6groSiDA9Xzse
+- USFF: quality score 74.53/100. Why not bought yet: quality score 74.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 86KFiD5eWSivaPCgQC93wzkXMbZBSJF1GiP795fzpump
+- e/opt: quality score 65.7/100. Why not bought yet: quality score 65.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2XzH6iSGKF6FCY4MVxtHg5k6pMTuCFGrJVH3m7GrH8Gy
 
-## What happened this run (run number 4321)
-- New coins found: 37
+## What happened this run (run number 4322)
+- New coins found: 22
 - COULD NOT SELL (practice) RENTR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) ABF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) LOLCOIN: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) INSTAR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING HUG: price already rose a lot in the last hour (+64.84%), so it is probably too late; price is already 227% above its lowest recent level, so the bot does not chase it
-- WATCHING SO: quality score 69.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+136.41%), so it is probably too late; price is already 311% above its lowest recent level, so the bot does not chase it
-- WATCHING Pois: quality score 76.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+254.47%), so it is probably too late; price is already 372% above its lowest recent level, so the bot does not chase it
-- WATCHING Xmas Bear: price already rose a lot in the last hour (+602.80%), so it is probably too late; price is already 600% above its lowest recent level, so the bot does not chase it
-- WATCHING RENTR: price is spiking (+15.04% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1409.19%), so it is probably too late; price is already 1427% above its lowest recent level, so the bot does not chase it
-- WATCHING e/opt: quality score 70.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING USFF: quality score 68.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
-- SKIPPED FOR NOW MUSK1000: quality score 63.15/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Buffett: quality score 55.39/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ZENITH: too little money in the pool (liquidity): $4,250, the bot needs at least $8,000
-- SKIPPED FOR NOW TSLA1000: too little money in the pool (liquidity): $4,723, the bot needs at least $8,000
-- REJECTED FOR GOOD Tesla 1000: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD MIMI: money in the pool (liquidity) is down 100% from its recent high
+- WATCHING HUG: price already rose a lot in the last hour (+67.70%), so it is probably too late; price is already 214% above its lowest recent level, so the bot does not chase it
+- WATCHING Xmas Bear: price already rose a lot in the last hour (+427.44%), so it is probably too late; price is already 660% above its lowest recent level, so the bot does not chase it
+- WATCHING RENTR: the information on who owns the coin is too old; price already rose a lot in the last hour (+1042.49%), so it is probably too late; price is already 1553% above its lowest recent level, so the bot does not chase it
+- WATCHING e/opt: quality score 65.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.85%
+- WATCHING USFF: quality score 74.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
+- SKIPPED FOR NOW SO: quality score 61.55/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Buffett: quality score 58/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TSLA1000: too little money in the pool (liquidity): $4,685, the bot needs at least $8,000
+- REJECTED FOR GOOD Pois: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD MUSK1000: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
