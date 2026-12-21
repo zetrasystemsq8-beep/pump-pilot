@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-21 22:30 UTC. The bot has run 4726 times so far.
+Last run: 2026-12-21 22:35 UTC. The bot has run 4727 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-21 22:30 UTC. The bot has run 4726 times so far.
 - Your pretend money is **$253.95**. You started with $1.00, so that is +25294.91%.
 - The bot is **not holding any coins** right now.
 - 94 trades finished so far: **16 won, 78 lost**. Profit or loss locked in: $252.95.
-- This run found **28 new coins** and made 10 decisions: 0 bought, 0 sold, 0 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (7); too little trading (volume) (1); quality score too low (1).
-- **No problems** were reported this run.
+- This run found **14 new coins** and made 15 decisions: 0 bought, 0 sold, 1 on the watch list, 14 said no.
+- The most common reasons for saying no: information is missing (9); too little money in the pool (liquidity) (3); quality score too low (2).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 91 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -89,21 +89,32 @@ Last run: 2026-12-21 22:30 UTC. The bot has run 4726 times so far.
 - none
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- empty
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+- LAMPOS: quality score 66.57/100. Why not bought yet: quality score 66.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 82%) - B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump
 
-## What happened this run (run number 4726)
-- New coins found: 28
-- SKIPPED FOR NOW WOMBAT: too little money in the pool (liquidity): $5,092, the bot needs at least $8,000
-- SKIPPED FOR NOW sol: too little money in the pool (liquidity): $4,161, the bot needs at least $8,000
-- SKIPPED FOR NOW ELIZABETH: too little money in the pool (liquidity): $4,344, the bot needs at least $8,000
-- SKIPPED FOR NOW HUMANIA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW BASEDFOX: too little money in the pool (liquidity): $5,007, the bot needs at least $8,000
-- SKIPPED FOR NOW BTC: quality score 62.99/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW $JORK: too little money in the pool (liquidity): $7,873, the bot needs at least $8,000
-- SKIPPED FOR NOW wind: too little money in the pool (liquidity): $3,970, the bot needs at least $8,000
-- SKIPPED FOR NOW SAT: too little money in the pool (liquidity): $5,205, the bot needs at least $8,000
-- REJECTED FOR GOOD FELT: money in the pool (liquidity) is down 41% from its recent high
+## What happened this run (run number 4727)
+- New coins found: 14
+- WATCHING LAMPOS: quality score 66.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 82%); missing safety facts: the creator's share; still observing: needs a few checks, a few minutes apart, before it buys; price is spiking (+59.74% in 5 minutes), and th
+- SKIPPED FOR NOW WOMBAT: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW sol: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW ELIZABETH: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW HUMANIA: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW BASEDFOX: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW BTC: quality score 53.48/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW $JORK: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW wind: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SAT: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Musework: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW CATSUO: too little money in the pool (liquidity): $3,837, the bot needs at least $8,000
+- SKIPPED FOR NOW YOKAI: quality score 61.5/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Loom: too little money in the pool (liquidity): $3,888, the bot needs at least $8,000
+- SKIPPED FOR NOW Pipenv: too little money in the pool (liquidity): $7,988, the bot needs at least $8,000
+
+## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
