@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-21 16:25 UTC. The bot has run 4653 times so far.
+Last run: 2026-12-21 16:30 UTC. The bot has run 4654 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-21 16:25 UTC. The bot has run 4653 times so far.
 - Your pretend money is **$253.95**. You started with $1.00, so that is +25294.91%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 91 trades finished so far: **16 won, 75 lost**. Profit or loss locked in: $252.97.
-- This run found **36 new coins** and made 14 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 1 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2); a few wallets own too much (2).
+- This run found **32 new coins** and made 12 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 88 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -40,12 +40,12 @@ Last run: 2026-12-21 16:25 UTC. The bot has run 4653 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 88 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$1.34 over 88 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.4667. Those extra fees alone cost $0.8780, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.4667. Those extra fees alone cost $0.8779, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0327. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0153 (-149.65% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -162.45%
+- Expectancy (average result per trade): -$0.0153 (-149.63% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -162.43%
 - Per-trade Sharpe-like ratio: -2.44
 - Biggest fall in value from finished trades: 134.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -86,30 +86,30 @@ Last run: 2026-12-21 16:25 UTC. The bot has run 4653 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- FatBird: price -28.82% since the buy, spent $0.0078, paper profit or loss -$0.0078, quality score 33.46/100 (selling is being retried) - FSft5KiCeaMHSvXja9UjmJtKw31c2XUBAHGkSRhv2wnd
-- MIRIN: price +104.66% since the buy, spent $0.0042, paper profit or loss -$0.0042, quality score 30/100 (selling is being retried) - Ghc32qaYwqGqtut83UtWf1oJjX1rgWP36QN7ASFPrQSb
-- CCM: price +133.90% since the buy, spent $0.0052, paper profit or loss -$0.0052, quality score 33.82/100 (selling is being retried) - Ca5EhG6totYfhsZeeuS8D4zqf5uLs16k6F1EFkRDq6bp
+- FatBird: price -28.82% since the buy, spent $0.0078, paper profit or loss -$0.0078, quality score 33.45/100 (selling is being retried) - FSft5KiCeaMHSvXja9UjmJtKw31c2XUBAHGkSRhv2wnd
+- MIRIN: price +104.66% since the buy, spent $0.0042, paper profit or loss -$0.0042, quality score 29.99/100 (selling is being retried) - Ghc32qaYwqGqtut83UtWf1oJjX1rgWP36QN7ASFPrQSb
+- CCM: price +133.90% since the buy, spent $0.0052, paper profit or loss -$0.0052, quality score 33.81/100 (selling is being retried) - Ca5EhG6totYfhsZeeuS8D4zqf5uLs16k6F1EFkRDq6bp
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- 平安夜: quality score 93.46/100. Why not bought yet: price is spiking (+23.02% in 5 minutes), and the bot does not chase sudden jumps - AgU9xheCwuLnWk3K5AkC3FQym1k8JoLqpdLyASp8D7SR
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- ADA: quality score 100/100. Why not bought yet: entry candidate - En3aGbe2xgvdt93W7bLwvpbH7oLTbzLMr5W4mpQ6oYKM
+- 平安夜: quality score 94.42/100. Why not bought yet: price is spiking (+14.98% in 5 minutes), and the bot does not chase sudden jumps - AgU9xheCwuLnWk3K5AkC3FQym1k8JoLqpdLyASp8D7SR
+- BILLI: quality score 88/100. Why not bought yet: price is spiking (+1090218.15% in 5 minutes), and the bot does not chase sudden jumps - ELXvCKAbLKstzYBjD19DJKbkNZNPBuK5v9fMEtckS1b
 
-## What happened this run (run number 4653)
-- New coins found: 36
+## What happened this run (run number 4654)
+- New coins found: 32
 - COULD NOT SELL (practice) FatBird: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) MIRIN: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WRITTEN OFF YOK: money in the pool (liquidity) fell 100%, so the bot is getting out. It could not be sold, so it now counts as a total loss
 - COULD NOT SELL (practice) CCM: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING 平安夜: price is spiking (+23.02% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+127.58%), so it is probably too late; price is already 101% above its lowest recent level, so the bot does not chase it
+- WATCHING 平安夜: price is spiking (+14.98% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+161.74%), so it is probably too late; price is already 142% above its lowest recent level, so the bot does not chase it
+- WATCHING BILLI: price is spiking (+1090218.15% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1240943.07%), so it is probably too late; price jumped since the last check; price is already 1131116% above its lowest recent le
+- WATCHING ADA: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW drauwex: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SHREDAI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW fun: too little money in the pool (liquidity): $6,877, the bot needs at least $8,000
 - SKIPPED FOR NOW trench: too little money in the pool (liquidity): $7,498, the bot needs at least $8,000
 - SKIPPED FOR NOW PIXELCAC: too little trading in the last hour (volume): $154.41, the bot needs at least $2,000
 - SKIPPED FOR NOW FROSTYWO: too little trading in the last hour (volume): $174.64, the bot needs at least $2,000
-- REJECTED FOR GOOD TeraFab: 10 wallets hold 81.1% of all coins (limit 45%)
-- REJECTED FOR GOOD Declaude: 10 wallets hold 99.5% of all coins (limit 45%); one wallet holds 99.4% of all coins (limit 15%)
-- REJECTED FOR GOOD BILLI: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for CCM: 55 times the price one check earlier; a price far bigger than the money in the pool could support
