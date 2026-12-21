@@ -2,34 +2,34 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-21 01:25 UTC. The bot has run 4471 times so far.
+Last run: 2026-12-21 01:30 UTC. The bot has run 4472 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.5970. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.6016. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$254.03**. You started with $1.00, so that is +25302.78%.
+- Your pretend money is **$254.03**. You started with $1.00, so that is +25303.25%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 82 trades finished so far: **15 won, 67 lost**. Profit or loss locked in: $253.03.
-- This run found **29 new coins** and made 14 decisions: 0 bought, 0 sold, 2 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (5); money drained out of the pool (liquidity) (1).
+- This run found **22 new coins** and made 14 decisions: 0 bought, 1 sold, 2 on the watch list, 11 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (5); quality score too low (1).
 - **No problems** were reported this run.
 - **Too early to judge: 79 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $254.03 (+25302.78%)
-- Cash: $254.02. The bot may spend $127.35 of it; $126.66 is kept back as a safety reserve.
+- Total value if everything were sold now: $254.03 (+25303.25%)
+- Cash: $254.03. The bot may spend $127.36 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 82.
-- Books check: start $1.00 plus locked-in result $253.03 should equal cash $254.02 plus $0.0108 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0106 at today's prices, about $0.0100 after the cost of selling.
+- Books check: start $1.00 plus locked-in result $253.03 should equal cash $254.03 plus $0.0054 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0078 at today's prices, about $0.0073 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $253.03
-- Profit or loss only on paper (coins not sold yet): -$0.0009. This is not real profit until the coin is sold.
-- Costs paid so far: $13.68 (platform fees $3.22, network fees $0.0442, price slippage $10.41)
+- Profit or loss only on paper (coins not sold yet): $0.0019. This is not real profit until the coin is sold.
+- Costs paid so far: $13.68 (platform fees $3.22, network fees $0.0445, price slippage $10.41)
 - Trades won / lost: 15 / 67 (18% won)
 - Average result per finished trade: +26668.68%
 - Biggest fall from the highest value: 10.34%
@@ -40,12 +40,12 @@ Last run: 2026-12-21 01:25 UTC. The bot has run 4471 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 79 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$1.22 over 79 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.4010. Those extra fees alone cost $0.8169, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.4010. Those extra fees alone cost $0.8170, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0325. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0154 (-152.26% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -166.42%
+- Expectancy (average result per trade): -$0.0154 (-152.28% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -166.44%
 - Per-trade Sharpe-like ratio: -2.37
 - Biggest fall in value from finished trades: 121.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,8 +57,8 @@ Last run: 2026-12-21 01:25 UTC. The bot has run 4471 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3416, win rate 0%
-  - no-chase-v1: 57 trades, net -$0.8763, win rate 2%
+  - baseline: 22 trades, net -$0.3417, win rate 0%
+  - no-chase-v1: 57 trades, net -$0.8764, win rate 2%
 
 ## Finished trades (newest first)
 - 52 of 82 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -79,36 +79,36 @@ Last run: 2026-12-21 01:25 UTC. The bot has run 4471 times so far.
 - TRD: bought with a quality score of 89.52/100 and $73,856 in the pool, held 7.1 hours. Result -100.00% (-$0.0111). Highest price reached: +25.69% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.8845, leaving $252.14 locked in.
-- Each coin also needs a refundable deposit of about $0.1198 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Real trades pay extra network fees. Here that would add about $0.8904, leaving $252.14 locked in.
+- Each coin also needs a refundable deposit of about $0.1199 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- SCLAUDE: price +3.17% since the buy, spent $0.0108, paper profit or loss -$0.0009, quality score 93.73/100 - 7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump
+- SCLAUDE: price +52.61% since the buy, spent $0.0054, paper profit or loss $0.0019, quality score 94/100 - 7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- Cheese: quality score 85.11/100. Why not bought yet: price already rose a lot in the last hour (+469.18%), so it is probably too late - 5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump
-- SOLC: quality score 70.14/100. Why not bought yet: quality score 70.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- Christmas: quality score 89.07/100. Why not bought yet: price already rose a lot in the last hour (+78.51%), so it is probably too late - 7wuSQ5ZJ2yRns6RqfDx7X2yjEuYkghGAjmboKqp7bvbB
+- Cheese: quality score 83.97/100. Why not bought yet: price is falling right now (-12.21% in the last 5 minutes) - 5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump
 
-## What happened this run (run number 4471)
-- New coins found: 29
-- HOLDING SCLAUDE: keeping it: +3.17% since the buy, quality score 93.73/100
-- WATCHING Cheese: price already rose a lot in the last hour (+469.18%), so it is probably too late; price is already 806% above its lowest recent level, so the bot does not chase it
-- WATCHING SOLC: quality score 70.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-9.80% in the last 5 minutes); price already rose a lot in the last hour (+106.87%), so it is probably too late; price is already 416% a
-- SKIPPED FOR NOW SANTADOGE: too little trading in the last hour (volume): $41.28, the bot needs at least $2,000
-- SKIPPED FOR NOW RHINOCEROS: too little money in the pool (liquidity): $6,555, the bot needs at least $8,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,076, the bot needs at least $8,000
-- SKIPPED FOR NOW FOMOCAT: too little trading in the last hour (volume): $239.36, the bot needs at least $2,000
+## What happened this run (run number 4472)
+- New coins found: 22
+- SOLD (practice) SCLAUDE: take-profit level 1: the price is +52.61% above the buy price, so part is sold to lock in the gain
+- WATCHING Cheese: price is falling right now (-12.21% in the last 5 minutes); price already rose a lot in the last hour (+474.70%), so it is probably too late; price is already 731% above its lowest recent level, so the bot does not chase it
+- WATCHING Christmas: price already rose a lot in the last hour (+78.51%), so it is probably too late; price is already 51% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW SANTADOGE: too little trading in the last hour (volume): $40.05, the bot needs at least $2,000
+- SKIPPED FOR NOW RHINOCEROS: too little money in the pool (liquidity): $6,548, the bot needs at least $8,000
+- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,070, the bot needs at least $8,000
+- SKIPPED FOR NOW FOMOCAT: too little trading in the last hour (volume): $0.1122, the bot needs at least $2,000
+- SKIPPED FOR NOW SOLC: quality score 64.6/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW pimaus: too little trading in the last hour (volume): $362.64, the bot needs at least $2,000
 - SKIPPED FOR NOW pandaura: too little trading in the last hour (volume): $622.24, the bot needs at least $2,000
-- SKIPPED FOR NOW KOki: too little money in the pool (liquidity): $6,371, the bot needs at least $8,000
-- SKIPPED FOR NOW RUKE: too little money in the pool (liquidity): $6,302, the bot needs at least $8,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,133, the bot needs at least $8,000
+- SKIPPED FOR NOW KOki: too little money in the pool (liquidity): $6,355, the bot needs at least $8,000
+- SKIPPED FOR NOW RUKE: too little money in the pool (liquidity): $6,287, the bot needs at least $8,000
+- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,120, the bot needs at least $8,000
 - SKIPPED FOR NOW CCG: too little trading in the last hour (volume): $128.53, the bot needs at least $2,000
-- REJECTED FOR GOOD MOONCAT: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
