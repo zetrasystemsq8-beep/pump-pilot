@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-21 00:15 UTC. The bot has run 4456 times so far.
+Last run: 2026-12-21 00:20 UTC. The bot has run 4457 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-21 00:15 UTC. The bot has run 4456 times so far.
 - Your pretend money is **$254.03**. You started with $1.00, so that is +25303.29%.
 - The bot is **not holding any coins** right now.
 - 81 trades finished so far: **15 won, 66 lost**. Profit or loss locked in: $253.03.
-- This run found **34 new coins** and made 8 decisions: 0 bought, 0 sold, 3 on the watch list, 5 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1); a few wallets own too much (1).
+- This run found **38 new coins** and made 6 decisions: 0 bought, 0 sold, 3 on the watch list, 3 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (2); too little trading (volume) (1).
 - **No problems** were reported this run.
 - **Too early to judge: 78 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -44,7 +44,7 @@ Last run: 2026-12-21 00:15 UTC. The bot has run 4456 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.03 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0154 (-153.28% of the amount spent)
+- Expectancy (average result per trade): -$0.0154 (-153.27% of the amount spent)
 - Cautious estimate of that average (95% sure it is at least this): -167.64%
 - Per-trade Sharpe-like ratio: -2.37
 - Biggest fall in value from finished trades: 120.3%
@@ -57,7 +57,7 @@ Last run: 2026-12-21 00:15 UTC. The bot has run 4456 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3441, win rate 0%
+  - baseline: 22 trades, net -$0.3440, win rate 0%
   - no-chase-v1: 56 trades, net -$0.8593, win rate 2%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-21 00:15 UTC. The bot has run 4456 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.8609, leaving $252.17 locked in.
-- Each coin also needs a refundable deposit of about $0.1210 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1209 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,21 +89,19 @@ Last run: 2026-12-21 00:15 UTC. The bot has run 4456 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- MISANTHROPIC: quality score 89.61/100. Why not bought yet: price is spiking (+14.10% in 5 minutes), and the bot does not chase sudden jumps - BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump
-- SCLAUDE: quality score 85.3/100. Why not bought yet: price is spiking (+22.48% in 5 minutes), and the bot does not chase sudden jumps - 7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump
-- Cheese: quality score 66.53/100. Why not bought yet: quality score 66.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- MISANTHROPIC: quality score 88.76/100. Why not bought yet: price already rose a lot in the last hour (+269.65%), so it is probably too late - BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump
+- SCLAUDE: quality score 79.47/100. Why not bought yet: quality score 79.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump
+- Cheese: quality score 68.41/100. Why not bought yet: quality score 68.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump
 
-## What happened this run (run number 4456)
-- New coins found: 34
-- WATCHING SCLAUDE: price is spiking (+22.48% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+366.20%), so it is probably too late
-- WATCHING MISANTHROPIC: price is spiking (+14.10% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+235.62%), so it is probably too late
-- WATCHING Cheese: quality score 66.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+43.85% in 5 minutes), and the bot does not chase sudden jumps; price jumped since the last check; price is already 42% above its lowest recent le
+## What happened this run (run number 4457)
+- New coins found: 38
+- WATCHING SCLAUDE: quality score 79.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is falling right now (-7.27% in the last 5 minutes); price already rose a lot in the last hour (+359.93%), so it is probably too late
+- WATCHING MISANTHROPIC: price already rose a lot in the last hour (+269.65%), so it is probably too late
+- WATCHING Cheese: quality score 68.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+39.69% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+89.58%), so it is probably too late; p
 - SKIPPED FOR NOW WANWAN: too little money in the pool (liquidity): $7,070, the bot needs at least $8,000
-- SKIPPED FOR NOW SANTADOGE: too little trading in the last hour (volume): $220.70, the bot needs at least $2,000
-- SKIPPED FOR NOW Wanwan: too little money in the pool (liquidity): $5,153, the bot needs at least $8,000
-- REJECTED FOR GOOD Pumpai: money in the pool (liquidity) is down 85% from its recent high
-- REJECTED FOR GOOD Dariowa: 10 wallets hold 100.4% of all coins (limit 45%)
+- SKIPPED FOR NOW SANTADOGE: too little trading in the last hour (volume): $107.55, the bot needs at least $2,000
+- SKIPPED FOR NOW Wanwan: too little money in the pool (liquidity): $5,443, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
