@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-21 20:30 UTC. The bot has run 4702 times so far.
+Last run: 2026-12-21 20:35 UTC. The bot has run 4703 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-21 20:30 UTC. The bot has run 4702 times so far.
 - Your pretend money is **$253.95**. You started with $1.00, so that is +25294.91%.
 - The bot is **not holding any coins** right now.
 - 94 trades finished so far: **16 won, 78 lost**. Profit or loss locked in: $252.95.
-- This run found **36 new coins** and made 12 decisions: 0 bought, 0 sold, 0 on the watch list, 12 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (7); too little trading (volume) (4); a few wallets own too much (1).
+- This run found **17 new coins** and made 12 decisions: 0 bought, 0 sold, 0 on the watch list, 12 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (8); too little trading (volume) (4).
 - **No problems** were reported this run.
 - **Too early to judge: 91 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -40,12 +40,12 @@ Last run: 2026-12-21 20:30 UTC. The bot has run 4702 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 91 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$1.37 over 91 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.4803. Those extra fees alone cost $0.8936, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.4803. Those extra fees alone cost $0.8933, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0328. Average losing trade: -$0.0156
-- Expectancy (average result per trade): -$0.0151 (-148.59% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.97%
+- Expectancy (average result per trade): -$0.0151 (-148.56% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.94%
 - Per-trade Sharpe-like ratio: -2.47
 - Biggest fall in value from finished trades: 137.4%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-21 20:30 UTC. The bot has run 4702 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3333, win rate 0%
+  - baseline: 22 trades, net -$0.3332, win rate 0%
   - no-chase-v1: 69 trades, net -$1.04, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-21 20:30 UTC. The bot has run 4702 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $0.9903, leaving $251.96 locked in.
-- Each coin also needs a refundable deposit of about $0.1161 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1160 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,23 +89,23 @@ Last run: 2026-12-21 20:30 UTC. The bot has run 4702 times so far.
 - none
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
 - empty
 
-## What happened this run (run number 4702)
-- New coins found: 36
-- SKIPPED FOR NOW JUMP: too little money in the pool (liquidity): $4,944, the bot needs at least $8,000
+## What happened this run (run number 4703)
+- New coins found: 17
 - SKIPPED FOR NOW Frfrwhisk: too little money in the pool (liquidity): $4,743, the bot needs at least $8,000
 - SKIPPED FOR NOW BUCKET: too little money in the pool (liquidity): $4,486, the bot needs at least $8,000
 - SKIPPED FOR NOW trench: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DERP: too little money in the pool (liquidity): $4,059, the bot needs at least $8,000
 - SKIPPED FOR NOW HELMETHIVE: too little money in the pool (liquidity): $4,172, the bot needs at least $8,000
 - SKIPPED FOR NOW MGOAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW VODKATIM: too little trading in the last hour (volume): $114.80, the bot needs at least $2,000
-- SKIPPED FOR NOW FOMOCAT: too little money in the pool (liquidity): $4,389, the bot needs at least $8,000
+- SKIPPED FOR NOW VODKATIM: too little trading in the last hour (volume): $62.68, the bot needs at least $2,000
+- SKIPPED FOR NOW FOMOCAT: too little money in the pool (liquidity): $4,390, the bot needs at least $8,000
 - SKIPPED FOR NOW BetOnBlak: too little trading in the last hour (volume): $412.77, the bot needs at least $2,000
-- SKIPPED FOR NOW RROCKET: too little money in the pool (liquidity): $5,190, the bot needs at least $8,000
-- REJECTED FOR GOOD SOLC: 10 wallets hold 92.4% of all coins (limit 45%); one wallet holds 80.0% of all coins (limit 15%)
+- SKIPPED FOR NOW RROCKET: too little money in the pool (liquidity): $5,158, the bot needs at least $8,000
+- SKIPPED FOR NOW jew: too little money in the pool (liquidity): $3,513, the bot needs at least $8,000
+- SKIPPED FOR NOW PUMPC: too little money in the pool (liquidity): $2,761, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
