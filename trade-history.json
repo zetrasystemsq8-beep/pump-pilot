@@ -4513,6 +4513,36 @@
    "failure": "insufficient liquidity to sell",
    "networkFeeUsd": 0,
    "realisedPnlUsd": 0
+  },
+  {
+   "id": "c4580-sell-g6Xc4neLRmGiekigJHForqTMgpAdV1DRKiiPvEeVquu",
+   "time": 1797848719459,
+   "side": "write-off",
+   "status": "filled",
+   "mint": "g6Xc4neLRmGiekigJHForqTMgpAdV1DRKiiPvEeVquu",
+   "symbol": "SATOSHI",
+   "reason": "unable to sell for too long: insufficient liquidity to sell",
+   "realisedPnlUsd": -0.0102448561,
+   "closed": true
+  },
+  {
+   "id": "c4580-buy-Ca5EhG6totYfhsZeeuS8D4zqf5uLs16k6F1EFkRDq6bp",
+   "time": 1797848719459,
+   "side": "buy",
+   "status": "filled",
+   "mint": "Ca5EhG6totYfhsZeeuS8D4zqf5uLs16k6F1EFkRDq6bp",
+   "symbol": "CCM",
+   "reason": "quality score 96.25/100; buying and selling is expected to cost about 12.4% in fees and slippage",
+   "quantity": 150.84441492679247,
+   "midPriceUsd": 0.00006428194924174054,
+   "fillPriceUsd": 0.00006576312424171857,
+   "notionalUsd": 0.00992,
+   "cashOutUsd": 0.0103343232,
+   "rentUsd": 0,
+   "platformFeeUsd": 0.000124,
+   "networkFeeUsd": 0.0002903232,
+   "slippageCostUsd": 0.000223427,
+   "score": 96.25
   }
  ]
 }
