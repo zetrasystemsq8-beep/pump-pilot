@@ -4411,6 +4411,37 @@
    "failure": "transaction failed (simulated)",
    "networkFeeUsd": 0.0002947931,
    "realisedPnlUsd": -0.0002947931
+  },
+  {
+   "id": "c4555-sell-HVinfGdwhucu5JpL5Cs5bxAhLjAp3Y4hPVuzUi5dAHt",
+   "time": 1797841220969,
+   "side": "sell",
+   "status": "failed",
+   "mint": "HVinfGdwhucu5JpL5Cs5bxAhLjAp3Y4hPVuzUi5dAHt",
+   "symbol": "Timothée",
+   "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "failure": "insufficient liquidity to sell",
+   "networkFeeUsd": 0,
+   "realisedPnlUsd": 0
+  },
+  {
+   "id": "c4555-buy-FSft5KiCeaMHSvXja9UjmJtKw31c2XUBAHGkSRhv2wnd",
+   "time": 1797841220969,
+   "side": "buy",
+   "status": "filled",
+   "mint": "FSft5KiCeaMHSvXja9UjmJtKw31c2XUBAHGkSRhv2wnd",
+   "symbol": "FatBird",
+   "reason": "quality score 84.25/100; buying and selling is expected to cost about 14.4% in fees and slippage",
+   "quantity": 73.76804469617227,
+   "midPriceUsd": 0.00009806379654038419,
+   "fillPriceUsd": 0.00010057200283071842,
+   "notionalUsd": 0.007419,
+   "cashOutUsd": 0.0078050661,
+   "rentUsd": 0,
+   "platformFeeUsd": 0.0000927375,
+   "networkFeeUsd": 0.0002933286,
+   "slippageCostUsd": 0.0001850255,
+   "score": 84.25
   }
  ]
 }
