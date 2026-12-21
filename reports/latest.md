@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-21 18:40 UTC. The bot has run 4680 times so far.
+Last run: 2026-12-21 18:45 UTC. The bot has run 4681 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-21 18:40 UTC. The bot has run 4680 times so far.
 - Your pretend money is **$253.95**. You started with $1.00, so that is +25294.91%.
 - The bot is **not holding any coins** right now.
 - 94 trades finished so far: **16 won, 78 lost**. Profit or loss locked in: $252.95.
-- This run found **35 new coins** and made 6 decisions: 0 bought, 0 sold, 2 on the watch list, 4 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4).
+- This run found **36 new coins** and made 8 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); quality score too low (1); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **Too early to judge: 91 finished trades so far, and at least 100 are needed before the results mean anything.**
 
@@ -89,18 +89,20 @@ Last run: 2026-12-21 18:40 UTC. The bot has run 4680 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- SOLSTICE: quality score 73.89/100. Why not bought yet: quality score 73.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - G85XZVxte94D93z8motkN7ZnAESEWURae6bXV22tpDMg
-- Bears: quality score 67/100. Why not bought yet: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- SOLSTICE: quality score 74.68/100. Why not bought yet: quality score 74.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - G85XZVxte94D93z8motkN7ZnAESEWURae6bXV22tpDMg
+- Bears: quality score 67.48/100. Why not bought yet: quality score 67.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump
 
-## What happened this run (run number 4680)
-- New coins found: 35
-- WATCHING Bears: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price has been weak over the last hour (-40.49%)
-- WATCHING SOLSTICE: quality score 73.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- SKIPPED FOR NOW QBIT: too little money in the pool (liquidity): $4,051, the bot needs at least $8,000
-- SKIPPED FOR NOW SI: too little money in the pool (liquidity): $4,404, the bot needs at least $8,000
-- SKIPPED FOR NOW Mdbln: too little money in the pool (liquidity): $5,911, the bot needs at least $8,000
-- SKIPPED FOR NOW JUMP: too little money in the pool (liquidity): $4,968, the bot needs at least $8,000
+## What happened this run (run number 4681)
+- New coins found: 36
+- WATCHING Bears: quality score 67.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price has been weak over the last hour (-47.25%)
+- WATCHING SOLSTICE: quality score 74.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.54
+- SKIPPED FOR NOW QBIT: too little money in the pool (liquidity): $4,120, the bot needs at least $8,000
+- SKIPPED FOR NOW SI: too little money in the pool (liquidity): $4,465, the bot needs at least $8,000
+- SKIPPED FOR NOW Mdbln: too little money in the pool (liquidity): $5,913, the bot needs at least $8,000
+- SKIPPED FOR NOW JUMP: too little money in the pool (liquidity): $4,966, the bot needs at least $8,000
+- SKIPPED FOR NOW Dream: quality score 48.77/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD 해치: 10 wallets hold 67.9% of all coins (limit 45%); one wallet holds 44.8% of all coins (limit 15%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
