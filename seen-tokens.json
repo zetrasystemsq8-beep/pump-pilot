@@ -504,96 +504,6 @@
    "status": "traded",
    "reason": "quality score 97.12/100; buying and selling is expected to cost about 11.0% in fees and slippage"
   },
-  "7wAdBPor1eapw3iwuxLkruV98eHd2HMeHkoJ78C9pump": {
-   "symbol": "RENTDUE",
-   "firstSeen": 1797818137415,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "4g89SyvMmrSUnghAKzWMNQS9DgcJNzw8CF3BwDcApump": {
-   "symbol": "SOOTS",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "AaYdkBcBYeit2pKRX6Xf8h69n4kHnWdShNcFXqxBpump": {
-   "symbol": "ULTRA",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "8mMCPt56PM1qjxpH1zy4hEN1jBpTxKLhqEZAnH7Qpump": {
-   "symbol": "P",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "4s3QUWcwQhjgySTMFHWdHJF7KAD9zXDC792jb7AYpump": {
-   "symbol": "trench",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "C1ooUh9ZyfwH9xobiZQEkgtu77zAYuDvNwiepppGpump": {
-   "symbol": "DOOYET",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "53vRchHnZy11qwzs8wTuVu6VCbpZF3gaqUYicBYPpump": {
-   "symbol": "X-Miss$",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "4WgtAkFZVhSu6U8FHak5e1i2Vjwu9K4GHpzB1iLV1buY": {
-   "symbol": "tcp",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "8CpET9XDFjXgwFLqYcR5zy4A5Y9dTdvakzWAi4Dnpump": {
-   "symbol": "GrenCAT",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "C9XCGJohpkKsgKAX5PtC6bCs3j2sits8PFBkoRfXpump": {
-   "symbol": "LEO",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "8x3CmJycgEjMQv5xg3JtFWTAq87USzrsVo1tBYnzdL44": {
-   "symbol": "Kibo",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "4SPbinAUCNkj1UUpiP3B5rucZSJjb6ukwEmyBzvPpump": {
-   "symbol": "wind",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "7NDtBKthpFbScARAA6WVDdETwVQpUuSwaBQFpqE6WwKW": {
-   "symbol": "FOXV",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "41B67ecGqmrns6of8vxoZGVdzj9A5gx4ZagvMXQaYbZb": {
-   "symbol": "HOLOGRAM",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
-  "2jtynD4RFXqHSTA2zF628Yd3UfcReiJ6pEH2DU3ypump": {
-   "symbol": "USMS",
-   "firstSeen": 1797818423494,
-   "status": "dropped",
-   "reason": "watchlist capacity"
-  },
   "9DJKirXyzNJmvdNqnoe7j1ejp7NLVvDWXkBmb3Lspump": {
    "symbol": "chirp",
    "firstSeen": 1797818423494,
@@ -25263,8 +25173,8 @@
   "77CWKycThbJiUtD1M3Xqb8LgE86Z6Vd512vKqGwipump": {
    "symbol": "turtletime",
    "firstSeen": 1797857722495,
-   "status": "tracked",
-   "reason": null
+   "status": "filtered",
+   "reason": "too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000"
   },
   "7QfcJYDZxNb4LXYfwmfRXe6r6uVSVRqwXKgARhWajDak": {
    "symbol": "UC",
@@ -29439,8 +29349,8 @@
   "BoyCn7cGP6gE9zHParMkN1SwqaE51yWdkpnexMGkpump": {
    "symbol": "SPACEX GIFT",
    "firstSeen": 1797864623529,
-   "status": "tracked",
-   "reason": null
+   "status": "rejected",
+   "reason": "10 wallets hold 100.0% of all coins (limit 45%); one wallet holds 67.9% of all coins (limit 15%)"
   },
   "4JUgx3SNKUd1xd37yMrPLYLnAz1S1VigTv6xh8eRpump": {
    "symbol": "DOLPHIN",
@@ -29999,6 +29909,96 @@
    "firstSeen": 1797865229774,
    "status": "tracked",
    "reason": null
+  },
+  "6gxa2m5T5euYjUsZ1hBk2s2UP531HsPLasDG9Dca6999": {
+   "symbol": "CI",
+   "firstSeen": 1797865518665,
+   "status": "tracked",
+   "reason": null
+  },
+  "81V6Yf5xWuyAEvrLtFXqfc7cSbbKvr29j8sSTz3Wpump": {
+   "symbol": "CHARLOT",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "GgwCJtLF1b8j9gpEnHgLzhD9BMMYzXTnsPMMZeqSFxdN": {
+   "symbol": "CI",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "4LSKxoXkFeVnC2MimmRNAT8cuyTZTKjJr55gi8SKpump": {
+   "symbol": "MEME",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "FmnAkBE8ZxSxUq1x7FE9RYfpoV81Zn8zjpn16zMUpump": {
+   "symbol": "Daughter",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "dBaSw9WiGCWmxkitTxuAMTxHhWAanFQgc71jvvipump": {
+   "symbol": "Crimean",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "uUCP3VEyVSxKtZBMNxRJH6UTPDm7SXpVf9EnRqNpump": {
+   "symbol": "RUGSEY",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "GVXu1oPdVgtxVwsXCjxHec7sreTnu4fdpxDYiQBgpump": {
+   "symbol": "CLICKING",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "8YUTkp8gYsdUa4gA6CyeTEUuyhVPjvxPC4iiTyfdxESg": {
+   "symbol": "CI",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "2wecibRpQgBea727QVtn8LpQTFBKz4Yui2inoeURpump": {
+   "symbol": "aloong",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "Gfgp4oheZ16TjS5j2aSYtTm1Garrs1YPgEYnP7VRpump": {
+   "symbol": "BOXLINE",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "5J928VdsLYWfiWG8LHtesGY2zmNMNiGtaWmD6tzEpump": {
+   "symbol": "yogurt",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "4AaKjmavfD1s64DrT8RC7fBFr1Em2NdAzdVd8hJ17PGB": {
+   "symbol": "CI",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "FyCNiTsWycPrb2Ntx4ohvwGgUf6PpRFpRxjKTAHwpump": {
+   "symbol": "LEMON TREE",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
+  },
+  "AiyXmS62kLs4uVQrEHBx9mSuF15zWhBn7V9FcqvNpump": {
+   "symbol": "FROGGY",
+   "firstSeen": 1797865518665,
+   "status": "dropped",
+   "reason": "watchlist capacity"
   }
  }
 }
