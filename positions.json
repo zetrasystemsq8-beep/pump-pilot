@@ -19,11 +19,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.00009293,
-   "lastLiquidityUsd": 166395.25,
-   "peakPriceUsd": 0.00009293,
-   "lastScore": 79.75,
-   "lastSeenAt": 1797899444236,
+   "lastPriceUsd": 0.00009502094130559594,
+   "lastLiquidityUsd": 168525.3645,
+   "peakPriceUsd": 0.00009502094130559594,
+   "lastScore": 84.25,
+   "lastSeenAt": 1797899715834,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -159,99 +159,16 @@
      "priceUsd": 0.00009293,
      "liquidityUsd": 166395.25,
      "score": 79.75
+    },
+    {
+     "time": 1797899716481,
+     "poolAddress": "7cSEyfei5nPF5YWqhV6ESvGTVXos7GXiAUfWLjfLdSVG",
+     "priceUsd": 0.00009502094130559594,
+     "liquidityUsd": 168525.3645,
+     "score": 84.25
     }
    ],
    "suspectCycles": 0
-  },
-  {
-   "id": "c4750-buy-Kdi9sVLNZZzvYVBwWf35Ua7LSNEyFDFJ7ChTTKqjfwZ",
-   "mint": "Kdi9sVLNZZzvYVBwWf35Ua7LSNEyFDFJ7ChTTKqjfwZ",
-   "symbol": "Pilly",
-   "name": "Pilly",
-   "poolAddress": "CAGa8pp55cLfiWAtq9ayxR4iANAt4aZkf3kwDh7bwTbG",
-   "dex": "pumpswap",
-   "openedAt": 1797899116345,
-   "entryPriceUsd": 0.000042540579701861854,
-   "entryFillPriceUsd": 0.00004304810717849877,
-   "entryLiquidityUsd": 74716.7979,
-   "entryScore": 96.25,
-   "initialQuantity": 289.93144688679564,
-   "quantity": 289.93144688679564,
-   "initialCostUsd": 0.0129274001,
-   "costBasisUsd": 0.0129274001,
-   "rentUsd": 0,
-   "realisedPnlUsd": 0,
-   "failedFeesUsd": 0,
-   "lastPriceUsd": 0.000042540579701861854,
-   "lastLiquidityUsd": 0,
-   "peakPriceUsd": 0.000042540579701861854,
-   "lastScore": 54.75,
-   "lastSeenAt": 1797899444236,
-   "missedCycles": 0,
-   "lowScoreCycles": 0,
-   "unknownLiquidityCycles": 0,
-   "takeProfitDone": 0,
-   "momentumTrimmed": false,
-   "pendingExit": {
-    "code": "liquidity",
-    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
-   },
-   "strategy": "no-chase-v1",
-   "security": {
-    "source": "goplus",
-    "fetchedAt": 1797899117501,
-    "top10Pct": 8.561097543363902,
-    "holderGap": null,
-    "largestHolderPct": 3.3514162294174996,
-    "creatorPct": 0.12,
-    "creator": "EjjpRSFxmndxYqbBi3KZSoBg6nNvNuDwDP2pMxXyw3GS",
-    "holderCount": 1,
-    "mintAuthority": false,
-    "freezeAuthority": false,
-    "rugged": null,
-    "insidersDetected": null,
-    "risks": [],
-    "similarHolderCluster": 1
-   },
-   "history": [
-    {
-     "time": 1797898219673,
-     "poolAddress": "CAGa8pp55cLfiWAtq9ayxR4iANAt4aZkf3kwDh7bwTbG",
-     "priceUsd": 0.0000377213262508586,
-     "liquidityUsd": 69149.629,
-     "score": null
-    },
-    {
-     "time": 1797898518917,
-     "poolAddress": "CAGa8pp55cLfiWAtq9ayxR4iANAt4aZkf3kwDh7bwTbG",
-     "priceUsd": 0.00003919081664210212,
-     "liquidityUsd": 71228.8077,
-     "score": null
-    },
-    {
-     "time": 1797898820360,
-     "poolAddress": "CAGa8pp55cLfiWAtq9ayxR4iANAt4aZkf3kwDh7bwTbG",
-     "priceUsd": 0.00004057941120049753,
-     "liquidityUsd": 73020.0969,
-     "score": null
-    },
-    {
-     "time": 1797899116996,
-     "poolAddress": "CAGa8pp55cLfiWAtq9ayxR4iANAt4aZkf3kwDh7bwTbG",
-     "priceUsd": 0.000042540579701861854,
-     "liquidityUsd": 74716.7979,
-     "score": 96.25
-    },
-    {
-     "time": 1797899447588,
-     "poolAddress": "CAGa8pp55cLfiWAtq9ayxR4iANAt4aZkf3kwDh7bwTbG",
-     "priceUsd": 0.000042540579701861854,
-     "liquidityUsd": 0,
-     "score": 54.75
-    }
-   ],
-   "suspectCycles": 1,
-   "unsellableSince": 1797899444236
   }
  ],
  "closed": [
@@ -3498,6 +3415,41 @@
    "closedAt": 1797876036651,
    "closeReason": "unable to sell for too long: insufficient liquidity to sell",
    "returnPct": -30.269765
+  },
+  {
+   "id": "c4750-buy-Kdi9sVLNZZzvYVBwWf35Ua7LSNEyFDFJ7ChTTKqjfwZ",
+   "mint": "Kdi9sVLNZZzvYVBwWf35Ua7LSNEyFDFJ7ChTTKqjfwZ",
+   "symbol": "Pilly",
+   "name": "Pilly",
+   "poolAddress": "CAGa8pp55cLfiWAtq9ayxR4iANAt4aZkf3kwDh7bwTbG",
+   "dex": "pumpswap",
+   "openedAt": 1797899116345,
+   "entryPriceUsd": 0.000042540579701861854,
+   "entryFillPriceUsd": 0.00004304810717849877,
+   "entryLiquidityUsd": 74716.7979,
+   "entryScore": 96.25,
+   "initialQuantity": 289.93144688679564,
+   "quantity": 0,
+   "initialCostUsd": 0.0129274001,
+   "costBasisUsd": 0,
+   "rentUsd": 0,
+   "realisedPnlUsd": -0.0011633287,
+   "failedFeesUsd": 0,
+   "lastPriceUsd": 0.000042540579701861854,
+   "lastLiquidityUsd": 76213.5087,
+   "peakPriceUsd": 0.000042540579701861854,
+   "lastScore": 90.25,
+   "lastSeenAt": 1797899715834,
+   "missedCycles": 0,
+   "lowScoreCycles": 0,
+   "unknownLiquidityCycles": 0,
+   "takeProfitDone": 0,
+   "momentumTrimmed": false,
+   "strategy": "no-chase-v1",
+   "suspectCycles": 2,
+   "closedAt": 1797899715834,
+   "closeReason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "returnPct": -8.998938
   }
  ]
 }
