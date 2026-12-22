@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-22 22:30 UTC. The bot has run 5019 times so far.
+Last run: 2026-12-22 22:35 UTC. The bot has run 5020 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-22 22:30 UTC. The bot has run 5019 times so far.
 - Your pretend money is **$253.87**. You started with $1.00, so that is +25287.04%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 104 trades finished so far: **17 won, 87 lost**. Profit or loss locked in: $252.89.
-- This run found **0 new coins** and made 8 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 2 on the watch list, 4 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (1).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **10 new coins** and made 12 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 1 on the watch list, 9 said no.
+- The most common reasons for saying no: information is missing (4); quality score too low (2); too little money in the pool (liquidity) (2).
+- **6 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -86,27 +86,34 @@ Last run: 2026-12-22 22:30 UTC. The bot has run 5019 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- 美绵绵: price +6.06% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 33.85/100 (selling is being retried) - 3rGtnbs5HugAMFi2b5jSDUgogYFsRs7fs8SEee5k6fke
-- ZELDA: price +0.00% since the buy, spent $0.0120, paper profit or loss -$0.0120, quality score 33.85/100 (selling is being retried) - 9mvhM8AfUJjEskjaHxVfLdoDWySVGVcLR9k8eETZp1v2
+- 美绵绵: price +6.06% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 30.25/100 (selling is being retried) - 3rGtnbs5HugAMFi2b5jSDUgogYFsRs7fs8SEee5k6fke
+- ZELDA: price +0.00% since the buy, spent $0.0120, paper profit or loss -$0.0120, quality score 30.25/100 (selling is being retried) - 9mvhM8AfUJjEskjaHxVfLdoDWySVGVcLR9k8eETZp1v2
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- 밈코인: quality score 85.91/100. Why not bought yet: price is already 263% above its lowest recent level, so the bot does not chase it - An697REsgZruFYh5t9MYq5gDm6AUB1dCaDCRugqgpfV5
-- SYRUP: quality score 81.21/100. Why not bought yet: entry candidate - R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- 밈코인: quality score 75.72/100. Why not bought yet: quality score 75.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%) - An697REsgZruFYh5t9MYq5gDm6AUB1dCaDCRugqgpfV5
 
-## What happened this run (run number 5019)
-- New coins found: 0
+## What happened this run (run number 5020)
+- New coins found: 10
 - COULD NOT SELL (practice) 美绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) ZELDA: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING 밈코인: price is already 263% above its lowest recent level, so the bot does not chase it
-- WATCHING SYRUP: the loss limit for today is reached, so new buying is paused
-- SKIPPED FOR NOW BUTHROPIC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW $MFRG: too little money in the pool (liquidity): $5,301, the bot needs at least $8,000
-- SKIPPED FOR NOW Lone: too little money in the pool (liquidity): $7,466, the bot needs at least $8,000
-- SKIPPED FOR NOW FATHER: too little money in the pool (liquidity): $7,057, the bot needs at least $8,000
+- WATCHING 밈코인: quality score 75.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%); price is already 219% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW BUTHROPIC: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW $MFRG: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Lone: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW FATHER: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW CAT: quality score 44.35/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Anikura: too little money in the pool (liquidity): $7,116, the bot needs at least $8,000
+- SKIPPED FOR NOW PILLMAS: quality score 61.32/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ZBANK: too little money in the pool (liquidity): $2,064, the bot needs at least $8,000
+- REJECTED FOR GOOD SYRUP: money in the pool (liquidity) is down 32% from its recent high
 
 ## Warnings (problems the bot ran into)
-- ignored an impossible-looking price for 美绵绵: 97 times the price one check earlier; a price far bigger than the money in the pool could support
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- enrichment: goplus: too many requests
+- ignored an impossible-looking price for 美绵绵: 97 times the price one check earlier
 - ignored an impossible-looking price for ZELDA: 103 times the price one check earlier; a price far bigger than the money in the pool could support
 
 ## Words explained
