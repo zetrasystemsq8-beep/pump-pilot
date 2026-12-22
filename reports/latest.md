@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-22 19:35 UTC. The bot has run 4983 times so far.
+Last run: 2026-12-22 19:40 UTC. The bot has run 4984 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-22 19:35 UTC. The bot has run 4983 times so far.
 - Your pretend money is **$253.87**. You started with $1.00, so that is +25287.04%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 103 trades finished so far: **17 won, 86 lost**. Profit or loss locked in: $252.91.
-- This run found **34 new coins** and made 16 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 10 said no.
+- This run found **28 new coins** and made 18 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 12 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (5); quality score too low (2); too little trading (volume) (2).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -40,14 +40,14 @@ Last run: 2026-12-22 19:35 UTC. The bot has run 4983 times so far.
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 - Net result after realistic costs: -$1.52 over 100 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.5230. Those extra fees alone cost $0.9962, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.5230. Those extra fees alone cost $0.9992, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0327. Average losing trade: -$0.0157
-- Expectancy (average result per trade): -$0.0152 (-147.34% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.76%
+- Expectancy (average result per trade): -$0.0152 (-147.64% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.07%
 - Per-trade Sharpe-like ratio: -2.53
-- Biggest fall in value from finished trades: 151.9%
+- Biggest fall in value from finished trades: 152.2%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (100 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-22 19:35 UTC. The bot has run 4983 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3363, win rate 0%
-  - no-chase-v1: 78 trades, net -$1.18, win rate 1%
+  - baseline: 22 trades, net -$0.3371, win rate 0%
+  - no-chase-v1: 78 trades, net -$1.19, win rate 1%
 
 ## Finished trades (newest first)
 - 67 of 103 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,7 +80,7 @@ Last run: 2026-12-22 19:35 UTC. The bot has run 4983 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.11, leaving $251.80 locked in.
-- Each coin also needs a refundable deposit of about $0.1174 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1178 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -91,31 +91,34 @@ Last run: 2026-12-22 19:35 UTC. The bot has run 4983 times so far.
 - ZELDA: price +0.00% since the buy, spent $0.0120, paper profit or loss -$0.0120, quality score 33.85/100 (selling is being retried) - 9mvhM8AfUJjEskjaHxVfLdoDWySVGVcLR9k8eETZp1v2
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Murley: quality score 88.32/100. Why not bought yet: price is spiking (+13.07% in 5 minutes), and the bot does not chase sudden jumps - 3kXeXg9dksacq4pvZHZ8agPn5MsTvYuwgBfEZsdVr2f7
-- Murley: quality score 82.9/100. Why not bought yet: price is falling right now (-7.06% in the last 5 minutes) - Bsii1M3PXZvgh9y2JM6b8Xvo3opWn5L8hPXTxjZkGRw3
-- USERZERO: quality score 76.94/100. Why not bought yet: quality score 76.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- Murley: quality score 89.98/100. Why not bought yet: price is spiking (+24.79% in 5 minutes), and the bot does not chase sudden jumps - Bsii1M3PXZvgh9y2JM6b8Xvo3opWn5L8hPXTxjZkGRw3
+- Murley: quality score 88.85/100. Why not bought yet: price already rose a lot in the last hour (+211.60%), so it is probably too late - 3kXeXg9dksacq4pvZHZ8agPn5MsTvYuwgBfEZsdVr2f7
+- USERZERO: quality score 69.56/100. Why not bought yet: quality score 69.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump
 
-## What happened this run (run number 4983)
-- New coins found: 34
+## What happened this run (run number 4984)
+- New coins found: 28
 - COULD NOT SELL (practice) Grinch: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (proceeds would not cover the network fee), so the bot keeps trying
 - COULD NOT SELL (practice) 美绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) ZELDA: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING USERZERO: quality score 76.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-15.98% in the last 5 minutes)
-- WATCHING Murley: price is falling right now (-7.06% in the last 5 minutes); price has been weak over the last hour (-12.75%)
-- WATCHING Murley: price is spiking (+13.07% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+189.27%), so it is probably too late; price is already 177% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW KIN: quality score 38.97/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PS2: quality score 37.84/100 is below the 65 needed to be watched
+- WATCHING USERZERO: quality score 69.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-17.17% in the last 5 minutes); price has been weak over the last hour (-23.21%)
+- WATCHING Murley: price is spiking (+24.79% in 5 minutes), and the bot does not chase sudden jumps; price is already 66% above its lowest recent level, so the bot does not chase it
+- WATCHING Murley: price already rose a lot in the last hour (+211.60%), so it is probably too late; price is already 199% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW KIN: quality score 41.85/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PS2: quality score 37.06/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW BUNNY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW 2027: too little money in the pool (liquidity): $7,376, the bot needs at least $8,000
-- SKIPPED FOR NOW MOLLY: too little money in the pool (liquidity): $6,449, the bot needs at least $8,000
+- SKIPPED FOR NOW 2027: too little money in the pool (liquidity): $7,371, the bot needs at least $8,000
+- SKIPPED FOR NOW MOLLY: too little money in the pool (liquidity): $6,445, the bot needs at least $8,000
 - SKIPPED FOR NOW Bingus: too little trading in the last hour (volume): $494.96, the bot needs at least $2,000
 - SKIPPED FOR NOW 2027: too little money in the pool (liquidity): $7,365, the bot needs at least $8,000
-- SKIPPED FOR NOW Grapeify: too little money in the pool (liquidity): $6,592, the bot needs at least $8,000
+- SKIPPED FOR NOW Grapeify: too little money in the pool (liquidity): $6,532, the bot needs at least $8,000
 - SKIPPED FOR NOW clanker: too little money in the pool (liquidity): $4,928, the bot needs at least $8,000
-- REJECTED FOR GOOD botbook: 10 wallets hold 87.0% of all coins (limit 45%); one wallet holds 58.8% of all coins (limit 15%)
+- REJECTED FOR GOOD botbook: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD Ball: 10 wallets hold 100.0% of all coins (limit 45%); one wallet holds 50.2% of all coins (limit 15%)
+- REJECTED FOR GOOD botbook: 10 wallets hold 80.8% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 - ignored an impossible-looking price for 美绵绵: 97 times the price one check earlier; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for ZELDA: 103 times the price one check earlier; a price far bigger than the money in the pool could support
 
