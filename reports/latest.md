@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-22 13:35 UTC. The bot has run 4910 times so far.
+Last run: 2026-12-22 13:40 UTC. The bot has run 4911 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.4769. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.4770. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.91**. You started with $1.00, so that is +25290.77%.
+- Your pretend money is **$253.91**. You started with $1.00, so that is +25290.79%.
 - The bot is holding **5 coins** right now (see "Coins held" below).
 - 98 trades finished so far: **17 won, 81 lost**. Profit or loss locked in: $252.95.
-- This run found **34 new coins** and made 16 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 0 on the watch list, 11 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (9); too little trading (volume) (2).
+- This run found **27 new coins** and made 18 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 0 on the watch list, 13 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (10); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
 - **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 95 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.91 (+25290.77%)
+- Total value if everything were sold now: $253.91 (+25290.79%)
 - Cash: $253.90. The bot may spend $127.23 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 5. Coins sold completely: 98.
 - Books check: start $1.00 plus locked-in result $252.95 should equal cash $253.90 plus $0.0558 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0672 at today's prices, about $0.0121 after the cost of selling.
+- Value of the coins held: $0.0674 at today's prices, about $0.0122 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.95
-- Profit or loss only on paper (coins not sold yet): -$0.0437. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0435. This is not real profit until the coin is sold.
 - Costs paid so far: $13.70 (platform fees $3.23, network fees $0.0541, price slippage $10.42)
 - Trades won / lost: 17 / 81 (17% won)
 - Average result per finished trade: +22306.69%
@@ -40,12 +40,12 @@ Last run: 2026-12-22 13:35 UTC. The bot has run 4910 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 95 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$1.43 over 95 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.4809. Those extra fees alone cost $0.9499, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.4809. Those extra fees alone cost $0.9506, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0328. Average losing trade: -$0.0156
-- Expectancy (average result per trade): -$0.0151 (-147.48% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.46%
+- Expectancy (average result per trade): -$0.0151 (-147.55% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.53%
 - Per-trade Sharpe-like ratio: -2.48
 - Biggest fall in value from finished trades: 143.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-22 13:35 UTC. The bot has run 4910 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3347, win rate 0%
+  - baseline: 22 trades, net -$0.3348, win rate 0%
   - no-chase-v1: 73 trades, net -$1.10, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-22 13:35 UTC. The bot has run 4910 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.08, leaving $251.87 locked in.
-- Each coin also needs a refundable deposit of about $0.1167 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1168 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -90,30 +90,32 @@ Last run: 2026-12-22 13:35 UTC. The bot has run 4910 times so far.
 - 美绵绵: price +0.00% since the buy, spent $0.0126, paper profit or loss -$0.0126, quality score 33.85/100 (selling is being retried) - 4Z3kKvap8a8a2RnajVUjZmCqbZApv1N2GAFUbAhrHCaZ
 - BUNK: price +23.19% since the buy, spent $0.0126, paper profit or loss -$0.0126, quality score 30.1/100 (selling is being retried) - 12D8WGfyD39y9eQzZE7d7wEuojXiKt5iXvFCdNPUGMkT
 - 美绵绵: price +36.13% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 59.25/100 (selling is being retried) - 6L5cWGTUSRJxTDiZKxgSmaiurf6muQ456zUWcebZW7Qf
-- Grinch: price +14.30% since the buy, spent $0.0118, paper profit or loss $0.0002, quality score 90.25/100 - ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E
+- Grinch: price +15.69% since the buy, spent $0.0118, paper profit or loss $0.0004, quality score 90.25/100 - ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
 - empty
 
-## What happened this run (run number 4910)
-- New coins found: 34
+## What happened this run (run number 4911)
+- New coins found: 27
 - COULD NOT SELL (practice) 王甜心: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) 美绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) BUNK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) 美绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING Grinch: keeping it: +14.30% since the buy, quality score 90.25/100
+- HOLDING Grinch: keeping it: +15.69% since the buy, quality score 90.25/100
 - SKIPPED FOR NOW Gzttxpy: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW memecoin: too little money in the pool (liquidity): $3,929, the bot needs at least $8,000
-- SKIPPED FOR NOW PAIN: too little money in the pool (liquidity): $4,276, the bot needs at least $8,000
-- SKIPPED FOR NOW SOLC: too little trading in the last hour (volume): $9.81, the bot needs at least $2,000
-- SKIPPED FOR NOW INUX: too little money in the pool (liquidity): $3,165, the bot needs at least $8,000
-- SKIPPED FOR NOW STENKS: too little money in the pool (liquidity): $5,596, the bot needs at least $8,000
+- SKIPPED FOR NOW memecoin: too little money in the pool (liquidity): $3,934, the bot needs at least $8,000
+- SKIPPED FOR NOW PAIN: too little money in the pool (liquidity): $4,282, the bot needs at least $8,000
+- SKIPPED FOR NOW SOLC: too little trading in the last hour (volume): $24.76, the bot needs at least $2,000
+- SKIPPED FOR NOW INUX: too little money in the pool (liquidity): $3,169, the bot needs at least $8,000
+- SKIPPED FOR NOW STENKS: too little money in the pool (liquidity): $5,603, the bot needs at least $8,000
 - SKIPPED FOR NOW SXSN: too little money in the pool (liquidity): $3,391, the bot needs at least $8,000
 - SKIPPED FOR NOW GrenCAT: too little money in the pool (liquidity): $4,704, the bot needs at least $8,000
-- SKIPPED FOR NOW KANGAROO: too little money in the pool (liquidity): $4,817, the bot needs at least $8,000
+- SKIPPED FOR NOW KANGAROO: too little money in the pool (liquidity): $4,824, the bot needs at least $8,000
 - SKIPPED FOR NOW song: too little money in the pool (liquidity): $3,515, the bot needs at least $8,000
-- SKIPPED FOR NOW 1SHARE: too little money in the pool (liquidity): $3,232, the bot needs at least $8,000
+- SKIPPED FOR NOW 1SHARE: too little money in the pool (liquidity): $3,470, the bot needs at least $8,000
+- SKIPPED FOR NOW JobForm: too little money in the pool (liquidity): $4,638, the bot needs at least $8,000
+- REJECTED FOR GOOD 美绵绵: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for 王甜心: 75 times the price one check earlier; a price far bigger than the money in the pool could support
