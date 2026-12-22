@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-22 20:20 UTC. The bot has run 4992 times so far.
+Last run: 2026-12-22 20:25 UTC. The bot has run 4993 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-22 20:20 UTC. The bot has run 4992 times so far.
 - Your pretend money is **$253.87**. You started with $1.00, so that is +25287.04%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 104 trades finished so far: **17 won, 87 lost**. Profit or loss locked in: $252.89.
-- This run found **35 new coins** and made 13 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 2 on the watch list, 9 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (2); quality score too low (2).
+- This run found **32 new coins** and made 14 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 2 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (5); quality score too low (3); too little trading (volume) (2).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-22 20:20 UTC. The bot has run 4992 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0326. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0153 (-147.99% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.31%
+- Expectancy (average result per trade): -$0.0153 (-148.02% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.34%
 - Per-trade Sharpe-like ratio: -2.55
-- Biggest fall in value from finished trades: 154.3%
+- Biggest fall in value from finished trades: 154.4%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (101 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-22 20:20 UTC. The bot has run 4992 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3380, win rate 0%
+  - baseline: 22 trades, net -$0.3381, win rate 0%
   - no-chase-v1: 79 trades, net -$1.21, win rate 1%
 
 ## Finished trades (newest first)
@@ -91,15 +91,15 @@ Last run: 2026-12-22 20:20 UTC. The bot has run 4992 times so far.
 
 ## Watch list
 2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- Murley: quality score 77.1/100. Why not bought yet: quality score 77.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 3kXeXg9dksacq4pvZHZ8agPn5MsTvYuwgBfEZsdVr2f7
-- Murley: quality score 75.2/100. Why not bought yet: quality score 75.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - Bsii1M3PXZvgh9y2JM6b8Xvo3opWn5L8hPXTxjZkGRw3
+- Murley: quality score 76.67/100. Why not bought yet: quality score 76.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - Bsii1M3PXZvgh9y2JM6b8Xvo3opWn5L8hPXTxjZkGRw3
+- Murley: quality score 75.67/100. Why not bought yet: quality score 75.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 3kXeXg9dksacq4pvZHZ8agPn5MsTvYuwgBfEZsdVr2f7
 
-## What happened this run (run number 4992)
-- New coins found: 35
+## What happened this run (run number 4993)
+- New coins found: 32
 - COULD NOT SELL (practice) 美绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) ZELDA: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Murley: quality score 75.2/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
-- WATCHING Murley: quality score 77.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+239.23%), so it is probably too late; price is already 541% above its lowest recent level, so the bot does not chase it
+- WATCHING Murley: quality score 76.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+12.63% in 5 minutes), and the bot does not chase sudden jumps
+- WATCHING Murley: quality score 75.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+904916.68% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+2620443.89%), so it is probably t
 - SKIPPED FOR NOW BUNNY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW 2027: too little money in the pool (liquidity): $7,430, the bot needs at least $8,000
 - SKIPPED FOR NOW MOLLY: too little money in the pool (liquidity): $6,497, the bot needs at least $8,000
@@ -107,8 +107,9 @@ Last run: 2026-12-22 20:20 UTC. The bot has run 4992 times so far.
 - SKIPPED FOR NOW 2027: too little money in the pool (liquidity): $7,366, the bot needs at least $8,000
 - SKIPPED FOR NOW clanker: too little money in the pool (liquidity): $4,966, the bot needs at least $8,000
 - SKIPPED FOR NOW PUMP: too little money in the pool (liquidity): $7,090, the bot needs at least $8,000
-- SKIPPED FOR NOW SYRUP: quality score 52.17/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW botbook: quality score 52.15/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SYRUP: quality score 51.71/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW botbook: quality score 52.19/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Trump Xmas: quality score 53.5/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for 美绵绵: 97 times the price one check earlier; a price far bigger than the money in the pool could support
