@@ -2,40 +2,40 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-22 05:10 UTC. The bot has run 4808 times so far.
+Last run: 2026-12-22 05:15 UTC. The bot has run 4809 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.5186. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.5070. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.95**. You started with $1.00, so that is +25294.95%.
+- Your pretend money is **$253.94**. You started with $1.00, so that is +25293.79%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 95 trades finished so far: **16 won, 79 lost**. Profit or loss locked in: $252.95.
-- This run found **35 new coins** and made 15 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 5 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (6); a few wallets own too much (1).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **15 new coins** and made 14 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 4 on the watch list, 7 said no.
+- The most common reasons for saying no: information is missing (5); money drained out of the pool (liquidity) (1); quality score too low (1).
+- **5 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 92 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.95 (+25294.95%)
+- Total value if everything were sold now: $253.94 (+25293.79%)
 - Cash: $253.93. The bot may spend $127.26 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 3. Coins sold completely: 95.
 - Books check: start $1.00 plus locked-in result $252.95 should equal cash $253.93 plus $0.0236 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0315 at today's prices, about $0.0206 after the cost of selling.
+- Value of the coins held: $0.0311 at today's prices, about $0.0090 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.95
-- Profit or loss only on paper (coins not sold yet): -$0.0030. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0146. This is not real profit until the coin is sold.
 - Costs paid so far: $13.69 (platform fees $3.23, network fees $0.0515, price slippage $10.41)
 - Trades won / lost: 16 / 79 (17% won)
 - Average result per finished trade: +23011.02%
 - Biggest fall from the highest value: 10.34%
-- Trades that failed to go through: 69
+- Trades that failed to go through: 70
 - Best coin: READTWEET +503.03% (sold)
-- Worst coin: FatBird -100.00% (written off, could not be sold)
+- Worst coin: 善绵绵 -100.00% (still held, not locked in)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 92 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -44,8 +44,8 @@ Last run: 2026-12-22 05:10 UTC. The bot has run 4808 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0326. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0152 (-149.67% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -161.98%
+- Expectancy (average result per trade): -$0.0152 (-149.66% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -161.97%
 - Per-trade Sharpe-like ratio: -2.48
 - Biggest fall in value from finished trades: 140.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -86,39 +86,40 @@ Last run: 2026-12-22 05:10 UTC. The bot has run 4808 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- CATEXE: price +82.41% since the buy, spent $0.0056, paper profit or loss -$0.0056, quality score 33.85/100 (selling is being retried) - HJWR8AxSWLhUaG8vK9a4fnofi8mudpeXia4UbPV4DGGi
-- Pilly: price +96.31% since the buy, spent $0.0054, paper profit or loss $0.0040, quality score 91.04/100 - 5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump
-- 善绵绵: price +0.00% since the buy, spent $0.0126, paper profit or loss -$0.0014, quality score 84.25/100 - 12Lk5fwJrvbr3fYAdJnHn7V6QMEvmwskow4zZjBhot7K
+- CATEXE: price +82.41% since the buy, spent $0.0056, paper profit or loss -$0.0056, quality score 30.25/100 (selling is being retried) - HJWR8AxSWLhUaG8vK9a4fnofi8mudpeXia4UbPV4DGGi
+- Pilly: price +88.62% since the buy, spent $0.0054, paper profit or loss $0.0036, quality score 80.61/100 - 5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump
+- 善绵绵: price +0.00% since the buy, spent $0.0126, paper profit or loss -$0.0126, quality score 54.75/100 (selling is being retried) - 12Lk5fwJrvbr3fYAdJnHn7V6QMEvmwskow4zZjBhot7K
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- 圣诞奶龙: quality score 93.84/100. Why not bought yet: price already rose a lot in the last hour (+156.45%), so it is probably too late - GeZ7BB4MkfRKphCViDHnZxTMwMtE37eahhWpChT7kKt3
-- SPEPE: quality score 90.43/100. Why not bought yet: price already rose a lot in the last hour (+136.67%), so it is probably too late - FPpTrybCrC6qLcq7B3qSux4AngfUrYFrnBKpY4Lbjjp9
-- Kibo: quality score 86.46/100. Why not bought yet: price is already 181% above its lowest recent level, so the bot does not chase it - F7XhiYAx83y566UjadXVAvKi8jFV2FDv45NkSHf4ZQCH
-- CAT: quality score 75.35/100. Why not bought yet: quality score 75.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - J9G46Vpnrg6Qr4aSNXXCWXkWz4EytAFasJDBEYyeqBcj
-- Buffett: quality score 73.53/100. Why not bought yet: quality score 73.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - F7a8Kfdije1k4WAVn589wW8AEvyCLgMNnchDUYN9qeDr
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- 圣诞奶龙: quality score 82.38/100. Why not bought yet: price already rose a lot in the last hour (+195.00%), so it is probably too late - GeZ7BB4MkfRKphCViDHnZxTMwMtE37eahhWpChT7kKt3
+- SPEPE: quality score 82.18/100. Why not bought yet: price already rose a lot in the last hour (+89.06%), so it is probably too late - FPpTrybCrC6qLcq7B3qSux4AngfUrYFrnBKpY4Lbjjp9
+- Kibo: quality score 75.93/100. Why not bought yet: quality score 75.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%) - F7XhiYAx83y566UjadXVAvKi8jFV2FDv45NkSHf4ZQCH
+- Buffett: quality score 69/100. Why not bought yet: quality score 69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%) - F7a8Kfdije1k4WAVn589wW8AEvyCLgMNnchDUYN9qeDr
 
-## What happened this run (run number 4808)
-- New coins found: 35
+## What happened this run (run number 4809)
+- New coins found: 15
 - COULD NOT SELL (practice) CATEXE: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING Pilly: keeping it: +96.31% since the buy, quality score 91.04/100
-- HOLDING 善绵绵: keeping it: +0.00% since the buy, quality score 84.25/100
-- WATCHING Buffett: quality score 73.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is already 74% above its lowest recent level, so the bot does not chase it
-- WATCHING Kibo: price is already 181% above its lowest recent level, so the bot does not chase it
-- WATCHING SPEPE: price already rose a lot in the last hour (+136.67%), so it is probably too late; price is already 89% above its lowest recent level, so the bot does not chase it
-- WATCHING CAT: quality score 75.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+440.70%), so it is probably too late; price is already 403% above its lowest recent level, so the bot does not chase it
-- WATCHING 圣诞奶龙: price already rose a lot in the last hour (+156.45%), so it is probably too late; price is already 157% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW FORGE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW BRNDVKN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW MACAR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW $FLOTT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW chan: too little trading in the last hour (volume): $536.94, the bot needs at least $2,000
-- SKIPPED FOR NOW ACS: too little trading in the last hour (volume): $506.71, the bot needs at least $2,000
-- REJECTED FOR GOOD stan: 10 wallets hold 63.3% of all coins (limit 45%)
+- COULD NOT SELL (practice) 善绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
+- HOLDING Pilly: keeping it: +88.62% since the buy, quality score 80.61/100
+- WATCHING Buffett: quality score 69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%); price is already 65% above its lowest recent level, so the bot does not chase it
+- WATCHING Kibo: quality score 75.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%); price is already 157% above its lowest recent level, so the bot does not chase it
+- WATCHING SPEPE: price already rose a lot in the last hour (+89.06%), so it is probably too late; price is already 105% above its lowest recent level, so the bot does not chase it
+- WATCHING 圣诞奶龙: price already rose a lot in the last hour (+195.00%), so it is probably too late; price is already 185% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW BRNDVKN: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW MACAR: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW $FLOTT: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW chan: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW ACS: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW CAT: quality score 58.8/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD FORGE: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
-- ignored an impossible-looking price for CATEXE: 47 times the price one check earlier; a price far bigger than the money in the pool could support
-- ignored an impossible-looking price for 善绵绵: 11,098 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- ignored an impossible-looking price for CATEXE: 47 times the price one check earlier
+- ignored an impossible-looking price for 善绵绵: 11,075 times the price one check earlier; more than 1,000 times the buy price
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
