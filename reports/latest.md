@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-22 11:35 UTC. The bot has run 4886 times so far.
+Last run: 2026-12-22 11:40 UTC. The bot has run 4887 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.5002. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.5005. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.93**. You started with $1.00, so that is +25293.11%.
+- Your pretend money is **$253.93**. You started with $1.00, so that is +25293.14%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 98 trades finished so far: **17 won, 81 lost**. Profit or loss locked in: $252.95.
-- This run found **39 new coins** and made 12 decisions: 1 bought, 0 sold, 2 could not be sold (nobody will buy them), 4 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (1).
+- This run found **39 new coins** and made 11 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 2 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (2); too little money in the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 95 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.93 (+25293.11%)
+- Total value if everything were sold now: $253.93 (+25293.14%)
 - Cash: $253.92. The bot may spend $127.26 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 3. Coins sold completely: 98.
 - Books check: start $1.00 plus locked-in result $252.95 should equal cash $253.92 plus $0.0317 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0357 at today's prices, about $0.0113 after the cost of selling.
+- Value of the coins held: $0.0361 at today's prices, about $0.0116 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.95
-- Profit or loss only on paper (coins not sold yet): -$0.0203. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0200. This is not real profit until the coin is sold.
 - Costs paid so far: $13.70 (platform fees $3.23, network fees $0.0536, price slippage $10.42)
 - Trades won / lost: 17 / 81 (17% won)
 - Average result per finished trade: +22306.69%
@@ -88,29 +88,26 @@ Last run: 2026-12-22 11:35 UTC. The bot has run 4886 times so far.
 ## Coins held right now
 - 王甜心: price +91.44% since the buy, spent $0.0065, paper profit or loss -$0.0065, quality score 33.85/100 (selling is being retried) - AKMTvqwmEuf3eNiyYnxPBNhx38UDLTveFYPhreGgP5kw
 - 美绵绵: price +0.00% since the buy, spent $0.0126, paper profit or loss -$0.0126, quality score 33.85/100 (selling is being retried) - 4Z3kKvap8a8a2RnajVUjZmCqbZApv1N2GAFUbAhrHCaZ
-- BUNK: price +0.00% since the buy, spent $0.0126, paper profit or loss -$0.0013, quality score 96.25/100 - 12D8WGfyD39y9eQzZE7d7wEuojXiKt5iXvFCdNPUGMkT
+- BUNK: price +2.69% since the buy, spent $0.0126, paper profit or loss -$0.0010, quality score 90.25/100 - 12D8WGfyD39y9eQzZE7d7wEuojXiKt5iXvFCdNPUGMkT
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Christmas: quality score 91.35/100. Why not bought yet: price is spiking (+17.41% in 5 minutes), and the bot does not chase sudden jumps - CFVe1U7L3tsT7UwPhzAUUBWRnunZ6UunphhPysQUY15B
-- SPEPE: quality score 90.05/100. Why not bought yet: price already rose a lot in the last hour (+259.87%), so it is probably too late - H5irg1eu3D1vuyWHLdXiip6h2nrh4FZq3DLrySWKJS2Y
-- FIGHT: quality score 88.16/100. Why not bought yet: price already rose a lot in the last hour (+143.77%), so it is probably too late - 7eCzctjCWWEN8UwZ2WvjPubYqu59BnGNXETCnJee2TrB
-- mihao: quality score 78.07/100. Why not bought yet: quality score 78.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - tfvuLugpVy2f4AfRmV5hYr6A6v6ZwqJGZokqA4eHcDx
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Christmas: quality score 90.25/100. Why not bought yet: price is spiking (+11.14% in 5 minutes), and the bot does not chase sudden jumps - CFVe1U7L3tsT7UwPhzAUUBWRnunZ6UunphhPysQUY15B
+- FIGHT: quality score 88.01/100. Why not bought yet: price already rose a lot in the last hour (+149.72%), so it is probably too late - 7eCzctjCWWEN8UwZ2WvjPubYqu59BnGNXETCnJee2TrB
 
-## What happened this run (run number 4886)
+## What happened this run (run number 4887)
 - New coins found: 39
-- BOUGHT (practice) BUNK: quality score 96.25/100; buying and selling is expected to cost about 11.2% in fees and slippage
 - COULD NOT SELL (practice) 王甜心: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) 美绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING mihao: quality score 78.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+205.58%), so it is probably too late; price is already 401% above its lowest recent level, so the bot does not chase it
-- WATCHING SPEPE: price already rose a lot in the last hour (+259.87%), so it is probably too late; price is already 279% above its lowest recent level, so the bot does not chase it
-- WATCHING Christmas: price is spiking (+17.41% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+255.83%), so it is probably too late; price is already 247% above its lowest recent level, so the bot does not chase it
-- WATCHING FIGHT: price already rose a lot in the last hour (+143.77%), so it is probably too late; price is already 116% above its lowest recent level, so the bot does not chase it
+- HOLDING BUNK: keeping it: +2.69% since the buy, quality score 90.25/100
+- WATCHING Christmas: price is spiking (+11.14% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+301.54%), so it is probably too late; price is already 288% above its lowest recent level, so the bot does not chase it
+- WATCHING FIGHT: price already rose a lot in the last hour (+149.72%), so it is probably too late; price is already 120% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW SOLC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW LIQUID: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW COGE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Pffzzsl: too little money in the pool (liquidity): $6,573, the bot needs at least $8,000
+- SKIPPED FOR NOW Pffzzsl: too little money in the pool (liquidity): $6,552, the bot needs at least $8,000
 - SKIPPED FOR NOW INDEX: too little trading in the last hour (volume): $306.30, the bot needs at least $2,000
+- REJECTED FOR GOOD mihao: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD SPEPE: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for 王甜心: 75 times the price one check earlier; a price far bigger than the money in the pool could support
