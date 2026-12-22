@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-22 04:00 UTC. The bot has run 4794 times so far.
+Last run: 2026-12-22 04:05 UTC. The bot has run 4795 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.5132. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.5131. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.94**. You started with $1.00, so that is +25294.41%.
+- Your pretend money is **$253.94**. You started with $1.00, so that is +25294.40%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 95 trades finished so far: **16 won, 79 lost**. Profit or loss locked in: $252.95.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 5 on the watch list, 6 said no.
-- The most common reasons for saying no: too few buyers (2); too little trading (volume) (2); a few wallets own too much (1).
+- This run found **34 new coins** and made 15 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 6 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too few buyers (2); quality score too low (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 92 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.94 (+25294.41%)
+- Total value if everything were sold now: $253.94 (+25294.40%)
 - Cash: $253.93. The bot may spend $127.27 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 95.
 - Books check: start $1.00 plus locked-in result $252.95 should equal cash $253.93 plus $0.0164 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0210 at today's prices, about $0.0107 after the cost of selling.
+- Value of the coins held: $0.0208 at today's prices, about $0.0105 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.95
-- Profit or loss only on paper (coins not sold yet): -$0.0058. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0059. This is not real profit until the coin is sold.
 - Costs paid so far: $13.69 (platform fees $3.23, network fees $0.0510, price slippage $10.41)
 - Trades won / lost: 16 / 79 (17% won)
 - Average result per finished trade: +23011.02%
@@ -40,12 +40,12 @@ Last run: 2026-12-22 04:00 UTC. The bot has run 4794 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 92 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$1.41 over 92 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.4815. Those extra fees alone cost $0.9246, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.4815. Those extra fees alone cost $0.9243, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0326. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0153 (-150.18% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -162.50%
+- Expectancy (average result per trade): -$0.0153 (-150.15% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -162.47%
 - Per-trade Sharpe-like ratio: -2.49
 - Biggest fall in value from finished trades: 140.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -86,32 +86,35 @@ Last run: 2026-12-22 04:00 UTC. The bot has run 4794 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- CATEXE: price +82.41% since the buy, spent $0.0056, paper profit or loss -$0.0056, quality score 43.37/100 (selling is being retried) - HJWR8AxSWLhUaG8vK9a4fnofi8mudpeXia4UbPV4DGGi
-- Pilly: price +11.24% since the buy, spent $0.0108, paper profit or loss -$0.0002, quality score 91.13/100 - 5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump
+- CATEXE: price +82.41% since the buy, spent $0.0056, paper profit or loss -$0.0056, quality score 43.42/100 (selling is being retried) - HJWR8AxSWLhUaG8vK9a4fnofi8mudpeXia4UbPV4DGGi
+- Pilly: price +9.97% since the buy, spent $0.0108, paper profit or loss -$0.0003, quality score 89.88/100 - 5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Christmas: quality score 87.86/100. Why not bought yet: price is already 50% above its lowest recent level, so the bot does not chase it - 3hsrZTombLTjvFgYCKXuGQLsnGnQJwQQwuR3bk5spEHR
-- Kibo: quality score 80.89/100. Why not bought yet: price already rose a lot in the last hour (+162.19%), so it is probably too late - F7XhiYAx83y566UjadXVAvKi8jFV2FDv45NkSHf4ZQCH
-- SOLC: quality score 77.1/100. Why not bought yet: quality score 77.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BTV1d1nBQF457GFfrbMwuupFZhvBDw429az5SGNjHRgm
-- Buffett: quality score 71.73/100. Why not bought yet: quality score 71.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - F7a8Kfdije1k4WAVn589wW8AEvyCLgMNnchDUYN9qeDr
-- RAYC: quality score 65.33/100. Why not bought yet: quality score 65.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FZeVG36NxuQuYhqh9nETCy7YKzU5477cVGQKkhNp8Bwg
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- Christmas: quality score 88.48/100. Why not bought yet: price is already 47% above its lowest recent level, so the bot does not chase it - 3hsrZTombLTjvFgYCKXuGQLsnGnQJwQQwuR3bk5spEHR
+- Kibo: quality score 81.64/100. Why not bought yet: price already rose a lot in the last hour (+132.99%), so it is probably too late - F7XhiYAx83y566UjadXVAvKi8jFV2FDv45NkSHf4ZQCH
+- SOLC: quality score 77.94/100. Why not bought yet: quality score 77.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BTV1d1nBQF457GFfrbMwuupFZhvBDw429az5SGNjHRgm
+- Buffett: quality score 71.26/100. Why not bought yet: quality score 71.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - F7a8Kfdije1k4WAVn589wW8AEvyCLgMNnchDUYN9qeDr
+- WIF: quality score 66.76/100. Why not bought yet: quality score 66.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E6ZB2gfjCQpKo8S4ekLGE62ctunb2tQKRE7ZPdMS7SEL
+- RAYC: quality score 66.34/100. Why not bought yet: quality score 66.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FZeVG36NxuQuYhqh9nETCy7YKzU5477cVGQKkhNp8Bwg
 
-## What happened this run (run number 4794)
-- New coins found: 36
+## What happened this run (run number 4795)
+- New coins found: 34
 - COULD NOT SELL (practice) CATEXE: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING Pilly: keeping it: +11.24% since the buy, quality score 91.13/100
-- WATCHING Buffett: quality score 71.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is already 119% above its lowest recent level, so the bot does not chase it
-- WATCHING Kibo: price already rose a lot in the last hour (+162.19%), so it is probably too late; price is already 402% above its lowest recent level, so the bot does not chase it
-- WATCHING SOLC: quality score 77.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets; price is spiking (+16.64% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in
-- WATCHING RAYC: quality score 65.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+41.63
-- WATCHING Christmas: price is already 50% above its lowest recent level, so the bot does not chase it
+- HOLDING Pilly: keeping it: +9.97% since the buy, quality score 89.88/100
+- WATCHING Buffett: quality score 71.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is falling right now (-7.90% in the last 5 minutes); price is already 100% above its lowest recent level, so the bot does not chase it
+- WATCHING Kibo: price already rose a lot in the last hour (+132.99%), so it is probably too late; price is already 394% above its lowest recent level, so the bot does not chase it
+- WATCHING SOLC: quality score 77.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets; price is spiking (+18.24% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot i
+- WATCHING RAYC: quality score 66.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Christmas: price is already 47% above its lowest recent level, so the bot does not chase it
+- WATCHING WIF: quality score 66.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
 - SKIPPED FOR NOW P27: too few different buyers in the last hour: 10, the bot needs at least 20
 - SKIPPED FOR NOW FORGE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW USFF: too few different buyers in the last hour: 12, the bot needs at least 20
+- SKIPPED FOR NOW USFF: too few different buyers in the last hour: 11, the bot needs at least 20
 - SKIPPED FOR NOW BRNDVKN: too little trading in the last hour (volume): $1,069, the bot needs at least $2,000
-- SKIPPED FOR NOW MIMIC: quality score 61.85/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD YOKAI: 10 wallets hold 72.5% of all coins (limit 45%); one wallet holds 72.5% of all coins (limit 15%)
+- SKIPPED FOR NOW MIMIC: quality score 61.84/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MACAR: too little trading in the last hour (volume): $193.57, the bot needs at least $2,000
+- REJECTED FOR GOOD INFERX: the creator still holds 90.6% of all coins (limit 10%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
