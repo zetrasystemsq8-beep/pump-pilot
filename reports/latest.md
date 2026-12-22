@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-22 18:35 UTC. The bot has run 4971 times so far.
+Last run: 2026-12-22 18:40 UTC. The bot has run 4972 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-22 18:35 UTC. The bot has run 4971 times so far.
 - Your pretend money is **$253.87**. You started with $1.00, so that is +25287.04%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
 - 102 trades finished so far: **17 won, 85 lost**. Profit or loss locked in: $252.92.
-- This run found **31 new coins** and made 17 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 5 on the watch list, 7 said no.
-- The most common reasons for saying no: quality score too low (4); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
-- **5 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **33 new coins** and made 15 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 5 on the watch list, 6 said no.
+- The most common reasons for saying no: quality score too low (4); too little money in the pool (liquidity) (2).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 99 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
@@ -86,42 +86,39 @@ Last run: 2026-12-22 18:35 UTC. The bot has run 4971 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- 美绵绵: price +36.13% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 33.85/100 (selling is being retried) - 6L5cWGTUSRJxTDiZKxgSmaiurf6muQ456zUWcebZW7Qf
+- 美绵绵: price +36.13% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 33.84/100 (selling is being retried) - 6L5cWGTUSRJxTDiZKxgSmaiurf6muQ456zUWcebZW7Qf
 - Grinch: price -99.98% since the buy, spent $0.0118, paper profit or loss -$0.0118, quality score 55.1/100 (selling is being retried) - ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E
 - 美绵绵: price +6.06% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 33.85/100 (selling is being retried) - 3rGtnbs5HugAMFi2b5jSDUgogYFsRs7fs8SEee5k6fke
 - ZELDA: price +0.00% since the buy, spent $0.0120, paper profit or loss -$0.0120, quality score 33.85/100 (selling is being retried) - 9mvhM8AfUJjEskjaHxVfLdoDWySVGVcLR9k8eETZp1v2
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- Murley: quality score 93.52/100. Why not bought yet: price is spiking (+36.38% in 5 minutes), and the bot does not chase sudden jumps - FpZR85zvJETDqhvV2DhvuXECaCuSajHQNphRDxqcmbJe
-- Murley: quality score 89.25/100. Why not bought yet: price already rose a lot in the last hour (+70.61%), so it is probably too late - Bsii1M3PXZvgh9y2JM6b8Xvo3opWn5L8hPXTxjZkGRw3
-- ADA: quality score 75.29/100. Why not bought yet: quality score 75.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E98NAMb2uTzzxR2u6LxUhnLWBHj5B77398qCiH8kGqMx
-- USERZERO: quality score 70.13/100. Why not bought yet: quality score 70.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- Murley: quality score 94.52/100. Why not bought yet: price is falling right now (-16.53% in the last 5 minutes) - FpZR85zvJETDqhvV2DhvuXECaCuSajHQNphRDxqcmbJe
+- Murley: quality score 89.1/100. Why not bought yet: price already rose a lot in the last hour (+66.10%), so it is probably too late - Bsii1M3PXZvgh9y2JM6b8Xvo3opWn5L8hPXTxjZkGRw3
+- ADA: quality score 76.16/100. Why not bought yet: quality score 76.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E98NAMb2uTzzxR2u6LxUhnLWBHj5B77398qCiH8kGqMx
+- USERZERO: quality score 75.55/100. Why not bought yet: quality score 75.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump
 - BUNNY: quality score 68.94/100. Why not bought yet: quality score 68.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Hdz6NkrCbgC91ph2E4ZsbXLQoF8MojiTLnZZstQTBgha
 
-## What happened this run (run number 4971)
-- New coins found: 31
-- WRITTEN OFF BUNK: money in the pool (liquidity) fell 100%, so the bot is getting out. It could not be sold, so it now counts as a total loss
+## What happened this run (run number 4972)
+- New coins found: 33
 - COULD NOT SELL (practice) 美绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Grinch: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (proceeds would not cover the network fee), so the bot keeps trying
 - COULD NOT SELL (practice) 美绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) ZELDA: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING USERZERO: quality score 70.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price has been weak over the last hour (-24.48%)
-- WATCHING Murley: price already rose a lot in the last hour (+70.61%), so it is probably too late; price is already 63% above its lowest recent level, so the bot does not chase it
-- WATCHING Murley: price is spiking (+36.38% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+169.39%), so it is probably too late; price jumped since the last check; price is already 155% above its lowest recent level, so the b
-- WATCHING ADA: quality score 75.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.53
+- WATCHING USERZERO: quality score 75.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+19.76% in 5 minutes), and the bot does not chase sudden jumps
+- WATCHING Murley: price already rose a lot in the last hour (+66.10%), so it is probably too late; price is already 59% above its lowest recent level, so the bot does not chase it
+- WATCHING Murley: price is falling right now (-16.53% in the last 5 minutes); price already rose a lot in the last hour (+129.14%), so it is probably too late; price is already 115% above its lowest recent level, so the bot does not chase it
+- WATCHING ADA: quality score 76.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING BUNNY: quality score 68.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- SKIPPED FOR NOW Binki: too little trading in the last hour (volume): $66.09, the bot needs at least $2,000
-- SKIPPED FOR NOW OTTER: quality score 52.76/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW KIN: quality score 42.9/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW GRINCH: quality score 64.24/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PS2: quality score 37.9/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD AI: money in the pool (liquidity) is down 34% from its recent high
-- REJECTED FOR GOOD FARTMAS: one wallet holds 16.9% of all coins (limit 15%)
+- SKIPPED FOR NOW OTTER: quality score 53.04/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW KIN: quality score 42.56/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW GRINCH: quality score 64.3/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PS2: quality score 39.41/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW VEXEOK: too little money in the pool (liquidity): $2,969, the bot needs at least $8,000
+- SKIPPED FOR NOW Galois: too little money in the pool (liquidity): $2,844, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
-- ignored an impossible-looking price for BUNK: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for 美绵绵: 86 times the price one check earlier; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for 美绵绵: 97 times the price one check earlier; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for ZELDA: 103 times the price one check earlier; a price far bigger than the money in the pool could support
