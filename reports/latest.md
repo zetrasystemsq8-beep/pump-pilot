@@ -2,34 +2,34 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-22 00:20 UTC. The bot has run 4749 times so far.
+Last run: 2026-12-22 00:25 UTC. The bot has run 4750 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.5176. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.5165. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.95**. You started with $1.00, so that is +25294.85%.
-- The bot is holding **1 coin** right now (see "Coins held" below).
+- Your pretend money is **$253.95**. You started with $1.00, so that is +25294.74%.
+- The bot is holding **2 coins** right now (see "Coins held" below).
 - 94 trades finished so far: **16 won, 78 lost**. Profit or loss locked in: $252.95.
-- This run found **24 new coins** and made 15 decisions: 0 bought, 0 sold, 2 on the watch list, 12 said no.
+- This run found **40 new coins** and made 16 decisions: 1 bought, 0 sold, 2 on the watch list, 12 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (7); too little trading (volume) (5).
 - **No problems** were reported this run.
 - **Too early to judge: 91 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.95 (+25294.85%)
-- Cash: $253.94. The bot may spend $127.27 of it; $126.66 is kept back as a safety reserve.
-- Coins held: 1. Coins sold completely: 94.
-- Books check: start $1.00 plus locked-in result $252.95 should equal cash $253.94 plus $0.0112 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0113 at today's prices, about $0.0107 after the cost of selling.
+- Total value if everything were sold now: $253.95 (+25294.74%)
+- Cash: $253.92. The bot may spend $127.26 of it; $126.66 is kept back as a safety reserve.
+- Coins held: 2. Coins sold completely: 94.
+- Books check: start $1.00 plus locked-in result $252.95 should equal cash $253.92 plus $0.0242 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0238 at today's prices, about $0.0225 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.95
-- Profit or loss only on paper (coins not sold yet): -$0.0006. This is not real profit until the coin is sold.
-- Costs paid so far: $13.69 (platform fees $3.23, network fees $0.0498, price slippage $10.41)
+- Profit or loss only on paper (coins not sold yet): -$0.0017. This is not real profit until the coin is sold.
+- Costs paid so far: $13.69 (platform fees $3.23, network fees $0.0501, price slippage $10.41)
 - Trades won / lost: 16 / 78 (17% won)
 - Average result per finished trade: +23255.91%
 - Biggest fall from the highest value: 10.34%
@@ -40,12 +40,12 @@ Last run: 2026-12-22 00:20 UTC. The bot has run 4749 times so far.
 ## Scorecard: is the strategy any good?
 **Too early to judge: 91 finished trades so far, and at least 100 are needed before the results mean anything.**
 - Net result after realistic costs: -$1.39 over 91 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.4803. Those extra fees alone cost $0.9117, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.4803. Those extra fees alone cost $0.9118, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0326. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0153 (-150.60% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -163.00%
+- Expectancy (average result per trade): -$0.0153 (-150.62% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -163.02%
 - Per-trade Sharpe-like ratio: -2.50
 - Biggest fall in value from finished trades: 139.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -79,27 +79,29 @@ Last run: 2026-12-22 00:20 UTC. The bot has run 4749 times so far.
 - LOLCOIN: bought with a quality score of 84.1/100 and $23,698 in the pool, held 7.1 hours. Result +27.05% ($0.0022). Highest price reached: +334.65% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $0.9961, leaving $251.95 locked in.
+- Real trades pay extra network fees. Here that would add about $1.00, leaving $251.95 locked in.
 - Each coin also needs a refundable deposit of about $0.1184 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- CATEXE: price +7.34% since the buy, spent $0.0112, paper profit or loss -$0.0006, quality score 90.25/100 - HJWR8AxSWLhUaG8vK9a4fnofi8mudpeXia4UbPV4DGGi
+- CATEXE: price +8.99% since the buy, spent $0.0112, paper profit or loss -$0.0004, quality score 84.25/100 - HJWR8AxSWLhUaG8vK9a4fnofi8mudpeXia4UbPV4DGGi
+- Pilly: price +0.00% since the buy, spent $0.0129, paper profit or loss -$0.0013, quality score 96.25/100 - Kdi9sVLNZZzvYVBwWf35Ua7LSNEyFDFJ7ChTTKqjfwZ
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- Pilly: quality score 90.25/100. Why not bought yet: price is spiking (+230.00% in 5 minutes), and the bot does not chase sudden jumps - 5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump
-- BANTHROPIC: quality score 77.39/100. Why not bought yet: quality score 77.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - Gyoddg9RgrvtxuSvBCJx1VsbD8tH9xKfF1GXsSbLVQbd
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Pilly: quality score 84.07/100. Why not bought yet: price is spiking (+95.56% in 5 minutes), and the bot does not chase sudden jumps - 5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump
+- BANTHROPIC: quality score 77.84/100. Why not bought yet: quality score 77.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - Gyoddg9RgrvtxuSvBCJx1VsbD8tH9xKfF1GXsSbLVQbd
 
-## What happened this run (run number 4749)
-- New coins found: 24
-- HOLDING CATEXE: keeping it: +7.34% since the buy, quality score 90.25/100
-- WATCHING BANTHROPIC: quality score 77.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+309.25%), so it is probably too late; price is already 292% above its lowest recent level, so the bot does not chase it
-- WATCHING Pilly: price is spiking (+230.00% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+573.40%), so it is probably too late; price jumped since the last check; price is already 2286% above its lowest recent level, so the
+## What happened this run (run number 4750)
+- New coins found: 40
+- BOUGHT (practice) Pilly: quality score 96.25/100; buying and selling is expected to cost about 11.2% in fees and slippage
+- HOLDING CATEXE: keeping it: +8.99% since the buy, quality score 84.25/100
+- WATCHING BANTHROPIC: quality score 77.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+330.43%), so it is probably too late; price is already 329% above its lowest recent level, so the bot does not chase it
+- WATCHING Pilly: price is spiking (+95.56% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+979.54%), so it is probably too late; price jumped since the last check; price is already 3650% above its lowest recent level, so the 
 - SKIPPED FOR NOW BTC: too little trading in the last hour (volume): $25.65, the bot needs at least $2,000
-- SKIPPED FOR NOW CATSUO: too little money in the pool (liquidity): $4,135, the bot needs at least $8,000
+- SKIPPED FOR NOW CATSUO: too little money in the pool (liquidity): $4,167, the bot needs at least $8,000
 - SKIPPED FOR NOW GOOPER: too little money in the pool (liquidity): $6,612, the bot needs at least $8,000
 - SKIPPED FOR NOW NOBAN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW WHYITO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
