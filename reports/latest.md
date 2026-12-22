@@ -2,40 +2,40 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-22 17:50 UTC. The bot has run 4962 times so far.
+Last run: 2026-12-22 17:55 UTC. The bot has run 4963 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.4396. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.4289. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.87**. You started with $1.00, so that is +25287.05%.
+- Your pretend money is **$253.86**. You started with $1.00, so that is +25285.98%.
 - The bot is holding **6 coins** right now (see "Coins held" below).
 - 100 trades finished so far: **17 won, 83 lost**. Profit or loss locked in: $252.93.
-- This run found **35 new coins** and made 16 decisions: 0 bought, 0 sold, 5 could not be sold (nobody will buy them), 1 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (4); quality score too low (1).
-- **5 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **13 new coins** and made 17 decisions: 0 bought, 0 sold, 6 could not be sold (nobody will buy them), 0 on the watch list, 11 said no.
+- The most common reasons for saying no: information is missing (4); too little trading (volume) (2); money drained out of the pool (liquidity) (2).
+- **8 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **Too early to judge: 97 finished trades so far, and at least 100 are needed before the results mean anything.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.87 (+25287.05%)
+- Total value if everything were sold now: $253.86 (+25285.98%)
 - Cash: $253.86. The bot may spend $127.20 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 6. Coins sold completely: 100.
 - Books check: start $1.00 plus locked-in result $252.93 should equal cash $253.86 plus $0.0726 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0619 at today's prices, about $0.0107 after the cost of selling.
+- Value of the coins held: $0.0619 at today's prices, about $0.0000 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.93
-- Profit or loss only on paper (coins not sold yet): -$0.0619. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0726. This is not real profit until the coin is sold.
 - Costs paid so far: $13.70 (platform fees $3.23, network fees $0.0550, price slippage $10.42)
 - Trades won / lost: 17 / 83 (17% won)
 - Average result per finished trade: +21859.28%
 - Biggest fall from the highest value: 10.34%
-- Trades that failed to go through: 78
+- Trades that failed to go through: 79
 - Best coin: READTWEET +503.03% (sold)
-- Worst coin: ZELDA -100.00% (still held, not locked in)
+- Worst coin: Grinch -100.00% (still held, not locked in)
 
 ## Scorecard: is the strategy any good?
 **Too early to judge: 97 finished trades so far, and at least 100 are needed before the results mean anything.**
@@ -86,42 +86,46 @@ Last run: 2026-12-22 17:50 UTC. The bot has run 4962 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- BUNK: price -8.35% since the buy, spent $0.0126, paper profit or loss -$0.0126, quality score 33.04/100 (selling is being retried) - 12D8WGfyD39y9eQzZE7d7wEuojXiKt5iXvFCdNPUGMkT
-- 美绵绵: price +36.13% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 33.85/100 (selling is being retried) - 6L5cWGTUSRJxTDiZKxgSmaiurf6muQ456zUWcebZW7Qf
-- Grinch: price -99.98% since the buy, spent $0.0118, paper profit or loss -$0.0118, quality score 55.1/100 (selling is being retried) - ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E
-- 美绵绵: price +6.06% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 59.25/100 (selling is being retried) - 3rGtnbs5HugAMFi2b5jSDUgogYFsRs7fs8SEee5k6fke
-- ZELDA: price +0.00% since the buy, spent $0.0120, paper profit or loss -$0.0120, quality score 59.25/100 (selling is being retried) - 9mvhM8AfUJjEskjaHxVfLdoDWySVGVcLR9k8eETZp1v2
-- Grinch: price +2.18% since the buy, spent $0.0116, paper profit or loss -$0.0010, quality score 84.25/100 - 7FCe1dKGy649Sy1h6Ds8GWqnLutQtWbW6TP85y9jtCr
+- BUNK: price -8.41% since the buy, spent $0.0126, paper profit or loss -$0.0126, quality score 29.43/100 (selling is being retried) - 12D8WGfyD39y9eQzZE7d7wEuojXiKt5iXvFCdNPUGMkT
+- 美绵绵: price +36.13% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 30.25/100 (selling is being retried) - 6L5cWGTUSRJxTDiZKxgSmaiurf6muQ456zUWcebZW7Qf
+- Grinch: price -99.98% since the buy, spent $0.0118, paper profit or loss -$0.0118, quality score 26.5/100 (selling is being retried) - ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E
+- 美绵绵: price +6.06% since the buy, spent $0.0123, paper profit or loss -$0.0123, quality score 54.75/100 (selling is being retried) - 3rGtnbs5HugAMFi2b5jSDUgogYFsRs7fs8SEee5k6fke
+- ZELDA: price +0.00% since the buy, spent $0.0120, paper profit or loss -$0.0120, quality score 48.75/100 (selling is being retried) - 9mvhM8AfUJjEskjaHxVfLdoDWySVGVcLR9k8eETZp1v2
+- Grinch: price +2.18% since the buy, spent $0.0116, paper profit or loss -$0.0116, quality score 54.75/100 (selling is being retried) - 7FCe1dKGy649Sy1h6Ds8GWqnLutQtWbW6TP85y9jtCr
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- WIKIVERSE: quality score 90.25/100. Why not bought yet: price is spiking (+61.44% in 5 minutes), and the bot does not chase sudden jumps - 4MGj8cxQj7QiLEEZiJhu7UmKoaaX47AkhkbcWpKNqmkq
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- empty
 
-## What happened this run (run number 4962)
-- New coins found: 35
+## What happened this run (run number 4963)
+- New coins found: 13
 - COULD NOT SELL (practice) BUNK: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) 美绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- COULD NOT SELL (practice) Grinch: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (proceeds would not cover the network fee), so the bot keeps trying
+- COULD NOT SELL (practice) Grinch: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) 美绵绵: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) ZELDA: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING Grinch: keeping it: +2.18% since the buy, quality score 84.25/100
-- WATCHING WIKIVERSE: price is spiking (+61.44% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+356.54%), so it is probably too late; price jumped since the last check; price is already 347% above its lowest recent level, so the b
-- SKIPPED FOR NOW Binki: too little trading in the last hour (volume): $181.75, the bot needs at least $2,000
-- SKIPPED FOR NOW SOLP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW $BWIZ: too little money in the pool (liquidity): $6,302, the bot needs at least $8,000
-- SKIPPED FOR NOW SUPERPIZ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW FGDF: too little money in the pool (liquidity): $7,646, the bot needs at least $8,000
-- SKIPPED FOR NOW $GOAT: too little money in the pool (liquidity): $3,979, the bot needs at least $8,000
-- SKIPPED FOR NOW OTTER: quality score 58.83/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Jesus: too little trading in the last hour (volume): $84.30, the bot needs at least $2,000
-- SKIPPED FOR NOW McDonald: too little money in the pool (liquidity): $5,200, the bot needs at least $8,000
+- COULD NOT SELL (practice) Grinch: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
+- SKIPPED FOR NOW Binki: too little trading in the last hour (volume): $66.60, the bot needs at least $2,000
+- SKIPPED FOR NOW $BWIZ: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SUPERPIZ: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW FGDF: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Jesus: too little trading in the last hour (volume): $84.14, the bot needs at least $2,000
+- SKIPPED FOR NOW McDonald: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW KIN: too little money in the pool (liquidity): $7,571, the bot needs at least $8,000
+- SKIPPED FOR NOW USERZERO: quality score 44.19/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW AI: quality score 52.87/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD SOLP: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD WIKIVERSE: money in the pool (liquidity) is down 30% from its recent high
 
 ## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
 - enrichment: goplus: too many requests
-- ignored an impossible-looking price for 美绵绵: 86 times the price one check earlier; a price far bigger than the money in the pool could support
-- ignored an impossible-looking price for 美绵绵: 97 times the price one check earlier; a price far bigger than the money in the pool could support
+- ignored an impossible-looking price for 美绵绵: 86 times the price one check earlier
+- ignored an impossible-looking price for 美绵绵: 97 times the price one check earlier
 - ignored an impossible-looking price for ZELDA: 103 times the price one check earlier; a price far bigger than the money in the pool could support
-- ignored an impossible-looking price for Grinch: 11,168 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
+- ignored an impossible-looking price for Grinch: 11,113 times the price one check earlier; more than 1,000 times the buy price
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
