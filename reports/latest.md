@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 17:55 UTC. The bot has run 5255 times so far.
+Last run: 2026-12-23 18:00 UTC. The bot has run 5256 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-23 17:55 UTC. The bot has run 5255 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is **not holding any coins** right now.
 - 115 trades finished so far: **17 won, 98 lost**. Profit or loss locked in: $252.79.
-- This run found **34 new coins** and made 12 decisions: 0 bought, 0 sold, 5 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (4); quality score too low (1); money drained out of the pool (liquidity) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **29 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (4); money drained out of the pool (liquidity) (2); quality score too low (1).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,8 +44,8 @@ Last run: 2026-12-23 17:55 UTC. The bot has run 5255 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0157 (-149.48% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.72%
+- Expectancy (average result per trade): -$0.0157 (-149.47% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.71%
 - Per-trade Sharpe-like ratio: -2.70
 - Biggest fall in value from finished trades: 175.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,30 +89,26 @@ Last run: 2026-12-23 17:55 UTC. The bot has run 5255 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- USOV: quality score 83.07/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
-- humanso: quality score 81.77/100. Why not bought yet: price already rose a lot in the last hour (+913.29%), so it is probably too late - 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump
-- 羊 2027: quality score 80.37/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - E1fz1vjYsjPBSFzFLi9fup7Avw3dMPffXSaC9QA1EkEs
-- humanso: quality score 76.97/100. Why not bought yet: quality score 76.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5YCQjUJPJytm3ekqeRRbBecWidTsJ3YX6dUb2MBqMZQi
-- Parker: quality score 74.8/100. Why not bought yet: quality score 74.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9ETP4JVRRjNpyWwc8XxSuG4xDbx7ZSNhbv8vUWJ8n6Q
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- humanso: quality score 83.65/100. Why not bought yet: price is spiking (+10.51% in 5 minutes), and the bot does not chase sudden jumps - 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump
+- USOV: quality score 83.15/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- humanso: quality score 76.9/100. Why not bought yet: quality score 76.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5YCQjUJPJytm3ekqeRRbBecWidTsJ3YX6dUb2MBqMZQi
+- humanso: quality score 70.04/100. Why not bought yet: quality score 70.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GJSgqnNPFYBSR8cMspxsoee8XFAxzTJkfDSj8kzQq5o9
 
-## What happened this run (run number 5255)
-- New coins found: 34
-- WATCHING humanso: price already rose a lot in the last hour (+913.29%), so it is probably too late; price is already 431% above its lowest recent level, so the bot does not chase it
-- WATCHING humanso: quality score 76.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 43% abo
-- WATCHING Parker: quality score 74.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.02%
-- WATCHING 羊 2027: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+61.84%), so it is probably too late; price is already 42% above its lowest r
+## What happened this run (run number 5256)
+- New coins found: 29
+- WATCHING humanso: price is spiking (+10.51% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1010.80%), so it is probably too late; price is already 526% above its lowest recent level, so the bot does not chase it
+- WATCHING humanso: quality score 76.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING humanso: quality score 70.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.64
 - WATCHING USOV: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW DOOMSCROLL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW USQR: too little trading in the last hour (volume): $43.96, the bot needs at least $2,000
-- SKIPPED FOR NOW BRAVEUNI: too little trading in the last hour (volume): $36.67, the bot needs at least $2,000
-- SKIPPED FOR NOW WINDEX: too little trading in the last hour (volume): $949.13, the bot needs at least $2,000
-- SKIPPED FOR NOW GOD IS GOOD: quality score 59.3/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW $PP: too little money in the pool (liquidity): $6,040, the bot needs at least $8,000
-- REJECTED FOR GOOD ZPAD: money in the pool (liquidity) is down 100% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW BRAVEUNI: too little trading in the last hour (volume): $68.61, the bot needs at least $2,000
+- SKIPPED FOR NOW WINDEX: too little trading in the last hour (volume): $492.55, the bot needs at least $2,000
+- SKIPPED FOR NOW GOD IS GOOD: quality score 53.17/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW $PP: too little money in the pool (liquidity): $6,034, the bot needs at least $8,000
+- REJECTED FOR GOOD Parker: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD 羊 2027: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
