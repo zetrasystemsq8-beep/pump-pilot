@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 09:30 UTC. The bot has run 5153 times so far.
+Last run: 2026-12-23 09:35 UTC. The bot has run 5154 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.3750. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.3753. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.81**. You started with $1.00, so that is +25280.59%.
+- Your pretend money is **$253.81**. You started with $1.00, so that is +25280.62%.
 - The bot is holding **6 coins** right now (see "Coins held" below).
 - 109 trades finished so far: **17 won, 92 lost**. Profit or loss locked in: $252.85.
-- This run found **18 new coins** and made 17 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 1 on the watch list, 10 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (2).
+- This run found **36 new coins** and made 15 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 1 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (2); too few buyers (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.81 (+25280.59%)
+- Total value if everything were sold now: $253.81 (+25280.62%)
 - Cash: $253.78. The bot may spend $127.12 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 6. Coins sold completely: 109.
 - Books check: start $1.00 plus locked-in result $252.85 should equal cash $253.78 plus $0.0703 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0618 at today's prices, about $0.0220 after the cost of selling.
+- Value of the coins held: $0.0620 at today's prices, about $0.0223 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.85
-- Profit or loss only on paper (coins not sold yet): -$0.0482. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0480. This is not real profit until the coin is sold.
 - Costs paid so far: $13.71 (platform fees $3.23, network fees $0.0591, price slippage $10.42)
 - Trades won / lost: 17 / 92 (16% won)
 - Average result per finished trade: +20048.49%
@@ -44,8 +44,8 @@ Last run: 2026-12-23 09:30 UTC. The bot has run 5153 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0155 (-149.22% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.04%
+- Expectancy (average result per trade): -$0.0155 (-149.20% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.02%
 - Per-trade Sharpe-like ratio: -2.63
 - Biggest fall in value from finished trades: 164.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -80,32 +80,32 @@ Last run: 2026-12-23 09:30 UTC. The bot has run 5153 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.18, leaving $251.67 locked in.
-- Each coin also needs a refundable deposit of about $0.1202 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1201 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- Grinch: price +18.31% since the buy, spent $0.0126, paper profit or loss -$0.0126, quality score 22.52/100 (selling is being retried) - 9tbZEfEqybsr7Nw3hBo7R2UGSD3bn3cRYDY7Pkprhg3
-- MIRAI: price +8.60% since the buy, spent $0.0112, paper profit or loss -$0.0112, quality score 26.31/100 (selling is being retried) - J6bBC4mNsv6sXcjT7bAebAAEUHW7mDQsV3HMNSKubpRb
+- Grinch: price +18.31% since the buy, spent $0.0126, paper profit or loss -$0.0126, quality score 22.51/100 (selling is being retried) - 9tbZEfEqybsr7Nw3hBo7R2UGSD3bn3cRYDY7Pkprhg3
+- MIRAI: price +8.60% since the buy, spent $0.0112, paper profit or loss -$0.0112, quality score 26.3/100 (selling is being retried) - J6bBC4mNsv6sXcjT7bAebAAEUHW7mDQsV3HMNSKubpRb
 - SOLG: price -99.56% since the buy, spent $0.0120, paper profit or loss -$0.0120, quality score 22.97/100 (selling is being retried) - KKN7YEXzjvQSoKCtNvTmiensF8k7RLCrkTd4UjKDGtG
 - FOOD: price +16.60% since the buy, spent $0.0116, paper profit or loss -$0.0116, quality score 22.6/100 (selling is being retried) - 96kLjNye1NTNhaoyFr6kReb59nz7a5FkNsdpjQFeNwq
-- SOLC: price +8.79% since the buy, spent $0.0116, paper profit or loss -$0.0003, quality score 90.25/100 - 9AvD3aRqDBWqDjacjwQrUW8SdZeCkYcKyJP5oskr9JA
-- 20267: price +7.38% since the buy, spent $0.0113, paper profit or loss -$0.0006, quality score 90.25/100 - FegJqiAeKHzf1BfpA9DCNhoXv15MSWh3H9HFQNMUNdc
+- SOLC: price +9.72% since the buy, spent $0.0116, paper profit or loss -$0.0002, quality score 90.25/100 - 9AvD3aRqDBWqDjacjwQrUW8SdZeCkYcKyJP5oskr9JA
+- 20267: price +9.00% since the buy, spent $0.0113, paper profit or loss -$0.0004, quality score 90.25/100 - FegJqiAeKHzf1BfpA9DCNhoXv15MSWh3H9HFQNMUNdc
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- Grinch: quality score 92.12/100. Why not bought yet: price is already 74% above its lowest recent level, so the bot does not chase it - AUcGMZbxe5HgktWVAaVMpXiPWFYFWtLXTUzH84ttyDtN
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+- Grinch: quality score 91.8/100. Why not bought yet: price is already 73% above its lowest recent level, so the bot does not chase it - AUcGMZbxe5HgktWVAaVMpXiPWFYFWtLXTUzH84ttyDtN
 
-## What happened this run (run number 5153)
-- New coins found: 18
+## What happened this run (run number 5154)
+- New coins found: 36
 - COULD NOT SELL (practice) Grinch: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) MIRAI: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) SOLG: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (proceeds would not cover the network fee), so the bot keeps trying
 - COULD NOT SELL (practice) FOOD: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING SOLC: keeping it: +8.79% since the buy, quality score 90.25/100
-- HOLDING 20267: keeping it: +7.38% since the buy, quality score 90.25/100
-- WATCHING Grinch: price is already 74% above its lowest recent level, so the bot does not chase it
+- HOLDING SOLC: keeping it: +9.72% since the buy, quality score 90.25/100
+- HOLDING 20267: keeping it: +9.00% since the buy, quality score 90.25/100
+- WATCHING Grinch: price is already 73% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW SAVPIR: too little money in the pool (liquidity): $7,517, the bot needs at least $8,000
 - SKIPPED FOR NOW MGOAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BCKP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
@@ -113,9 +113,7 @@ Last run: 2026-12-23 09:30 UTC. The bot has run 5153 times so far.
 - SKIPPED FOR NOW $vasya: too little trading in the last hour (volume): $499.48, the bot needs at least $2,000
 - SKIPPED FOR NOW BTF: too few different buyers in the last hour: 8, the bot needs at least 20
 - SKIPPED FOR NOW GTGOAT: too little trading in the last hour (volume): $1,253, the bot needs at least $2,000
-- SKIPPED FOR NOW SQUIRRELV: too little money in the pool (liquidity): $4,161, the bot needs at least $8,000
-- REJECTED FOR GOOD ZEC: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD CLAUDIA: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW SQUIRRELV: too little money in the pool (liquidity): $4,163, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for MIRAI: a price far bigger than the money in the pool could support
