@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 18:30 UTC. The bot has run 5262 times so far.
+Last run: 2026-12-23 18:35 UTC. The bot has run 5263 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-23 18:30 UTC. The bot has run 5262 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is **not holding any coins** right now.
 - 115 trades finished so far: **17 won, 98 lost**. Profit or loss locked in: $252.79.
-- This run found **29 new coins** and made 7 decisions: 0 bought, 0 sold, 3 on the watch list, 4 said no.
+- This run found **33 new coins** and made 7 decisions: 0 bought, 0 sold, 3 on the watch list, 4 said no.
 - The most common reasons for saying no: too little trading (volume) (2); too little money in the pool (liquidity) (1); too few buyers (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -44,8 +44,8 @@ Last run: 2026-12-23 18:30 UTC. The bot has run 5262 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-150.46% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.71%
+- Expectancy (average result per trade): -$0.0158 (-150.52% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.77%
 - Per-trade Sharpe-like ratio: -2.72
 - Biggest fall in value from finished trades: 176.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-23 18:30 UTC. The bot has run 5262 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3459, win rate 0%
+  - baseline: 22 trades, net -$0.3460, win rate 0%
   - no-chase-v1: 90 trades, net -$1.42, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-23 18:30 UTC. The bot has run 5262 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.19, leaving $251.60 locked in.
-- Each coin also needs a refundable deposit of about $0.1218 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1219 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -90,14 +90,14 @@ Last run: 2026-12-23 18:30 UTC. The bot has run 5262 times so far.
 
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- humanso: quality score 89.42/100. Why not bought yet: price is spiking (+12.05% in 5 minutes), and the bot does not chase sudden jumps - 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump
-- USOV: quality score 83.21/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
-- AGI: quality score 76.86/100. Why not bought yet: quality score 76.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6CARiCnsWbc9sAfEtF4GCEsnV5HqWcsfiv18kvx9rNrC
+- humanso: quality score 85.85/100. Why not bought yet: price is falling right now (-23.59% in the last 5 minutes) - 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump
+- USOV: quality score 83.06/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- AGI: quality score 76.43/100. Why not bought yet: quality score 76.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6CARiCnsWbc9sAfEtF4GCEsnV5HqWcsfiv18kvx9rNrC
 
-## What happened this run (run number 5262)
-- New coins found: 29
-- WATCHING humanso: price is spiking (+12.05% in 5 minutes), and the bot does not chase sudden jumps; price is already 575% above its lowest recent level, so the bot does not chase it
-- WATCHING AGI: quality score 76.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 5263)
+- New coins found: 33
+- WATCHING humanso: price is falling right now (-23.59% in the last 5 minutes); price is already 456% above its lowest recent level, so the bot does not chase it
+- WATCHING AGI: quality score 76.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
 - WATCHING USOV: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW DOOMSCROLL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW WINDEX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
