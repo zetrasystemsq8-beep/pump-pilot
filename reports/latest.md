@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 00:30 UTC. The bot has run 5043 times so far.
+Last run: 2026-12-23 00:35 UTC. The bot has run 5044 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-23 00:30 UTC. The bot has run 5043 times so far.
 - Your pretend money is **$253.87**. You started with $1.00, so that is +25287.04%.
 - The bot is **not holding any coins** right now.
 - 106 trades finished so far: **17 won, 89 lost**. Profit or loss locked in: $252.87.
-- This run found **21 new coins** and made 11 decisions: 0 bought, 0 sold, 5 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (2); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
-- **No problems** were reported this run.
+- This run found **12 new coins** and made 13 decisions: 0 bought, 0 sold, 5 on the watch list, 8 said no.
+- The most common reasons for saying no: information is missing (4); quality score too low (2); money drained out of the pool (liquidity) (1).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,26 +89,34 @@ Last run: 2026-12-23 00:30 UTC. The bot has run 5043 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- ROBO: quality score 96.51/100. Why not bought yet: price is already 60% above its lowest recent level, so the bot does not chase it - 12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump
-- SOLC: quality score 94.77/100. Why not bought yet: price already rose a lot in the last hour (+119.15%), so it is probably too late - vUaWToGX4mN9i72aUU8BzGz7gxLrNY9ZVYU6s8XT3L5
-- GRINCH: quality score 90.25/100. Why not bought yet: price is spiking (+16.08% in 5 minutes), and the bot does not chase sudden jumps - GFBWdgKTVU8Qm8NybPqf4UdkE8gWnftv1XUPDxhgYCQW
-- SLOTE: quality score 84.25/100. Why not bought yet: price already rose a lot in the last hour (+366.91%), so it is probably too late - AhYRXaeEvb5up5gcwQBESiHYVt2QkmiKeqFvwwBxpump
-- PILLMAS: quality score 72.08/100. Why not bought yet: quality score 72.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- ROBO: quality score 84.73/100. Why not bought yet: price is already 62% above its lowest recent level, so the bot does not chase it - 12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump
+- GRINCH: quality score 79.75/100. Why not bought yet: quality score 79.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%) - GFBWdgKTVU8Qm8NybPqf4UdkE8gWnftv1XUPDxhgYCQW
+- SOLC: quality score 78.18/100. Why not bought yet: quality score 78.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%) - vUaWToGX4mN9i72aUU8BzGz7gxLrNY9ZVYU6s8XT3L5
+- SLOTE: quality score 78.15/100. Why not bought yet: quality score 78.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%) - AhYRXaeEvb5up5gcwQBESiHYVt2QkmiKeqFvwwBxpump
+- Christmas: quality score 69.71/100. Why not bought yet: quality score 69.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 82%) - H5a7LkbsxfKE5CTZNXjn6948AQrdKB6s7nZp836SfnW
 
-## What happened this run (run number 5043)
-- New coins found: 21
-- WATCHING PILLMAS: quality score 72.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is falling right now (-14.06% in the last 5 minutes); price has been weak over the last hour (-27.60%)
-- WATCHING ROBO: price is already 60% above its lowest recent level, so the bot does not chase it
-- WATCHING SLOTE: price already rose a lot in the last hour (+366.91%), so it is probably too late; price is already 533% above its lowest recent level, so the bot does not chase it
-- WATCHING GRINCH: price is spiking (+16.08% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+301.47%), so it is probably too late; price is already 288% above its lowest recent level, so the bot does not chase it
-- WATCHING SOLC: price already rose a lot in the last hour (+119.15%), so it is probably too late; price is already 74% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW mayhm: too little money in the pool (liquidity): $7,865, the bot needs at least $8,000
-- SKIPPED FOR NOW ACS: too little money in the pool (liquidity): $7,885, the bot needs at least $8,000
-- SKIPPED FOR NOW ttt: too little trading in the last hour (volume): $803.57, the bot needs at least $2,000
-- SKIPPED FOR NOW $SLJK: too little trading in the last hour (volume): $83.43, the bot needs at least $2,000
-- REJECTED FOR GOOD 밈코인: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD QTC: 10 wallets hold 82.2% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
+## What happened this run (run number 5044)
+- New coins found: 12
+- WATCHING ROBO: price is already 62% above its lowest recent level, so the bot does not chase it
+- WATCHING SLOTE: quality score 78.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%); price already rose a lot in the last hour (+124.00%), so it is probably too late; price is already 536% above its lowest recent level, so the bot does not chase it
+- WATCHING GRINCH: quality score 79.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%); price already rose a lot in the last hour (+302.00%), so it is probably too late; price is already 315% above its lowest recent level, so the bot does not chase it
+- WATCHING SOLC: quality score 78.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%); price already rose a lot in the last hour (+123.00%), so it is probably too late; price is already 76% above its lowest recent level, so the bot does not chase it
+- WATCHING Christmas: quality score 69.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 82%); missing safety facts: the creator's share; price is spiking (+13.21% in 5 minutes), and the bot does not chase sudden jumps; price is already 43% above its lowest r
+- SKIPPED FOR NOW PILLMAS: quality score 60.32/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW mayhm: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW ACS: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW ttt: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW $SLJK: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW LEAVEN: too little money in the pool (liquidity): $1,686, the bot needs at least $8,000
+- SKIPPED FOR NOW FRAUDE: quality score 55.93/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD WEBACK: money in the pool (liquidity) is down 89% from its recent high
+
+## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
