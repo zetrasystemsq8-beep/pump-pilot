@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 14:35 UTC. The bot has run 5214 times so far.
+Last run: 2026-12-23 14:40 UTC. The bot has run 5215 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-23 14:35 UTC. The bot has run 5214 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 113 trades finished so far: **17 won, 96 lost**. Profit or loss locked in: $252.81.
-- This run found **20 new coins** and made 14 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 6 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (6).
+- This run found **28 new coins** and made 16 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 5 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (6); a few wallets own too much (2); money drained out of the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-23 14:35 UTC. The bot has run 5214 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0325. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0155 (-148.40% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.81%
+- Expectancy (average result per trade): -$0.0155 (-148.35% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.77%
 - Per-trade Sharpe-like ratio: -2.66
 - Biggest fall in value from finished trades: 170.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-23 14:35 UTC. The bot has run 5214 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3400, win rate 0%
+  - baseline: 22 trades, net -$0.3399, win rate 0%
   - no-chase-v1: 88 trades, net -$1.37, win rate 1%
 
 ## Finished trades (newest first)
@@ -86,26 +86,24 @@ Last run: 2026-12-23 14:35 UTC. The bot has run 5214 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- SOLC: price -5.94% since the buy, spent $0.0116, paper profit or loss -$0.0116, quality score 27.09/100 (selling is being retried) - 9AvD3aRqDBWqDjacjwQrUW8SdZeCkYcKyJP5oskr9JA
+- SOLC: price -5.94% since the buy, spent $0.0116, paper profit or loss -$0.0116, quality score 27.08/100 (selling is being retried) - 9AvD3aRqDBWqDjacjwQrUW8SdZeCkYcKyJP5oskr9JA
 - 20267: price +58.92% since the buy, spent $0.0057, paper profit or loss -$0.0057, quality score 30.1/100 (selling is being retried) - FegJqiAeKHzf1BfpA9DCNhoXv15MSWh3H9HFQNMUNdc
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- USOV: quality score 94.73/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
-- 无为: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9XkxCxbU2o4tJzTo1dNGkKEM1v7X9tufeddWHc5vmV87
-- TESLA: quality score 75.92/100. Why not bought yet: quality score 75.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 5T4hsvoWMf5XzZBeGD446Ng8kaPLqLfDr1snRuFbpreg
-- XMASCOIN: quality score 75.54/100. Why not bought yet: quality score 75.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - baVQSdxwZsGxQVBhMywyBqToveSjy1RN47rNvf5s3My
-- BTCC: quality score 74.4/100. Why not bought yet: quality score 74.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FkiBMQ7QxNe4zcEigUTkeUbbddweT2ck3V3ivTuY5ckF
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
+- USOV: quality score 89.08/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- XMASCOIN: quality score 76.91/100. Why not bought yet: quality score 76.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - baVQSdxwZsGxQVBhMywyBqToveSjy1RN47rNvf5s3My
+- TESLA: quality score 76.27/100. Why not bought yet: quality score 76.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 5T4hsvoWMf5XzZBeGD446Ng8kaPLqLfDr1snRuFbpreg
+- BTCC: quality score 75.52/100. Why not bought yet: quality score 75.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FkiBMQ7QxNe4zcEigUTkeUbbddweT2ck3V3ivTuY5ckF
 - 责任: quality score 67.73/100. Why not bought yet: quality score 67.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CkEBGHeBd4bc76fRUyiGocUJTSQL6MWvJxeebsGMVCa6
 
-## What happened this run (run number 5214)
-- New coins found: 20
+## What happened this run (run number 5215)
+- New coins found: 28
 - COULD NOT SELL (practice) SOLC: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) 20267: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING TESLA: quality score 75.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+103.07%), so it is probably too late; price is already 235% above its lowest recent level, so the bot does not chase it
-- WATCHING XMASCOIN: quality score 75.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.97
-- WATCHING 无为: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 42% above 
-- WATCHING BTCC: quality score 74.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.53%
+- WATCHING TESLA: quality score 76.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+103.68%), so it is probably too late; price is already 263% above its lowest recent level, so the bot does not chase it
+- WATCHING XMASCOIN: quality score 76.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.89
+- WATCHING BTCC: quality score 75.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.45
 - WATCHING 责任: quality score 67.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING USOV: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW MIBU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
@@ -114,6 +112,9 @@ Last run: 2026-12-23 14:35 UTC. The bot has run 5214 times so far.
 - SKIPPED FOR NOW $AURA: too little trading in the last hour (volume): $5.92, the bot needs at least $2,000
 - SKIPPED FOR NOW DOG: too little trading in the last hour (volume): $37.33, the bot needs at least $2,000
 - SKIPPED FOR NOW M: too little trading in the last hour (volume): $891.58, the bot needs at least $2,000
+- REJECTED FOR GOOD 无为: 10 wallets hold 82.1% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
+- REJECTED FOR GOOD NEX Ai: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD SHOGGOTH: the creator still holds 11.7% of all coins (limit 10%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
