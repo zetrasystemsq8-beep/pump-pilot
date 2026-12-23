@@ -5678,6 +5678,18 @@
    "reason": "unable to sell for too long: insufficient liquidity to sell",
    "realisedPnlUsd": -0.0111999155,
    "closed": true
+  },
+  {
+   "id": "c5162-sell-9AvD3aRqDBWqDjacjwQrUW8SdZeCkYcKyJP5oskr9JA",
+   "time": 1798020919416,
+   "side": "sell",
+   "status": "failed",
+   "mint": "9AvD3aRqDBWqDjacjwQrUW8SdZeCkYcKyJP5oskr9JA",
+   "symbol": "SOLC",
+   "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "failure": "insufficient liquidity to sell",
+   "networkFeeUsd": 0,
+   "realisedPnlUsd": 0
   }
  ]
 }
