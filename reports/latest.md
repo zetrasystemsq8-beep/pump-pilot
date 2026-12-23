@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 14:25 UTC. The bot has run 5212 times so far.
+Last run: 2026-12-23 14:30 UTC. The bot has run 5213 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-23 14:25 UTC. The bot has run 5212 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 113 trades finished so far: **17 won, 96 lost**. Profit or loss locked in: $252.81.
-- This run found **21 new coins** and made 12 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too few buyers (1); money drained out of the pool (liquidity) (1).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **22 new coins** and made 13 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 5 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too few buyers (1).
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -39,15 +39,15 @@ Last run: 2026-12-23 14:25 UTC. The bot has run 5212 times so far.
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
-- Net result after realistic costs: -$1.71 over 110 finished trades
+- Net result after realistic costs: -$1.72 over 110 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.6226. Those extra fees alone cost $1.09, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0325. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0156 (-148.86% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.28%
+- Expectancy (average result per trade): -$0.0156 (-148.94% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.35%
 - Per-trade Sharpe-like ratio: -2.67
-- Biggest fall in value from finished trades: 171.4%
+- Biggest fall in value from finished trades: 171.5%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (110 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-23 14:25 UTC. The bot has run 5212 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3413, win rate 0%
+  - baseline: 22 trades, net -$0.3415, win rate 0%
   - no-chase-v1: 88 trades, net -$1.37, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-23 14:25 UTC. The bot has run 5212 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.19, leaving $251.62 locked in.
-- Each coin also needs a refundable deposit of about $0.1197 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1198 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -90,27 +90,31 @@ Last run: 2026-12-23 14:25 UTC. The bot has run 5212 times so far.
 - 20267: price +58.92% since the buy, spent $0.0057, paper profit or loss -$0.0057, quality score 30.1/100 (selling is being retried) - FegJqiAeKHzf1BfpA9DCNhoXv15MSWh3H9HFQNMUNdc
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
 - 无为: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9XkxCxbU2o4tJzTo1dNGkKEM1v7X9tufeddWHc5vmV87
-- TESLA: quality score 75.03/100. Why not bought yet: quality score 75.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 5T4hsvoWMf5XzZBeGD446Ng8kaPLqLfDr1snRuFbpreg
-- XMASCOIN: quality score 74.14/100. Why not bought yet: quality score 74.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - baVQSdxwZsGxQVBhMywyBqToveSjy1RN47rNvf5s3My
+- TESLA: quality score 75.74/100. Why not bought yet: quality score 75.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 5T4hsvoWMf5XzZBeGD446Ng8kaPLqLfDr1snRuFbpreg
+- XMASCOIN: quality score 74.98/100. Why not bought yet: quality score 74.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - baVQSdxwZsGxQVBhMywyBqToveSjy1RN47rNvf5s3My
+- BTCC: quality score 72.41/100. Why not bought yet: quality score 72.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FkiBMQ7QxNe4zcEigUTkeUbbddweT2ck3V3ivTuY5ckF
+- 责任: quality score 67.87/100. Why not bought yet: quality score 67.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CkEBGHeBd4bc76fRUyiGocUJTSQL6MWvJxeebsGMVCa6
 
-## What happened this run (run number 5212)
-- New coins found: 21
+## What happened this run (run number 5213)
+- New coins found: 22
 - COULD NOT SELL (practice) SOLC: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) 20267: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING TESLA: quality score 75.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+105.68%), so it is probably too late; price is already 202% above its lowest recent level, so the bot does not chase it
-- WATCHING XMASCOIN: quality score 74.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.49
-- WATCHING 无为: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.13% in 5 minutes), and the bot does not chase sudden jumps
+- WATCHING TESLA: quality score 75.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+94.48%), so it is probably too late; price is already 216% above its lowest recent level, so the bot does not chase it
+- WATCHING XMASCOIN: quality score 74.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING 无为: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING BTCC: quality score 72.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 责任: quality score 67.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW MIBU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BLNKCCKT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MSTRYR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $AURA: too few different buyers in the last hour: 5, the bot needs at least 20
 - SKIPPED FOR NOW DOG: too little trading in the last hour (volume): $439.05, the bot needs at least $2,000
 - SKIPPED FOR NOW M: too little trading in the last hour (volume): $891.58, the bot needs at least $2,000
-- REJECTED FOR GOOD BTCC: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 - ignored an impossible-looking price for SOLC: 13,413 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for 20267: 7,456 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 
