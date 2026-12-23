@@ -19,11 +19,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.0003734400635752683,
-   "lastLiquidityUsd": 64070.128,
+   "lastPriceUsd": 0.0003519729944476276,
+   "lastLiquidityUsd": 61803.518,
    "peakPriceUsd": 0.0004552373967103431,
    "lastScore": 100,
-   "lastSeenAt": 1797991223872,
+   "lastSeenAt": 1797991526407,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -48,13 +48,6 @@
     "similarHolderCluster": 3
    },
    "history": [
-    {
-     "time": 1797984323776,
-     "poolAddress": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
-     "priceUsd": 0.0003080191291999662,
-     "liquidityUsd": 76569.0665,
-     "score": 100
-    },
     {
      "time": 1797984618438,
      "poolAddress": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
@@ -215,6 +208,13 @@
      "priceUsd": 0.0003734400635752683,
      "liquidityUsd": 64070.128,
      "score": 100
+    },
+    {
+     "time": 1797991527266,
+     "poolAddress": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
+     "priceUsd": 0.0003519729944476276,
+     "liquidityUsd": 61803.518,
+     "score": 100
     }
    ],
    "suspectCycles": 0
@@ -239,16 +239,19 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 4.889878231916198e-7,
-   "lastLiquidityUsd": 37728.6255,
+   "lastLiquidityUsd": 0.0029467068578114,
    "peakPriceUsd": 4.889878231916198e-7,
-   "lastScore": 92.04,
-   "lastSeenAt": 1797991223872,
+   "lastScore": 56.63,
+   "lastSeenAt": 1797991526407,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "liquidity",
+    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus+geckoterminal-info",
@@ -294,8 +297,17 @@
      "priceUsd": 4.889878231916198e-7,
      "liquidityUsd": 37728.6255,
      "score": 92.04
+    },
+    {
+     "time": 1797991527266,
+     "poolAddress": "HwtMDofosKrQ5aCTWapPBcVuUUtrYLFqLYibWJTxAxLC",
+     "priceUsd": 4.889878231916198e-7,
+     "liquidityUsd": 0.0029467068578114,
+     "score": 56.63
     }
-   ]
+   ],
+   "suspectCycles": 0,
+   "unsellableSince": 1797991526407
   }
  ],
  "closed": [
