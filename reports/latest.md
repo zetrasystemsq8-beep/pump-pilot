@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 04:40 UTC. The bot has run 5094 times so far.
+Last run: 2026-12-23 04:45 UTC. The bot has run 5095 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-23 04:40 UTC. The bot has run 5094 times so far.
 - Your pretend money is **$253.83**. You started with $1.00, so that is +25283.04%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
 - 107 trades finished so far: **17 won, 90 lost**. Profit or loss locked in: $252.87.
-- This run found **22 new coins** and made 18 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 6 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (2); too few buyers (1).
+- This run found **36 new coins** and made 18 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 6 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2); quality score too low (1).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-23 04:40 UTC. The bot has run 5094 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0325. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0155 (-149.25% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.26%
+- Expectancy (average result per trade): -$0.0155 (-149.27% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.28%
 - Per-trade Sharpe-like ratio: -2.61
 - Biggest fall in value from finished trades: 161.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-23 04:40 UTC. The bot has run 5094 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3417, win rate 0%
+  - baseline: 22 trades, net -$0.3418, win rate 0%
   - no-chase-v1: 82 trades, net -$1.27, win rate 1%
 
 ## Finished trades (newest first)
@@ -92,34 +92,34 @@ Last run: 2026-12-23 04:40 UTC. The bot has run 5094 times so far.
 - MIRAI: price +8.60% since the buy, spent $0.0112, paper profit or loss -$0.0112, quality score 33.85/100 (selling is being retried) - J6bBC4mNsv6sXcjT7bAebAAEUHW7mDQsV3HMNSKubpRb
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- STONK: quality score 95.89/100. Why not bought yet: price already rose a lot in the last hour (+74.27%), so it is probably too late - 4U59PaWmGFuc5zRsdibgcVPNVzcEmMThdrPxJsMfowLK
-- USFF: quality score 92.44/100. Why not bought yet: price is already 58% above its lowest recent level, so the bot does not chase it - 8FVEkiKVWLVFVqMfPgKgrqKmKGjcq5poEhuQqTvMhbT5
-- Clint: quality score 90.25/100. Why not bought yet: price is spiking (+12.82% in 5 minutes), and the bot does not chase sudden jumps - HwdaMgVDRCY1GntLkQ83CDkQGVWnwroyhzAPA3pozso
-- KIMCHI: quality score 89.76/100. Why not bought yet: price already rose a lot in the last hour (+79.59%), so it is probably too late - HTcVdd3gGtod6VL8fU3syguqnWzDGKyNHpsvug7WKrSE
-- SOLG: quality score 77.79/100. Why not bought yet: quality score 77.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 47VszXvdUVjyfTK7V1mYsYR9jXfBaipvJoiTQhFUqRrv
-- Grinch: quality score 67.48/100. Why not bought yet: quality score 67.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 4UDph4PTnABtmkg5fKF7zAZLMm7a1BDhN2hcfogKMT7z
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- STONK: quality score 95.9/100. Why not bought yet: price already rose a lot in the last hour (+74.02%), so it is probably too late - 4U59PaWmGFuc5zRsdibgcVPNVzcEmMThdrPxJsMfowLK
+- USFF: quality score 93.4/100. Why not bought yet: price already rose a lot in the last hour (+71.29%), so it is probably too late - 8FVEkiKVWLVFVqMfPgKgrqKmKGjcq5poEhuQqTvMhbT5
+- 🐸圣诞蛙: quality score 90.8/100. Why not bought yet: price is spiking (+24.38% in 5 minutes), and the bot does not chase sudden jumps - 3s5WmHGyXHb9x5JvaEfo3iPTsFgtcd2N1bWykBR7ntrF
+- KIMCHI: quality score 90.25/100. Why not bought yet: price is already 120% above its lowest recent level, so the bot does not chase it - HTcVdd3gGtod6VL8fU3syguqnWzDGKyNHpsvug7WKrSE
+- Clint: quality score 90.25/100. Why not bought yet: price is spiking (+23.45% in 5 minutes), and the bot does not chase sudden jumps - HwdaMgVDRCY1GntLkQ83CDkQGVWnwroyhzAPA3pozso
+- SOLG: quality score 79.12/100. Why not bought yet: quality score 79.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 47VszXvdUVjyfTK7V1mYsYR9jXfBaipvJoiTQhFUqRrv
 
-## What happened this run (run number 5094)
-- New coins found: 22
+## What happened this run (run number 5095)
+- New coins found: 36
 - COULD NOT SELL (practice) USFF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) smuggle: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Grinch: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) MIRAI: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING STONK: price already rose a lot in the last hour (+74.27%), so it is probably too late; price is already 183% above its lowest recent level, so the bot does not chase it
-- WATCHING Grinch: quality score 67.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+1455665.70%), so it is probably too late; price is already 2075409% above its lowest recent level, so the bot does not 
-- WATCHING KIMCHI: price already rose a lot in the last hour (+79.59%), so it is probably too late; price is already 111% above its lowest recent level, so the bot does not chase it
-- WATCHING Clint: price is spiking (+12.82% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+378.71%), so it is probably too late; price is already 382% above its lowest recent level, so the bot does not chase it
-- WATCHING SOLG: quality score 77.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+14.82% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+307.04%), so it is probably too late;
-- WATCHING USFF: price is already 58% above its lowest recent level, so the bot does not chase it
+- WATCHING STONK: price already rose a lot in the last hour (+74.02%), so it is probably too late; price is already 165% above its lowest recent level, so the bot does not chase it
+- WATCHING KIMCHI: price is already 120% above its lowest recent level, so the bot does not chase it
+- WATCHING Clint: price is spiking (+23.45% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+496.82%), so it is probably too late; price is already 485% above its lowest recent level, so the bot does not chase it
+- WATCHING SOLG: quality score 79.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+18.04% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+380.70%), so it is probably too late;
+- WATCHING USFF: price already rose a lot in the last hour (+71.29%), so it is probably too late; price is already 72% above its lowest recent level, so the bot does not chase it
+- WATCHING 🐸圣诞蛙: price is spiking (+24.38% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+96.80%), so it is probably too late; price is already 95% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW YELPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW 猫神: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW Grinch: quality score 63.99/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW AVCDLND: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $MIBMO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DREAM: too little trading in the last hour (volume): $129.62, the bot needs at least $2,000
-- SKIPPED FOR NOW $LA BEAST: too little money in the pool (liquidity): $4,728, the bot needs at least $8,000
+- SKIPPED FOR NOW $LA BEAST: too little money in the pool (liquidity): $4,721, the bot needs at least $8,000
 - SKIPPED FOR NOW NBC: too few different buyers in the last hour: 14, the bot needs at least 20
-- SKIPPED FOR NOW BPCATE: too little money in the pool (liquidity): $4,283, the bot needs at least $8,000
+- SKIPPED FOR NOW firefox: too little money in the pool (liquidity): $6,416, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
