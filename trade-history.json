@@ -5417,6 +5417,18 @@
    "slippageCostUsd": 0.0001435395,
    "partialFill": false,
    "closed": false
+  },
+  {
+   "id": "c5068-sell-12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
+   "time": 1797993315513,
+   "side": "sell",
+   "status": "failed",
+   "mint": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
+   "symbol": "ROBO",
+   "reason": "trailing stop: the price fell 26.1% from its highest point since the buy",
+   "failure": "transaction failed (simulated)",
+   "networkFeeUsd": 0.0002916262,
+   "realisedPnlUsd": -0.0002916262
   }
  ]
 }
