@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 17:10 UTC. The bot has run 5246 times so far.
+Last run: 2026-12-23 17:15 UTC. The bot has run 5247 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-23 17:10 UTC. The bot has run 5246 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 114 trades finished so far: **17 won, 97 lost**. Profit or loss locked in: $252.80.
-- This run found **33 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (5); money drained out of the pool (liquidity) (2); quality score too low (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **26 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (6); quality score too low (2); money drained out of the pool (liquidity) (1).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -43,9 +43,9 @@ Last run: 2026-12-23 17:10 UTC. The bot has run 5246 times so far.
 - The same trades before the extra fees a real wallet would pay: -$0.6342. Those extra fees alone cost $1.10, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: $0.0325. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0156 (-148.99% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.32%
+- Average winning trade: $0.0325. Average losing trade: -$0.0160
+- Expectancy (average result per trade): -$0.0156 (-148.96% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.29%
 - Per-trade Sharpe-like ratio: -2.68
 - Biggest fall in value from finished trades: 173.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-23 17:10 UTC. The bot has run 5246 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3416, win rate 0%
+  - baseline: 22 trades, net -$0.3415, win rate 0%
   - no-chase-v1: 89 trades, net -$1.39, win rate 1%
 
 ## Finished trades (newest first)
@@ -86,33 +86,29 @@ Last run: 2026-12-23 17:10 UTC. The bot has run 5246 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- 20267: price -7.10% since the buy, spent $0.0057, paper profit or loss -$0.0057, quality score 29.86/100 (selling is being retried) - FegJqiAeKHzf1BfpA9DCNhoXv15MSWh3H9HFQNMUNdc
+- 20267: price -7.10% since the buy, spent $0.0057, paper profit or loss -$0.0057, quality score 29.85/100 (selling is being retried) - FegJqiAeKHzf1BfpA9DCNhoXv15MSWh3H9HFQNMUNdc
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- CHIPS: quality score 91.82/100. Why not bought yet: price is falling right now (-7.28% in the last 5 minutes) - 6FZQmWpojMgGoapJbGZKA8EzKgFQk5Xi2eZCPouov8Tp
-- USOV: quality score 83.37/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
-- CHROME: quality score 74.85/100. Why not bought yet: quality score 74.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2VWwiaidJN8zQPthMqVi9qaGsXUC2bFLdh73it3WxMwc
-- GAY: quality score 73.9/100. Why not bought yet: quality score 73.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FnKQrirrABqF42ksks7sCrxAjacKanzqCUvyXd1zURzE
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- CHIPS: quality score 93.59/100. Why not bought yet: price already rose a lot in the last hour (+167.73%), so it is probably too late - 6FZQmWpojMgGoapJbGZKA8EzKgFQk5Xi2eZCPouov8Tp
+- USOV: quality score 83.61/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- GAY: quality score 74.34/100. Why not bought yet: quality score 74.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FnKQrirrABqF42ksks7sCrxAjacKanzqCUvyXd1zURzE
 
-## What happened this run (run number 5246)
-- New coins found: 33
+## What happened this run (run number 5247)
+- New coins found: 26
 - COULD NOT SELL (practice) 20267: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING CHIPS: price is falling right now (-7.28% in the last 5 minutes); price already rose a lot in the last hour (+239.79%), so it is probably too late; price is already 460% above its lowest recent level, so the bot does not chase it
-- WATCHING GAY: quality score 73.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING CHROME: quality score 74.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+49.13
+- WATCHING CHIPS: price already rose a lot in the last hour (+167.73%), so it is probably too late; price is already 452% above its lowest recent level, so the bot does not chase it
+- WATCHING GAY: quality score 74.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING USOV: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW DOOMSCROLL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW USFF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SELFDEAL: quality score 44.88/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW USQR: too little trading in the last hour (volume): $175.14, the bot needs at least $2,000
+- SKIPPED FOR NOW SELFDEAL: quality score 43.8/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW USQR: too little trading in the last hour (volume): $133.54, the bot needs at least $2,000
 - SKIPPED FOR NOW BRAVEUNI: too little trading in the last hour (volume): $668.91, the bot needs at least $2,000
 - SKIPPED FOR NOW PXPCHPC: too little trading in the last hour (volume): $183.02, the bot needs at least $2,000
-- REJECTED FOR GOOD USQR: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD ZECC: money in the pool (liquidity) is down 98% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW CASH: quality score 50.34/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW WINDEX: too little trading in the last hour (volume): $949.13, the bot needs at least $2,000
+- REJECTED FOR GOOD CHROME: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
