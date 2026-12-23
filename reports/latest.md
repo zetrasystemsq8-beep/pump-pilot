@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 19:00 UTC. The bot has run 5268 times so far.
+Last run: 2026-12-23 19:05 UTC. The bot has run 5269 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-23 19:00 UTC. The bot has run 5268 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is **not holding any coins** right now.
 - 115 trades finished so far: **17 won, 98 lost**. Profit or loss locked in: $252.79.
-- This run found **30 new coins** and made 13 decisions: 0 bought, 0 sold, 6 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
+- This run found **26 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (3); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,9 +44,9 @@ Last run: 2026-12-23 19:00 UTC. The bot has run 5268 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0157 (-150.20% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.45%
-- Per-trade Sharpe-like ratio: -2.71
+- Expectancy (average result per trade): -$0.0158 (-150.25% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.50%
+- Per-trade Sharpe-like ratio: -2.72
 - Biggest fall in value from finished trades: 176.4%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (112 of the 100 needed)
@@ -57,7 +57,7 @@ Last run: 2026-12-23 19:00 UTC. The bot has run 5268 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3452, win rate 0%
+  - baseline: 22 trades, net -$0.3453, win rate 0%
   - no-chase-v1: 90 trades, net -$1.42, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,29 +89,26 @@ Last run: 2026-12-23 19:00 UTC. The bot has run 5268 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- humanso: quality score 84.54/100. Why not bought yet: price is falling right now (-13.22% in the last 5 minutes) - 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump
-- humanso: quality score 83.68/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - H6te4X58rkyBV66AsJdL2nsohN6MA2JQv7az9hJezCde
-- USOV: quality score 82.73/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
-- FROGBOY: quality score 74.01/100. Why not bought yet: quality score 74.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - A8LVVfJiDCYikeWRdHnLXnmbyjBk8VLbZxYGnTvXLhgd
-- ELAPI: quality score 70.07/100. Why not bought yet: quality score 70.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 2ZajweXwyPpK7xcARuDiFB6Qy6HNjfm9XrqtGFvPpump
-- KEKIUS: quality score 68.11/100. Why not bought yet: quality score 68.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FJ2duvPLbgmPqbUUAXBfhEz6P6EHq8iQSbXNTKBaGbFP
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- humanso: quality score 86.71/100. Why not bought yet: price is spiking (+10.80% in 5 minutes), and the bot does not chase sudden jumps - 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump
+- humanso: quality score 83.94/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - H6te4X58rkyBV66AsJdL2nsohN6MA2JQv7az9hJezCde
+- USOV: quality score 82.63/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- KEKIUS: quality score 68.35/100. Why not bought yet: quality score 68.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FJ2duvPLbgmPqbUUAXBfhEz6P6EHq8iQSbXNTKBaGbFP
 
-## What happened this run (run number 5268)
-- New coins found: 30
-- WATCHING humanso: price is falling right now (-13.22% in the last 5 minutes); price has been weak over the last hour (-36.35%); price is already 297% above its lowest recent level, so the bot does not chase it
-- WATCHING KEKIUS: quality score 68.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.89
-- WATCHING humanso: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+93.72%), so it is probably too late; price is already 86% above its lowest r
-- WATCHING FROGBOY: quality score 74.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.78
-- WATCHING ELAPI: quality score 70.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+10.78% in 5 minutes), and the bot does not chase sudden jumps; price is already 65% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 5269)
+- New coins found: 26
+- WATCHING humanso: price is spiking (+10.80% in 5 minutes), and the bot does not chase sudden jumps; price is already 324% above its lowest recent level, so the bot does not chase it
+- WATCHING KEKIUS: quality score 68.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING humanso: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+99.99%), so it is probably too late; price is already 95% above its lowest r
 - WATCHING USOV: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW WINDEX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $PP: too little money in the pool (liquidity): $6,095, the bot needs at least $8,000
-- SKIPPED FOR NOW USFF: too few different buyers in the last hour: 10, the bot needs at least 20
-- SKIPPED FOR NOW DOOMSDAY: too little money in the pool (liquidity): $5,292, the bot needs at least $8,000
+- SKIPPED FOR NOW USFF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW nobilian: too little money in the pool (liquidity): $6,933, the bot needs at least $8,000
 - SKIPPED FOR NOW privacy: too little money in the pool (liquidity): $6,902, the bot needs at least $8,000
-- REJECTED FOR GOOD AGI: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW DOOB: too little trading in the last hour (volume): $447.92, the bot needs at least $2,000
+- REJECTED FOR GOOD FROGBOY: 10 wallets hold 88.1% of all coins (limit 45%); one wallet holds 86.8% of all coins (limit 15%)
+- REJECTED FOR GOOD ELAPI: money in the pool (liquidity) is down 49% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
