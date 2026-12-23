@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 13:05 UTC. The bot has run 5196 times so far.
+Last run: 2026-12-23 13:10 UTC. The bot has run 5197 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-23 13:05 UTC. The bot has run 5196 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 112 trades finished so far: **17 won, 95 lost**. Profit or loss locked in: $252.82.
-- This run found **36 new coins** and made 14 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 6 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (4); money drained out of the pool (liquidity) (1).
+- This run found **31 new coins** and made 16 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 6 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (5); money drained out of the pool (liquidity) (1); quality score too low (1).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -86,35 +86,37 @@ Last run: 2026-12-23 13:05 UTC. The bot has run 5196 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- FOOD: price +92.30% since the buy, spent $0.0116, paper profit or loss -$0.0116, quality score 25.51/100 (selling is being retried) - 96kLjNye1NTNhaoyFr6kReb59nz7a5FkNsdpjQFeNwq
+- FOOD: price +92.30% since the buy, spent $0.0116, paper profit or loss -$0.0116, quality score 25.5/100 (selling is being retried) - 96kLjNye1NTNhaoyFr6kReb59nz7a5FkNsdpjQFeNwq
 - SOLC: price +17.74% since the buy, spent $0.0116, paper profit or loss -$0.0116, quality score 30.1/100 (selling is being retried) - 9AvD3aRqDBWqDjacjwQrUW8SdZeCkYcKyJP5oskr9JA
 - 20267: price +58.92% since the buy, spent $0.0057, paper profit or loss -$0.0057, quality score 30.1/100 (selling is being retried) - FegJqiAeKHzf1BfpA9DCNhoXv15MSWh3H9HFQNMUNdc
 
 ## Watch list
 6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- mihao: quality score 91.28/100. Why not bought yet: price already rose a lot in the last hour (+166.18%), so it is probably too late - 2yx4kWdysr1Ky1vywxQoSCw9jw752KuSHCrLwPcndE1n
-- Life: quality score 90.4/100. Why not bought yet: price already rose a lot in the last hour (+64.96%), so it is probably too late - 7PAvCmGNoVjZY7e2tuXKckbMQGobGXUq5AFZZGnRr4Wp
-- Grinch: quality score 87.97/100. Why not bought yet: entry candidate - AUcGMZbxe5HgktWVAaVMpXiPWFYFWtLXTUzH84ttyDtN
-- JEANPHIL: quality score 87.64/100. Why not bought yet: price already rose a lot in the last hour (+76.45%), so it is probably too late - DmKvXeNU99C2knRyHGWckRJJj5yYs7jFNQ3i9fWTEnTz
-- BQC: quality score 73.22/100. Why not bought yet: quality score 73.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - J2abPL1mq1R4qizu8K5DMzoNBvHGiM4vUwjzLc5upCw6
-- SHARI: quality score 71.54/100. Why not bought yet: quality score 71.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - BSZ6fAFFYHr7eir7EXewcHQ93KkignQogiVC2mPtPgtb
+- mihao: quality score 92.65/100. Why not bought yet: the information on who owns the coin is too old - 2yx4kWdysr1Ky1vywxQoSCw9jw752KuSHCrLwPcndE1n
+- Life: quality score 91.7/100. Why not bought yet: price is spiking (+27.46% in 5 minutes), and the bot does not chase sudden jumps - 7PAvCmGNoVjZY7e2tuXKckbMQGobGXUq5AFZZGnRr4Wp
+- Grinch: quality score 88.14/100. Why not bought yet: entry candidate - AUcGMZbxe5HgktWVAaVMpXiPWFYFWtLXTUzH84ttyDtN
+- JEANPHIL: quality score 88.13/100. Why not bought yet: price is falling right now (-8.35% in the last 5 minutes) - DmKvXeNU99C2knRyHGWckRJJj5yYs7jFNQ3i9fWTEnTz
+- Shari: quality score 77.01/100. Why not bought yet: quality score 77.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 9R4mc8C3V7zf6LPJ8GDoxYmWySv2J1viSv3DeQFftsVj
+- BQC: quality score 73.24/100. Why not bought yet: quality score 73.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - J2abPL1mq1R4qizu8K5DMzoNBvHGiM4vUwjzLc5upCw6
 
-## What happened this run (run number 5196)
-- New coins found: 36
+## What happened this run (run number 5197)
+- New coins found: 31
 - COULD NOT SELL (practice) FOOD: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) SOLC: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) 20267: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING mihao: price already rose a lot in the last hour (+166.18%), so it is probably too late; price is already 150% above its lowest recent level, so the bot does not chase it
-- WATCHING BQC: quality score 73.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+220.71%), so it is probably too late; price is already 208% above its lowest recent level, so the bot does not chase it
-- WATCHING Life: price already rose a lot in the last hour (+64.96%), so it is probably too late; price is already 46% above its lowest recent level, so the bot does not chase it
-- WATCHING SHARI: quality score 71.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+186.56%), so it is probably too late; price is already 173% above its lowest recent level, so the bot does not chase it
-- WATCHING JEANPHIL: price already rose a lot in the last hour (+76.45%), so it is probably too late; price is already 74% above its lowest recent level, so the bot does not chase it
+- WATCHING mihao: the information on who owns the coin is too old; price already rose a lot in the last hour (+155.01%), so it is probably too late; price is already 170% above its lowest recent level, so the bot does not chase it
+- WATCHING BQC: quality score 73.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+220.71%), so it is probably too late; price is already 208% above its lowest recent level, so the bot does not chase it
+- WATCHING Life: price is spiking (+27.46% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+110.18%), so it is probably too late; price jumped since the last check; price is already 85% above its lowest recent level, so the bo
+- WATCHING JEANPHIL: price is falling right now (-8.35% in the last 5 minutes); price is already 54% above its lowest recent level, so the bot does not chase it
+- WATCHING Shari: quality score 77.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is falling right now (-6.14% in the last 5 minutes); price already rose a lot in the last hour (+125.49%), so it is probably too late; price is already 58% a
 - WATCHING Grinch: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW Brnhxm: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SNOWY: too little trading in the last hour (volume): $944.65, the bot needs at least $2,000
 - SKIPPED FOR NOW MIBU: too little trading in the last hour (volume): $360.52, the bot needs at least $2,000
 - SKIPPED FOR NOW BLNKCCKT: too little trading in the last hour (volume): $93.31, the bot needs at least $2,000
-- REJECTED FOR GOOD TRUMPCOIN: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW DOGE.GAY: quality score 64.95/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MSTRYR: too little trading in the last hour (volume): $576.50, the bot needs at least $2,000
+- REJECTED FOR GOOD SHARI: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
