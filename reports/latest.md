@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 17:40 UTC. The bot has run 5252 times so far.
+Last run: 2026-12-23 17:45 UTC. The bot has run 5253 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-23 17:40 UTC. The bot has run 5252 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is **not holding any coins** right now.
 - 115 trades finished so far: **17 won, 98 lost**. Profit or loss locked in: $252.79.
-- This run found **31 new coins** and made 12 decisions: 0 bought, 0 sold, 4 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (1); money drained out of the pool (liquidity) (1).
+- This run found **27 new coins** and made 10 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (5); quality score too low (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -89,26 +89,24 @@ Last run: 2026-12-23 17:40 UTC. The bot has run 5252 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- USOV: quality score 83.56/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
-- humanso: quality score 77.39/100. Why not bought yet: quality score 77.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump
-- GAY: quality score 75.69/100. Why not bought yet: quality score 75.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FnKQrirrABqF42ksks7sCrxAjacKanzqCUvyXd1zURzE
-- humanso: quality score 75.29/100. Why not bought yet: quality score 75.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5YCQjUJPJytm3ekqeRRbBecWidTsJ3YX6dUb2MBqMZQi
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- GAY: quality score 92.25/100. Why not bought yet: price is spiking (+16.26% in 5 minutes), and the bot does not chase sudden jumps - FnKQrirrABqF42ksks7sCrxAjacKanzqCUvyXd1zURzE
+- USOV: quality score 83.37/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- humanso: quality score 79.04/100. Why not bought yet: quality score 79.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump
+- humanso: quality score 77.22/100. Why not bought yet: quality score 77.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5YCQjUJPJytm3ekqeRRbBecWidTsJ3YX6dUb2MBqMZQi
 
-## What happened this run (run number 5252)
-- New coins found: 31
-- WRITTEN OFF 20267: money in the pool (liquidity) fell 100%, so the bot is getting out. It could not be sold, so it now counts as a total loss
-- WATCHING GAY: quality score 75.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING humanso: quality score 77.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is falling right now (-31.35% in the last 5 minutes); price already rose a lot in the last hour (+562.66%), so it is probably too late; price is already 257%
-- WATCHING humanso: quality score 75.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.07
+## What happened this run (run number 5253)
+- New coins found: 27
+- WATCHING GAY: price is spiking (+16.26% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+69.77%), so it is probably too late; price is already 114% above its lowest recent level, so the bot does not chase it
+- WATCHING humanso: quality score 79.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+632.55%), so it is probably too late; price is already 295% above its lowest recent level, so the bot does not chase it
+- WATCHING humanso: quality score 77.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.17
 - WATCHING USOV: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW DOOMSCROLL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW USFF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW USQR: too little trading in the last hour (volume): $33.73, the bot needs at least $2,000
 - SKIPPED FOR NOW BRAVEUNI: too little trading in the last hour (volume): $26.06, the bot needs at least $2,000
 - SKIPPED FOR NOW WINDEX: too little trading in the last hour (volume): $949.13, the bot needs at least $2,000
-- SKIPPED FOR NOW GOD IS GOOD: quality score 59.51/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD humanso: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW GOD IS GOOD: quality score 59.45/100 is below the 65 needed to be watched
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
