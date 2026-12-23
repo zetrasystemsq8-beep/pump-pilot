@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-23 18:05 UTC. The bot has run 5257 times so far.
+Last run: 2026-12-23 18:10 UTC. The bot has run 5258 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-23 18:05 UTC. The bot has run 5257 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is **not holding any coins** right now.
 - 115 trades finished so far: **17 won, 98 lost**. Profit or loss locked in: $252.79.
-- This run found **21 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (4); quality score too low (3); too little money in the pool (liquidity) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **26 new coins** and made 14 decisions: 0 bought, 0 sold, 5 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (1).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,10 +44,10 @@ Last run: 2026-12-23 18:05 UTC. The bot has run 5257 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0157 (-149.48% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.72%
+- Expectancy (average result per trade): -$0.0157 (-149.54% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.78%
 - Per-trade Sharpe-like ratio: -2.70
-- Biggest fall in value from finished trades: 175.5%
+- Biggest fall in value from finished trades: 175.6%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (112 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-23 18:05 UTC. The bot has run 5257 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3432, win rate 0%
+  - baseline: 22 trades, net -$0.3434, win rate 0%
   - no-chase-v1: 90 trades, net -$1.41, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,28 +89,29 @@ Last run: 2026-12-23 18:05 UTC. The bot has run 5257 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- USOV: quality score 83.35/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
-- humanso: quality score 80.89/100. Why not bought yet: price is falling right now (-25.59% in the last 5 minutes) - 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump
-- humanso: quality score 76.44/100. Why not bought yet: quality score 76.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5YCQjUJPJytm3ekqeRRbBecWidTsJ3YX6dUb2MBqMZQi
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- humanso: quality score 92.7/100. Why not bought yet: price is spiking (+18.61% in 5 minutes), and the bot does not chase sudden jumps - 5YCQjUJPJytm3ekqeRRbBecWidTsJ3YX6dUb2MBqMZQi
+- USOV: quality score 83.17/100. Why not bought yet: entry candidate - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- humanso: quality score 79.46/100. Why not bought yet: quality score 79.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump
+- humanso: quality score 74.36/100. Why not bought yet: quality score 74.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GJSgqnNPFYBSR8cMspxsoee8XFAxzTJkfDSj8kzQq5o9
+- CYBERRAZER: quality score 65.6/100. Why not bought yet: quality score 65.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 43vHnS5RqL43gfxHfUYhmuwoxhreVabtkmJztw8Jpump
 
-## What happened this run (run number 5257)
-- New coins found: 21
-- WATCHING humanso: price is falling right now (-25.59% in the last 5 minutes); price already rose a lot in the last hour (+737.92%), so it is probably too late; price is already 355% above its lowest recent level, so the bot does not chase it
-- WATCHING humanso: quality score 76.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+## What happened this run (run number 5258)
+- New coins found: 26
+- WATCHING humanso: quality score 79.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is falling right now (-13.91% in the last 5 minutes); price already rose a lot in the last hour (+657.25%), so it is probably too late; price is already 314%
+- WATCHING humanso: price is spiking (+18.61% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+78.87%), so it is probably too late; price is already 70% above its lowest recent level, so the bot does not chase it
+- WATCHING humanso: quality score 74.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+66.83
+- WATCHING CYBERRAZER: quality score 65.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 54% abov
 - WATCHING USOV: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW DOOMSCROLL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW USQR: too little trading in the last hour (volume): $43.96, the bot needs at least $2,000
 - SKIPPED FOR NOW BRAVEUNI: too little trading in the last hour (volume): $69.78, the bot needs at least $2,000
-- SKIPPED FOR NOW WINDEX: too little trading in the last hour (volume): $492.55, the bot needs at least $2,000
-- SKIPPED FOR NOW GOD IS GOOD: quality score 53.03/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW $PP: too little money in the pool (liquidity): $6,048, the bot needs at least $8,000
-- SKIPPED FOR NOW humanso: quality score 63.65/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ENTIRE: quality score 62.95/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD ZERA: money in the pool (liquidity) is down 100% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW WINDEX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW $PP: too little money in the pool (liquidity): $6,033, the bot needs at least $8,000
+- SKIPPED FOR NOW ENTIRE: quality score 63.61/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SPASTA: too little money in the pool (liquidity): $4,405, the bot needs at least $8,000
+- SKIPPED FOR NOW PULMOO: too little money in the pool (liquidity): $4,870, the bot needs at least $8,000
+- REJECTED FOR GOOD GOD IS GOOD: money in the pool (liquidity) is down 93% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
