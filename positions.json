@@ -23,9 +23,9 @@
    "lastLiquidityUsd": 0.0058,
    "peakPriceUsd": 4.889878231916198e-7,
    "lastScore": 26.35,
-   "lastSeenAt": 1797996623236,
+   "lastSeenAt": 1797996920711,
    "missedCycles": 0,
-   "lowScoreCycles": 6,
+   "lowScoreCycles": 7,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
@@ -211,6 +211,13 @@
      "priceUsd": 4.889878231916198e-7,
      "liquidityUsd": 0.0058,
      "score": 26.35
+    },
+    {
+     "time": 1797996921587,
+     "poolAddress": "HwtMDofosKrQ5aCTWapPBcVuUUtrYLFqLYibWJTxAxLC",
+     "priceUsd": 4.889878231916198e-7,
+     "liquidityUsd": 0.0058,
+     "score": 26.35
     }
    ],
    "suspectCycles": 0,
@@ -238,8 +245,8 @@
    "lastPriceUsd": 0.00011381459931747207,
    "lastLiquidityUsd": 0.001767467465,
    "peakPriceUsd": 0.00011381459931747207,
-   "lastScore": 53.25,
-   "lastSeenAt": 1797996623236,
+   "lastScore": 42.3,
+   "lastSeenAt": 1797996920711,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -251,8 +258,8 @@
    },
    "strategy": "no-chase-v1",
    "security": {
-    "source": "goplus",
-    "fetchedAt": 1797994824175,
+    "source": "goplus+geckoterminal-info",
+    "fetchedAt": 1797996925291,
     "top10Pct": 6.651347777247999,
     "holderGap": null,
     "largestHolderPct": 1.4042253521125,
@@ -392,9 +399,16 @@
      "priceUsd": 0.00011381459931747207,
      "liquidityUsd": 0.001767467465,
      "score": 53.25
+    },
+    {
+     "time": 1797996921587,
+     "poolAddress": "HGtpH9HdRbQQGEKA4rMKXFthypeEekwWsgyYzzNVjaJT",
+     "priceUsd": 0.00011381459931747207,
+     "liquidityUsd": 0.001767467465,
+     "score": 42.3
     }
    ],
-   "suspectCycles": 4,
+   "suspectCycles": 5,
    "unsellableSince": 1797995735811
   },
   {
@@ -416,11 +430,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.000043226391646376967,
-   "lastLiquidityUsd": 76833.9547,
-   "peakPriceUsd": 0.000043226391646376967,
+   "lastPriceUsd": 0.00004409624846510252,
+   "lastLiquidityUsd": 78312.5245,
+   "peakPriceUsd": 0.00004409624846510252,
    "lastScore": 90.25,
-   "lastSeenAt": 1797996623236,
+   "lastSeenAt": 1797996920711,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -429,8 +443,8 @@
    "pendingExit": null,
    "strategy": "no-chase-v1",
    "security": {
-    "source": "goplus",
-    "fetchedAt": 1797995118317,
+    "source": "goplus+geckoterminal-info",
+    "fetchedAt": 1797996925341,
     "top10Pct": 9.0965631338513,
     "holderGap": null,
     "largestHolderPct": 1.9335992233008001,
@@ -514,6 +528,13 @@
      "priceUsd": 0.000043226391646376967,
      "liquidityUsd": 76833.9547,
      "score": 90.25
+    },
+    {
+     "time": 1797996921587,
+     "poolAddress": "8oY55Qq8t7h7CZtPaBZ4bGMogzZi1ryMpTqoEw1nWu4n",
+     "priceUsd": 0.00004409624846510252,
+     "liquidityUsd": 78312.5245,
+     "score": 90.25
     }
    ],
    "suspectCycles": 0
@@ -538,16 +559,19 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 0.000022876426293250702,
-   "lastLiquidityUsd": 38381.8191,
+   "lastLiquidityUsd": 0.001011027447,
    "peakPriceUsd": 0.000022876426293250702,
-   "lastScore": 92.66,
-   "lastSeenAt": 1797996623236,
+   "lastScore": 63.15,
+   "lastSeenAt": 1797996920711,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "liquidity",
+    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus+geckoterminal-info",
@@ -600,9 +624,17 @@
      "priceUsd": 0.000022876426293250702,
      "liquidityUsd": 38381.8191,
      "score": 92.66
+    },
+    {
+     "time": 1797996921587,
+     "poolAddress": "63JSbnpaGaPodYzWjPXyFDcbQPTB9vx75Ef7hsDpc4Br",
+     "priceUsd": 0.000022876426293250702,
+     "liquidityUsd": 0.001011027447,
+     "score": 63.15
     }
    ],
-   "suspectCycles": 0
+   "suspectCycles": 1,
+   "unsellableSince": 1797996920711
   }
  ],
  "closed": [
