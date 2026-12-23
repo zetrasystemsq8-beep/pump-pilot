@@ -19,11 +19,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.000365520973948755,
-   "lastLiquidityUsd": 63311.1442,
+   "lastPriceUsd": 0.0003543906746107804,
+   "lastLiquidityUsd": 62685.9712,
    "peakPriceUsd": 0.0004552373967103431,
-   "lastScore": 98.63,
-   "lastSeenAt": 1797992418005,
+   "lastScore": 94.87,
+   "lastSeenAt": 1797992720770,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -48,13 +48,6 @@
     "similarHolderCluster": 3
    },
    "history": [
-    {
-     "time": 1797985515269,
-     "poolAddress": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
-     "priceUsd": 0.00031783395897103155,
-     "liquidityUsd": 76842.0432,
-     "score": 94.51
-    },
     {
      "time": 1797985820083,
      "poolAddress": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
@@ -215,6 +208,13 @@
      "priceUsd": 0.000365520973948755,
      "liquidityUsd": 63311.1442,
      "score": 98.63
+    },
+    {
+     "time": 1797992721434,
+     "poolAddress": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
+     "priceUsd": 0.0003543906746107804,
+     "liquidityUsd": 62685.9712,
+     "score": 94.87
     }
    ],
    "suspectCycles": 0
@@ -239,10 +239,10 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 4.889878231916198e-7,
-   "lastLiquidityUsd": 0.0059,
+   "lastLiquidityUsd": 0.0058,
    "peakPriceUsd": 4.889878231916198e-7,
    "lastScore": 56.63,
-   "lastSeenAt": 1797992418005,
+   "lastSeenAt": 1797992720770,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -325,10 +325,95 @@
      "priceUsd": 4.889878231916198e-7,
      "liquidityUsd": 0.0059,
      "score": 56.63
+    },
+    {
+     "time": 1797992721434,
+     "poolAddress": "HwtMDofosKrQ5aCTWapPBcVuUUtrYLFqLYibWJTxAxLC",
+     "priceUsd": 4.889878231916198e-7,
+     "liquidityUsd": 0.0058,
+     "score": 56.63
     }
    ],
    "suspectCycles": 0,
    "unsellableSince": 1797991526407
+  },
+  {
+   "id": "c5066-buy-5FLxBh55Kv1Av7vSuFmeegHYHonz3aq3arPXr9sZJyaz",
+   "mint": "5FLxBh55Kv1Av7vSuFmeegHYHonz3aq3arPXr9sZJyaz",
+   "symbol": "smuggle",
+   "name": "smuggling",
+   "poolAddress": "HGtpH9HdRbQQGEKA4rMKXFthypeEekwWsgyYzzNVjaJT",
+   "dex": "pumpswap",
+   "openedAt": 1797992720770,
+   "entryPriceUsd": 0.00005834356658003622,
+   "entryFillPriceUsd": 0.000060054315808375386,
+   "entryLiquidityUsd": 99000.7896,
+   "entryScore": 96.25,
+   "initialQuantity": 202.50001746425664,
+   "quantity": 202.50001746425664,
+   "initialCostUsd": 0.0126053056,
+   "costBasisUsd": 0.0126053056,
+   "rentUsd": 0,
+   "realisedPnlUsd": 0,
+   "failedFeesUsd": 0,
+   "lastPriceUsd": 0.00005834356658003622,
+   "lastLiquidityUsd": 99000.7896,
+   "peakPriceUsd": 0.00005834356658003622,
+   "lastScore": 96.25,
+   "lastSeenAt": 1797992720770,
+   "missedCycles": 0,
+   "lowScoreCycles": 0,
+   "unknownLiquidityCycles": 0,
+   "takeProfitDone": 0,
+   "momentumTrimmed": false,
+   "pendingExit": null,
+   "strategy": "no-chase-v1",
+   "security": {
+    "source": "goplus",
+    "fetchedAt": 1797992721706,
+    "top10Pct": 6.651347777247999,
+    "holderGap": null,
+    "largestHolderPct": 1.4042253521125,
+    "creatorPct": 0.0000804228987,
+    "creator": "DPf5ebsV61D5Fy4VGtnxhidS5avBKPnepZTmhnXgnM7D",
+    "holderCount": 1,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "rugged": null,
+    "insidersDetected": null,
+    "risks": [],
+    "similarHolderCluster": 2
+   },
+   "history": [
+    {
+     "time": 1797991818347,
+     "poolAddress": "HGtpH9HdRbQQGEKA4rMKXFthypeEekwWsgyYzzNVjaJT",
+     "priceUsd": 0.000047357256207961016,
+     "liquidityUsd": 87909.0692213913,
+     "score": null
+    },
+    {
+     "time": 1797992122458,
+     "poolAddress": "HGtpH9HdRbQQGEKA4rMKXFthypeEekwWsgyYzzNVjaJT",
+     "priceUsd": 0.00005082273834504084,
+     "liquidityUsd": 91460.7713,
+     "score": null
+    },
+    {
+     "time": 1797992418810,
+     "poolAddress": "HGtpH9HdRbQQGEKA4rMKXFthypeEekwWsgyYzzNVjaJT",
+     "priceUsd": 0.00005413985261517819,
+     "liquidityUsd": 94915.4393,
+     "score": null
+    },
+    {
+     "time": 1797992721434,
+     "poolAddress": "HGtpH9HdRbQQGEKA4rMKXFthypeEekwWsgyYzzNVjaJT",
+     "priceUsd": 0.00005834356658003622,
+     "liquidityUsd": 99000.7896,
+     "score": 96.25
+    }
+   ]
   }
  ],
  "closed": [
