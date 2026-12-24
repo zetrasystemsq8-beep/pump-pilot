@@ -5918,6 +5918,37 @@
    "failure": "insufficient liquidity to sell",
    "networkFeeUsd": 0,
    "realisedPnlUsd": 0
+  },
+  {
+   "id": "c5440-sell-ScuN8Pg6XL8kAjDcCFNfUatcvZ9tGZJyyaVQKo3FVbc",
+   "time": 1798103116825,
+   "side": "sell",
+   "status": "failed",
+   "mint": "ScuN8Pg6XL8kAjDcCFNfUatcvZ9tGZJyyaVQKo3FVbc",
+   "symbol": "GOAT",
+   "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "failure": "insufficient liquidity to sell",
+   "networkFeeUsd": 0,
+   "realisedPnlUsd": 0
+  },
+  {
+   "id": "c5440-buy-4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL",
+   "time": 1798103116825,
+   "side": "buy",
+   "status": "filled",
+   "mint": "4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL",
+   "symbol": "Wifmas",
+   "reason": "quality score 94.8/100; buying and selling is expected to cost about 12.0% in fees and slippage",
+   "quantity": 66.73858153752897,
+   "midPriceUsd": 0.00016196603359593705,
+   "fillPriceUsd": 0.0001638482531105481,
+   "notionalUsd": 0.010935,
+   "cashOutUsd": 0.011372636,
+   "rentUsd": 0,
+   "platformFeeUsd": 0.0001366875,
+   "networkFeeUsd": 0.0003009485,
+   "slippageCostUsd": 0.0001256167,
+   "score": 94.8
   }
  ]
 }

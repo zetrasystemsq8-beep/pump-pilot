@@ -2,40 +2,40 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 09:00 UTC. The bot has run 5439 times so far.
+Last run: 2026-12-24 09:05 UTC. The bot has run 5440 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.3454. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.3357. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.78**. You started with $1.00, so that is +25277.63%.
-- The bot is holding **5 coins** right now (see "Coins held" below).
+- Your pretend money is **$253.77**. You started with $1.00, so that is +25276.66%.
+- The bot is holding **6 coins** right now (see "Coins held" below).
 - 115 trades finished so far: **17 won, 98 lost**. Profit or loss locked in: $252.79.
-- This run found **36 new coins** and made 17 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 5 on the watch list, 7 said no.
-- The most common reasons for saying no: quality score too low (3); too little trading (volume) (2); a few wallets own too much (1).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **21 new coins** and made 16 decisions: 1 bought, 0 sold, 3 could not be sold (nobody will buy them), 2 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (2); money drained out of the pool (liquidity) (2); a few wallets own too much (2).
+- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.78 (+25277.63%)
-- Cash: $253.74. The bot may spend $127.08 of it; $126.66 is kept back as a safety reserve.
-- Coins held: 5. Coins sold completely: 115.
-- Books check: start $1.00 plus locked-in result $252.79 should equal cash $253.74 plus $0.0499 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0459 at today's prices, about $0.0333 after the cost of selling.
+- Total value if everything were sold now: $253.77 (+25276.66%)
+- Cash: $253.73. The bot may spend $127.07 of it; $126.66 is kept back as a safety reserve.
+- Coins held: 6. Coins sold completely: 115.
+- Books check: start $1.00 plus locked-in result $252.79 should equal cash $253.73 plus $0.0613 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0573 at today's prices, about $0.0349 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.79
-- Profit or loss only on paper (coins not sold yet): -$0.0166. This is not real profit until the coin is sold.
-- Costs paid so far: $13.71 (platform fees $3.23, network fees $0.0612, price slippage $10.42)
+- Profit or loss only on paper (coins not sold yet): -$0.0263. This is not real profit until the coin is sold.
+- Costs paid so far: $13.71 (platform fees $3.23, network fees $0.0615, price slippage $10.42)
 - Trades won / lost: 17 / 98 (15% won)
 - Average result per finished trade: +18997.84%
 - Biggest fall from the highest value: 10.34%
-- Trades that failed to go through: 90
+- Trades that failed to go through: 91
 - Best coin: READTWEET +503.03% (sold)
-- Worst coin: SA -100.00% (still held, not locked in)
+- Worst coin: GOAT -100.00% (still held, not locked in)
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -79,7 +79,7 @@ Last run: 2026-12-24 09:00 UTC. The bot has run 5439 times so far.
 - Grinch: bought with a quality score of 96.24/100 and $67,924 in the pool, held 21 minutes. Result -9.16% (-$0.0011). Highest price reached: +2.67% against the buy price. How it ended: money in the pool (liquidity) fell 100%, so the bot is getting out
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $1.22, leaving $251.57 locked in.
+- Real trades pay extra network fees. Here that would add about $1.23, leaving $251.56 locked in.
 - Each coin also needs a refundable deposit of about $0.1227 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
@@ -88,40 +88,36 @@ Last run: 2026-12-24 09:00 UTC. The bot has run 5439 times so far.
 ## Coins held right now
 - CHRISTMAS: price -99.94% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 53.25/100 (selling is being retried) - ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo
 - SA: price +2.50% since the buy, spent $0.0110, paper profit or loss -$0.0110, quality score 22.6/100 (selling is being retried) - PCmsSSqg5czevoHEoiTppEuk6puchT6nk5ReNYixHdJ
-- SOLC: price +14.90% since the buy, spent $0.0127, paper profit or loss $0.0004, quality score 84.38/100 - 7kxZckd8UgbRUeiecwuSjppNfavNZU4VJi86QY4aSTp
-- SOLC: price +8.55% since the buy, spent $0.0115, paper profit or loss -$0.0003, quality score 92.85/100 - HWTTLiuuE9TZLfmcELVG8heSpMTSuyi1fhqjotfvXn7K
-- GOAT: price +0.00% since the buy, spent $0.0102, paper profit or loss -$0.0011, quality score 84.25/100 - ScuN8Pg6XL8kAjDcCFNfUatcvZ9tGZJyyaVQKo3FVbc
+- SOLC: price +16.70% since the buy, spent $0.0127, paper profit or loss $0.0007, quality score 84.38/100 - 7kxZckd8UgbRUeiecwuSjppNfavNZU4VJi86QY4aSTp
+- SOLC: price +11.33% since the buy, spent $0.0115, paper profit or loss -$0.0000, quality score 93.25/100 - HWTTLiuuE9TZLfmcELVG8heSpMTSuyi1fhqjotfvXn7K
+- GOAT: price +0.00% since the buy, spent $0.0102, paper profit or loss -$0.0102, quality score 59.25/100 (selling is being retried) - ScuN8Pg6XL8kAjDcCFNfUatcvZ9tGZJyyaVQKo3FVbc
+- Wifmas: price +0.00% since the buy, spent $0.0114, paper profit or loss -$0.0012, quality score 94.8/100 - 4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- Wifmas: quality score 95.42/100. Why not bought yet: price is already 42% above its lowest recent level, so the bot does not chase it - 4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL
-- ZAT: quality score 93.56/100. Why not bought yet: price already rose a lot in the last hour (+95.68%), so it is probably too late - 7hNoDRVb6XVUFckWfHtN21aJEuHGHDW9Hsm4fvPcNJoK
-- curveball: quality score 90.25/100. Why not bought yet: price is spiking (+22.68% in 5 minutes), and the bot does not chase sudden jumps - 8NBHsLDAsskSnmsFhsTmrmM6qZyGkNrmVQKD76VSQ67W
-- OFFICENOUN: quality score 76.9/100. Why not bought yet: quality score 76.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fh4mgzJXDahM6vKnPFM6ovcQboKdj7MZ9o4r9Q3NCGBY
-- SKYNET: quality score 74.82/100. Why not bought yet: quality score 74.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BxZ5pxUcNSJxhYLsYTcexrvcbJgVSdoPDUMZMR4E6jAT
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- ZAT: quality score 93.98/100. Why not bought yet: price already rose a lot in the last hour (+100.61%), so it is probably too late - 7hNoDRVb6XVUFckWfHtN21aJEuHGHDW9Hsm4fvPcNJoK
+- OFFICENOUN: quality score 76.91/100. Why not bought yet: quality score 76.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fh4mgzJXDahM6vKnPFM6ovcQboKdj7MZ9o4r9Q3NCGBY
 
-## What happened this run (run number 5439)
-- New coins found: 36
+## What happened this run (run number 5440)
+- New coins found: 21
+- BOUGHT (practice) Wifmas: quality score 94.8/100; buying and selling is expected to cost about 12.0% in fees and slippage
 - COULD NOT SELL (practice) CHRISTMAS: stop-loss: the price fell 99.9% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) SA: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING SOLC: keeping it: +14.90% since the buy, quality score 84.38/100
-- HOLDING SOLC: keeping it: +8.55% since the buy, quality score 92.85/100
-- HOLDING GOAT: keeping it: +0.00% since the buy, quality score 84.25/100
-- WATCHING Wifmas: price is already 42% above its lowest recent level, so the bot does not chase it
-- WATCHING ZAT: price already rose a lot in the last hour (+95.68%), so it is probably too late; price is already 460% above its lowest recent level, so the bot does not chase it
-- WATCHING curveball: price is spiking (+22.68% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+347.38%), so it is probably too late; price is already 313% above its lowest recent level, so the bot does not chase it
-- WATCHING SKYNET: quality score 74.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING OFFICENOUN: quality score 76.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over 
-- SKIPPED FOR NOW ch: too little trading in the last hour (volume): $1.70, the bot needs at least $2,000
-- SKIPPED FOR NOW DONPEPE: too little trading in the last hour (volume): $11.69, the bot needs at least $2,000
-- SKIPPED FOR NOW CURVEBALL: quality score 58.71/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SI: quality score 54.4/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SI: quality score 62.69/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Democat: 10 wallets hold 98.0% of all coins (limit 45%); one wallet holds 97.9% of all coins (limit 15%)
-- REJECTED FOR GOOD SOLC: money in the pool (liquidity) is down 100% from its recent high
+- COULD NOT SELL (practice) GOAT: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
+- HOLDING SOLC: keeping it: +16.70% since the buy, quality score 84.38/100
+- HOLDING SOLC: keeping it: +11.33% since the buy, quality score 93.25/100
+- WATCHING ZAT: price already rose a lot in the last hour (+100.61%), so it is probably too late; price is already 387% above its lowest recent level, so the bot does not chase it
+- WATCHING OFFICENOUN: quality score 76.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
+- SKIPPED FOR NOW ch: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW DONPEPE: too little trading in the last hour (volume): $2.39, the bot needs at least $2,000
+- SKIPPED FOR NOW SI: quality score 54.38/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BILL: too few different buyers in the last hour: 18, the bot needs at least 20
+- REJECTED FOR GOOD CURVEBALL: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD curveball: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD SI: 10 wallets hold 92.7% of all coins (limit 45%); one wallet holds 77.7% of all coins (limit 15%)
+- REJECTED FOR GOOD SKYNET: 10 wallets hold 99.5% of all coins (limit 45%); one wallet holds 99.5% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for SA: 10,425 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for GOAT: 11,199 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 
