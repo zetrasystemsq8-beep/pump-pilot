@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 06:25 UTC. The bot has run 5407 times so far.
+Last run: 2026-12-24 06:30 UTC. The bot has run 5408 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-24 06:25 UTC. The bot has run 5407 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is **not holding any coins** right now.
 - 115 trades finished so far: **17 won, 98 lost**. Profit or loss locked in: $252.79.
-- This run found **18 new coins** and made 13 decisions: 0 bought, 0 sold, 7 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too few buyers (1); quality score too low (1).
+- This run found **25 new coins** and made 13 decisions: 0 bought, 0 sold, 7 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (2); too few buyers (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,7 +44,7 @@ Last run: 2026-12-24 06:25 UTC. The bot has run 5407 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-150.55% of the amount spent)
+- Expectancy (average result per trade): -$0.0158 (-150.54% of the amount spent)
 - Cautious estimate of that average (95% sure it is at least this): -160.80%
 - Per-trade Sharpe-like ratio: -2.72
 - Biggest fall in value from finished trades: 176.8%
@@ -89,30 +89,30 @@ Last run: 2026-12-24 06:25 UTC. The bot has run 5407 times so far.
 - none
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- QBTC: quality score 95.87/100. Why not bought yet: price already rose a lot in the last hour (+75.10%), so it is probably too late - CUWGpJQ7TXSqWE9EPU2vyU2m3ViQoJ2fPHe3qpFeP4j9
-- KEKIUS: quality score 90.77/100. Why not bought yet: price already rose a lot in the last hour (+119.56%), so it is probably too late - HKnaSpuDdELHPoRVS8G2EGYWcjq5ndshrt35WZ47ngSo
-- SOLC: quality score 90.56/100. Why not bought yet: price already rose a lot in the last hour (+174.77%), so it is probably too late - HWTTLiuuE9TZLfmcELVG8heSpMTSuyi1fhqjotfvXn7K
-- Wifmas: quality score 89.21/100. Why not bought yet: price already rose a lot in the last hour (+101.42%), so it is probably too late - 4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL
-- SANTA: quality score 88.21/100. Why not bought yet: price already rose a lot in the last hour (+132.68%), so it is probably too late - 6EQJCiGpwkPADZqXTQJFfZqmKMuJEoHLtK3PsJnUaYoR
-- ZAT: quality score 85.54/100. Why not bought yet: price already rose a lot in the last hour (+87.03%), so it is probably too late - 8aKTKUsXpNJzLTo9VUPftNff8hVizmhExFAHCCrYwfJ
-- 女兒: quality score 73.24/100. Why not bought yet: quality score 73.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 4TTt9hzMS9mGvoMDuxkrwHZGYbxkegQWwFpFhV57P2qa
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
+- QBTC: quality score 95.9/100. Why not bought yet: price already rose a lot in the last hour (+73.99%), so it is probably too late - CUWGpJQ7TXSqWE9EPU2vyU2m3ViQoJ2fPHe3qpFeP4j9
+- KEKIUS: quality score 91.57/100. Why not bought yet: price already rose a lot in the last hour (+110.87%), so it is probably too late - HKnaSpuDdELHPoRVS8G2EGYWcjq5ndshrt35WZ47ngSo
+- SOLC: quality score 90.99/100. Why not bought yet: price already rose a lot in the last hour (+160.86%), so it is probably too late - HWTTLiuuE9TZLfmcELVG8heSpMTSuyi1fhqjotfvXn7K
+- Wifmas: quality score 89.02/100. Why not bought yet: price already rose a lot in the last hour (+109.05%), so it is probably too late - 4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL
+- SANTA: quality score 88.91/100. Why not bought yet: price is spiking (+13.63% in 5 minutes), and the bot does not chase sudden jumps - 6EQJCiGpwkPADZqXTQJFfZqmKMuJEoHLtK3PsJnUaYoR
+- ZAT: quality score 86.13/100. Why not bought yet: price already rose a lot in the last hour (+81.17%), so it is probably too late - 8aKTKUsXpNJzLTo9VUPftNff8hVizmhExFAHCCrYwfJ
+- 女兒: quality score 73.25/100. Why not bought yet: quality score 73.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 4TTt9hzMS9mGvoMDuxkrwHZGYbxkegQWwFpFhV57P2qa
 
-## What happened this run (run number 5407)
-- New coins found: 18
-- WATCHING KEKIUS: price already rose a lot in the last hour (+119.56%), so it is probably too late; price is already 682% above its lowest recent level, so the bot does not chase it
-- WATCHING QBTC: price already rose a lot in the last hour (+75.10%), so it is probably too late; price is already 302% above its lowest recent level, so the bot does not chase it
-- WATCHING ZAT: price already rose a lot in the last hour (+87.03%), so it is probably too late; price is already 336% above its lowest recent level, so the bot does not chase it
-- WATCHING SOLC: price already rose a lot in the last hour (+174.77%), so it is probably too late; price is already 1074% above its lowest recent level, so the bot does not chase it
-- WATCHING 女兒: quality score 73.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+190.18%), so it is probably too late; price is already 163% above its lowest recent level, so the bot does not chase it
-- WATCHING Wifmas: price already rose a lot in the last hour (+101.42%), so it is probably too late; price is already 73% above its lowest recent level, so the bot does not chase it
-- WATCHING SANTA: price already rose a lot in the last hour (+132.68%), so it is probably too late; price is already 125% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 5408)
+- New coins found: 25
+- WATCHING KEKIUS: price already rose a lot in the last hour (+110.87%), so it is probably too late; price is already 722% above its lowest recent level, so the bot does not chase it
+- WATCHING QBTC: price already rose a lot in the last hour (+73.99%), so it is probably too late; price is already 305% above its lowest recent level, so the bot does not chase it
+- WATCHING ZAT: price already rose a lot in the last hour (+81.17%), so it is probably too late; price is already 303% above its lowest recent level, so the bot does not chase it
+- WATCHING SOLC: price already rose a lot in the last hour (+160.86%), so it is probably too late; price is already 1072% above its lowest recent level, so the bot does not chase it
+- WATCHING 女兒: quality score 73.25/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+190.18%), so it is probably too late; price is already 163% above its lowest recent level, so the bot does not chase it
+- WATCHING Wifmas: price already rose a lot in the last hour (+109.05%), so it is probably too late; price is already 80% above its lowest recent level, so the bot does not chase it
+- WATCHING SANTA: price is spiking (+13.63% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+164.26%), so it is probably too late; price is already 156% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW USFF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FCR: too few different buyers in the last hour: 14, the bot needs at least 20
-- SKIPPED FOR NOW LEAR: quality score 64.13/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW KRAARIX: too little trading in the last hour (volume): $248.96, the bot needs at least $2,000
 - SKIPPED FOR NOW PANDA: too little trading in the last hour (volume): $109.61, the bot needs at least $2,000
-- REJECTED FOR GOOD PUMPBOOK: 10 wallets hold 84.0% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
+- REJECTED FOR GOOD LEAR: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD ELF: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
