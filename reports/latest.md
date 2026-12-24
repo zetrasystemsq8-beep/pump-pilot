@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 14:40 UTC. The bot has run 5507 times so far.
+Last run: 2026-12-24 14:45 UTC. The bot has run 5508 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-24 14:40 UTC. The bot has run 5507 times so far.
 - Your pretend money is **$253.76**. You started with $1.00, so that is +25275.71%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
 - 119 trades finished so far: **18 won, 101 lost**. Profit or loss locked in: $252.78.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 4 on the watch list, 5 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (2).
-- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **34 new coins** and made 11 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 4 on the watch list, 3 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3).
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -24,7 +24,7 @@ Last run: 2026-12-24 14:40 UTC. The bot has run 5507 times so far.
 - Cash: $253.76. The bot may spend $127.09 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 4. Coins sold completely: 119.
 - Books check: start $1.00 plus locked-in result $252.78 should equal cash $253.76 plus $0.0266 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0268 at today's prices, about $0.0000 after the cost of selling.
+- Value of the coins held: $0.0253 at today's prices, about $0.0000 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.78
@@ -44,10 +44,10 @@ Last run: 2026-12-24 14:40 UTC. The bot has run 5507 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0159 (-151.00% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.96%
+- Expectancy (average result per trade): -$0.0159 (-151.26% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -161.23%
 - Per-trade Sharpe-like ratio: -2.76
-- Biggest fall in value from finished trades: 184.2%
+- Biggest fall in value from finished trades: 184.5%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (116 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-24 14:40 UTC. The bot has run 5507 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3490, win rate 0%
-  - no-chase-v1: 94 trades, net -$1.49, win rate 1%
+  - baseline: 22 trades, net -$0.3497, win rate 0%
+  - no-chase-v1: 94 trades, net -$1.50, win rate 1%
 
 ## Finished trades (newest first)
 - 79 of 119 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,43 +80,40 @@ Last run: 2026-12-24 14:40 UTC. The bot has run 5507 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.28, leaving $251.50 locked in.
-- Each coin also needs a refundable deposit of about $0.1232 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1235 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- CHRISTMAS: price -99.94% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 27.59/100 (selling is being retried) - ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo
-- GOAT: price +0.00% since the buy, spent $0.0102, paper profit or loss -$0.0102, quality score 15.1/100 (selling is being retried) - ScuN8Pg6XL8kAjDcCFNfUatcvZ9tGZJyyaVQKo3FVbc
+- CHRISTMAS: price -99.94% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 27.58/100 (selling is being retried) - ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo
+- GOAT: price -15.83% since the buy, spent $0.0102, paper profit or loss -$0.0102, quality score 12.09/100 (selling is being retried) - ScuN8Pg6XL8kAjDcCFNfUatcvZ9tGZJyyaVQKo3FVbc
 - Clint: price +48.81% since the buy, spent $0.0060, paper profit or loss -$0.0060, quality score 33.85/100 (selling is being retried) - 4MpP69NV1p3FVZmWFZvPB7StMZ5yVE6T9WLgTp8SeDFg
-- DMR: price +57.01% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 56.94/100 (selling is being retried) - Eh2aGnKiTAhsFEBz6g6WvDJ6ayH3JcWfUX3LerCYLFuP
+- DMR: price +57.01% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 56.69/100 (selling is being retried) - Eh2aGnKiTAhsFEBz6g6WvDJ6ayH3JcWfUX3LerCYLFuP
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- TWO: quality score 90.76/100. Why not bought yet: price is spiking (+14.66% in 5 minutes), and the bot does not chase sudden jumps - CSD6WtqUQzbWD9nxq5uJnThBfV7BUiF2VSXYJAmsHyY4
-- STABLEHOUS: quality score 81.86/100. Why not bought yet: price is spiking (+28.07% in 5 minutes), and the bot does not chase sudden jumps - BnH7o7VXGCcmKXokdaAvcnNscouwEa6MwW74ABKs1wGs
-- Datacat: quality score 78.64/100. Why not bought yet: quality score 78.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 52vRayh6HpvXSWZsVQC5Z1oLDuipHNmitCan6rtHaPbE
-- PAIR: quality score 77.71/100. Why not bought yet: quality score 77.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 2Cwrv3u5W85LSqfjuRPu9Q3asxXqKL38GXCMnwsTvV48
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- TWO: quality score 91.39/100. Why not bought yet: price is spiking (+16.70% in 5 minutes), and the bot does not chase sudden jumps - CSD6WtqUQzbWD9nxq5uJnThBfV7BUiF2VSXYJAmsHyY4
+- STABLEHOUS: quality score 81.91/100. Why not bought yet: price already rose a lot in the last hour (+297.82%), so it is probably too late - BnH7o7VXGCcmKXokdaAvcnNscouwEa6MwW74ABKs1wGs
+- Datacat: quality score 79.68/100. Why not bought yet: quality score 79.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 52vRayh6HpvXSWZsVQC5Z1oLDuipHNmitCan6rtHaPbE
+- PAIR: quality score 78.29/100. Why not bought yet: quality score 78.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 2Cwrv3u5W85LSqfjuRPu9Q3asxXqKL38GXCMnwsTvV48
 
-## What happened this run (run number 5507)
-- New coins found: 36
+## What happened this run (run number 5508)
+- New coins found: 34
 - COULD NOT SELL (practice) CHRISTMAS: stop-loss: the price fell 99.9% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) GOAT: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Clint: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) DMR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING PAIR: quality score 77.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+122.98%), so it is probably too late; price is already 225% above its lowest recent level, so the bot does not chase it
-- WATCHING Datacat: quality score 78.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+120.04%), so it is probably too late; price is already 200% above its lowest recent level, so the bot does not chase it
-- WATCHING STABLEHOUS: price is spiking (+28.07% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+326.96%), so it is probably too late; price jumped since the last check; price is already 275% above its lowest recent level, so the b
-- WATCHING TWO: price is spiking (+14.66% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+72.73%), so it is probably too late; price is already 62% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW MA26: too little money in the pool (liquidity): $7,801, the bot needs at least $8,000
-- SKIPPED FOR NOW SPHYNXCAT: too little money in the pool (liquidity): $5,198, the bot needs at least $8,000
-- SKIPPED FOR NOW Fnbdl: too little money in the pool (liquidity): $7,160, the bot needs at least $8,000
-- REJECTED FOR GOOD XMAS Pump: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD Honke: money in the pool (liquidity) is down 100% from its recent high
+- WATCHING PAIR: quality score 78.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+102.53%), so it is probably too late; price is already 237% above its lowest recent level, so the bot does not chase it
+- WATCHING Datacat: quality score 79.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+106.35%), so it is probably too late; price is already 203% above its lowest recent level, so the bot does not chase it
+- WATCHING STABLEHOUS: price already rose a lot in the last hour (+297.82%), so it is probably too late; price is already 251% above its lowest recent level, so the bot does not chase it
+- WATCHING TWO: price is spiking (+16.70% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+101.28%), so it is probably too late; price is already 89% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW MA26: too little money in the pool (liquidity): $7,810, the bot needs at least $8,000
+- SKIPPED FOR NOW SPHYNXCAT: too little money in the pool (liquidity): $5,205, the bot needs at least $8,000
+- SKIPPED FOR NOW Fnbdl: too little money in the pool (liquidity): $7,167, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for CHRISTMAS: 1,236 times the price one check earlier; a price far bigger than the money in the pool could support
-- ignored an impossible-looking price for GOAT: 11,199 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for Clint: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for DMR: a price far bigger than the money in the pool could support
 
