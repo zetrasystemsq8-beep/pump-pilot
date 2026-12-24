@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 18:40 UTC. The bot has run 5556 times so far.
+Last run: 2026-12-24 18:45 UTC. The bot has run 5557 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-24 18:40 UTC. The bot has run 5556 times so far.
 - Your pretend money is **$253.76**. You started with $1.00, so that is +25275.54%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 122 trades finished so far: **18 won, 104 lost**. Profit or loss locked in: $252.76.
-- This run found **37 new coins** and made 16 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 12 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (9); too little trading (volume) (3).
+- This run found **34 new coins** and made 15 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 11 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (7); too little trading (volume) (3); money drained out of the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-24 18:40 UTC. The bot has run 5556 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0159 (-150.86% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.58%
+- Expectancy (average result per trade): -$0.0159 (-150.87% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.59%
 - Per-trade Sharpe-like ratio: -2.79
 - Biggest fall in value from finished trades: 188.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -87,31 +87,30 @@ Last run: 2026-12-24 18:40 UTC. The bot has run 5556 times so far.
 
 ## Coins held right now
 - DMR: price +57.01% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 26.35/100 (selling is being retried) - Eh2aGnKiTAhsFEBz6g6WvDJ6ayH3JcWfUX3LerCYLFuP
-- USOV: price -0.84% since the buy, spent $0.0137, paper profit or loss -$0.0016, quality score 96.46/100 - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- USOV: price -0.84% since the buy, spent $0.0137, paper profit or loss -$0.0016, quality score 90.63/100 - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- ANSEM: quality score 88.15/100. Why not bought yet: price is spiking (+19.64% in 5 minutes), and the bot does not chase sudden jumps - 74FmmyiWNEVFYpzj1oyGysQzatHLN8RRmBZbPqCoZo2R
-- SHRINCS: quality score 79.8/100. Why not bought yet: quality score 79.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - GzztezM7NYfkkTaHokzTBXB3Zy5bfon1KE6X3Hj1VGv8
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- ANSEM: quality score 89.06/100. Why not bought yet: price is spiking (+17.55% in 5 minutes), and the bot does not chase sudden jumps - 74FmmyiWNEVFYpzj1oyGysQzatHLN8RRmBZbPqCoZo2R
+- SHRINCS: quality score 82.79/100. Why not bought yet: price is spiking (+30.16% in 5 minutes), and the bot does not chase sudden jumps - GzztezM7NYfkkTaHokzTBXB3Zy5bfon1KE6X3Hj1VGv8
 
-## What happened this run (run number 5556)
-- New coins found: 37
+## What happened this run (run number 5557)
+- New coins found: 34
 - COULD NOT SELL (practice) DMR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING USOV: keeping it: -0.84% since the buy, quality score 96.46/100
-- WATCHING SHRINCS: quality score 79.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+39.62% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1612.09%), so it is probably too late;
-- WATCHING ANSEM: price is spiking (+19.64% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+120.40%), so it is probably too late; price is already 116% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW Dogs: too little money in the pool (liquidity): $5,097, the bot needs at least $8,000
-- SKIPPED FOR NOW SLVCOIN$: too little money in the pool (liquidity): $4,948, the bot needs at least $8,000
+- HOLDING USOV: keeping it: -0.84% since the buy, quality score 90.63/100
+- WATCHING SHRINCS: price is spiking (+30.16% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+2062.23%), so it is probably too late; price is already 1699% above its lowest recent level, so the bot does not chase it
+- WATCHING ANSEM: price is spiking (+17.55% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+156.07%), so it is probably too late; price is already 153% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW VIBDOG: too little money in the pool (liquidity): $4,590, the bot needs at least $8,000
 - SKIPPED FOR NOW VIBSTA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW trump: too little money in the pool (liquidity): $5,220, the bot needs at least $8,000
 - SKIPPED FOR NOW ALIEN: too little money in the pool (liquidity): $6,333, the bot needs at least $8,000
 - SKIPPED FOR NOW SEAGULL: too little money in the pool (liquidity): $4,655, the bot needs at least $8,000
 - SKIPPED FOR NOW BnB: too little money in the pool (liquidity): $5,615, the bot needs at least $8,000
-- SKIPPED FOR NOW HYPDUC: too little money in the pool (liquidity): $4,882, the bot needs at least $8,000
+- SKIPPED FOR NOW HYPDUC: too little money in the pool (liquidity): $4,877, the bot needs at least $8,000
 - SKIPPED FOR NOW 2P1S: too little trading in the last hour (volume): $1,931, the bot needs at least $2,000
-- SKIPPED FOR NOW CATERPILLA: too little money in the pool (liquidity): $4,742, the bot needs at least $8,000
+- SKIPPED FOR NOW CATERPILLA: too little money in the pool (liquidity): $4,740, the bot needs at least $8,000
 - SKIPPED FOR NOW QLVYCY: too little trading in the last hour (volume): $102.95, the bot needs at least $2,000
+- REJECTED FOR GOOD XMASEVE: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for DMR: a price far bigger than the money in the pool could support
