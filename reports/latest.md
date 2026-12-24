@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 23:50 UTC. The bot has run 5619 times so far.
+Last run: 2026-12-24 23:55 UTC. The bot has run 5620 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-24 23:50 UTC. The bot has run 5619 times so far.
 - Your pretend money is **$253.74**. You started with $1.00, so that is +25274.11%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 123 trades finished so far: **18 won, 105 lost**. Profit or loss locked in: $252.76.
-- This run found **21 new coins** and made 17 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 8 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (2).
+- This run found **18 new coins** and made 17 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 7 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,7 +44,7 @@ Last run: 2026-12-24 23:50 UTC. The bot has run 5619 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0319. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0160 (-152.50% of the amount spent)
+- Expectancy (average result per trade): -$0.0160 (-152.51% of the amount spent)
 - Cautious estimate of that average (95% sure it is at least this): -162.17%
 - Per-trade Sharpe-like ratio: -2.82
 - Biggest fall in value from finished trades: 192.5%
@@ -57,7 +57,7 @@ Last run: 2026-12-24 23:50 UTC. The bot has run 5619 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3534, win rate 0%
+  - baseline: 22 trades, net -$0.3535, win rate 0%
   - no-chase-v1: 98 trades, net -$1.57, win rate 1%
 
 ## Finished trades (newest first)
@@ -90,35 +90,34 @@ Last run: 2026-12-24 23:50 UTC. The bot has run 5619 times so far.
 - cabals: price +58.83% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 26.35/100 (selling is being retried) - FHPBWbUKN5AtYUNmB8uvg7GJTzuzBHye8FMJoEcRdAhg
 
 ## Watch list
-8 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
-- SI: quality score 90.57/100. Why not bought yet: price is spiking (+11.04% in 5 minutes), and the bot does not chase sudden jumps - Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump
-- FSTC: quality score 90.25/100. Why not bought yet: entry candidate - 1WzFiokkArNTEqCibDLEN8ugTTy5WU7fJfSNEmmdWTT
-- ZERIF: quality score 90.07/100. Why not bought yet: price is spiking (+14.10% in 5 minutes), and the bot does not chase sudden jumps - Ej4GDMdPo9L2y8b1e3CotJ2vyJKoTVQUkf75KtoVUoR1
-- CANELO: quality score 87.68/100. Why not bought yet: price is spiking (+12.69% in 5 minutes), and the bot does not chase sudden jumps - CG3RdrKmsWcL7ggLyVgvfxfSRuaQnZjtVvxPGDuAPA5q
-- FCR: quality score 86.36/100. Why not bought yet: entry candidate - 4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump
-- SANTA: quality score 84.49/100. Why not bought yet: price is already 48% above its lowest recent level, so the bot does not chase it - 6s35MBTj7KgjCu6YEowPusdQZJDCGsvCVoVpNevhPftm
-- ZECT: quality score 83.41/100. Why not bought yet: price is already 75% above its lowest recent level, so the bot does not chase it - 7vXiL1urABatsQKtEmwzSkkoFgCwgUuzX8uUt5TiYBA
-- ZECT: quality score 77.03/100. Why not bought yet: quality score 77.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 6tGaEWAMvVeHD8SRfvyPXu6yY1sB3wGHyEo5BaZHa5cf
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 10 more are still being checked.
+- SI: quality score 92.14/100. Why not bought yet: price is spiking (+11.47% in 5 minutes), and the bot does not chase sudden jumps - Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump
+- ZERIF: quality score 90.64/100. Why not bought yet: price is spiking (+12.13% in 5 minutes), and the bot does not chase sudden jumps - Ej4GDMdPo9L2y8b1e3CotJ2vyJKoTVQUkf75KtoVUoR1
+- CANELO: quality score 88.34/100. Why not bought yet: price is spiking (+17.07% in 5 minutes), and the bot does not chase sudden jumps - CG3RdrKmsWcL7ggLyVgvfxfSRuaQnZjtVvxPGDuAPA5q
+- FCR: quality score 86.12/100. Why not bought yet: entry candidate - 4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump
+- FSTC: quality score 84.25/100. Why not bought yet: entry candidate - 1WzFiokkArNTEqCibDLEN8ugTTy5WU7fJfSNEmmdWTT
+- ZECT: quality score 82.99/100. Why not bought yet: price is already 75% above its lowest recent level, so the bot does not chase it - 7vXiL1urABatsQKtEmwzSkkoFgCwgUuzX8uUt5TiYBA
+- ZECT: quality score 79.96/100. Why not bought yet: quality score 79.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 6tGaEWAMvVeHD8SRfvyPXu6yY1sB3wGHyEo5BaZHa5cf
 
-## What happened this run (run number 5619)
-- New coins found: 21
+## What happened this run (run number 5620)
+- New coins found: 18
 - COULD NOT SELL (practice) USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) cabals: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING SI: price is spiking (+11.04% in 5 minutes), and the bot does not chase sudden jumps; price is already 50% above its lowest recent level, so the bot does not chase it
+- WATCHING SI: price is spiking (+11.47% in 5 minutes), and the bot does not chase sudden jumps; price is already 51% above its lowest recent level, so the bot does not chase it
 - WATCHING ZECT: price is already 75% above its lowest recent level, so the bot does not chase it
-- WATCHING SANTA: price is already 48% above its lowest recent level, so the bot does not chase it
-- WATCHING ZERIF: price is spiking (+14.10% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+194.84%), so it is probably too late; price is already 182% above its lowest recent level, so the bot does not chase it
-- WATCHING ZECT: quality score 77.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+38.01% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+582.64%), so it is probably too late;
-- WATCHING CANELO: price is spiking (+12.69% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+88.14%), so it is probably too late; price is already 81% above its lowest recent level, so the bot does not chase it
-- WATCHING FSTC: the loss limit for today is reached, so new buying is paused
+- WATCHING ZERIF: price is spiking (+12.13% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+230.18%), so it is probably too late; price is already 216% above its lowest recent level, so the bot does not chase it
+- WATCHING ZECT: quality score 79.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+35.63% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+831.01%), so it is probably too late;
+- WATCHING CANELO: price is spiking (+17.07% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+120.17%), so it is probably too late; price is already 109% above its lowest recent level, so the bot does not chase it
 - WATCHING FCR: the loss limit for today is reached, so new buying is paused
-- SKIPPED FOR NOW NOPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- WATCHING FSTC: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW brnr: too little money in the pool (liquidity): $6,113, the bot needs at least $8,000
 - SKIPPED FOR NOW BOB: too little money in the pool (liquidity): $5,492, the bot needs at least $8,000
 - SKIPPED FOR NOW Btc: too little trading in the last hour (volume): $1,094, the bot needs at least $2,000
 - SKIPPED FOR NOW MA21: too little trading in the last hour (volume): $828.15, the bot needs at least $2,000
 - SKIPPED FOR NOW Btc: too little trading in the last hour (volume): $96.33, the bot needs at least $2,000
 - SKIPPED FOR NOW RAT: too little trading in the last hour (volume): $359.75, the bot needs at least $2,000
+- REJECTED FOR GOOD SANTA: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD FLOAT: 10 wallets hold 93.8% of all coins (limit 45%); one wallet holds 93.7% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USOV: a price far bigger than the money in the pool could support
