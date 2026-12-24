@@ -19,11 +19,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.00007189761061118652,
-   "lastLiquidityUsd": 121355.84,
-   "peakPriceUsd": 0.00007189761061118652,
+   "lastPriceUsd": 0.00007281888966753418,
+   "lastLiquidityUsd": 124071.5596,
+   "peakPriceUsd": 0.00007281888966753418,
    "lastScore": 78.25,
-   "lastSeenAt": 1798097117568,
+   "lastSeenAt": 1798097425680,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -145,6 +145,13 @@
      "priceUsd": 0.00007189761061118652,
      "liquidityUsd": 121355.84,
      "score": 78.25
+    },
+    {
+     "time": 1798097426468,
+     "poolAddress": "1ivemw6fkWiQFwLmVqr1rHFCYxYBWqDrrm1buFPM3gk",
+     "priceUsd": 0.00007281888966753418,
+     "liquidityUsd": 124071.5596,
+     "score": 78.25
     }
    ],
    "suspectCycles": 0
@@ -169,16 +176,19 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 0.00004395498127893855,
-   "lastLiquidityUsd": 79158.2783,
+   "lastLiquidityUsd": 3.543904854e-7,
    "peakPriceUsd": 0.00004395498127893855,
-   "lastScore": 90.25,
-   "lastSeenAt": 1798097117568,
+   "lastScore": 59.25,
+   "lastSeenAt": 1798097425680,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "liquidity",
+    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus",
@@ -238,9 +248,17 @@
      "priceUsd": 0.00004395498127893855,
      "liquidityUsd": 79158.2783,
      "score": 90.25
+    },
+    {
+     "time": 1798097426468,
+     "poolAddress": "H9LY5YCaNRpzcozishivnuBTLtD1grKXtFRfzhHBHkLA",
+     "priceUsd": 0.00004395498127893855,
+     "liquidityUsd": 3.543904854e-7,
+     "score": 59.25
     }
    ],
-   "suspectCycles": 1
+   "suspectCycles": 2,
+   "unsellableSince": 1798097425680
   }
  ],
  "closed": [
