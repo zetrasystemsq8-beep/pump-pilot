@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 19:15 UTC. The bot has run 5563 times so far.
+Last run: 2026-12-24 19:20 UTC. The bot has run 5564 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.3239. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.3255. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.75**. You started with $1.00, so that is +25275.48%.
+- Your pretend money is **$253.76**. You started with $1.00, so that is +25275.64%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 122 trades finished so far: **18 won, 104 lost**. Profit or loss locked in: $252.76.
-- This run found **33 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
+- This run found **23 new coins** and made 15 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 5 on the watch list, 7 said no.
 - The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.75 (+25275.48%)
+- Total value if everything were sold now: $253.76 (+25275.64%)
 - Cash: $253.73. The bot may spend $127.07 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 3. Coins sold completely: 122.
 - Books check: start $1.00 plus locked-in result $252.76 should equal cash $253.73 plus $0.0288 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0307 at today's prices, about $0.0207 after the cost of selling.
+- Value of the coins held: $0.0324 at today's prices, about $0.0223 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.76
-- Profit or loss only on paper (coins not sold yet): -$0.0081. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0065. This is not real profit until the coin is sold.
 - Costs paid so far: $13.72 (platform fees $3.23, network fees $0.0648, price slippage $10.42)
 - Trades won / lost: 18 / 104 (15% won)
 - Average result per finished trade: +17905.46%
@@ -44,8 +44,8 @@ Last run: 2026-12-24 19:15 UTC. The bot has run 5563 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-150.39% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.10%
+- Expectancy (average result per trade): -$0.0158 (-150.40% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.11%
 - Per-trade Sharpe-like ratio: -2.78
 - Biggest fall in value from finished trades: 188.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -87,23 +87,27 @@ Last run: 2026-12-24 19:15 UTC. The bot has run 5563 times so far.
 
 ## Coins held right now
 - DMR: price +57.01% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 26.35/100 (selling is being retried) - Eh2aGnKiTAhsFEBz6g6WvDJ6ayH3JcWfUX3LerCYLFuP
-- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0016, quality score 90.3/100 - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
-- cabals: price +5.56% since the buy, spent $0.0092, paper profit or loss -$0.0006, quality score 86.67/100 - FHPBWbUKN5AtYUNmB8uvg7GJTzuzBHye8FMJoEcRdAhg
+- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0016, quality score 90.28/100 - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- cabals: price +24.37% since the buy, spent $0.0092, paper profit or loss $0.0010, quality score 87.76/100 - FHPBWbUKN5AtYUNmB8uvg7GJTzuzBHye8FMJoEcRdAhg
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- ANSEM: quality score 90.25/100. Why not bought yet: price already rose a lot in the last hour (+361.91%), so it is probably too late - 74FmmyiWNEVFYpzj1oyGysQzatHLN8RRmBZbPqCoZo2R
-- SHRINCS: quality score 88.33/100. Why not bought yet: price is spiking (+535473.34% in 5 minutes), and the bot does not chase sudden jumps - GzztezM7NYfkkTaHokzTBXB3Zy5bfon1KE6X3Hj1VGv8
-- ZECT: quality score 85.99/100. Why not bought yet: price is spiking (+35.47% in 5 minutes), and the bot does not chase sudden jumps - A3G2NbJdfZrtsB3DKbLSb1acDtyUN7RuVe6iTbt1uWhT
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- ANSEM: quality score 90.25/100. Why not bought yet: price is spiking (+10.05% in 5 minutes), and the bot does not chase sudden jumps - 74FmmyiWNEVFYpzj1oyGysQzatHLN8RRmBZbPqCoZo2R
+- ZECT: quality score 88.81/100. Why not bought yet: price is spiking (+23.85% in 5 minutes), and the bot does not chase sudden jumps - A3G2NbJdfZrtsB3DKbLSb1acDtyUN7RuVe6iTbt1uWhT
+- SHRINCS: quality score 88.56/100. Why not bought yet: price already rose a lot in the last hour (+4178270.66%), so it is probably too late - GzztezM7NYfkkTaHokzTBXB3Zy5bfon1KE6X3Hj1VGv8
+- SEALX: quality score 69.48/100. Why not bought yet: quality score 69.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AVCbrtFzW4kEBQFR9S4MNFmMFt4dhNv2aM3Gwpem1gja
+- KEKIUS: quality score 66.82/100. Why not bought yet: quality score 66.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - ANbrY9MnW6LDVKW5gycmJ8ua3ifCzBoosNabCh73Jcay
 
-## What happened this run (run number 5563)
-- New coins found: 33
+## What happened this run (run number 5564)
+- New coins found: 23
 - COULD NOT SELL (practice) DMR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING USOV: keeping it: -0.87% since the buy, quality score 90.3/100
-- HOLDING cabals: keeping it: +5.56% since the buy, quality score 86.67/100
-- WATCHING SHRINCS: price is spiking (+535473.34% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+5777930.35%), so it is probably too late; price jumped since the last check; price is already 21437010% above its lowest recent le
-- WATCHING ANSEM: price already rose a lot in the last hour (+361.91%), so it is probably too late; price is already 382% above its lowest recent level, so the bot does not chase it
-- WATCHING ZECT: price is spiking (+35.47% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1586.40%), so it is probably too late; price jumped since the last check; price is already 1536% above its lowest recent level, so the
+- HOLDING USOV: keeping it: -0.87% since the buy, quality score 90.28/100
+- HOLDING cabals: keeping it: +24.37% since the buy, quality score 87.76/100
+- WATCHING SHRINCS: price already rose a lot in the last hour (+4178270.66%), so it is probably too late; price is already 21437010% above its lowest recent level, so the bot does not chase it
+- WATCHING ANSEM: price is spiking (+10.05% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+346.97%), so it is probably too late; price is already 428% above its lowest recent level, so the bot does not chase it
+- WATCHING ZECT: price is spiking (+23.85% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1989.85%), so it is probably too late; price is already 1841% above its lowest recent level, so the bot does not chase it
+- WATCHING SEALX: quality score 69.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.71
+- WATCHING KEKIUS: quality score 66.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+87.75%), so it is probably too late; price is already 88% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW VIBSTA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW trump: too little money in the pool (liquidity): $5,178, the bot needs at least $8,000
 - SKIPPED FOR NOW ALIEN: too little money in the pool (liquidity): $6,280, the bot needs at least $8,000
@@ -113,6 +117,7 @@ Last run: 2026-12-24 19:15 UTC. The bot has run 5563 times so far.
 - SKIPPED FOR NOW DINGO: too little trading in the last hour (volume): $194.67, the bot needs at least $2,000
 
 ## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 - ignored an impossible-looking price for DMR: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for USOV: a price far bigger than the money in the pool could support
 
