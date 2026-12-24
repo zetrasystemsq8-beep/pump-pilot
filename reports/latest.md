@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 06:00 UTC. The bot has run 5402 times so far.
+Last run: 2026-12-24 06:05 UTC. The bot has run 5403 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-24 06:00 UTC. The bot has run 5402 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is **not holding any coins** right now.
 - 115 trades finished so far: **17 won, 98 lost**. Profit or loss locked in: $252.79.
-- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 5 on the watch list, 5 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (2); too little trading (volume) (1); quality score too low (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **37 new coins** and made 10 decisions: 0 bought, 0 sold, 5 on the watch list, 5 said no.
+- The most common reasons for saying no: quality score too low (2); too little trading (volume) (1); too little money in the pool (liquidity) (1).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -39,15 +39,15 @@ Last run: 2026-12-24 06:00 UTC. The bot has run 5402 times so far.
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
-- Net result after realistic costs: -$1.77 over 112 finished trades
+- Net result after realistic costs: -$1.76 over 112 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.6379. Those extra fees alone cost $1.13, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-150.43% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.68%
+- Expectancy (average result per trade): -$0.0158 (-150.25% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.50%
 - Per-trade Sharpe-like ratio: -2.72
-- Biggest fall in value from finished trades: 176.6%
+- Biggest fall in value from finished trades: 176.4%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (112 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-24 06:00 UTC. The bot has run 5402 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3458, win rate 0%
+  - baseline: 22 trades, net -$0.3453, win rate 0%
   - no-chase-v1: 90 trades, net -$1.42, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-24 06:00 UTC. The bot has run 5402 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.19, leaving $251.60 locked in.
-- Each coin also needs a refundable deposit of about $0.1217 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1215 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -90,27 +90,24 @@ Last run: 2026-12-24 06:00 UTC. The bot has run 5402 times so far.
 
 ## Watch list
 5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Wifmas: quality score 96.17/100. Why not bought yet: price already rose a lot in the last hour (+63.37%), so it is probably too late - 4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL
-- QBTC: quality score 92.78/100. Why not bought yet: price already rose a lot in the last hour (+84.81%), so it is probably too late - CUWGpJQ7TXSqWE9EPU2vyU2m3ViQoJ2fPHe3qpFeP4j9
-- KEKIUS: quality score 85.66/100. Why not bought yet: price already rose a lot in the last hour (+194.31%), so it is probably too late - HKnaSpuDdELHPoRVS8G2EGYWcjq5ndshrt35WZ47ngSo
-- SOLC: quality score 84.29/100. Why not bought yet: price already rose a lot in the last hour (+269.75%), so it is probably too late - HWTTLiuuE9TZLfmcELVG8heSpMTSuyi1fhqjotfvXn7K
-- ZAT: quality score 82.21/100. Why not bought yet: price is spiking (+10.30% in 5 minutes), and the bot does not chase sudden jumps - 8aKTKUsXpNJzLTo9VUPftNff8hVizmhExFAHCCrYwfJ
+- Wifmas: quality score 95.99/100. Why not bought yet: price already rose a lot in the last hour (+70.42%), so it is probably too late - 4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL
+- QBTC: quality score 93.53/100. Why not bought yet: price already rose a lot in the last hour (+87.75%), so it is probably too late - CUWGpJQ7TXSqWE9EPU2vyU2m3ViQoJ2fPHe3qpFeP4j9
+- KEKIUS: quality score 86.7/100. Why not bought yet: price already rose a lot in the last hour (+165.99%), so it is probably too late - HKnaSpuDdELHPoRVS8G2EGYWcjq5ndshrt35WZ47ngSo
+- SOLC: quality score 86.6/100. Why not bought yet: price is spiking (+11.50% in 5 minutes), and the bot does not chase sudden jumps - HWTTLiuuE9TZLfmcELVG8heSpMTSuyi1fhqjotfvXn7K
+- ZAT: quality score 83.1/100. Why not bought yet: price is spiking (+10.19% in 5 minutes), and the bot does not chase sudden jumps - 8aKTKUsXpNJzLTo9VUPftNff8hVizmhExFAHCCrYwfJ
 
-## What happened this run (run number 5402)
-- New coins found: 35
-- WATCHING KEKIUS: price already rose a lot in the last hour (+194.31%), so it is probably too late; price is already 486% above its lowest recent level, so the bot does not chase it
-- WATCHING QBTC: price already rose a lot in the last hour (+84.81%), so it is probably too late; price is already 598% above its lowest recent level, so the bot does not chase it
-- WATCHING ZAT: price is spiking (+10.30% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+79.77%), so it is probably too late; price is already 398% above its lowest recent level, so the bot does not chase it
-- WATCHING SOLC: price already rose a lot in the last hour (+269.75%), so it is probably too late; price is already 738% above its lowest recent level, so the bot does not chase it
-- WATCHING Wifmas: price already rose a lot in the last hour (+63.37%), so it is probably too late; price is already 41% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW SPHYNXCAT: too little money in the pool (liquidity): $6,420, the bot needs at least $8,000
+## What happened this run (run number 5403)
+- New coins found: 37
+- WATCHING KEKIUS: price already rose a lot in the last hour (+165.99%), so it is probably too late; price is already 516% above its lowest recent level, so the bot does not chase it
+- WATCHING QBTC: price already rose a lot in the last hour (+87.75%), so it is probably too late; price is already 503% above its lowest recent level, so the bot does not chase it
+- WATCHING ZAT: price is spiking (+10.19% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+84.83%), so it is probably too late; price is already 413% above its lowest recent level, so the bot does not chase it
+- WATCHING SOLC: price is spiking (+11.50% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+220.14%), so it is probably too late; price is already 819% above its lowest recent level, so the bot does not chase it
+- WATCHING Wifmas: price already rose a lot in the last hour (+70.42%), so it is probably too late; price is already 45% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW USFF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW 🤐🔫: too little money in the pool (liquidity): $7,780, the bot needs at least $8,000
-- SKIPPED FOR NOW 女兒: quality score 58.54/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD SANTA: money in the pool (liquidity) is down 68% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW 🤐🔫: too little money in the pool (liquidity): $7,759, the bot needs at least $8,000
+- SKIPPED FOR NOW 女兒: quality score 59.19/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SANTA: quality score 55.49/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD FCR: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
