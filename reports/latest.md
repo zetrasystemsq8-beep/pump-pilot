@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 00:55 UTC. The bot has run 5340 times so far.
+Last run: 2026-12-24 01:00 UTC. The bot has run 5341 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,8 @@ Last run: 2026-12-24 00:55 UTC. The bot has run 5340 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is **not holding any coins** right now.
 - 115 trades finished so far: **17 won, 98 lost**. Profit or loss locked in: $252.79.
-- This run found **19 new coins** and made 3 decisions: 0 bought, 0 sold, 3 on the watch list, 0 said no.
+- This run found **36 new coins** and made 4 decisions: 0 bought, 0 sold, 3 on the watch list, 1 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -39,12 +40,12 @@ Last run: 2026-12-24 00:55 UTC. The bot has run 5340 times so far.
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 - Net result after realistic costs: -$1.75 over 112 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.6379. Those extra fees alone cost $1.12, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.6379. Those extra fees alone cost $1.11, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0157 (-149.29% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.53%
+- Expectancy (average result per trade): -$0.0156 (-149.25% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.49%
 - Per-trade Sharpe-like ratio: -2.70
 - Biggest fall in value from finished trades: 175.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -56,7 +57,7 @@ Last run: 2026-12-24 00:55 UTC. The bot has run 5340 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3427, win rate 0%
+  - baseline: 22 trades, net -$0.3426, win rate 0%
   - no-chase-v1: 90 trades, net -$1.41, win rate 1%
 
 ## Finished trades (newest first)
@@ -88,16 +89,17 @@ Last run: 2026-12-24 00:55 UTC. The bot has run 5340 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- 20267: quality score 94/100. Why not bought yet: price is spiking (+16.76% in 5 minutes), and the bot does not chase sudden jumps - GLBGj2HbBz1iK6nMwUpXbropwyKAjQqHr3eNwgHeL3S5
-- CAT: quality score 93.04/100. Why not bought yet: price already rose a lot in the last hour (+274.19%), so it is probably too late - H7Djq3hpWcZHf4arxntfh7kKRii62nZFhsG3jafwTNUJ
-- calling: quality score 92.17/100. Why not bought yet: price is spiking (+14.05% in 5 minutes), and the bot does not chase sudden jumps - 5dFx2o37LFTGgdP5ozDvXEJyq8KbniKFj5hgZyuQnr2d
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- 20267: quality score 94/100. Why not bought yet: price is spiking (+19.84% in 5 minutes), and the bot does not chase sudden jumps - GLBGj2HbBz1iK6nMwUpXbropwyKAjQqHr3eNwgHeL3S5
+- calling: quality score 92.85/100. Why not bought yet: price is spiking (+17.85% in 5 minutes), and the bot does not chase sudden jumps - 5dFx2o37LFTGgdP5ozDvXEJyq8KbniKFj5hgZyuQnr2d
+- CAT: quality score 88.75/100. Why not bought yet: price already rose a lot in the last hour (+261.86%), so it is probably too late - H7Djq3hpWcZHf4arxntfh7kKRii62nZFhsG3jafwTNUJ
 
-## What happened this run (run number 5340)
-- New coins found: 19
-- WATCHING CAT: price already rose a lot in the last hour (+274.19%), so it is probably too late; price is already 524% above its lowest recent level, so the bot does not chase it
-- WATCHING 20267: price is spiking (+16.76% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+459.75%), so it is probably too late; price is already 435% above its lowest recent level, so the bot does not chase it
-- WATCHING calling: price is spiking (+14.05% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+151.94%), so it is probably too late; price is already 145% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 5341)
+- New coins found: 36
+- WATCHING CAT: price already rose a lot in the last hour (+261.86%), so it is probably too late; price is already 570% above its lowest recent level, so the bot does not chase it
+- WATCHING 20267: price is spiking (+19.84% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+570.53%), so it is probably too late; price is already 542% above its lowest recent level, so the bot does not chase it
+- WATCHING calling: price is spiking (+17.85% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+198.95%), so it is probably too late; price is already 189% above its lowest recent level, so the bot does not chase it
+- REJECTED FOR GOOD NAMZI: money in the pool (liquidity) is down 35% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
