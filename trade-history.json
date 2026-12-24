@@ -6286,6 +6286,18 @@
    "reason": "unable to sell for too long: insufficient liquidity to sell",
    "realisedPnlUsd": -0.0058547247,
    "closed": true
+  },
+  {
+   "id": "c5600-sell-wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump",
+   "time": 1798150522926,
+   "side": "sell",
+   "status": "failed",
+   "mint": "wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump",
+   "symbol": "USOV",
+   "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "failure": "insufficient liquidity to sell",
+   "networkFeeUsd": 0,
+   "realisedPnlUsd": 0
   }
  ]
 }
