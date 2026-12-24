@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 20:40 UTC. The bot has run 5580 times so far.
+Last run: 2026-12-24 20:45 UTC. The bot has run 5581 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-24 20:40 UTC. The bot has run 5580 times so far.
 - Your pretend money is **$253.75**. You started with $1.00, so that is +25275.32%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 123 trades finished so far: **18 won, 105 lost**. Profit or loss locked in: $252.76.
-- This run found **25 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 8 said no.
+- This run found **34 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 5 on the watch list, 7 said no.
 - The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2); too few buyers (1).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,8 +44,8 @@ Last run: 2026-12-24 20:40 UTC. The bot has run 5580 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-150.47% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.11%
+- Expectancy (average result per trade): -$0.0158 (-150.50% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.14%
 - Per-trade Sharpe-like ratio: -2.79
 - Biggest fall in value from finished trades: 190.0%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-24 20:40 UTC. The bot has run 5580 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3479, win rate 0%
+  - baseline: 22 trades, net -$0.3480, win rate 0%
   - no-chase-v1: 98 trades, net -$1.55, win rate 1%
 
 ## Finished trades (newest first)
@@ -86,32 +86,36 @@ Last run: 2026-12-24 20:40 UTC. The bot has run 5580 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0016, quality score 90.86/100 - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
-- cabals: price +58.83% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 47.79/100 (selling is being retried) - FHPBWbUKN5AtYUNmB8uvg7GJTzuzBHye8FMJoEcRdAhg
+- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0016, quality score 90.81/100 - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- cabals: price +58.83% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 45.65/100 (selling is being retried) - FHPBWbUKN5AtYUNmB8uvg7GJTzuzBHye8FMJoEcRdAhg
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Sol sheep: quality score 93.33/100. Why not bought yet: price already rose a lot in the last hour (+121.77%), so it is probably too late - CrCT2DkExsowdngFDr9imLGhbcZwDKVTtSRyFYN5S2nw
-- degen: quality score 85.64/100. Why not bought yet: price is falling right now (-6.05% in the last 5 minutes) - 5RiKZxNmDpHWJhKW12iNv88DUSZsQeLP6aSgZPN2eYw7
-- KEKIUS: quality score 82.41/100. Why not bought yet: price already rose a lot in the last hour (+339.70%), so it is probably too late - CuZ7vduYFRSysk7QK1fg5FUzeZK8cDV3Zv2kEFv4LyS3
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- Sol sheep: quality score 94.13/100. Why not bought yet: price is spiking (+10.11% in 5 minutes), and the bot does not chase sudden jumps - CrCT2DkExsowdngFDr9imLGhbcZwDKVTtSRyFYN5S2nw
+- ZCASH: quality score 88.38/100. Why not bought yet: entry candidate - 8o8VGAjvZjSmpivmaHQHiDezVASU16smycgfD2r6ykN3
+- Ultron: quality score 87.98/100. Why not bought yet: price is spiking (+31.82% in 5 minutes), and the bot does not chase sudden jumps - 5CgVtvW7ZkxK6iJfbuCsC5guDoK77jRvESfBVDkzGy2u
+- degen: quality score 87.07/100. Why not bought yet: price is already 46% above its lowest recent level, so the bot does not chase it - 5RiKZxNmDpHWJhKW12iNv88DUSZsQeLP6aSgZPN2eYw7
+- KEKIUS: quality score 83.8/100. Why not bought yet: price is spiking (+12.87% in 5 minutes), and the bot does not chase sudden jumps - CuZ7vduYFRSysk7QK1fg5FUzeZK8cDV3Zv2kEFv4LyS3
 
-## What happened this run (run number 5580)
-- New coins found: 25
+## What happened this run (run number 5581)
+- New coins found: 34
 - COULD NOT SELL (practice) cabals: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING USOV: keeping it: -0.87% since the buy, quality score 90.86/100
-- WATCHING KEKIUS: price already rose a lot in the last hour (+339.70%), so it is probably too late; price is already 443% above its lowest recent level, so the bot does not chase it
-- WATCHING Sol sheep: price already rose a lot in the last hour (+121.77%), so it is probably too late; price is already 104% above its lowest recent level, so the bot does not chase it
-- WATCHING degen: price is falling right now (-6.05% in the last 5 minutes)
+- HOLDING USOV: keeping it: -0.87% since the buy, quality score 90.81/100
+- WATCHING KEKIUS: price is spiking (+12.87% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+297.54%), so it is probably too late; price is already 508% above its lowest recent level, so the bot does not chase it
+- WATCHING Sol sheep: price is spiking (+10.11% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+144.88%), so it is probably too late; price is already 126% above its lowest recent level, so the bot does not chase it
+- WATCHING degen: price is already 46% above its lowest recent level, so the bot does not chase it
+- WATCHING Ultron: price is spiking (+31.82% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+89.04%), so it is probably too late; price jumped since the last check; price is already 80% above its lowest recent level, so the bot
+- WATCHING ZCASH: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW SHRINCS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DINGO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NEOBOT: too little money in the pool (liquidity): $5,962, the bot needs at least $8,000
 - SKIPPED FOR NOW MAG76: too little money in the pool (liquidity): $7,420, the bot needs at least $8,000
-- SKIPPED FOR NOW FCR: too few different buyers in the last hour: 14, the bot needs at least 20
+- SKIPPED FOR NOW FCR: too few different buyers in the last hour: 13, the bot needs at least 20
 - SKIPPED FOR NOW $frost: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW yikersisland: too little trading in the last hour (volume): $656.64, the bot needs at least $2,000
-- REJECTED FOR GOOD PLAY: 10 wallets hold 99.8% of all coins (limit 45%); one wallet holds 68.3% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 - ignored an impossible-looking price for USOV: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for cabals: 15,293 times the price one check earlier; more than 1,000 times the buy price; a price far bigger than the money in the pool could support
 
