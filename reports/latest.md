@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 03:55 UTC. The bot has run 5377 times so far.
+Last run: 2026-12-24 04:00 UTC. The bot has run 5378 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-24 03:55 UTC. The bot has run 5377 times so far.
 - Your pretend money is **$253.79**. You started with $1.00, so that is +25279.15%.
 - The bot is **not holding any coins** right now.
 - 115 trades finished so far: **17 won, 98 lost**. Profit or loss locked in: $252.79.
-- This run found **35 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (6); quality score too low (1); too little money in the pool (liquidity) (1).
+- This run found **31 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (6); quality score too low (2); too little money in the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -89,24 +89,26 @@ Last run: 2026-12-24 03:55 UTC. The bot has run 5377 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- 20267: quality score 93.82/100. Why not bought yet: price already rose a lot in the last hour (+157.29%), so it is probably too late - 3WT2yYaf14myT8FA44UcZgbvrc8Sf58jAiT6mL1qpm6E
-- UOF: quality score 92.41/100. Why not bought yet: price is spiking (+18.55% in 5 minutes), and the bot does not chase sudden jumps - 7DM7WpezgxRN4XbtFMidji471MeJCL5BSm99Fd3UUBGG
-- QBTC: quality score 66.76/100. Why not bought yet: quality score 66.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - CUWGpJQ7TXSqWE9EPU2vyU2m3ViQoJ2fPHe3qpFeP4j9
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- 20267: quality score 93.71/100. Why not bought yet: price already rose a lot in the last hour (+161.67%), so it is probably too late - 3WT2yYaf14myT8FA44UcZgbvrc8Sf58jAiT6mL1qpm6E
+- UOF: quality score 92.48/100. Why not bought yet: price already rose a lot in the last hour (+207.42%), so it is probably too late - 7DM7WpezgxRN4XbtFMidji471MeJCL5BSm99Fd3UUBGG
+- QBTC: quality score 68.91/100. Why not bought yet: quality score 68.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - CUWGpJQ7TXSqWE9EPU2vyU2m3ViQoJ2fPHe3qpFeP4j9
 
-## What happened this run (run number 5377)
-- New coins found: 35
-- WATCHING UOF: price is spiking (+18.55% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+200.37%), so it is probably too late; price is already 191% above its lowest recent level, so the bot does not chase it
-- WATCHING 20267: price already rose a lot in the last hour (+157.29%), so it is probably too late; price is already 146% above its lowest recent level, so the bot does not chase it
-- WATCHING QBTC: quality score 66.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+10.67% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+91.83%), so it is probably too late; 
-- SKIPPED FOR NOW lastdayfr: too little trading in the last hour (volume): $302.61, the bot needs at least $2,000
-- SKIPPED FOR NOW ECHBEA: too little trading in the last hour (volume): $446.75, the bot needs at least $2,000
-- SKIPPED FOR NOW PULSTA: too little trading in the last hour (volume): $427.29, the bot needs at least $2,000
+## What happened this run (run number 5378)
+- New coins found: 31
+- WATCHING UOF: price already rose a lot in the last hour (+207.42%), so it is probably too late; price is already 203% above its lowest recent level, so the bot does not chase it
+- WATCHING 20267: price already rose a lot in the last hour (+161.67%), so it is probably too late; price is already 146% above its lowest recent level, so the bot does not chase it
+- WATCHING QBTC: quality score 68.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+96.34%), so it is probably too late; price is already 86% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW lastdayfr: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW ECHBEA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW PULSTA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW METSWA: too little trading in the last hour (volume): $593.13, the bot needs at least $2,000
 - SKIPPED FOR NOW DUCK: too little trading in the last hour (volume): $1,031, the bot needs at least $2,000
-- SKIPPED FOR NOW KEKIUS: quality score 52.9/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW WOLFV: too little money in the pool (liquidity): $6,457, the bot needs at least $8,000
+- SKIPPED FOR NOW KEKIUS: quality score 52.91/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW WOLFV: too little money in the pool (liquidity): $6,453, the bot needs at least $8,000
 - SKIPPED FOR NOW HIPPO: too little trading in the last hour (volume): $77.16, the bot needs at least $2,000
+- SKIPPED FOR NOW ZAT: quality score 49.72/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD ZPAD: 10 wallets hold 99.6% of all coins (limit 45%); one wallet holds 65.9% of all coins (limit 15%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
