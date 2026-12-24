@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 20:00 UTC. The bot has run 5572 times so far.
+Last run: 2026-12-24 20:05 UTC. The bot has run 5573 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-24 20:00 UTC. The bot has run 5572 times so far.
 - Your pretend money is **$253.75**. You started with $1.00, so that is +25275.32%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 122 trades finished so far: **18 won, 104 lost**. Profit or loss locked in: $252.77.
-- This run found **40 new coins** and made 15 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 3 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (1).
+- This run found **38 new coins** and made 16 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 3 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (2).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -43,11 +43,11 @@ Last run: 2026-12-24 20:00 UTC. The bot has run 5572 times so far.
 - The same trades before the extra fees a real wallet would pay: -$0.6688. Those extra fees alone cost $1.21, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-150.13% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.85%
+- Average winning trade: $0.0323. Average losing trade: -$0.0162
+- Expectancy (average result per trade): -$0.0158 (-150.05% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.76%
 - Per-trade Sharpe-like ratio: -2.78
-- Biggest fall in value from finished trades: 187.8%
+- Biggest fall in value from finished trades: 187.7%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (119 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-24 20:00 UTC. The bot has run 5572 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3466, win rate 0%
+  - baseline: 22 trades, net -$0.3464, win rate 0%
   - no-chase-v1: 97 trades, net -$1.53, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,39 +80,40 @@ Last run: 2026-12-24 20:00 UTC. The bot has run 5572 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.30, leaving $251.46 locked in.
-- Each coin also needs a refundable deposit of about $0.1221 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1220 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DMR: price +57.01% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 26.29/100 (selling is being retried) - Eh2aGnKiTAhsFEBz6g6WvDJ6ayH3JcWfUX3LerCYLFuP
-- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0016, quality score 90.67/100 - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
-- cabals: price +58.83% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 52.3/100 (selling is being retried) - FHPBWbUKN5AtYUNmB8uvg7GJTzuzBHye8FMJoEcRdAhg
+- DMR: price +57.01% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 26.28/100 (selling is being retried) - Eh2aGnKiTAhsFEBz6g6WvDJ6ayH3JcWfUX3LerCYLFuP
+- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0016, quality score 90.59/100 - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- cabals: price +58.83% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 48.68/100 (selling is being retried) - FHPBWbUKN5AtYUNmB8uvg7GJTzuzBHye8FMJoEcRdAhg
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- SHRINCS: quality score 88.64/100. Why not bought yet: price already rose a lot in the last hour (+740936.27%), so it is probably too late - GzztezM7NYfkkTaHokzTBXB3Zy5bfon1KE6X3Hj1VGv8
-- KEKIUS: quality score 71.82/100. Why not bought yet: quality score 71.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - CuZ7vduYFRSysk7QK1fg5FUzeZK8cDV3Zv2kEFv4LyS3
-- SEALX: quality score 67.52/100. Why not bought yet: quality score 67.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AVCbrtFzW4kEBQFR9S4MNFmMFt4dhNv2aM3Gwpem1gja
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- SHRINCS: quality score 76.33/100. Why not bought yet: quality score 76.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - GzztezM7NYfkkTaHokzTBXB3Zy5bfon1KE6X3Hj1VGv8
+- KEKIUS: quality score 74.88/100. Why not bought yet: quality score 74.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - CuZ7vduYFRSysk7QK1fg5FUzeZK8cDV3Zv2kEFv4LyS3
+- SEALX: quality score 68.34/100. Why not bought yet: quality score 68.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AVCbrtFzW4kEBQFR9S4MNFmMFt4dhNv2aM3Gwpem1gja
 
-## What happened this run (run number 5572)
-- New coins found: 40
+## What happened this run (run number 5573)
+- New coins found: 38
 - COULD NOT SELL (practice) DMR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) cabals: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING USOV: keeping it: -0.87% since the buy, quality score 90.67/100
-- WATCHING SHRINCS: price already rose a lot in the last hour (+740936.27%), so it is probably too late; price is already 21437010% above its lowest recent level, so the bot does not chase it
-- WATCHING SEALX: quality score 67.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING KEKIUS: quality score 71.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+114.11%), so it is probably too late; price is already 110% above its lowest recent level, so the bot does not chase it
+- HOLDING USOV: keeping it: -0.87% since the buy, quality score 90.59/100
+- WATCHING SHRINCS: quality score 76.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+573756.83%), so it is probably too late; price is already 11740487% above its lowest recent level, so the bot does not 
+- WATCHING SEALX: quality score 68.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING KEKIUS: quality score 74.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+36.86% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+194.47%), so it is probably too late;
 - SKIPPED FOR NOW 2P1S: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW QLVYCY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DINGO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW NEOBOT: too little money in the pool (liquidity): $5,953, the bot needs at least $8,000
-- SKIPPED FOR NOW MAG76: too little money in the pool (liquidity): $7,409, the bot needs at least $8,000
+- SKIPPED FOR NOW NEOBOT: too little money in the pool (liquidity): $5,940, the bot needs at least $8,000
+- SKIPPED FOR NOW MAG76: too little money in the pool (liquidity): $7,386, the bot needs at least $8,000
 - SKIPPED FOR NOW FCR: too few different buyers in the last hour: 17, the bot needs at least 20
-- SKIPPED FOR NOW METGOL: too little money in the pool (liquidity): $4,900, the bot needs at least $8,000
+- SKIPPED FOR NOW METGOL: too little money in the pool (liquidity): $4,894, the bot needs at least $8,000
 - SKIPPED FOR NOW $frost: too little trading in the last hour (volume): $1,443, the bot needs at least $2,000
-- REJECTED FOR GOOD KEKMODE: money in the pool (liquidity) is down 95% from its recent high
+- REJECTED FOR GOOD APEWIRE: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD wApe: money in the pool (liquidity) is down 51% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for DMR: a price far bigger than the money in the pool could support
