@@ -1,229 +1,6 @@
 {
  "open": [
   {
-   "id": "c5455-buy-4MpP69NV1p3FVZmWFZvPB7StMZ5yVE6T9WLgTp8SeDFg",
-   "mint": "4MpP69NV1p3FVZmWFZvPB7StMZ5yVE6T9WLgTp8SeDFg",
-   "symbol": "Clint",
-   "name": "Clint Eastwood",
-   "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-   "dex": "pumpswap",
-   "openedAt": 1798107618764,
-   "entryPriceUsd": 0.00006787042344481266,
-   "entryFillPriceUsd": 0.00006872348851746926,
-   "entryLiquidityUsd": 116216.7345,
-   "entryScore": 96.25,
-   "initialQuantity": 167.6428285079184,
-   "quantity": 83.8214142539592,
-   "initialCostUsd": 0.0119673535,
-   "costBasisUsd": 0.0059836767,
-   "rentUsd": 0,
-   "realisedPnlUsd": 0.0025681042,
-   "failedFeesUsd": 0.0003020581,
-   "lastPriceUsd": 0.00006794639024464185,
-   "lastLiquidityUsd": 0.0062,
-   "peakPriceUsd": 0.0001297425504218985,
-   "lastScore": 33.72,
-   "lastSeenAt": 1798132541989,
-   "missedCycles": 0,
-   "lowScoreCycles": 60,
-   "unknownLiquidityCycles": 0,
-   "takeProfitDone": 1,
-   "momentumTrimmed": false,
-   "pendingExit": {
-    "code": "liquidity",
-    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
-   },
-   "strategy": "no-chase-v1",
-   "security": {
-    "source": "goplus",
-    "fetchedAt": 1798132544832,
-    "top10Pct": 5.6748258185918585,
-    "holderGap": null,
-    "largestHolderPct": 0.7342369237592151,
-    "creatorPct": 0.3412916776077232,
-    "creator": "CLTRxUqxpeKsYewB1hFHG8MFY3fPUQ4FKxNP24pQ6BwH",
-    "holderCount": 1,
-    "mintAuthority": false,
-    "freezeAuthority": false,
-    "rugged": null,
-    "insidersDetected": null,
-    "risks": [],
-    "similarHolderCluster": 3
-   },
-   "history": [
-    {
-     "time": 1798125919582,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.000101,
-     "liquidityUsd": 0.00121563299,
-     "score": 33.85
-    },
-    {
-     "time": 1798126223028,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.000101,
-     "liquidityUsd": 0.00121563299,
-     "score": 33.85
-    },
-    {
-     "time": 1798126517682,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.000101,
-     "liquidityUsd": 0.00121563299,
-     "score": 33.85
-    },
-    {
-     "time": 1798126631275,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.000101,
-     "liquidityUsd": 0.00121563299,
-     "score": 33.85
-    },
-    {
-     "time": 1798126825575,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.000101,
-     "liquidityUsd": 0.00121563299,
-     "score": 33.85
-    },
-    {
-     "time": 1798127120570,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.000101,
-     "liquidityUsd": 0.00121563299,
-     "score": 33.85
-    },
-    {
-     "time": 1798127419012,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.000101,
-     "liquidityUsd": 0.00121563299,
-     "score": 33.85
-    },
-    {
-     "time": 1798127719213,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.000101,
-     "liquidityUsd": 0.00121563299,
-     "score": 33.85
-    },
-    {
-     "time": 1798128040577,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.000101,
-     "liquidityUsd": 0.00121563299,
-     "score": 33.85
-    },
-    {
-     "time": 1798128322226,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.000101,
-     "liquidityUsd": 0.00121563299,
-     "score": 33.85
-    },
-    {
-     "time": 1798128623162,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0061,
-     "score": 27.84
-    },
-    {
-     "time": 1798128921428,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 27.83
-    },
-    {
-     "time": 1798129225558,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.82
-    },
-    {
-     "time": 1798129521166,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.81
-    },
-    {
-     "time": 1798129822932,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.8
-    },
-    {
-     "time": 1798130121381,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.79
-    },
-    {
-     "time": 1798130420095,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.78
-    },
-    {
-     "time": 1798130725469,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.77
-    },
-    {
-     "time": 1798131035433,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.76
-    },
-    {
-     "time": 1798131320178,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.76
-    },
-    {
-     "time": 1798131629225,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.75
-    },
-    {
-     "time": 1798131920633,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.74
-    },
-    {
-     "time": 1798132221300,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.73
-    },
-    {
-     "time": 1798132542668,
-     "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
-     "priceUsd": 0.00006794639024464185,
-     "liquidityUsd": 0.0062,
-     "score": 33.72
-    }
-   ],
-   "suspectCycles": 0,
-   "unsellableSince": 1798111218184
-  },
-  {
    "id": "c5496-buy-Eh2aGnKiTAhsFEBz6g6WvDJ6ayH3JcWfUX3LerCYLFuP",
    "mint": "Eh2aGnKiTAhsFEBz6g6WvDJ6ayH3JcWfUX3LerCYLFuP",
    "symbol": "DMR",
@@ -246,9 +23,9 @@
    "lastLiquidityUsd": 3.363147951e-7,
    "peakPriceUsd": 0.00003861269366877081,
    "lastScore": 26.35,
-   "lastSeenAt": 1798132541989,
+   "lastSeenAt": 1798132821513,
    "missedCycles": 0,
-   "lowScoreCycles": 23,
+   "lowScoreCycles": 24,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 1,
    "momentumTrimmed": false,
@@ -274,13 +51,6 @@
     "similarHolderCluster": 1
    },
    "history": [
-    {
-     "time": 1798125919582,
-     "poolAddress": "GoJUMPZKzFTtoMWaXxxsEWoJh8fr8ESWRy8c3PbRadUR",
-     "priceUsd": 0.00003861269366877081,
-     "liquidityUsd": 3.363147951e-7,
-     "score": 49.06
-    },
     {
      "time": 1798126223028,
      "poolAddress": "GoJUMPZKzFTtoMWaXxxsEWoJh8fr8ESWRy8c3PbRadUR",
@@ -441,9 +211,16 @@
      "priceUsd": 0.00003861269366877081,
      "liquidityUsd": 3.363147951e-7,
      "score": 26.35
+    },
+    {
+     "time": 1798132822586,
+     "poolAddress": "GoJUMPZKzFTtoMWaXxxsEWoJh8fr8ESWRy8c3PbRadUR",
+     "priceUsd": 0.00003861269366877081,
+     "liquidityUsd": 3.363147951e-7,
+     "score": 26.35
     }
    ],
-   "suspectCycles": 34,
+   "suspectCycles": 35,
    "unsellableSince": 1798122917800
   }
  ],
@@ -4636,6 +4413,41 @@
    "closedAt": 1798125020759,
    "closeReason": "unable to sell for too long: insufficient liquidity to sell",
    "returnPct": -100
+  },
+  {
+   "id": "c5455-buy-4MpP69NV1p3FVZmWFZvPB7StMZ5yVE6T9WLgTp8SeDFg",
+   "mint": "4MpP69NV1p3FVZmWFZvPB7StMZ5yVE6T9WLgTp8SeDFg",
+   "symbol": "Clint",
+   "name": "Clint Eastwood",
+   "poolAddress": "DVtoaGQXhDuGRrUTDJLtNe8TNW2cZZdGSFRPrMCHFDkV",
+   "dex": "pumpswap",
+   "openedAt": 1798107618764,
+   "entryPriceUsd": 0.00006787042344481266,
+   "entryFillPriceUsd": 0.00006872348851746926,
+   "entryLiquidityUsd": 116216.7345,
+   "entryScore": 96.25,
+   "initialQuantity": 167.6428285079184,
+   "quantity": 0,
+   "initialCostUsd": 0.0119673535,
+   "costBasisUsd": 0,
+   "rentUsd": 0,
+   "realisedPnlUsd": -0.0034155725,
+   "failedFeesUsd": 0.0003020581,
+   "lastPriceUsd": 0.00006794639024464185,
+   "lastLiquidityUsd": 0.0062,
+   "peakPriceUsd": 0.0001297425504218985,
+   "lastScore": 33.71,
+   "lastSeenAt": 1798132821513,
+   "missedCycles": 0,
+   "lowScoreCycles": 61,
+   "unknownLiquidityCycles": 0,
+   "takeProfitDone": 1,
+   "momentumTrimmed": false,
+   "strategy": "no-chase-v1",
+   "suspectCycles": 0,
+   "closedAt": 1798132821513,
+   "closeReason": "unable to sell for too long: insufficient liquidity to sell",
+   "returnPct": -28.54075
   }
  ]
 }
