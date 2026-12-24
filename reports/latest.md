@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 14:35 UTC. The bot has run 5506 times so far.
+Last run: 2026-12-24 14:40 UTC. The bot has run 5507 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-24 14:35 UTC. The bot has run 5506 times so far.
 - Your pretend money is **$253.76**. You started with $1.00, so that is +25275.71%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
 - 119 trades finished so far: **18 won, 101 lost**. Profit or loss locked in: $252.78.
-- This run found **35 new coins** and made 12 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 6 on the watch list, 2 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (2).
+- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 4 on the watch list, 5 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (2).
 - **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-24 14:35 UTC. The bot has run 5506 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0159 (-151.01% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.98%
+- Expectancy (average result per trade): -$0.0159 (-151.00% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.96%
 - Per-trade Sharpe-like ratio: -2.76
 - Biggest fall in value from finished trades: 184.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -86,34 +86,33 @@ Last run: 2026-12-24 14:35 UTC. The bot has run 5506 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- CHRISTMAS: price -99.94% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 27.6/100 (selling is being retried) - ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo
+- CHRISTMAS: price -99.94% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 27.59/100 (selling is being retried) - ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo
 - GOAT: price +0.00% since the buy, spent $0.0102, paper profit or loss -$0.0102, quality score 15.1/100 (selling is being retried) - ScuN8Pg6XL8kAjDcCFNfUatcvZ9tGZJyyaVQKo3FVbc
 - Clint: price +48.81% since the buy, spent $0.0060, paper profit or loss -$0.0060, quality score 33.85/100 (selling is being retried) - 4MpP69NV1p3FVZmWFZvPB7StMZ5yVE6T9WLgTp8SeDFg
-- DMR: price +57.01% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 64.9/100 (selling is being retried) - Eh2aGnKiTAhsFEBz6g6WvDJ6ayH3JcWfUX3LerCYLFuP
+- DMR: price +57.01% since the buy, spent $0.0059, paper profit or loss -$0.0059, quality score 56.94/100 (selling is being retried) - Eh2aGnKiTAhsFEBz6g6WvDJ6ayH3JcWfUX3LerCYLFuP
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Honke: quality score 90.94/100. Why not bought yet: price is spiking (+11.41% in 5 minutes), and the bot does not chase sudden jumps - seGAKTmao2D1ByYys8TwZmWM2yT1tdSX2qMPNGJdVE5
-- TWO: quality score 89.12/100. Why not bought yet: price is spiking (+15.32% in 5 minutes), and the bot does not chase sudden jumps - CSD6WtqUQzbWD9nxq5uJnThBfV7BUiF2VSXYJAmsHyY4
-- XMAS Pump: quality score 83.39/100. Why not bought yet: missing safety facts: the creator's share - CHXfQobC8VapMCC9bFff6pxdwU7E5n8kTqgwnQBmF29s
-- STABLEHOUS: quality score 80.74/100. Why not bought yet: price is spiking (+22.29% in 5 minutes), and the bot does not chase sudden jumps - BnH7o7VXGCcmKXokdaAvcnNscouwEa6MwW74ABKs1wGs
-- Datacat: quality score 76.74/100. Why not bought yet: quality score 76.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 52vRayh6HpvXSWZsVQC5Z1oLDuipHNmitCan6rtHaPbE
-- PAIR: quality score 76.37/100. Why not bought yet: quality score 76.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 2Cwrv3u5W85LSqfjuRPu9Q3asxXqKL38GXCMnwsTvV48
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- TWO: quality score 90.76/100. Why not bought yet: price is spiking (+14.66% in 5 minutes), and the bot does not chase sudden jumps - CSD6WtqUQzbWD9nxq5uJnThBfV7BUiF2VSXYJAmsHyY4
+- STABLEHOUS: quality score 81.86/100. Why not bought yet: price is spiking (+28.07% in 5 minutes), and the bot does not chase sudden jumps - BnH7o7VXGCcmKXokdaAvcnNscouwEa6MwW74ABKs1wGs
+- Datacat: quality score 78.64/100. Why not bought yet: quality score 78.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 52vRayh6HpvXSWZsVQC5Z1oLDuipHNmitCan6rtHaPbE
+- PAIR: quality score 77.71/100. Why not bought yet: quality score 77.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 2Cwrv3u5W85LSqfjuRPu9Q3asxXqKL38GXCMnwsTvV48
 
-## What happened this run (run number 5506)
-- New coins found: 35
+## What happened this run (run number 5507)
+- New coins found: 36
 - COULD NOT SELL (practice) CHRISTMAS: stop-loss: the price fell 99.9% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) GOAT: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Clint: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) DMR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING PAIR: quality score 76.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+141.98%), so it is probably too late; price is already 203% above its lowest recent level, so the bot does not chase it
-- WATCHING Datacat: quality score 76.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+174.07%), so it is probably too late; price is already 199% above its lowest recent level, so the bot does not chase it
-- WATCHING XMAS Pump: missing safety facts: the creator's share; price is spiking (+22.65% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+248.30%), so it is probably too late; price is already 277% above its lowest recent level, 
-- WATCHING Honke: price is spiking (+11.41% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+122.58%), so it is probably too late; price is already 123% above its lowest recent level, so the bot does not chase it
-- WATCHING STABLEHOUS: price is spiking (+22.29% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+240.86%), so it is probably too late; price is already 198% above its lowest recent level, so the bot does not chase it
-- WATCHING TWO: price is spiking (+15.32% in 5 minutes), and the bot does not chase sudden jumps; price is already 41% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW MA26: too little money in the pool (liquidity): $7,789, the bot needs at least $8,000
-- SKIPPED FOR NOW SPHYNXCAT: too little money in the pool (liquidity): $5,187, the bot needs at least $8,000
+- WATCHING PAIR: quality score 77.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+122.98%), so it is probably too late; price is already 225% above its lowest recent level, so the bot does not chase it
+- WATCHING Datacat: quality score 78.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+120.04%), so it is probably too late; price is already 200% above its lowest recent level, so the bot does not chase it
+- WATCHING STABLEHOUS: price is spiking (+28.07% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+326.96%), so it is probably too late; price jumped since the last check; price is already 275% above its lowest recent level, so the b
+- WATCHING TWO: price is spiking (+14.66% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+72.73%), so it is probably too late; price is already 62% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW MA26: too little money in the pool (liquidity): $7,801, the bot needs at least $8,000
+- SKIPPED FOR NOW SPHYNXCAT: too little money in the pool (liquidity): $5,198, the bot needs at least $8,000
+- SKIPPED FOR NOW Fnbdl: too little money in the pool (liquidity): $7,160, the bot needs at least $8,000
+- REJECTED FOR GOOD XMAS Pump: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD Honke: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for CHRISTMAS: 1,236 times the price one check earlier; a price far bigger than the money in the pool could support
