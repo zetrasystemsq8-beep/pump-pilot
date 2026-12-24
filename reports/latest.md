@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-24 13:35 UTC. The bot has run 5494 times so far.
+Last run: 2026-12-24 13:40 UTC. The bot has run 5495 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-24 13:35 UTC. The bot has run 5494 times so far.
 - Your pretend money is **$253.76**. You started with $1.00, so that is +25276.04%.
 - The bot is holding **4 coins** right now (see "Coins held" below).
 - 118 trades finished so far: **17 won, 101 lost**. Profit or loss locked in: $252.78.
-- This run found **26 new coins** and made 15 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (6); a few wallets own too much (1).
+- This run found **29 new coins** and made 14 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 2 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (6); money drained out of the pool (liquidity) (1); quality score too low (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -28,7 +28,7 @@ Last run: 2026-12-24 13:35 UTC. The bot has run 5494 times so far.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.78
-- Profit or loss only on paper (coins not sold yet): -$0.0156. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0157. This is not real profit until the coin is sold.
 - Costs paid so far: $13.72 (platform fees $3.23, network fees $0.0633, price slippage $10.42)
 - Trades won / lost: 17 / 101 (14% won)
 - Average result per finished trade: +18513.26%
@@ -44,10 +44,10 @@ Last run: 2026-12-24 13:35 UTC. The bot has run 5494 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0160 (-152.16% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -162.17%
+- Expectancy (average result per trade): -$0.0160 (-152.07% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -162.08%
 - Per-trade Sharpe-like ratio: -2.78
-- Biggest fall in value from finished trades: 183.9%
+- Biggest fall in value from finished trades: 183.8%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (115 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-24 13:35 UTC. The bot has run 5494 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3508, win rate 0%
+  - baseline: 22 trades, net -$0.3506, win rate 0%
   - no-chase-v1: 93 trades, net -$1.49, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,40 +80,38 @@ Last run: 2026-12-24 13:35 UTC. The bot has run 5494 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.27, leaving $251.51 locked in.
-- Each coin also needs a refundable deposit of about $0.1240 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1239 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- CHRISTMAS: price -99.94% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 27.71/100 (selling is being retried) - ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo
+- CHRISTMAS: price -99.94% since the buy, spent $0.0046, paper profit or loss -$0.0046, quality score 27.7/100 (selling is being retried) - ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo
 - GOAT: price +0.00% since the buy, spent $0.0102, paper profit or loss -$0.0102, quality score 15.1/100 (selling is being retried) - ScuN8Pg6XL8kAjDcCFNfUatcvZ9tGZJyyaVQKo3FVbc
-- Wifmas: price +112.53% since the buy, spent $0.0057, paper profit or loss $0.0051, quality score 92.33/100 - 4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL
+- Wifmas: price +112.43% since the buy, spent $0.0057, paper profit or loss $0.0051, quality score 92.25/100 - 4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL
 - Clint: price +48.97% since the buy, spent $0.0060, paper profit or loss -$0.0060, quality score 33.85/100 (selling is being retried) - 4MpP69NV1p3FVZmWFZvPB7StMZ5yVE6T9WLgTp8SeDFg
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- CATE: quality score 88.18/100. Why not bought yet: missing safety facts: the creator's share - 27haqM8WBMsmp6Sbf7HKmFnCo9eLnqNrHA5YzJJSzgGt
-- CEPE: quality score 84.66/100. Why not bought yet: missing safety facts: the creator's share - 75ZX63SWSzgxcogp2zMAGGGxXRNzS9D7o3NK9x3cKEHq
-- Imagine: quality score 78.52/100. Why not bought yet: quality score 78.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 92SvSEaUn7kEwqjRk3ucRKaKFY2ZDsjrUR9mo7HxJzBM
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- CEPE: quality score 92/100. Why not bought yet: price is spiking (+11.25% in 5 minutes), and the bot does not chase sudden jumps - 75ZX63SWSzgxcogp2zMAGGGxXRNzS9D7o3NK9x3cKEHq
+- Imagine: quality score 81.37/100. Why not bought yet: price is spiking (+10.58% in 5 minutes), and the bot does not chase sudden jumps - 92SvSEaUn7kEwqjRk3ucRKaKFY2ZDsjrUR9mo7HxJzBM
 
-## What happened this run (run number 5494)
-- New coins found: 26
+## What happened this run (run number 5495)
+- New coins found: 29
 - COULD NOT SELL (practice) CHRISTMAS: stop-loss: the price fell 99.9% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WRITTEN OFF SA: money in the pool (liquidity) fell 100%, so the bot is getting out. It could not be sold, so it now counts as a total loss
 - COULD NOT SELL (practice) GOAT: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) Clint: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING Wifmas: keeping it: +112.53% since the buy, quality score 92.33/100
-- WATCHING CATE: missing safety facts: the creator's share; price already rose a lot in the last hour (+69.74%), so it is probably too late; price is already 228% above its lowest recent level, so the bot does not chase it
-- WATCHING Imagine: quality score 78.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+306.35%), so it is probably too late; price is already 455% above its lowest recent level, so the bot does not chase it
-- WATCHING CEPE: missing safety facts: the creator's share; price is spiking (+14.38% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+293.57%), so it is probably too late; price is already 277% above its lowest recent level, 
+- HOLDING Wifmas: keeping it: +112.43% since the buy, quality score 92.25/100
+- WATCHING Imagine: price is spiking (+10.58% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+247.24%), so it is probably too late; price is already 520% above its lowest recent level, so the bot does not chase it
+- WATCHING CEPE: price is spiking (+11.25% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+305.42%), so it is probably too late; price is already 317% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW QUAAPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW pimamp: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MAGICIAN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SEYM64: too little trading in the last hour (volume): $291.51, the bot needs at least $2,000
 - SKIPPED FOR NOW ROBLOX: too little trading in the last hour (volume): $74.47, the bot needs at least $2,000
 - SKIPPED FOR NOW chill frog: too little trading in the last hour (volume): $74.39, the bot needs at least $2,000
-- REJECTED FOR GOOD Shoggoth: the creator still holds 42.2% of all coins (limit 10%)
+- SKIPPED FOR NOW PAIR: quality score 62.02/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD CATE: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for CHRISTMAS: 1,236 times the price one check earlier; a price far bigger than the money in the pool could support
