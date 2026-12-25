@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 13:40 UTC. The bot has run 5787 times so far.
+Last run: 2026-12-25 13:45 UTC. The bot has run 5788 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-25 13:40 UTC. The bot has run 5787 times so far.
 - Your pretend money is **$253.69**. You started with $1.00, so that is +25269.29%.
 - The bot is **not holding any coins** right now.
 - 133 trades finished so far: **18 won, 115 lost**. Profit or loss locked in: $252.69.
-- This run found **37 new coins** and made 13 decisions: 0 bought, 0 sold, 6 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **35 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,7 +44,7 @@ Last run: 2026-12-25 13:40 UTC. The bot has run 5787 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0319. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0160 (-152.50% of the amount spent)
+- Expectancy (average result per trade): -$0.0160 (-152.51% of the amount spent)
 - Cautious estimate of that average (95% sure it is at least this): -161.44%
 - Per-trade Sharpe-like ratio: -2.93
 - Biggest fall in value from finished trades: 208.4%
@@ -89,32 +89,28 @@ Last run: 2026-12-25 13:40 UTC. The bot has run 5787 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- KEKIUS: quality score 93.5/100. Why not bought yet: price is already 112% above its lowest recent level, so the bot does not chase it - BoKb9dXK4E4L8wMrPgA6szVU8jsqSyjUMUZk4JpZjujQ
-- DUNE: quality score 88.19/100. Why not bought yet: price is spiking (+10.85% in 5 minutes), and the bot does not chase sudden jumps - 7Pf1AUUmQKFtRZMsG3E2vTtybXvEVbtDHWvVMSPy2V5L
-- BEAT: quality score 84.05/100. Why not bought yet: price already rose a lot in the last hour (+68.09%), so it is probably too late - 73zsdiq9ze8ZZ5DEMwRK5mkpjZYTr7qheQZCTroQQmm
-- Giftmas: quality score 82.19/100. Why not bought yet: price already rose a lot in the last hour (+363.68%), so it is probably too late - 9HdLRvRiDLPiNEptv6dgC5UmxsTLfJJY59Jg72poRv2T
-- 🎄: quality score 82.19/100. Why not bought yet: price is spiking (+13.16% in 5 minutes), and the bot does not chase sudden jumps - 6erpdSpZ3WsGC3TULLMwRs5DzHU9nUereWL81iunioqn
-- SOLC: quality score 75.69/100. Why not bought yet: quality score 75.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 9Xp4RuYjMXx2au6iMSxPfBSgy2yq5MBQdFjTcQ5PwwZQ
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- KEKIUS: quality score 93.27/100. Why not bought yet: price is already 102% above its lowest recent level, so the bot does not chase it - BoKb9dXK4E4L8wMrPgA6szVU8jsqSyjUMUZk4JpZjujQ
+- DUNE: quality score 90.11/100. Why not bought yet: price is spiking (+17.09% in 5 minutes), and the bot does not chase sudden jumps - 7Pf1AUUmQKFtRZMsG3E2vTtybXvEVbtDHWvVMSPy2V5L
+- BEAT: quality score 84.25/100. Why not bought yet: price is already 56% above its lowest recent level, so the bot does not chase it - 73zsdiq9ze8ZZ5DEMwRK5mkpjZYTr7qheQZCTroQQmm
+- Giftmas: quality score 83.01/100. Why not bought yet: price already rose a lot in the last hour (+266.97%), so it is probably too late - 9HdLRvRiDLPiNEptv6dgC5UmxsTLfJJY59Jg72poRv2T
+- 🎄: quality score 82.19/100. Why not bought yet: price already rose a lot in the last hour (+496.11%), so it is probably too late - 6erpdSpZ3WsGC3TULLMwRs5DzHU9nUereWL81iunioqn
+- HELP: quality score 67.83/100. Why not bought yet: quality score 67.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 4idoSd8SatYwU3acntFDqe2S9faVZ3mt8YjzxhnzHG7k
 
-## What happened this run (run number 5787)
-- New coins found: 37
-- WATCHING KEKIUS: price is already 112% above its lowest recent level, so the bot does not chase it
-- WATCHING Giftmas: price already rose a lot in the last hour (+363.68%), so it is probably too late; price is already 2386% above its lowest recent level, so the bot does not chase it
-- WATCHING SOLC: quality score 75.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+280.47%), so it is probably too late; price is already 372% above its lowest recent level, so the bot does not chase it
-- WATCHING 🎄: price is spiking (+13.16% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+541.50%), so it is probably too late; price is already 1800% above its lowest recent level, so the bot does not chase it
-- WATCHING BEAT: price already rose a lot in the last hour (+68.09%), so it is probably too late; price is already 52% above its lowest recent level, so the bot does not chase it
-- WATCHING DUNE: price is spiking (+10.85% in 5 minutes), and the bot does not chase sudden jumps; price is already 46% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW 🎄: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+## What happened this run (run number 5788)
+- New coins found: 35
+- WATCHING KEKIUS: price is already 102% above its lowest recent level, so the bot does not chase it
+- WATCHING Giftmas: price already rose a lot in the last hour (+266.97%), so it is probably too late; price is already 2430% above its lowest recent level, so the bot does not chase it
+- WATCHING 🎄: price already rose a lot in the last hour (+496.11%), so it is probably too late; price is already 1915% above its lowest recent level, so the bot does not chase it
+- WATCHING BEAT: price is already 56% above its lowest recent level, so the bot does not chase it
+- WATCHING DUNE: price is spiking (+17.09% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+83.42%), so it is probably too late; price is already 81% above its lowest recent level, so the bot does not chase it
+- WATCHING HELP: quality score 67.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+14.14% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+90.88%), so it is probably too late; 
 - SKIPPED FOR NOW zmgl: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW TIGERV: too little trading in the last hour (volume): $542.03, the bot needs at least $2,000
-- SKIPPED FOR NOW BUYYYY: too little money in the pool (liquidity): $4,763, the bot needs at least $8,000
-- SKIPPED FOR NOW att: too little money in the pool (liquidity): $4,219, the bot needs at least $8,000
-- SKIPPED FOR NOW BPCATE: too little money in the pool (liquidity): $3,130, the bot needs at least $8,000
-- REJECTED FOR GOOD HELP: money in the pool (liquidity) is down 100% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW TIGERV: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW BUYYYY: too little money in the pool (liquidity): $4,767, the bot needs at least $8,000
+- SKIPPED FOR NOW att: too little money in the pool (liquidity): $4,222, the bot needs at least $8,000
+- SKIPPED FOR NOW HIPPO: too little money in the pool (liquidity): $4,487, the bot needs at least $8,000
+- REJECTED FOR GOOD SOLC: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
