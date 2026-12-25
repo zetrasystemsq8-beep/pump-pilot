@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 04:05 UTC. The bot has run 5671 times so far.
+Last run: 2026-12-25 04:10 UTC. The bot has run 5672 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-25 04:05 UTC. The bot has run 5671 times so far.
 - Your pretend money is **$253.71**. You started with $1.00, so that is +25270.67%.
 - The bot is holding **5 coins** right now (see "Coins held" below).
 - 126 trades finished so far: **18 won, 108 lost**. Profit or loss locked in: $252.75.
-- This run found **24 new coins** and made 15 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
+- This run found **35 new coins** and made 14 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (2).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-25 04:05 UTC. The bot has run 5671 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0319. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0160 (-152.58% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -162.01%
+- Expectancy (average result per trade): -$0.0160 (-152.64% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -162.08%
 - Per-trade Sharpe-like ratio: -2.86
-- Biggest fall in value from finished trades: 196.9%
+- Biggest fall in value from finished trades: 197.0%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (123 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-25 04:05 UTC. The bot has run 5671 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3541, win rate 0%
-  - no-chase-v1: 101 trades, net -$1.61, win rate 1%
+  - baseline: 22 trades, net -$0.3542, win rate 0%
+  - no-chase-v1: 101 trades, net -$1.62, win rate 1%
 
 ## Finished trades (newest first)
 - 85 of 126 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,41 +80,40 @@ Last run: 2026-12-25 04:05 UTC. The bot has run 5671 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.35, leaving $251.40 locked in.
-- Each coin also needs a refundable deposit of about $0.1255 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1256 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0137, quality score 37.14/100 (selling is being retried) - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0137, quality score 37.13/100 (selling is being retried) - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
 - FSTC: price +8.23% since the buy, spent $0.0087, paper profit or loss -$0.0087, quality score 33.85/100 (selling is being retried) - 1WzFiokkArNTEqCibDLEN8ugTTy5WU7fJfSNEmmdWTT
 - ZECT: price +0.00% since the buy, spent $0.0102, paper profit or loss -$0.0013, quality score 52.09/100 - 7vXiL1urABatsQKtEmwzSkkoFgCwgUuzX8uUt5TiYBA
 - OLANO: price -99.91% since the buy, spent $0.0113, paper profit or loss -$0.0113, quality score 33.85/100 (selling is being retried) - A8ePa44JfDAs7gizit3LaJqUt4JbYywKTMaghjPxzeP6
 - KM: price -98.24% since the buy, spent $0.0110, paper profit or loss -$0.0110, quality score 30.1/100 (selling is being retried) - 15j2xQY9gREKmadG8EYv2YhiJyfo4PPKUtGrBQerp94
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Christmas: quality score 91.34/100. Why not bought yet: price already rose a lot in the last hour (+256.39%), so it is probably too late - EFeUe65vzJeChxisLTazZRrofoWsdcxLd4uBU4kw3iGJ
-- GPRO: quality score 82.71/100. Why not bought yet: price is already 721% above its lowest recent level, so the bot does not chase it - Bxmdg8tWfgqYxqDz6kF1PuyqyvAYrtwwhcduTMf7KecZ
-- XMASCOIN: quality score 76.98/100. Why not bought yet: quality score 76.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FEmCDDDfxrfzvCPZMYD3ALKTKH8LvWD2pE6AZMboshPs
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- Christmas: quality score 90.25/100. Why not bought yet: price is spiking (+29.65% in 5 minutes), and the bot does not chase sudden jumps - EFeUe65vzJeChxisLTazZRrofoWsdcxLd4uBU4kw3iGJ
+- GPRO: quality score 80.29/100. Why not bought yet: price is already 401% above its lowest recent level, so the bot does not chase it - Bxmdg8tWfgqYxqDz6kF1PuyqyvAYrtwwhcduTMf7KecZ
+- XMASCOIN: quality score 78.59/100. Why not bought yet: quality score 78.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FEmCDDDfxrfzvCPZMYD3ALKTKH8LvWD2pE6AZMboshPs
 
-## What happened this run (run number 5671)
-- New coins found: 24
+## What happened this run (run number 5672)
+- New coins found: 35
 - COULD NOT SELL (practice) USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) FSTC: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) OLANO: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) KM: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - HOLDING ZECT: keeping it: +0.00% since the buy, quality score 52.09/100
-- WATCHING GPRO: price is already 721% above its lowest recent level, so the bot does not chase it
-- WATCHING Christmas: price already rose a lot in the last hour (+256.39%), so it is probably too late; price is already 246% above its lowest recent level, so the bot does not chase it
-- WATCHING XMASCOIN: quality score 76.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.64
+- WATCHING GPRO: price is already 401% above its lowest recent level, so the bot does not chase it
+- WATCHING Christmas: price is spiking (+29.65% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+350.10%), so it is probably too late; price jumped since the last check; price is already 332% above its lowest recent level, so the b
+- WATCHING XMASCOIN: quality score 78.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+28.25
 - SKIPPED FOR NOW LADYYARUX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Yule Cat: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Santa: too little money in the pool (liquidity): $2,774, the bot needs at least $8,000
 - SKIPPED FOR NOW simonlook: too little money in the pool (liquidity): $4,306, the bot needs at least $8,000
 - SKIPPED FOR NOW Faint: too little money in the pool (liquidity): $2,800, the bot needs at least $8,000
-- SKIPPED FOR NOW mdmfl: too little money in the pool (liquidity): $6,496, the bot needs at least $8,000
-- REJECTED FOR GOOD KM: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW mdmfl: too little money in the pool (liquidity): $6,497, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USOV: a price far bigger than the money in the pool could support
