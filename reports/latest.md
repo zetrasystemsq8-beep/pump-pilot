@@ -2,36 +2,36 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 04:15 UTC. The bot has run 5673 times so far.
+Last run: 2026-12-25 04:20 UTC. The bot has run 5674 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.2733. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.2735. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.70**. You started with $1.00, so that is +25270.42%.
-- The bot is holding **7 coins** right now (see "Coins held" below).
-- 126 trades finished so far: **18 won, 108 lost**. Profit or loss locked in: $252.75.
-- This run found **36 new coins** and made 17 decisions: 2 bought, 0 sold, 4 could not be sold (nobody will buy them), 4 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (2).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- Your pretend money is **$253.70**. You started with $1.00, so that is +25270.44%.
+- The bot is holding **6 coins** right now (see "Coins held" below).
+- 127 trades finished so far: **18 won, 109 lost**. Profit or loss locked in: $252.74.
+- This run found **34 new coins** and made 17 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.70 (+25270.42%)
+- Total value if everything were sold now: $253.70 (+25270.44%)
 - Cash: $253.68. The bot may spend $127.01 of it; $126.66 is kept back as a safety reserve.
-- Coins held: 7. Coins sold completely: 126.
-- Books check: start $1.00 plus locked-in result $252.75 should equal cash $253.68 plus $0.0764 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0516 at today's prices, about $0.0278 after the cost of selling.
+- Coins held: 6. Coins sold completely: 127.
+- Books check: start $1.00 plus locked-in result $252.74 should equal cash $253.68 plus $0.0626 still tied up in coins at their buy cost. It balances.
+- Value of the coins held: $0.0390 at today's prices, about $0.0280 after the cost of selling.
 
 ## How the trades went
-- Profit or loss locked in (after costs): $252.75
-- Profit or loss only on paper (coins not sold yet): -$0.0486. This is not real profit until the coin is sold.
+- Profit or loss locked in (after costs): $252.74
+- Profit or loss only on paper (coins not sold yet): -$0.0346. This is not real profit until the coin is sold.
 - Costs paid so far: $13.73 (platform fees $3.23, network fees $0.0682, price slippage $10.42)
-- Trades won / lost: 18 / 108 (14% won)
-- Average result per finished trade: +17336.42%
+- Trades won / lost: 18 / 109 (14% won)
+- Average result per finished trade: +17199.13%
 - Biggest fall from the highest value: 10.34%
 - Trades that failed to go through: 99
 - Best coin: READTWEET +503.03% (sold)
@@ -39,17 +39,17 @@ Last run: 2026-12-25 04:15 UTC. The bot has run 5673 times so far.
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
-- Net result after realistic costs: -$1.97 over 123 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.6767. Those extra fees alone cost $1.29, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$1.99 over 124 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.6904. Those extra fees alone cost $1.30, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0319. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0160 (-152.55% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -161.99%
-- Per-trade Sharpe-like ratio: -2.86
-- Biggest fall in value from finished trades: 196.8%
+- Expectancy (average result per trade): -$0.0160 (-152.49% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -161.85%
+- Per-trade Sharpe-like ratio: -2.87
+- Biggest fall in value from finished trades: 198.8%
 - Checks that must all pass before the strategy counts as proven:
-  - passed: enough finished trades (123 of the 100 needed)
+  - passed: enough finished trades (124 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
   - not yet: still positive in a bad-luck case (the cautious (95%) estimate of the average is above zero)
   - not yet: wins outweigh losses (profit factor at least 1.3)
@@ -58,10 +58,11 @@ Last run: 2026-12-25 04:15 UTC. The bot has run 5673 times so far.
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
   - baseline: 22 trades, net -$0.3540, win rate 0%
-  - no-chase-v1: 101 trades, net -$1.61, win rate 1%
+  - no-chase-v1: 102 trades, net -$1.63, win rate 1%
 
 ## Finished trades (newest first)
-- 85 of 126 finished trades lost almost everything (the coin crashed or its pool was emptied).
+- 86 of 127 finished trades lost almost everything (the coin crashed or its pool was emptied).
+- USOV: bought with a quality score of 96.86/100 and $185,088 in the pool, held 10.1 hours. Result -100.00% (-$0.0137). Highest price reached: +0.00% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
 - FCR: bought with a quality score of 85.97/100 and $108,351 in the pool, held 3.3 hours. Result -11.92% (-$0.0012). Highest price reached: +0.00% against the buy price. The pool was emptied. How it ended: money in the pool (liquidity) fell 99%, so the bot is getting out
 - SI: bought with a quality score of 86.77/100 and $57,580 in the pool, held 1.8 hours. Result -9.52% (-$0.0009). Highest price reached: +40.99% against the buy price. How it ended: trailing stop: the price fell 27.0% from its highest point since the buy
 - cabals: bought with a quality score of 85.53/100 and $25,364 in the pool, held 6.8 hours. Result -24.61% (-$0.0023). Highest price reached: +70.84% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
@@ -76,55 +77,53 @@ Last run: 2026-12-25 04:15 UTC. The bot has run 5673 times so far.
 - 20267: bought with a quality score of 96.25/100 and $73,045 in the pool, held 8.4 hours. Result -33.05% (-$0.0037). Highest price reached: +58.92% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
 - SOLC: bought with a quality score of 96.06/100 and $42,231 in the pool, held 7.5 hours. Result -100.00% (-$0.0116). Highest price reached: +17.74% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
 - FOOD: bought with a quality score of 96.25/100 and $74,639 in the pool, held 6.8 hours. Result -100.00% (-$0.0116). Highest price reached: +92.30% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
-- SOLG: bought with a quality score of 96.25/100 and $72,139 in the pool, held 6.8 hours. Result -100.00% (-$0.0120). Highest price reached: +25.54% against the buy price. The pool was emptied. How it ended: unable to sell for too long: insufficient liquidity to sell
 
 ## If this were real money
-- Real trades pay extra network fees. Here that would add about $1.36, leaving $251.39 locked in.
+- Real trades pay extra network fees. Here that would add about $1.36, leaving $251.38 locked in.
 - Each coin also needs a refundable deposit of about $0.1254 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0137, quality score 37.12/100 (selling is being retried) - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
 - FSTC: price +8.23% since the buy, spent $0.0087, paper profit or loss -$0.0087, quality score 33.85/100 (selling is being retried) - 1WzFiokkArNTEqCibDLEN8ugTTy5WU7fJfSNEmmdWTT
-- ZECT: price +0.00% since the buy, spent $0.0102, paper profit or loss -$0.0013, quality score 52.08/100 - 7vXiL1urABatsQKtEmwzSkkoFgCwgUuzX8uUt5TiYBA
+- ZECT: price +0.00% since the buy, spent $0.0102, paper profit or loss -$0.0013, quality score 52.07/100 - 7vXiL1urABatsQKtEmwzSkkoFgCwgUuzX8uUt5TiYBA
 - OLANO: price -99.91% since the buy, spent $0.0113, paper profit or loss -$0.0113, quality score 33.85/100 (selling is being retried) - A8ePa44JfDAs7gizit3LaJqUt4JbYywKTMaghjPxzeP6
 - KM: price -98.24% since the buy, spent $0.0110, paper profit or loss -$0.0110, quality score 30.1/100 (selling is being retried) - 15j2xQY9gREKmadG8EYv2YhiJyfo4PPKUtGrBQerp94
-- SKYNET: price +0.00% since the buy, spent $0.0115, paper profit or loss -$0.0014, quality score 95.59/100 - G7e3ncg43pWfPqwq8XME8XhnCjJi6gk9w3oaxuY8rjaf
-- DOF: price +0.00% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 92.31/100 - PWTGdCh9cWBSP9Apxrpn7rBVEkZfZoprVEzBvcqpump
+- SKYNET: price +2.33% since the buy, spent $0.0115, paper profit or loss -$0.0011, quality score 95.91/100 - G7e3ncg43pWfPqwq8XME8XhnCjJi6gk9w3oaxuY8rjaf
+- DOF: price +0.00% since the buy, spent $0.0099, paper profit or loss -$0.0012, quality score 92.37/100 - PWTGdCh9cWBSP9Apxrpn7rBVEkZfZoprVEzBvcqpump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Christmas: quality score 90.25/100. Why not bought yet: price is spiking (+11.65% in 5 minutes), and the bot does not chase sudden jumps - EFeUe65vzJeChxisLTazZRrofoWsdcxLd4uBU4kw3iGJ
-- BLOCKPARTY: quality score 82.54/100. Why not bought yet: price is falling right now (-7.80% in the last 5 minutes) - CSiHraUA1g67S54nDCkNmspcwLyYmvYvvrHdtzEwhecX
-- XMASCOIN: quality score 79.75/100. Why not bought yet: quality score 79.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FEmCDDDfxrfzvCPZMYD3ALKTKH8LvWD2pE6AZMboshPs
-- GPRO: quality score 77.11/100. Why not bought yet: quality score 77.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - Bxmdg8tWfgqYxqDz6kF1PuyqyvAYrtwwhcduTMf7KecZ
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- Christmas: quality score 90.25/100. Why not bought yet: price is spiking (+12.42% in 5 minutes), and the bot does not chase sudden jumps - EFeUe65vzJeChxisLTazZRrofoWsdcxLd4uBU4kw3iGJ
+- XMASCOIN: quality score 80.4/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FEmCDDDfxrfzvCPZMYD3ALKTKH8LvWD2pE6AZMboshPs
+- GPRO: quality score 77.09/100. Why not bought yet: quality score 77.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - Bxmdg8tWfgqYxqDz6kF1PuyqyvAYrtwwhcduTMf7KecZ
 
-## What happened this run (run number 5673)
-- New coins found: 36
-- BOUGHT (practice) SKYNET: quality score 95.59/100; buying and selling is expected to cost about 12.1% in fees and slippage
-- BOUGHT (practice) DOF: quality score 92.31/100; buying and selling is expected to cost about 13.0% in fees and slippage
-- COULD NOT SELL (practice) USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
+## What happened this run (run number 5674)
+- New coins found: 34
+- WRITTEN OFF USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. It could not be sold, so it now counts as a total loss
 - COULD NOT SELL (practice) FSTC: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) OLANO: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) KM: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING ZECT: keeping it: +0.00% since the buy, quality score 52.08/100
-- WATCHING GPRO: quality score 77.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+978905.77% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+964508.56%), so it is probably to
-- WATCHING Christmas: price is spiking (+11.65% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+403.90%), so it is probably too late; price is already 381% above its lowest recent level, so the bot does not chase it
-- WATCHING XMASCOIN: quality score 79.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.20
-- WATCHING BLOCKPARTY: price is falling right now (-7.80% in the last 5 minutes)
+- HOLDING ZECT: keeping it: +0.00% since the buy, quality score 52.07/100
+- HOLDING SKYNET: keeping it: +2.33% since the buy, quality score 95.91/100
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 92.37/100
+- WATCHING GPRO: quality score 77.09/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+913369.33%), so it is probably too late; price is already 3202224% above its lowest recent level, so the bot does not c
+- WATCHING Christmas: price is spiking (+12.42% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+464.38%), so it is probably too late; price is already 446% above its lowest recent level, so the bot does not chase it
+- WATCHING XMASCOIN: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.14% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
 - SKIPPED FOR NOW LADYYARUX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Yule Cat: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW simonlook: too little money in the pool (liquidity): $4,301, the bot needs at least $8,000
-- SKIPPED FOR NOW mdmfl: too little money in the pool (liquidity): $6,490, the bot needs at least $8,000
-- SKIPPED FOR NOW FERSPE: too little money in the pool (liquidity): $3,408, the bot needs at least $8,000
-- SKIPPED FOR NOW SENSOR46: too little money in the pool (liquidity): $6,696, the bot needs at least $8,000
+- SKIPPED FOR NOW simonlook: too little money in the pool (liquidity): $4,304, the bot needs at least $8,000
+- SKIPPED FOR NOW mdmfl: too little money in the pool (liquidity): $6,494, the bot needs at least $8,000
+- SKIPPED FOR NOW SENSOR46: too little money in the pool (liquidity): $6,700, the bot needs at least $8,000
+- REJECTED FOR GOOD BLOCKPARTY: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD Grapeify: one wallet holds 19.0% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
 - ignored an impossible-looking price for USOV: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for FSTC: 71 times the price one check earlier; a price far bigger than the money in the pool could support
+- ignored an impossible-looking price for DOF: a price far bigger than the money in the pool could support
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.

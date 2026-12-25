@@ -1,229 +1,6 @@
 {
  "open": [
   {
-   "id": "c5551-buy-wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump",
-   "mint": "wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump",
-   "symbol": "USOV",
-   "name": "USOV",
-   "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-   "dex": "pumpswap",
-   "openedAt": 1798136123474,
-   "entryPriceUsd": 0.3783709479608227,
-   "entryFillPriceUsd": 0.387498118577615,
-   "entryLiquidityUsd": 185088.1559,
-   "entryScore": 96.86,
-   "initialQuantity": 0.03424016624571675,
-   "quantity": 0.03424016624571675,
-   "initialCostUsd": 0.0137391978,
-   "costBasisUsd": 0.0137391978,
-   "rentUsd": 0,
-   "realisedPnlUsd": 0,
-   "failedFeesUsd": 0,
-   "lastPriceUsd": 0.3750649854408257,
-   "lastLiquidityUsd": 0.0000345263801175592,
-   "peakPriceUsd": 0.3783709479608227,
-   "lastScore": 37.12,
-   "lastSeenAt": 1798172116559,
-   "missedCycles": 0,
-   "lowScoreCycles": 63,
-   "unknownLiquidityCycles": 0,
-   "takeProfitDone": 0,
-   "momentumTrimmed": false,
-   "pendingExit": {
-    "code": "liquidity",
-    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
-   },
-   "strategy": "no-chase-v1",
-   "security": {
-    "source": "goplus+geckoterminal-info+geckoterminal-info",
-    "fetchedAt": 1798170024667,
-    "top10Pct": 0.6165655487809609,
-    "holderGap": null,
-    "largestHolderPct": 0.16274749305746117,
-    "creatorPct": 0.06,
-    "creator": "6ALhaMNxvLieyHhHXm3rC8QNSXhy3ocARF5U1R24QTHt",
-    "holderCount": 2192,
-    "mintAuthority": false,
-    "freezeAuthority": false,
-    "rugged": null,
-    "insidersDetected": null,
-    "risks": [],
-    "similarHolderCluster": 0
-   },
-   "history": [
-    {
-     "time": 1798165220170,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.34
-    },
-    {
-     "time": 1798165534168,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.33
-    },
-    {
-     "time": 1798165820971,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.32
-    },
-    {
-     "time": 1798166117389,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.31
-    },
-    {
-     "time": 1798166424727,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.3
-    },
-    {
-     "time": 1798166721231,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.29
-    },
-    {
-     "time": 1798167033100,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.28
-    },
-    {
-     "time": 1798167316735,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.27
-    },
-    {
-     "time": 1798167628081,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.26
-    },
-    {
-     "time": 1798167916494,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.25
-    },
-    {
-     "time": 1798168218979,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.24
-    },
-    {
-     "time": 1798168520855,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.24
-    },
-    {
-     "time": 1798168821538,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.23
-    },
-    {
-     "time": 1798169118193,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.22
-    },
-    {
-     "time": 1798169426274,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.21
-    },
-    {
-     "time": 1798169720241,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.2
-    },
-    {
-     "time": 1798170021433,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.19
-    },
-    {
-     "time": 1798170322356,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.18
-    },
-    {
-     "time": 1798170624794,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.17
-    },
-    {
-     "time": 1798170915699,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.16
-    },
-    {
-     "time": 1798171224936,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.15
-    },
-    {
-     "time": 1798171537143,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.14
-    },
-    {
-     "time": 1798171818631,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.13
-    },
-    {
-     "time": 1798172117169,
-     "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
-     "priceUsd": 0.3750649854408257,
-     "liquidityUsd": 0.0000345263801175592,
-     "score": 37.12
-    }
-   ],
-   "suspectCycles": 111,
-   "unsellableSince": 1798150522926
-  },
-  {
    "id": "c5621-buy-1WzFiokkArNTEqCibDLEN8ugTTy5WU7fJfSNEmmdWTT",
    "mint": "1WzFiokkArNTEqCibDLEN8ugTTy5WU7fJfSNEmmdWTT",
    "symbol": "FSTC",
@@ -246,9 +23,9 @@
    "lastLiquidityUsd": 5.956871259e-7,
    "peakPriceUsd": 0.00010762118130958572,
    "lastScore": 33.85,
-   "lastSeenAt": 1798172116559,
+   "lastSeenAt": 1798172419426,
    "missedCycles": 0,
-   "lowScoreCycles": 33,
+   "lowScoreCycles": 34,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
@@ -258,8 +35,8 @@
    },
    "strategy": "no-chase-v1",
    "security": {
-    "source": "goplus",
-    "fetchedAt": 1798170324050,
+    "source": "goplus+geckoterminal-info",
+    "fetchedAt": 1798172423469,
     "top10Pct": 4.362502642910225,
     "holderGap": null,
     "largestHolderPct": 0.860127321353043,
@@ -274,13 +51,6 @@
     "similarHolderCluster": 1
    },
    "history": [
-    {
-     "time": 1798165220170,
-     "poolAddress": "455VutdwHg3CWp6HYKU2miXFMqhRRFfTuEoTpCDGaUUh",
-     "priceUsd": 0.00010762118130958572,
-     "liquidityUsd": 5.956871259e-7,
-     "score": 33.85
-    },
     {
      "time": 1798165534168,
      "poolAddress": "455VutdwHg3CWp6HYKU2miXFMqhRRFfTuEoTpCDGaUUh",
@@ -441,9 +211,16 @@
      "priceUsd": 0.00010762118130958572,
      "liquidityUsd": 5.956871259e-7,
      "score": 33.85
+    },
+    {
+     "time": 1798172420031,
+     "poolAddress": "455VutdwHg3CWp6HYKU2miXFMqhRRFfTuEoTpCDGaUUh",
+     "priceUsd": 0.00010762118130958572,
+     "liquidityUsd": 5.956871259e-7,
+     "score": 33.85
     }
    ],
-   "suspectCycles": 47,
+   "suspectCycles": 48,
    "unsellableSince": 1798158629174
   },
   {
@@ -468,8 +245,8 @@
    "lastPriceUsd": 0.000024875154803291484,
    "lastLiquidityUsd": 35663.084,
    "peakPriceUsd": 0.000024875154803291484,
-   "lastScore": 52.08,
-   "lastSeenAt": 1798172116559,
+   "lastScore": 52.07,
+   "lastSeenAt": 1798172419426,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -494,13 +271,6 @@
     "similarHolderCluster": null
    },
    "history": [
-    {
-     "time": 1798165220170,
-     "poolAddress": "6Uy44V3ZtLfBYS4f7Jt4PNeBf7wzVJwZfei1NCrsZkcR",
-     "priceUsd": 0.000024875154803291484,
-     "liquidityUsd": 35694.7242,
-     "score": 52.11
-    },
     {
      "time": 1798165534168,
      "poolAddress": "6Uy44V3ZtLfBYS4f7Jt4PNeBf7wzVJwZfei1NCrsZkcR",
@@ -661,6 +431,13 @@
      "priceUsd": 0.000024875154803291484,
      "liquidityUsd": 35663.084,
      "score": 52.08
+    },
+    {
+     "time": 1798172420031,
+     "poolAddress": "6Uy44V3ZtLfBYS4f7Jt4PNeBf7wzVJwZfei1NCrsZkcR",
+     "priceUsd": 0.000024875154803291484,
+     "liquidityUsd": 35663.084,
+     "score": 52.07
     }
    ],
    "suspectCycles": 0
@@ -688,9 +465,9 @@
    "lastLiquidityUsd": 0.5167,
    "peakPriceUsd": 0.00007939530296055453,
    "lastScore": 33.85,
-   "lastSeenAt": 1798172116559,
+   "lastSeenAt": 1798172419426,
    "missedCycles": 0,
-   "lowScoreCycles": 28,
+   "lowScoreCycles": 29,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
@@ -716,13 +493,6 @@
     "similarHolderCluster": 0
    },
    "history": [
-    {
-     "time": 1798165220170,
-     "poolAddress": "C1AcG4gpYLThzic1WrEwLpXtTFVfDYGYcj1Nu2rcxEYh",
-     "priceUsd": 7.407596119915092e-8,
-     "liquidityUsd": 0.5177,
-     "score": 33.85
-    },
     {
      "time": 1798165534168,
      "poolAddress": "C1AcG4gpYLThzic1WrEwLpXtTFVfDYGYcj1Nu2rcxEYh",
@@ -883,6 +653,13 @@
      "priceUsd": 7.407596119915092e-8,
      "liquidityUsd": 0.5167,
      "score": 33.85
+    },
+    {
+     "time": 1798172420031,
+     "poolAddress": "C1AcG4gpYLThzic1WrEwLpXtTFVfDYGYcj1Nu2rcxEYh",
+     "priceUsd": 7.407596119915092e-8,
+     "liquidityUsd": 0.5167,
+     "score": 33.85
     }
    ],
    "suspectCycles": 0,
@@ -911,9 +688,9 @@
    "lastLiquidityUsd": 0.001849692598,
    "peakPriceUsd": 0.00004905844691283482,
    "lastScore": 30.1,
-   "lastSeenAt": 1798172116559,
+   "lastSeenAt": 1798172419426,
    "missedCycles": 0,
-   "lowScoreCycles": 10,
+   "lowScoreCycles": 11,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
@@ -939,13 +716,6 @@
     "similarHolderCluster": null
    },
    "history": [
-    {
-     "time": 1798165220170,
-     "poolAddress": "8rp9udZKpZ8CQYYPqoms9mLCCf7Zvy2E5jpB4XbiK9LC",
-     "priceUsd": 0.00004905844691283482,
-     "liquidityUsd": 0.0001420404459,
-     "score": 59.25
-    },
     {
      "time": 1798165534168,
      "poolAddress": "8rp9udZKpZ8CQYYPqoms9mLCCf7Zvy2E5jpB4XbiK9LC",
@@ -1106,6 +876,13 @@
      "priceUsd": 7.066492626673885e-7,
      "liquidityUsd": 0.001849692598,
      "score": 30.1
+    },
+    {
+     "time": 1798172420031,
+     "poolAddress": "8rp9udZKpZ8CQYYPqoms9mLCCf7Zvy2E5jpB4XbiK9LC",
+     "priceUsd": 7.066492626673885e-7,
+     "liquidityUsd": 0.001849692598,
+     "score": 30.1
     }
    ],
    "suspectCycles": 0,
@@ -1130,11 +907,11 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.00007904839606889926,
-   "lastLiquidityUsd": 148167.9931,
-   "peakPriceUsd": 0.00007904839606889926,
-   "lastScore": 95.59,
-   "lastSeenAt": 1798172116559,
+   "lastPriceUsd": 0.00008088776147812852,
+   "lastLiquidityUsd": 150496.7595,
+   "peakPriceUsd": 0.00008088776147812852,
+   "lastScore": 95.91,
+   "lastSeenAt": 1798172419426,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -1186,8 +963,16 @@
      "priceUsd": 0.00007904839606889926,
      "liquidityUsd": 148167.9931,
      "score": 95.59
+    },
+    {
+     "time": 1798172420031,
+     "poolAddress": "6u82wak3iRKMRiXbi3XhD77g4uptrAVt6DfKGvJoTLB6",
+     "priceUsd": 0.00008088776147812852,
+     "liquidityUsd": 150496.7595,
+     "score": 95.91
     }
-   ]
+   ],
+   "suspectCycles": 0
   },
   {
    "id": "c5673-buy-PWTGdCh9cWBSP9Apxrpn7rBVEkZfZoprVEzBvcqpump",
@@ -1209,10 +994,10 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 0.12038024499806821,
-   "lastLiquidityUsd": 197646.3404,
+   "lastLiquidityUsd": 198041.064,
    "peakPriceUsd": 0.12038024499806821,
-   "lastScore": 92.31,
-   "lastSeenAt": 1798172116559,
+   "lastScore": 92.37,
+   "lastSeenAt": 1798172419426,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -1263,8 +1048,16 @@
      "priceUsd": 0.12038024499806821,
      "liquidityUsd": 197646.3404,
      "score": 92.31
+    },
+    {
+     "time": 1798172420031,
+     "poolAddress": "4KFNnvZcNjErqwuch9UAWSXowJiBSN8s88DYp3EqTC92",
+     "priceUsd": 0.12038024499806821,
+     "liquidityUsd": 198041.064,
+     "score": 92.37
     }
-   ]
+   ],
+   "suspectCycles": 1
   }
  ],
  "closed": [
@@ -5631,6 +5424,41 @@
    "closedAt": 1798168820779,
    "closeReason": "money in the pool (liquidity) fell 99%, so the bot is getting out",
    "returnPct": -11.921308
+  },
+  {
+   "id": "c5551-buy-wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump",
+   "mint": "wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump",
+   "symbol": "USOV",
+   "name": "USOV",
+   "poolAddress": "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF",
+   "dex": "pumpswap",
+   "openedAt": 1798136123474,
+   "entryPriceUsd": 0.3783709479608227,
+   "entryFillPriceUsd": 0.387498118577615,
+   "entryLiquidityUsd": 185088.1559,
+   "entryScore": 96.86,
+   "initialQuantity": 0.03424016624571675,
+   "quantity": 0,
+   "initialCostUsd": 0.0137391978,
+   "costBasisUsd": 0,
+   "rentUsd": 0,
+   "realisedPnlUsd": -0.0137391978,
+   "failedFeesUsd": 0,
+   "lastPriceUsd": 0.3750649854408257,
+   "lastLiquidityUsd": 0.0000345263801175592,
+   "peakPriceUsd": 0.3783709479608227,
+   "lastScore": 37.12,
+   "lastSeenAt": 1798172419426,
+   "missedCycles": 0,
+   "lowScoreCycles": 64,
+   "unknownLiquidityCycles": 0,
+   "takeProfitDone": 0,
+   "momentumTrimmed": false,
+   "strategy": "no-chase-v1",
+   "suspectCycles": 112,
+   "closedAt": 1798172419426,
+   "closeReason": "unable to sell for too long: insufficient liquidity to sell",
+   "returnPct": -100
   }
  ]
 }
