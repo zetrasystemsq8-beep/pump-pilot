@@ -6605,6 +6605,18 @@
    "reason": "unable to sell for too long: insufficient liquidity to sell",
    "realisedPnlUsd": -0.0113240781,
    "closed": true
+  },
+  {
+   "id": "c5706-sell-G7e3ncg43pWfPqwq8XME8XhnCjJi6gk9w3oaxuY8rjaf",
+   "time": 1798182025211,
+   "side": "sell",
+   "status": "failed",
+   "mint": "G7e3ncg43pWfPqwq8XME8XhnCjJi6gk9w3oaxuY8rjaf",
+   "symbol": "SKYNET",
+   "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "failure": "insufficient liquidity to sell",
+   "networkFeeUsd": 0,
+   "realisedPnlUsd": 0
   }
  ]
 }
