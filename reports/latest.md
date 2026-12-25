@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 18:55 UTC. The bot has run 5851 times so far.
+Last run: 2026-12-25 19:00 UTC. The bot has run 5852 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-25 18:55 UTC. The bot has run 5851 times so far.
 - Your pretend money is **$253.69**. You started with $1.00, so that is +25269.29%.
 - The bot is **not holding any coins** right now.
 - 133 trades finished so far: **18 won, 115 lost**. Profit or loss locked in: $252.69.
-- This run found **39 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); too few buyers (1).
+- This run found **36 new coins** and made 14 decisions: 0 bought, 0 sold, 6 on the watch list, 8 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-25 18:55 UTC. The bot has run 5851 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0160 (-151.90% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.83%
+- Expectancy (average result per trade): -$0.0160 (-151.91% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.84%
 - Per-trade Sharpe-like ratio: -2.92
 - Biggest fall in value from finished trades: 207.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,28 +89,30 @@ Last run: 2026-12-25 18:55 UTC. The bot has run 5851 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- TAPP: quality score 93.86/100. Why not bought yet: price has been weak over the last hour (-15.88%) - 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump
-- P27: quality score 89.24/100. Why not bought yet: entry candidate - 2c6vrL2X7sm2edHwpb3mSFSh8q6qU9CvbNdMZud8pump
-- GTFS: quality score 88.56/100. Why not bought yet: entry candidate - Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump
-- Pnut: quality score 87.93/100. Why not bought yet: price is spiking (+14.29% in 5 minutes), and the bot does not chase sudden jumps - r3CmNPXjA8Mzmz1KGeKNkXQJndEJk2DoWD7UuBkmfc6
-- Pilly: quality score 73.34/100. Why not bought yet: quality score 73.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 2a76qMizP6VGb9NYmuxAWcQ4yakCmDiA4XSL8eipB27w
-- JELLYBALL: quality score 72.76/100. Why not bought yet: quality score 72.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+- TAPP: quality score 99.86/100. Why not bought yet: price is spiking (+26.43% in 5 minutes), and the bot does not chase sudden jumps - 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump
+- P27: quality score 90.12/100. Why not bought yet: entry candidate - 2c6vrL2X7sm2edHwpb3mSFSh8q6qU9CvbNdMZud8pump
+- Pnut: quality score 88.76/100. Why not bought yet: price is spiking (+20.76% in 5 minutes), and the bot does not chase sudden jumps - r3CmNPXjA8Mzmz1KGeKNkXQJndEJk2DoWD7UuBkmfc6
+- GTFS: quality score 88.37/100. Why not bought yet: entry candidate - Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump
+- SJELLY: quality score 86.24/100. Why not bought yet: price is spiking (+19.02% in 5 minutes), and the bot does not chase sudden jumps - DH5YdNLJefHk91K4bZ4sAhpyNuidGqGx2YS7wY5CTd3k
+- JELLYBALL: quality score 72.75/100. Why not bought yet: quality score 72.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump
 
-## What happened this run (run number 5851)
-- New coins found: 39
-- WATCHING TAPP: price has been weak over the last hour (-15.88%); price is already 464% above its lowest recent level, so the bot does not chase it
-- WATCHING Pilly: quality score 73.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+90.87%), so it is probably too late; price is already 87% above its lowest recent level, so the bot does not chase it
-- WATCHING Pnut: price is spiking (+14.29% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+98.43%), so it is probably too late; price is already 93% above its lowest recent level, so the bot does not chase it
-- WATCHING JELLYBALL: quality score 72.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+99.79%), so it is probably too late
+## What happened this run (run number 5852)
+- New coins found: 36
+- WATCHING TAPP: price is spiking (+26.43% in 5 minutes), and the bot does not chase sudden jumps; price jumped since the last check; price is already 449% above its lowest recent level, so the bot does not chase it
+- WATCHING Pnut: price is spiking (+20.76% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+139.81%), so it is probably too late; price is already 134% above its lowest recent level, so the bot does not chase it
+- WATCHING JELLYBALL: quality score 72.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+125.60%), so it is probably too late; price is already 54% above its lowest recent level, so the bot does not chase it
+- WATCHING SJELLY: price is spiking (+19.02% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+75.32%), so it is probably too late; price is already 63% above its lowest recent level, so the bot does not chase it
 - WATCHING P27: the loss limit for today is reached, so new buying is paused
 - WATCHING GTFS: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW PIMUTH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HEAT: too little money in the pool (liquidity): $7,781, the bot needs at least $8,000
-- SKIPPED FOR NOW WALLON: too little money in the pool (liquidity): $6,026, the bot needs at least $8,000
+- SKIPPED FOR NOW WALLON: too little money in the pool (liquidity): $6,022, the bot needs at least $8,000
 - SKIPPED FOR NOW SATINU: too little trading in the last hour (volume): $1,875, the bot needs at least $2,000
-- SKIPPED FOR NOW GD: too little money in the pool (liquidity): $6,100, the bot needs at least $8,000
+- SKIPPED FOR NOW GD: too little money in the pool (liquidity): $6,096, the bot needs at least $8,000
 - SKIPPED FOR NOW SE44: too few different buyers in the last hour: 19, the bot needs at least 20
+- REJECTED FOR GOOD Pilly: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD SFELITISM: 10 wallets hold 84.0% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
