@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 20:35 UTC. The bot has run 5872 times so far.
+Last run: 2026-12-25 20:40 UTC. The bot has run 5873 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-25 20:35 UTC. The bot has run 5872 times so far.
 - Your pretend money is **$253.69**. You started with $1.00, so that is +25269.29%.
 - The bot is **not holding any coins** right now.
 - 133 trades finished so far: **18 won, 115 lost**. Profit or loss locked in: $252.69.
-- This run found **20 new coins** and made 11 decisions: 0 bought, 0 sold, 4 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (3).
-- **No problems** were reported this run.
+- This run found **30 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 8 said no.
+- The most common reasons for saying no: information is missing (8).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -40,14 +40,14 @@ Last run: 2026-12-25 20:35 UTC. The bot has run 5872 times so far.
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 - Net result after realistic costs: -$2.07 over 130 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.7366. Those extra fees alone cost $1.33, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.7366. Those extra fees alone cost $1.34, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0159 (-151.50% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.42%
+- Expectancy (average result per trade): -$0.0159 (-151.64% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.57%
 - Per-trade Sharpe-like ratio: -2.92
-- Biggest fall in value from finished trades: 207.0%
+- Biggest fall in value from finished trades: 207.2%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (130 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-25 20:35 UTC. The bot has run 5872 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3512, win rate 0%
+  - baseline: 22 trades, net -$0.3516, win rate 0%
   - no-chase-v1: 108 trades, net -$1.72, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-25 20:35 UTC. The bot has run 5872 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.38, leaving $251.32 locked in.
-- Each coin also needs a refundable deposit of about $0.1242 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1244 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,25 +89,27 @@ Last run: 2026-12-25 20:35 UTC. The bot has run 5872 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- TAPP: quality score 96.05/100. Why not bought yet: price is falling right now (-13.71% in the last 5 minutes) - 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
 - P27: quality score 88.93/100. Why not bought yet: entry candidate - 2c6vrL2X7sm2edHwpb3mSFSh8q6qU9CvbNdMZud8pump
+- TAPP: quality score 86.83/100. Why not bought yet: price is already 107% above its lowest recent level, so the bot does not chase it - 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump
 - GTFS: quality score 86.58/100. Why not bought yet: entry candidate - Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump
-- $JUSTICE: quality score 79.71/100. Why not bought yet: quality score 79.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 84jNuu8jEA1F8g35ufjw9RFXR1EktL82wQdSmU9HWxZs
+- $JUSTICE: quality score 70.76/100. Why not bought yet: quality score 70.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%) - 84jNuu8jEA1F8g35ufjw9RFXR1EktL82wQdSmU9HWxZs
 
-## What happened this run (run number 5872)
-- New coins found: 20
-- WATCHING TAPP: price is falling right now (-13.71% in the last 5 minutes); price is already 107% above its lowest recent level, so the bot does not chase it
-- WATCHING $JUSTICE: quality score 79.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+63.76%), so it is probably too late; price is already 67% above its lowest recent level, so the bot does not chase it
-- WATCHING P27: the loss limit for today is reached, so new buying is paused
-- WATCHING GTFS: the loss limit for today is reached, so new buying is paused
-- SKIPPED FOR NOW SE44: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW captain: too little money in the pool (liquidity): $7,514, the bot needs at least $8,000
-- SKIPPED FOR NOW LAKE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW WHISTL: too little money in the pool (liquidity): $7,809, the bot needs at least $8,000
-- SKIPPED FOR NOW NEOLAB: too little money in the pool (liquidity): $6,586, the bot needs at least $8,000
-- SKIPPED FOR NOW DoomFault: too little money in the pool (liquidity): $6,910, the bot needs at least $8,000
-- SKIPPED FOR NOW MGOAT: too little trading in the last hour (volume): $302.23, the bot needs at least $2,000
+## What happened this run (run number 5873)
+- New coins found: 30
+- WATCHING TAPP: price is already 107% above its lowest recent level, so the bot does not chase it
+- WATCHING $JUSTICE: quality score 70.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 90%); price is spiking (+24.91% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+120.00%), so it is probably too late; 
+- SKIPPED FOR NOW SE44: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW captain: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW LAKE: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW WHISTL: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW NEOLAB: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW DoomFault: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW MGOAT: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW grapes: cannot see how much money is in the coin's pool (liquidity)
+
+## Warnings (problems the bot ran into)
+- market data: geckoterminal: HTTP 429
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
