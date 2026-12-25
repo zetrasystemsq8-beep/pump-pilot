@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 10:15 UTC. The bot has run 5746 times so far.
+Last run: 2026-12-25 10:20 UTC. The bot has run 5747 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-25 10:15 UTC. The bot has run 5746 times so far.
 - Your pretend money is **$253.69**. You started with $1.00, so that is +25269.29%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 131 trades finished so far: **18 won, 113 lost**. Profit or loss locked in: $252.71.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 5 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
+- This run found **32 new coins** and made 13 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 5 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (1); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -86,32 +86,32 @@ Last run: 2026-12-25 10:15 UTC. The bot has run 5746 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- SKYNET: price -5.16% since the buy, spent $0.0058, paper profit or loss -$0.0058, quality score 33.82/100 (selling is being retried) - G7e3ncg43pWfPqwq8XME8XhnCjJi6gk9w3oaxuY8rjaf
-- DOF: price +0.00% since the buy, spent $0.0099, paper profit or loss -$0.0099, quality score 37.57/100 (selling is being retried) - PWTGdCh9cWBSP9Apxrpn7rBVEkZfZoprVEzBvcqpump
+- SKYNET: price -5.16% since the buy, spent $0.0058, paper profit or loss -$0.0058, quality score 33.81/100 (selling is being retried) - G7e3ncg43pWfPqwq8XME8XhnCjJi6gk9w3oaxuY8rjaf
+- DOF: price +0.00% since the buy, spent $0.0099, paper profit or loss -$0.0099, quality score 37.56/100 (selling is being retried) - PWTGdCh9cWBSP9Apxrpn7rBVEkZfZoprVEzBvcqpump
 
 ## Watch list
 5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Santa: quality score 85/100. Why not bought yet: price already rose a lot in the last hour (+187.63%), so it is probably too late - BTrUWV99m2b3TueGoLbR3BYqaf73NTGb4XmQjLJacq3e
+- Santa: quality score 86.34/100. Why not bought yet: price already rose a lot in the last hour (+133.94%), so it is probably too late - BTrUWV99m2b3TueGoLbR3BYqaf73NTGb4XmQjLJacq3e
 - JELLYT: quality score 84.25/100. Why not bought yet: entry candidate - BB7uV1ws9JaFiLAmDJDHDbdZ9N9Zx4cNRYX273uXuWU6
-- KEKIUS: quality score 81.35/100. Why not bought yet: price already rose a lot in the last hour (+177.69%), so it is probably too late - BoKb9dXK4E4L8wMrPgA6szVU8jsqSyjUMUZk4JpZjujQ
-- CATE: quality score 81.05/100. Why not bought yet: price already rose a lot in the last hour (+180.03%), so it is probably too late - 662qdE5BAav1oPDHUxJ7f2RthaUr4Qo4ZZXjzFYZWP4j
-- 2099: quality score 72.78/100. Why not bought yet: quality score 72.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 8eqMdNx9QRWSaHznwbXb88YuWwLUzCzdxZ66bpvWGcGP
+- CATE: quality score 83.04/100. Why not bought yet: price is spiking (+15.29% in 5 minutes), and the bot does not chase sudden jumps - 662qdE5BAav1oPDHUxJ7f2RthaUr4Qo4ZZXjzFYZWP4j
+- KEKIUS: quality score 82.17/100. Why not bought yet: price already rose a lot in the last hour (+165.02%), so it is probably too late - BoKb9dXK4E4L8wMrPgA6szVU8jsqSyjUMUZk4JpZjujQ
+- 2099: quality score 69.85/100. Why not bought yet: quality score 69.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 8eqMdNx9QRWSaHznwbXb88YuWwLUzCzdxZ66bpvWGcGP
 
-## What happened this run (run number 5746)
-- New coins found: 36
+## What happened this run (run number 5747)
+- New coins found: 32
 - COULD NOT SELL (practice) SKYNET: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) DOF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING 2099: quality score 72.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
-- WATCHING Santa: price already rose a lot in the last hour (+187.63%), so it is probably too late; price is already 2171% above its lowest recent level, so the bot does not chase it
-- WATCHING KEKIUS: price already rose a lot in the last hour (+177.69%), so it is probably too late; price is already 307% above its lowest recent level, so the bot does not chase it
-- WATCHING CATE: price already rose a lot in the last hour (+180.03%), so it is probably too late; price is already 352% above its lowest recent level, so the bot does not chase it
+- WATCHING 2099: quality score 69.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
+- WATCHING Santa: price already rose a lot in the last hour (+133.94%), so it is probably too late; price is already 2093% above its lowest recent level, so the bot does not chase it
+- WATCHING KEKIUS: price already rose a lot in the last hour (+165.02%), so it is probably too late; price is already 343% above its lowest recent level, so the bot does not chase it
+- WATCHING CATE: price is spiking (+15.29% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+146.27%), so it is probably too late; price is already 427% above its lowest recent level, so the bot does not chase it
 - WATCHING JELLYT: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW LNKSHV: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SOOTS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HA31: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW GOOPER: too little money in the pool (liquidity): $6,043, the bot needs at least $8,000
-- SKIPPED FOR NOW Boy: too little money in the pool (liquidity): $3,445, the bot needs at least $8,000
-- REJECTED FOR GOOD HELP: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW GOOPER: too little money in the pool (liquidity): $6,044, the bot needs at least $8,000
+- SKIPPED FOR NOW SOLC: quality score 64.49/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD STAMP: 10 wallets hold 83.1% of all coins (limit 45%); one wallet holds 80.1% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for DOF: a price far bigger than the money in the pool could support
