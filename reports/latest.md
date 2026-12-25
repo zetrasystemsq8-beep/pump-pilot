@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 19:05 UTC. The bot has run 5853 times so far.
+Last run: 2026-12-25 19:10 UTC. The bot has run 5854 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-25 19:05 UTC. The bot has run 5853 times so far.
 - Your pretend money is **$253.69**. You started with $1.00, so that is +25269.29%.
 - The bot is **not holding any coins** right now.
 - 133 trades finished so far: **18 won, 115 lost**. Profit or loss locked in: $252.69.
-- This run found **37 new coins** and made 13 decisions: 0 bought, 0 sold, 6 on the watch list, 7 said no.
+- This run found **32 new coins** and made 14 decisions: 0 bought, 0 sold, 5 on the watch list, 9 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (2); too few buyers (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -39,13 +39,13 @@ Last run: 2026-12-25 19:05 UTC. The bot has run 5853 times so far.
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
-- Net result after realistic costs: -$2.07 over 130 finished trades
+- Net result after realistic costs: -$2.08 over 130 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.7366. Those extra fees alone cost $1.34, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0160 (-151.83% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.76%
+- Expectancy (average result per trade): -$0.0160 (-151.87% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.80%
 - Per-trade Sharpe-like ratio: -2.92
 - Biggest fall in value from finished trades: 207.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-25 19:05 UTC. The bot has run 5853 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3521, win rate 0%
+  - baseline: 22 trades, net -$0.3522, win rate 0%
   - no-chase-v1: 108 trades, net -$1.72, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-25 19:05 UTC. The bot has run 5853 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.38, leaving $251.32 locked in.
-- Each coin also needs a refundable deposit of about $0.1246 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1247 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,29 +89,29 @@ Last run: 2026-12-25 19:05 UTC. The bot has run 5853 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- TAPP: quality score 99.86/100. Why not bought yet: price is spiking (+23.41% in 5 minutes), and the bot does not chase sudden jumps - 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump
-- P27: quality score 90.29/100. Why not bought yet: entry candidate - 2c6vrL2X7sm2edHwpb3mSFSh8q6qU9CvbNdMZud8pump
-- Pnut: quality score 89.71/100. Why not bought yet: price is spiking (+15.82% in 5 minutes), and the bot does not chase sudden jumps - r3CmNPXjA8Mzmz1KGeKNkXQJndEJk2DoWD7UuBkmfc6
-- GTFS: quality score 88.94/100. Why not bought yet: entry candidate - Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump
-- SJELLY: quality score 87.1/100. Why not bought yet: price is spiking (+13.52% in 5 minutes), and the bot does not chase sudden jumps - DH5YdNLJefHk91K4bZ4sAhpyNuidGqGx2YS7wY5CTd3k
-- JELLYBALL: quality score 72.89/100. Why not bought yet: quality score 72.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- TAPP: quality score 99.83/100. Why not bought yet: price is spiking (+15.71% in 5 minutes), and the bot does not chase sudden jumps - 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump
+- P27: quality score 90.59/100. Why not bought yet: entry candidate - 2c6vrL2X7sm2edHwpb3mSFSh8q6qU9CvbNdMZud8pump
+- Pnut: quality score 90.32/100. Why not bought yet: price is spiking (+16.43% in 5 minutes), and the bot does not chase sudden jumps - r3CmNPXjA8Mzmz1KGeKNkXQJndEJk2DoWD7UuBkmfc6
+- SJELLY: quality score 88.52/100. Why not bought yet: price is spiking (+17.57% in 5 minutes), and the bot does not chase sudden jumps - DH5YdNLJefHk91K4bZ4sAhpyNuidGqGx2YS7wY5CTd3k
+- GTFS: quality score 88.43/100. Why not bought yet: entry candidate - Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump
 
-## What happened this run (run number 5853)
-- New coins found: 37
-- WATCHING TAPP: price is spiking (+23.41% in 5 minutes), and the bot does not chase sudden jumps; price jumped since the last check; price is already 618% above its lowest recent level, so the bot does not chase it
-- WATCHING Pnut: price is spiking (+15.82% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+177.07%), so it is probably too late; price is already 167% above its lowest recent level, so the bot does not chase it
-- WATCHING JELLYBALL: quality score 72.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+130.95%), so it is probably too late; price is already 63% above its lowest recent level, so the bot does not chase it
-- WATCHING SJELLY: price is spiking (+13.52% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+92.58%), so it is probably too late; price is already 75% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 5854)
+- New coins found: 32
+- WATCHING TAPP: price is spiking (+15.71% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+61.26%), so it is probably too late; price is already 489% above its lowest recent level, so the bot does not chase it
+- WATCHING Pnut: price is spiking (+16.43% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+217.04%), so it is probably too late; price is already 206% above its lowest recent level, so the bot does not chase it
+- WATCHING SJELLY: price is spiking (+17.57% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+128.93%), so it is probably too late; price is already 106% above its lowest recent level, so the bot does not chase it
 - WATCHING P27: the loss limit for today is reached, so new buying is paused
 - WATCHING GTFS: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW PIMUTH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HEAT: too little money in the pool (liquidity): $7,781, the bot needs at least $8,000
-- SKIPPED FOR NOW WALLON: too little money in the pool (liquidity): $6,027, the bot needs at least $8,000
+- SKIPPED FOR NOW WALLON: too little money in the pool (liquidity): $6,019, the bot needs at least $8,000
 - SKIPPED FOR NOW SATINU: too little trading in the last hour (volume): $1,875, the bot needs at least $2,000
-- SKIPPED FOR NOW GD: too little money in the pool (liquidity): $6,101, the bot needs at least $8,000
+- SKIPPED FOR NOW GD: too little money in the pool (liquidity): $6,092, the bot needs at least $8,000
 - SKIPPED FOR NOW SE44: too few different buyers in the last hour: 19, the bot needs at least 20
-- SKIPPED FOR NOW captain: too little money in the pool (liquidity): $4,945, the bot needs at least $8,000
+- SKIPPED FOR NOW MEGMOO: too little money in the pool (liquidity): $6,847, the bot needs at least $8,000
+- REJECTED FOR GOOD JELLYBALL: money in the pool (liquidity) is down 90% from its recent high
+- REJECTED FOR GOOD OWL: 10 wallets hold 53.5% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
