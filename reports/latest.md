@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 03:50 UTC. The bot has run 5668 times so far.
+Last run: 2026-12-25 03:55 UTC. The bot has run 5669 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-25 03:50 UTC. The bot has run 5668 times so far.
 - Your pretend money is **$253.71**. You started with $1.00, so that is +25270.67%.
 - The bot is holding **5 coins** right now (see "Coins held" below).
 - 126 trades finished so far: **18 won, 108 lost**. Profit or loss locked in: $252.75.
-- This run found **37 new coins** and made 11 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 5 on the watch list, 1 said no.
+- This run found **25 new coins** and made 11 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 5 on the watch list, 1 said no.
 - The most common reasons for saying no: too little trading (volume) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -44,10 +44,10 @@ Last run: 2026-12-25 03:50 UTC. The bot has run 5668 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0319. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0160 (-152.45% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -161.88%
+- Expectancy (average result per trade): -$0.0160 (-152.59% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -162.03%
 - Per-trade Sharpe-like ratio: -2.86
-- Biggest fall in value from finished trades: 196.7%
+- Biggest fall in value from finished trades: 196.9%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (123 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-25 03:50 UTC. The bot has run 5668 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3537, win rate 0%
+  - baseline: 22 trades, net -$0.3541, win rate 0%
   - no-chase-v1: 101 trades, net -$1.61, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,38 +80,38 @@ Last run: 2026-12-25 03:50 UTC. The bot has run 5668 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.35, leaving $251.40 locked in.
-- Each coin also needs a refundable deposit of about $0.1253 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1255 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0137, quality score 37.17/100 (selling is being retried) - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
+- USOV: price -0.87% since the buy, spent $0.0137, paper profit or loss -$0.0137, quality score 37.16/100 (selling is being retried) - wNmBGjskgMDKidbKGjCeq5p6NgQJMy83FKbJ2VZpump
 - FSTC: price +8.23% since the buy, spent $0.0087, paper profit or loss -$0.0087, quality score 33.85/100 (selling is being retried) - 1WzFiokkArNTEqCibDLEN8ugTTy5WU7fJfSNEmmdWTT
 - ZECT: price +0.00% since the buy, spent $0.0102, paper profit or loss -$0.0013, quality score 52.07/100 - 7vXiL1urABatsQKtEmwzSkkoFgCwgUuzX8uUt5TiYBA
 - OLANO: price -99.91% since the buy, spent $0.0113, paper profit or loss -$0.0113, quality score 33.85/100 (selling is being retried) - A8ePa44JfDAs7gizit3LaJqUt4JbYywKTMaghjPxzeP6
-- KM: price -98.24% since the buy, spent $0.0110, paper profit or loss -$0.0110, quality score 22.6/100 (selling is being retried) - 15j2xQY9gREKmadG8EYv2YhiJyfo4PPKUtGrBQerp94
+- KM: price -98.24% since the buy, spent $0.0110, paper profit or loss -$0.0110, quality score 30.1/100 (selling is being retried) - 15j2xQY9gREKmadG8EYv2YhiJyfo4PPKUtGrBQerp94
 
 ## Watch list
 5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- Christmas: quality score 92.21/100. Why not bought yet: price is spiking (+16.56% in 5 minutes), and the bot does not chase sudden jumps - EFeUe65vzJeChxisLTazZRrofoWsdcxLd4uBU4kw3iGJ
-- GPRO: quality score 83.4/100. Why not bought yet: price already rose a lot in the last hour (+117.54%), so it is probably too late - Bxmdg8tWfgqYxqDz6kF1PuyqyvAYrtwwhcduTMf7KecZ
-- XMASCOIN: quality score 77.19/100. Why not bought yet: quality score 77.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FEmCDDDfxrfzvCPZMYD3ALKTKH8LvWD2pE6AZMboshPs
-- KM: quality score 66.99/100. Why not bought yet: quality score 66.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7nixhDqivBk5JPP7ZLeaTFiuisKCboz6892dGq6psWtX
+- Christmas: quality score 92.58/100. Why not bought yet: price is spiking (+25.02% in 5 minutes), and the bot does not chase sudden jumps - EFeUe65vzJeChxisLTazZRrofoWsdcxLd4uBU4kw3iGJ
+- GPRO: quality score 84.69/100. Why not bought yet: price already rose a lot in the last hour (+74.90%), so it is probably too late - Bxmdg8tWfgqYxqDz6kF1PuyqyvAYrtwwhcduTMf7KecZ
+- XMASCOIN: quality score 73.45/100. Why not bought yet: quality score 73.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FEmCDDDfxrfzvCPZMYD3ALKTKH8LvWD2pE6AZMboshPs
+- KM: quality score 68.38/100. Why not bought yet: quality score 68.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7nixhDqivBk5JPP7ZLeaTFiuisKCboz6892dGq6psWtX
 - Yule Cat: quality score 65.38/100. Why not bought yet: quality score 65.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 2uw8djhLZPmthaSk3qb9JtkCSBFB8ydCFsnd3qL5xFcu
 
-## What happened this run (run number 5668)
-- New coins found: 37
+## What happened this run (run number 5669)
+- New coins found: 25
 - COULD NOT SELL (practice) USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) FSTC: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) OLANO: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) KM: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - HOLDING ZECT: keeping it: +0.00% since the buy, quality score 52.07/100
-- WATCHING GPRO: price already rose a lot in the last hour (+117.54%), so it is probably too late; price is already 770% above its lowest recent level, so the bot does not chase it
+- WATCHING GPRO: price already rose a lot in the last hour (+74.90%), so it is probably too late; price is already 817% above its lowest recent level, so the bot does not chase it
 - WATCHING Yule Cat: quality score 65.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
-- WATCHING KM: quality score 66.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+12.58% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+143.33%), so it is probably too late;
-- WATCHING Christmas: price is spiking (+16.56% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+145.68%), so it is probably too late; price is already 133% above its lowest recent level, so the bot does not chase it
-- WATCHING XMASCOIN: quality score 77.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.69
+- WATCHING KM: quality score 68.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+164.26%), so it is probably too late; price is already 165% above its lowest recent level, so the bot does not chase it
+- WATCHING Christmas: price is spiking (+25.02% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+206.93%), so it is probably too late; price jumped since the last check; price is already 197% above its lowest recent level, so the b
+- WATCHING XMASCOIN: quality score 73.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
 - SKIPPED FOR NOW LADYYARUX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 
 ## Warnings (problems the bot ran into)
