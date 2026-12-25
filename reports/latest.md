@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 22:40 UTC. The bot has run 5897 times so far.
+Last run: 2026-12-25 22:45 UTC. The bot has run 5898 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-25 22:40 UTC. The bot has run 5897 times so far.
 - Your pretend money is **$253.69**. You started with $1.00, so that is +25269.29%.
 - The bot is **not holding any coins** right now.
 - 133 trades finished so far: **18 won, 115 lost**. Profit or loss locked in: $252.69.
-- This run found **21 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (1); too little money in the pool (liquidity) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **37 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (1); a few wallets own too much (1).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,8 +44,8 @@ Last run: 2026-12-25 22:40 UTC. The bot has run 5897 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0319. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0160 (-152.53% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -161.47%
+- Expectancy (average result per trade): -$0.0160 (-152.51% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -161.45%
 - Per-trade Sharpe-like ratio: -2.93
 - Biggest fall in value from finished trades: 208.4%
 - Checks that must all pass before the strategy counts as proven:
@@ -80,7 +80,7 @@ Last run: 2026-12-25 22:40 UTC. The bot has run 5897 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.38, leaving $251.32 locked in.
-- Each coin also needs a refundable deposit of about $0.1255 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1254 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -91,23 +91,20 @@ Last run: 2026-12-25 22:40 UTC. The bot has run 5897 times so far.
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - P27: quality score 90.25/100. Why not bought yet: entry candidate - 14CUdKMgG8Tc6yXGfCiuXuBANjUFH8AcHcZE2LC6TJe
-- SOLC: quality score 85.55/100. Why not bought yet: price is spiking (+16.27% in 5 minutes), and the bot does not chase sudden jumps - Hs49AyaxsRjohE2QFd9kVFH24Ykog3RnLXDcypWye4jB
-- EIM1: quality score 80.48/100. Why not bought yet: price already rose a lot in the last hour (+80.26%), so it is probably too late - 4jgsLN8kv87gn3is5kegJs2CAN5dZMZTtrruVLHfo5yk
+- SOLC: quality score 87.57/100. Why not bought yet: price is spiking (+19.85% in 5 minutes), and the bot does not chase sudden jumps - Hs49AyaxsRjohE2QFd9kVFH24Ykog3RnLXDcypWye4jB
+- EIM1: quality score 80.47/100. Why not bought yet: price is spiking (+23.32% in 5 minutes), and the bot does not chase sudden jumps - 4jgsLN8kv87gn3is5kegJs2CAN5dZMZTtrruVLHfo5yk
 
-## What happened this run (run number 5897)
-- New coins found: 21
-- WATCHING EIM1: price already rose a lot in the last hour (+80.26%), so it is probably too late; price is already 288% above its lowest recent level, so the bot does not chase it
-- WATCHING SOLC: price is spiking (+16.27% in 5 minutes), and the bot does not chase sudden jumps; price is already 42% above its lowest recent level, so the bot does not chase it
+## What happened this run (run number 5898)
+- New coins found: 37
+- WATCHING EIM1: price is spiking (+23.32% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+82.96%), so it is probably too late; price is already 358% above its lowest recent level, so the bot does not chase it
+- WATCHING SOLC: price is spiking (+19.85% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+80.09%), so it is probably too late; price is already 68% above its lowest recent level, so the bot does not chase it
 - WATCHING P27: the loss limit for today is reached, so new buying is paused
-- SKIPPED FOR NOW TJR: too little money in the pool (liquidity): $7,434, the bot needs at least $8,000
+- SKIPPED FOR NOW TJR: too little money in the pool (liquidity): $7,430, the bot needs at least $8,000
 - SKIPPED FOR NOW ZRLMNT: too little trading in the last hour (volume): $203.60, the bot needs at least $2,000
-- SKIPPED FOR NOW $HUMANITY: quality score 59.9/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW JMPGLB: too little trading in the last hour (volume): $618.13, the bot needs at least $2,000
 - SKIPPED FOR NOW $DRBLL: too little trading in the last hour (volume): $1,466, the bot needs at least $2,000
-- REJECTED FOR GOOD GTFS: money in the pool (liquidity) is down 100% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW Datacat: quality score 58.07/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD $HUMANITY: 10 wallets hold 95.1% of all coins (limit 45%); one wallet holds 80.0% of all coins (limit 15%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
