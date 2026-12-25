@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 15:00 UTC. The bot has run 5803 times so far.
+Last run: 2026-12-25 15:00 UTC. The bot has run 5804 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-25 15:00 UTC. The bot has run 5803 times so far.
 - Your pretend money is **$253.69**. You started with $1.00, so that is +25269.29%.
 - The bot is **not holding any coins** right now.
 - 133 trades finished so far: **18 won, 115 lost**. Profit or loss locked in: $252.69.
-- This run found **33 new coins** and made 8 decisions: 0 bought, 0 sold, 5 on the watch list, 3 said no.
-- The most common reasons for saying no: too little trading (volume) (1); a few wallets own too much (1); too little money in the pool (liquidity) (1).
+- This run found **0 new coins** and made 7 decisions: 0 bought, 0 sold, 5 on the watch list, 2 said no.
+- The most common reasons for saying no: too little trading (volume) (1); too little money in the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -90,22 +90,21 @@ Last run: 2026-12-25 15:00 UTC. The bot has run 5803 times so far.
 
 ## Watch list
 5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- BRIDGERTON: quality score 96.06/100. Why not bought yet: price already rose a lot in the last hour (+67.60%), so it is probably too late - HHsmCrSdRiZ37kW6Qcu4hGu9tgkEFsRDjYysh13nXXuq
-- DUNE: quality score 90.01/100. Why not bought yet: price already rose a lot in the last hour (+66.77%), so it is probably too late - EMLP98Ewy1AFZv9z3GpVCNCn15fsm3eT6pWs1cQJiPnH
-- P27: quality score 86.97/100. Why not bought yet: entry candidate - 2c6vrL2X7sm2edHwpb3mSFSh8q6qU9CvbNdMZud8pump
-- HELP: quality score 78.89/100. Why not bought yet: quality score 78.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - Gb3HUuGMGCS15jSbUb8Msu9hAsH154MTy5YtqfCMW59g
-- QCHEQUE: quality score 77.38/100. Why not bought yet: quality score 77.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - HuGdKpJLLTHrEKFG9wAjukzhKsPVsGeBWkzzUunKrZGG
+- BRIDGERTON: quality score 96.01/100. Why not bought yet: price already rose a lot in the last hour (+69.62%), so it is probably too late - HHsmCrSdRiZ37kW6Qcu4hGu9tgkEFsRDjYysh13nXXuq
+- DUNE: quality score 89.97/100. Why not bought yet: price already rose a lot in the last hour (+67.41%), so it is probably too late - EMLP98Ewy1AFZv9z3GpVCNCn15fsm3eT6pWs1cQJiPnH
+- P27: quality score 87.11/100. Why not bought yet: entry candidate - 2c6vrL2X7sm2edHwpb3mSFSh8q6qU9CvbNdMZud8pump
+- HELP: quality score 78.84/100. Why not bought yet: quality score 78.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - Gb3HUuGMGCS15jSbUb8Msu9hAsH154MTy5YtqfCMW59g
+- QCHEQUE: quality score 77.55/100. Why not bought yet: quality score 77.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - HuGdKpJLLTHrEKFG9wAjukzhKsPVsGeBWkzzUunKrZGG
 
-## What happened this run (run number 5803)
-- New coins found: 33
-- WATCHING HELP: quality score 78.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+240.39%), so it is probably too late; price is already 240% above its lowest recent level, so the bot does not chase it
-- WATCHING BRIDGERTON: price already rose a lot in the last hour (+67.60%), so it is probably too late; price is already 69% above its lowest recent level, so the bot does not chase it
-- WATCHING DUNE: price already rose a lot in the last hour (+66.77%), so it is probably too late; price is already 58% above its lowest recent level, so the bot does not chase it
-- WATCHING QCHEQUE: quality score 77.38/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
+## What happened this run (run number 5804)
+- New coins found: 0
+- WATCHING HELP: quality score 78.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+242.13%), so it is probably too late; price is already 237% above its lowest recent level, so the bot does not chase it
+- WATCHING BRIDGERTON: price already rose a lot in the last hour (+69.62%), so it is probably too late; price is already 68% above its lowest recent level, so the bot does not chase it
+- WATCHING DUNE: price already rose a lot in the last hour (+67.41%), so it is probably too late; price is already 58% above its lowest recent level, so the bot does not chase it
+- WATCHING QCHEQUE: quality score 77.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+10.34% in 5 minutes), and the bot does not chase sudden jumps
 - WATCHING P27: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW BEAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FLUFFYDR: too little money in the pool (liquidity): $4,001, the bot needs at least $8,000
-- REJECTED FOR GOOD JELLYT: one wallet holds 26.0% of all coins (limit 15%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
