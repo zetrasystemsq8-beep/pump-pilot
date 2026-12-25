@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-25 09:20 UTC. The bot has run 5735 times so far.
+Last run: 2026-12-25 09:25 UTC. The bot has run 5736 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-25 09:20 UTC. The bot has run 5735 times so far.
 - Your pretend money is **$253.69**. You started with $1.00, so that is +25269.29%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 131 trades finished so far: **18 won, 113 lost**. Profit or loss locked in: $252.71.
-- This run found **21 new coins** and made 16 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 6 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too few buyers (2); a few wallets own too much (1).
+- This run found **39 new coins** and made 17 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 8 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too few buyers (2); money drained out of the pool (liquidity) (1).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-25 09:20 UTC. The bot has run 5735 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0318. Average losing trade: -$0.0165
-- Expectancy (average result per trade): -$0.0161 (-153.12% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -162.20%
+- Expectancy (average result per trade): -$0.0161 (-153.16% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -162.24%
 - Per-trade Sharpe-like ratio: -2.92
-- Biggest fall in value from finished trades: 205.9%
+- Biggest fall in value from finished trades: 206.0%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (128 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-25 09:20 UTC. The bot has run 5735 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3556, win rate 0%
+  - baseline: 22 trades, net -$0.3557, win rate 0%
   - no-chase-v1: 106 trades, net -$1.70, win rate 1%
 
 ## Finished trades (newest first)
@@ -90,32 +90,35 @@ Last run: 2026-12-25 09:20 UTC. The bot has run 5735 times so far.
 - DOF: price +0.00% since the buy, spent $0.0099, paper profit or loss -$0.0099, quality score 37.6/100 (selling is being retried) - PWTGdCh9cWBSP9Apxrpn7rBVEkZfZoprVEzBvcqpump
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+8 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
 - HELP: quality score 90.25/100. Why not bought yet: entry candidate - 54eRMTvcsREkXyxG2X2tJQeCqCy5gtrEEkZ3FJRWY29
-- Santa: quality score 87.21/100. Why not bought yet: price is spiking (+18.48% in 5 minutes), and the bot does not chase sudden jumps - BTrUWV99m2b3TueGoLbR3BYqaf73NTGb4XmQjLJacq3e
+- Santa: quality score 88.19/100. Why not bought yet: price is spiking (+19.67% in 5 minutes), and the bot does not chase sudden jumps - BTrUWV99m2b3TueGoLbR3BYqaf73NTGb4XmQjLJacq3e
 - WOBBLES: quality score 82.83/100. Why not bought yet: price already rose a lot in the last hour (+397.44%), so it is probably too late - 6T3ddwrgRcVcBzXSdFWW56Vsxn2w4zbyTrKHhh3FNQX9
-- 2099: quality score 70.7/100. Why not bought yet: quality score 70.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 8eqMdNx9QRWSaHznwbXb88YuWwLUzCzdxZ66bpvWGcGP
-- CATE: quality score 66.08/100. Why not bought yet: quality score 66.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 662qdE5BAav1oPDHUxJ7f2RthaUr4Qo4ZZXjzFYZWP4j
-- KEKIUS: quality score 65.35/100. Why not bought yet: quality score 65.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - BoKb9dXK4E4L8wMrPgA6szVU8jsqSyjUMUZk4JpZjujQ
+- CZBUNNY: quality score 71.57/100. Why not bought yet: quality score 71.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - E9NERCZgnNoXPLeyHVLuDh8yfYcEbumEBepE3UQg7777
+- 2099: quality score 69.12/100. Why not bought yet: quality score 69.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 8eqMdNx9QRWSaHznwbXb88YuWwLUzCzdxZ66bpvWGcGP
+- CATE: quality score 68.9/100. Why not bought yet: quality score 68.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 662qdE5BAav1oPDHUxJ7f2RthaUr4Qo4ZZXjzFYZWP4j
+- HELP: quality score 68.8/100. Why not bought yet: quality score 68.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4Sq7W5BmcHCrNT6yaF5nFHk3khVdqfZTNEi3MX76K9Wk
+- KEKIUS: quality score 67.15/100. Why not bought yet: quality score 67.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - BoKb9dXK4E4L8wMrPgA6szVU8jsqSyjUMUZk4JpZjujQ
 
-## What happened this run (run number 5735)
-- New coins found: 21
+## What happened this run (run number 5736)
+- New coins found: 39
 - COULD NOT SELL (practice) SKYNET: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) DOF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING 2099: quality score 70.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
-- WATCHING Santa: price is spiking (+18.48% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+968.34%), so it is probably too late; price is already 833% above its lowest recent level, so the bot does not chase it
+- WATCHING 2099: quality score 69.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
+- WATCHING Santa: price is spiking (+19.67% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+1174.86%), so it is probably too late; price is already 1032% above its lowest recent level, so the bot does not chase it
 - WATCHING WOBBLES: price already rose a lot in the last hour (+397.44%), so it is probably too late; price is already 352% above its lowest recent level, so the bot does not chase it
-- WATCHING KEKIUS: quality score 65.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+12.93% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+74.47%), so it is probably too late; 
-- WATCHING CATE: quality score 66.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+31.14% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+114.28%), so it is probably too late;
+- WATCHING KEKIUS: quality score 67.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+91.16%), so it is probably too late; price is already 83% above its lowest recent level, so the bot does not chase it
+- WATCHING CATE: quality score 68.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+115.72%), so it is probably too late; price is already 118% above its lowest recent level, so the bot does not chase it
+- WATCHING CZBUNNY: quality score 71.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+36.00% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+428.43%), so it is probably too late;
+- WATCHING HELP: quality score 68.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.85%
 - WATCHING HELP: the loss limit for today is reached, so new buying is paused
 - SKIPPED FOR NOW SANTA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DOOB: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW son12: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW $QUINULY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW LNKSHV: too little trading in the last hour (volume): $571.60, the bot needs at least $2,000
 - SKIPPED FOR NOW SOOTS: too few different buyers in the last hour: 4, the bot needs at least 20
 - SKIPPED FOR NOW HA31: too few different buyers in the last hour: 15, the bot needs at least 20
-- REJECTED FOR GOOD QSOLC: 10 wallets hold 98.3% of all coins (limit 45%)
+- REJECTED FOR GOOD Pilly: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
