@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-26 17:40 UTC. The bot has run 6128 times so far.
+Last run: 2026-12-26 17:45 UTC. The bot has run 6129 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-26 17:40 UTC. The bot has run 6128 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.23%.
 - The bot is **not holding any coins** right now.
 - 144 trades finished so far: **18 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **35 new coins** and made 15 decisions: 0 bought, 0 sold, 7 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (3); a few wallets own too much (1).
-- **No problems** were reported this run.
+- This run found **12 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
+- The most common reasons for saying no: information is missing (5); quality score too low (3); money drained out of the pool (liquidity) (1).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,32 +89,33 @@ Last run: 2026-12-26 17:40 UTC. The bot has run 6128 times so far.
 - none
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 10 more are still being checked.
-- USFF: quality score 98.31/100. Why not bought yet: price already rose a lot in the last hour (+127.60%), so it is probably too late - GAuuxhiwk6rJvb3ruxqULCbPABxN8V8T7fmBuzS5o2ve
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
 - UGR: quality score 90.68/100. Why not bought yet: entry candidate - 7XgKeax3riJM36uhdyZgmGd6HL1PjVpz6Eoj2DKspump
-- CUBA: quality score 88/100. Why not bought yet: price is spiking (+6625.02% in 5 minutes), and the bot does not chase sudden jumps - 9DZn917ypUznctaL9DThTzUvhRoMc4g9BPWdRwbyTcye
+- USFF: quality score 88.59/100. Why not bought yet: price already rose a lot in the last hour (+96.57%), so it is probably too late - GAuuxhiwk6rJvb3ruxqULCbPABxN8V8T7fmBuzS5o2ve
 - 量子猫: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 3us69x6tdtPikmdW1gygf96eGtffPNeSKCAvQNzy9dDC
-- DIDI: quality score 78.48/100. Why not bought yet: quality score 78.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - D3LnKXzSLq3EHWJQLAJgeiLyg38f1VM7Sq1siPDzq5S
 - UGR: quality score 74.51/100. Why not bought yet: quality score 74.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 42Y2EQdo6trYmB9apTiApACEBb4oTn5WDn6KWTWqpump
-- didi: quality score 68.32/100. Why not bought yet: quality score 68.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump
+- DIDI: quality score 67.97/100. Why not bought yet: quality score 67.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 86%) - D3LnKXzSLq3EHWJQLAJgeiLyg38f1VM7Sq1siPDzq5S
 
-## What happened this run (run number 6128)
-- New coins found: 35
-- WATCHING CUBA: price is spiking (+6625.02% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+13506.42%), so it is probably too late; price jumped since the last check; price is already 15348% above its lowest recent level, so
-- WATCHING USFF: price already rose a lot in the last hour (+127.60%), so it is probably too late; price is already 153% above its lowest recent level, so the bot does not chase it
-- WATCHING DIDI: quality score 78.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+521.11%), so it is probably too late; price is already 528% above its lowest recent level, so the bot does not chase it
-- WATCHING didi: quality score 68.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+163.04%), so it is probably too late; price is already 177% above its lowest recent level, so the bot does not chase it
-- WATCHING 量子猫: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING UGR: quality score 74.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
-- WATCHING UGR: the loss limit for today is reached, so new buying is paused
-- SKIPPED FOR NOW HXTT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Process: too little trading in the last hour (volume): $2.98, the bot needs at least $2,000
-- SKIPPED FOR NOW souse: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SELAN: too little money in the pool (liquidity): $4,451, the bot needs at least $8,000
-- SKIPPED FOR NOW speedrun: too little money in the pool (liquidity): $6,022, the bot needs at least $8,000
-- SKIPPED FOR NOW chill frog: too little money in the pool (liquidity): $4,971, the bot needs at least $8,000
-- REJECTED FOR GOOD TIKTOK: 10 wallets hold 90.2% of all coins (limit 45%)
-- REJECTED FOR GOOD TAPP: money in the pool (liquidity) is down 91% from its recent high
+## What happened this run (run number 6129)
+- New coins found: 12
+- WATCHING USFF: price already rose a lot in the last hour (+96.57%), so it is probably too late; price is already 161% above its lowest recent level, so the bot does not chase it
+- WATCHING DIDI: quality score 67.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 86%); price already rose a lot in the last hour (+662.00%), so it is probably too late; price is already 523% above its lowest recent level, so the bot does not chase it
+- SKIPPED FOR NOW Process: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW souse: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SELAN: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW didi: quality score 63.72/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW speedrun: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW chill frog: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Freenet: quality score 57.72/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BLASTED: quality score 48.08/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PPL: too little money in the pool (liquidity): $2,335, the bot needs at least $8,000
+- REJECTED FOR GOOD CUBA: money in the pool (liquidity) is down 100% from its recent high
+
+## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
