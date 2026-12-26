@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-26 19:05 UTC. The bot has run 6146 times so far.
+Last run: 2026-12-26 19:10 UTC. The bot has run 6147 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -40,14 +40,14 @@ Last run: 2026-12-26 19:05 UTC. The bot has run 6146 times so far.
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 - Net result after realistic costs: -$2.23 over 141 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.8471. Those extra fees alone cost $1.39, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.8471. Those extra fees alone cost $1.38, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-151.43% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.67%
+- Expectancy (average result per trade): -$0.0158 (-151.22% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.46%
 - Per-trade Sharpe-like ratio: -3.03
-- Biggest fall in value from finished trades: 223.5%
+- Biggest fall in value from finished trades: 223.2%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (141 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-26 19:05 UTC. The bot has run 6146 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3487, win rate 0%
-  - no-chase-v1: 119 trades, net -$1.89, win rate 1%
+  - baseline: 22 trades, net -$0.3481, win rate 0%
+  - no-chase-v1: 119 trades, net -$1.88, win rate 1%
 
 ## Finished trades (newest first)
 - 102 of 144 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,7 +80,7 @@ Last run: 2026-12-26 19:05 UTC. The bot has run 6146 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.44, leaving $251.14 locked in.
-- Each coin also needs a refundable deposit of about $0.1230 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1228 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -90,21 +90,21 @@ Last run: 2026-12-26 19:05 UTC. The bot has run 6146 times so far.
 
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- USFF: quality score 85.43/100. Why not bought yet: price is already 131% above its lowest recent level, so the bot does not chase it - GAuuxhiwk6rJvb3ruxqULCbPABxN8V8T7fmBuzS5o2ve
-- 量子狗: quality score 78.57/100. Why not bought yet: quality score 78.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5Hu8Ga3DnXTfNpjYqsNiKaU9mvX9V16uLyJTLJA9togp
-- BLASTED: quality score 77.88/100. Why not bought yet: quality score 77.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4CvfRC8PNq2nHnHoNURkcWND9sTzB2iw1TtBMekXcBc8
+- USFF: quality score 85.39/100. Why not bought yet: price is already 131% above its lowest recent level, so the bot does not chase it - GAuuxhiwk6rJvb3ruxqULCbPABxN8V8T7fmBuzS5o2ve
+- 量子狗: quality score 80.64/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5Hu8Ga3DnXTfNpjYqsNiKaU9mvX9V16uLyJTLJA9togp
+- BLASTED: quality score 78.33/100. Why not bought yet: quality score 78.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4CvfRC8PNq2nHnHoNURkcWND9sTzB2iw1TtBMekXcBc8
 
-## What happened this run (run number 6146)
+## What happened this run (run number 6147)
 - New coins found: 35
 - WATCHING USFF: price is already 131% above its lowest recent level, so the bot does not chase it
-- WATCHING BLASTED: quality score 77.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.42
-- WATCHING 量子狗: quality score 78.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.92
-- SKIPPED FOR NOW Happyfeet: too little money in the pool (liquidity): $6,641, the bot needs at least $8,000
-- SKIPPED FOR NOW PAXIL: too little money in the pool (liquidity): $6,197, the bot needs at least $8,000
+- WATCHING BLASTED: quality score 78.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.48
+- WATCHING 量子狗: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.36% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- SKIPPED FOR NOW Happyfeet: too little money in the pool (liquidity): $6,650, the bot needs at least $8,000
+- SKIPPED FOR NOW PAXIL: too little money in the pool (liquidity): $6,178, the bot needs at least $8,000
 - SKIPPED FOR NOW GRID: too little trading in the last hour (volume): $1,809, the bot needs at least $2,000
-- SKIPPED FOR NOW PUMPMAS: quality score 45.81/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PUMPMAS: quality score 47.73/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW PAY: too little trading in the last hour (volume): $411.48, the bot needs at least $2,000
-- REJECTED FOR GOOD MEMELESS: 10 wallets hold 79.8% of all coins (limit 45%)
+- REJECTED FOR GOOD INFR: 10 wallets hold 87.5% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
