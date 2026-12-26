@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-26 15:20 UTC. The bot has run 6100 times so far.
+Last run: 2026-12-26 15:25 UTC. The bot has run 6101 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-26 15:20 UTC. The bot has run 6100 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.23%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 142 trades finished so far: **18 won, 124 lost**. Profit or loss locked in: $252.60.
-- This run found **36 new coins** and made 12 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 4 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (1); too few buyers (1).
+- This run found **31 new coins** and made 13 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 4 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (1); money drained out of the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -40,14 +40,14 @@ Last run: 2026-12-26 15:20 UTC. The bot has run 6100 times so far.
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 - Net result after realistic costs: -$2.20 over 139 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.8266. Those extra fees alone cost $1.38, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.8266. Those extra fees alone cost $1.37, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-151.32% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.68%
+- Expectancy (average result per trade): -$0.0158 (-151.17% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.53%
 - Per-trade Sharpe-like ratio: -3.01
-- Biggest fall in value from finished trades: 220.2%
+- Biggest fall in value from finished trades: 220.0%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (139 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-26 15:20 UTC. The bot has run 6100 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3487, win rate 0%
+  - baseline: 22 trades, net -$0.3483, win rate 0%
   - no-chase-v1: 117 trades, net -$1.85, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,36 +80,37 @@ Last run: 2026-12-26 15:20 UTC. The bot has run 6100 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.44, leaving $251.16 locked in.
-- Each coin also needs a refundable deposit of about $0.1230 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1229 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
 - USFF: price -94.22% since the buy, spent $0.0091, paper profit or loss -$0.0091, quality score 36.76/100 (selling is being retried) - 47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump
-- USOV: price +0.00% since the buy, spent $0.0114, paper profit or loss -$0.0114, quality score 37.27/100 (selling is being retried) - BWmE62aj1c5dgZMM1D5zrJgPBbJxicgDVz2DEUTpump
+- USOV: price +0.00% since the buy, spent $0.0114, paper profit or loss -$0.0114, quality score 37.26/100 (selling is being retried) - BWmE62aj1c5dgZMM1D5zrJgPBbJxicgDVz2DEUTpump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- SOLC: quality score 94.06/100. Why not bought yet: price already rose a lot in the last hour (+93.04%), so it is probably too late - 9Ycg4FesxpHaxFfBD5LDsTKTe9WG6tx4ZF51b28mcBmY
-- Dexfreener: quality score 94/100. Why not bought yet: price already rose a lot in the last hour (+535.61%), so it is probably too late - 3NpFd5Y4BMhzzKVMGeeS6tqGQVnpWNCFr11XnVJQjjbs
-- TAPP: quality score 87.61/100. Why not bought yet: price is spiking (+19.86% in 5 minutes), and the bot does not chase sudden jumps - EZcRhw2qmXwdCTTNak4ZLgw4933vsWEqoYtaX6g2qZB8
-- OVERLAPPIN: quality score 77.43/100. Why not bought yet: quality score 77.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - H1V8tEt3z69R189FJshAK8WaY2khQgLPFMAvwKLiJoLh
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- SOLC: quality score 94.78/100. Why not bought yet: price already rose a lot in the last hour (+91.82%), so it is probably too late - 9Ycg4FesxpHaxFfBD5LDsTKTe9WG6tx4ZF51b28mcBmY
+- Dexfreener: quality score 94/100. Why not bought yet: price already rose a lot in the last hour (+341.26%), so it is probably too late - 3NpFd5Y4BMhzzKVMGeeS6tqGQVnpWNCFr11XnVJQjjbs
+- TAPP: quality score 83/100. Why not bought yet: price is spiking (+11.43% in 5 minutes), and the bot does not chase sudden jumps - EZcRhw2qmXwdCTTNak4ZLgw4933vsWEqoYtaX6g2qZB8
+- 2099: quality score 73.11/100. Why not bought yet: quality score 73.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - BRdGoXC3C2LNtbiuBf5mnmQDcYYxUp7NjdAzGiNqJMKd
 
-## What happened this run (run number 6100)
-- New coins found: 36
+## What happened this run (run number 6101)
+- New coins found: 31
 - COULD NOT SELL (practice) USFF: stop-loss: the price fell 94.2% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING SOLC: price already rose a lot in the last hour (+93.04%), so it is probably too late; price is already 350% above its lowest recent level, so the bot does not chase it
-- WATCHING Dexfreener: price already rose a lot in the last hour (+535.61%), so it is probably too late; price is already 564% above its lowest recent level, so the bot does not chase it
-- WATCHING TAPP: price is spiking (+19.86% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+801.18%), so it is probably too late; price is already 809% above its lowest recent level, so the bot does not chase it
-- WATCHING OVERLAPPIN: quality score 77.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+14.52% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+96.17%), so it is probably too late; 
+- WATCHING SOLC: price already rose a lot in the last hour (+91.82%), so it is probably too late; price is already 341% above its lowest recent level, so the bot does not chase it
+- WATCHING Dexfreener: price already rose a lot in the last hour (+341.26%), so it is probably too late; price is already 577% above its lowest recent level, so the bot does not chase it
+- WATCHING TAPP: price is spiking (+11.43% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+892.38%), so it is probably too late; price is already 898% above its lowest recent level, so the bot does not chase it
+- WATCHING 2099: quality score 73.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+39.96% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+219.02%), so it is probably too late;
 - SKIPPED FOR NOW MYHM: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW chill frog: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW VFS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW GD: too little money in the pool (liquidity): $7,102, the bot needs at least $8,000
+- SKIPPED FOR NOW GD: too little money in the pool (liquidity): $7,100, the bot needs at least $8,000
 - SKIPPED FOR NOW JUMP: too little trading in the last hour (volume): $1,738, the bot needs at least $2,000
 - SKIPPED FOR NOW UGR: too few different buyers in the last hour: 14, the bot needs at least 20
+- REJECTED FOR GOOD OVERLAPPIN: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USFF: a price far bigger than the money in the pool could support
