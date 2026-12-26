@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-26 21:10 UTC. The bot has run 6171 times so far.
+Last run: 2026-12-26 21:15 UTC. The bot has run 6172 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-26 21:10 UTC. The bot has run 6171 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.23%.
 - The bot is **not holding any coins** right now.
 - 144 trades finished so far: **18 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **36 new coins** and made 5 decisions: 0 bought, 0 sold, 2 on the watch list, 3 said no.
+- This run found **37 new coins** and made 4 decisions: 0 bought, 0 sold, 1 on the watch list, 3 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -44,8 +44,8 @@ Last run: 2026-12-26 21:10 UTC. The bot has run 6171 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-151.29% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.53%
+- Expectancy (average result per trade): -$0.0158 (-151.33% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.58%
 - Per-trade Sharpe-like ratio: -3.03
 - Biggest fall in value from finished trades: 223.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,8 +57,8 @@ Last run: 2026-12-26 21:10 UTC. The bot has run 6171 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3483, win rate 0%
-  - no-chase-v1: 119 trades, net -$1.88, win rate 1%
+  - baseline: 22 trades, net -$0.3484, win rate 0%
+  - no-chase-v1: 119 trades, net -$1.89, win rate 1%
 
 ## Finished trades (newest first)
 - 102 of 144 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -89,17 +89,15 @@ Last run: 2026-12-26 21:10 UTC. The bot has run 6171 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- ZCAT: quality score 75.44/100. Why not bought yet: quality score 75.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5kj8HfdsR62oyCedLiQgDV5SEAPU5WG8H66HYHX6VuvV
-- BEEBRAIN: quality score 69.13/100. Why not bought yet: quality score 69.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - GecdQ1vMHPxncwjVXxK38aZ4p46MxFcEcRcbacJMfufE
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- BEEBRAIN: quality score 69.91/100. Why not bought yet: quality score 69.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - GecdQ1vMHPxncwjVXxK38aZ4p46MxFcEcRcbacJMfufE
 
-## What happened this run (run number 6171)
-- New coins found: 36
-- WATCHING BEEBRAIN: quality score 69.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-23.01% in the last 5 minutes); price already rose a lot in the last hour (+220.10%), so it is probably too late; price is already 669% 
-- WATCHING ZCAT: quality score 75.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.81
-- SKIPPED FOR NOW Nemo: too little money in the pool (liquidity): $5,192, the bot needs at least $8,000
-- SKIPPED FOR NOW QUASTA: too little money in the pool (liquidity): $5,379, the bot needs at least $8,000
-- REJECTED FOR GOOD TRUMP: money in the pool (liquidity) is down 56% from its recent high
+## What happened this run (run number 6172)
+- New coins found: 37
+- WATCHING BEEBRAIN: quality score 69.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-12.34% in the last 5 minutes); price already rose a lot in the last hour (+172.93%), so it is probably too late; price is already 503% 
+- SKIPPED FOR NOW Nemo: too little money in the pool (liquidity): $5,188, the bot needs at least $8,000
+- SKIPPED FOR NOW QUASTA: too little money in the pool (liquidity): $5,376, the bot needs at least $8,000
+- REJECTED FOR GOOD ZCAT: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
