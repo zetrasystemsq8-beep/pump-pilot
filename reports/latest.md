@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-26 00:15 UTC. The bot has run 5916 times so far.
+Last run: 2026-12-26 00:20 UTC. The bot has run 5917 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-26 00:15 UTC. The bot has run 5916 times so far.
 - Your pretend money is **$253.68**. You started with $1.00, so that is +25267.85%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 133 trades finished so far: **18 won, 115 lost**. Profit or loss locked in: $252.69.
-- This run found **30 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (7); too little money in the pool (liquidity) (1); money drained out of the pool (liquidity) (1).
-- **No problems** were reported this run.
+- This run found **13 new coins** and made 17 decisions: 0 bought, 0 sold, 1 on the watch list, 15 said no.
+- The most common reasons for saying no: information is missing (7); money drained out of the pool (liquidity) (3); too little trading (volume) (2).
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,28 +89,33 @@ Last run: 2026-12-26 00:15 UTC. The bot has run 5916 times so far.
 - USFF: price -43.00% since the buy, spent $0.0143, paper profit or loss -$0.0143, quality score 63/100 (selling is being retried) - sCkx19VDKu92WcUomnurcR1Q4WjSqygBr6zxUzMpump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- TAPP: quality score 90.25/100. Why not bought yet: price already rose a lot in the last hour (+331.01%), so it is probably too late - 4Ro7ss3Y4m2Kp95QWHuLvnrzqgwpL8bBexxZ6jpZkZGX
-- EIM1: quality score 89.52/100. Why not bought yet: price already rose a lot in the last hour (+91.41%), so it is probably too late - 2hrrxjmP1Ri1cvGpHvr4F3zbEDgp7EHP14TwZGCaGUUo
-- Santa hat: quality score 82.19/100. Why not bought yet: price is spiking (+687984.93% in 5 minutes), and the bot does not chase sudden jumps - HNHE822JVVYKsrSQzFxcQ2oSTtazm13BxaSe77LQbcYW
-- Efficiency: quality score 67.32/100. Why not bought yet: quality score 67.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 62DV1g6VC2w9AnVFjz3CJrSmqxyASoMVoq3RfkF4pump
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- EIM1: quality score 81.46/100. Why not bought yet: price is spiking (+19.64% in 5 minutes), and the bot does not chase sudden jumps - 2hrrxjmP1Ri1cvGpHvr4F3zbEDgp7EHP14TwZGCaGUUo
 
-## What happened this run (run number 5916)
-- New coins found: 30
-- COULD NOT SELL (practice) USFF: stop-loss: the price fell 43.0% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Santa hat: price is spiking (+687984.93% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+2524710.59%), so it is probably too late; price jumped since the last check; price is already 11791717% above its lowest recent le
-- WATCHING TAPP: price already rose a lot in the last hour (+331.01%), so it is probably too late; price is already 342% above its lowest recent level, so the bot does not chase it
-- WATCHING Efficiency: quality score 67.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING EIM1: price already rose a lot in the last hour (+91.41%), so it is probably too late; price is already 94% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW ZRLMNT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW JMPGLB: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW $DRBLL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW YRGL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Satell94: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW DOOYET: too little trading in the last hour (volume): $194.97, the bot needs at least $2,000
-- SKIPPED FOR NOW SANTA FORCE: too little money in the pool (liquidity): $5,041, the bot needs at least $8,000
-- SKIPPED FOR NOW vexaus: too little trading in the last hour (volume): $134.70, the bot needs at least $2,000
-- REJECTED FOR GOOD 🎄: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 5917)
+- New coins found: 13
+- HOLDING USFF: no price data this run, so nothing can be done
+- WATCHING EIM1: price is spiking (+19.64% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+168.00%), so it is probably too late; price jumped since the last check; price is already 154% above its lowest recent level, so the b
+- SKIPPED FOR NOW ZRLMNT: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW JMPGLB: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW $DRBLL: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW YRGL: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Satell94: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW DOOYET: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW vexaus: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW STUPIDINU: quality score 46.79/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 2027: too little trading in the last hour (volume): $103.69, the bot needs at least $2,000
+- SKIPPED FOR NOW GOAT: too little trading in the last hour (volume): $127.20, the bot needs at least $2,000
+- SKIPPED FOR NOW HUSH: too little money in the pool (liquidity): $6,225, the bot needs at least $8,000
+- REJECTED FOR GOOD Santa hat: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD TAPP: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD Efficiency: money in the pool (liquidity) is down 94% from its recent high
+- REJECTED FOR GOOD Scanny: 10 wallets hold 100.0% of all coins (limit 45%); one wallet holds 61.6% of all coins (limit 15%)
+
+## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
