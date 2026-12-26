@@ -6998,6 +6998,18 @@
    "reason": "unable to sell for too long: insufficient liquidity to sell",
    "realisedPnlUsd": -0.0107132243,
    "closed": true
+  },
+  {
+   "id": "c6014-sell-75c6iGcDRG3KXpiRwxFZceC7RLY1scBGjaCzPubcqNmS",
+   "time": 1798272917936,
+   "side": "sell",
+   "status": "failed",
+   "mint": "75c6iGcDRG3KXpiRwxFZceC7RLY1scBGjaCzPubcqNmS",
+   "symbol": "DUET",
+   "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out",
+   "failure": "insufficient liquidity to sell",
+   "networkFeeUsd": 0,
+   "realisedPnlUsd": 0
   }
  ]
 }
