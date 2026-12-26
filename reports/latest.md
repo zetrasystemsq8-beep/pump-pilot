@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-26 17:50 UTC. The bot has run 6130 times so far.
+Last run: 2026-12-26 17:55 UTC. The bot has run 6131 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-26 17:50 UTC. The bot has run 6130 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.23%.
 - The bot is **not holding any coins** right now.
 - 144 trades finished so far: **18 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **24 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
-- The most common reasons for saying no: quality score too low (3); too little money in the pool (liquidity) (2); a few wallets own too much (1).
+- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 5 on the watch list, 5 said no.
+- The most common reasons for saying no: quality score too low (3); a few wallets own too much (1); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,7 +44,7 @@ Last run: 2026-12-26 17:50 UTC. The bot has run 6130 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-151.07% of the amount spent)
+- Expectancy (average result per trade): -$0.0158 (-151.08% of the amount spent)
 - Cautious estimate of that average (95% sure it is at least this): -159.32%
 - Per-trade Sharpe-like ratio: -3.03
 - Biggest fall in value from finished trades: 223.0%
@@ -89,28 +89,25 @@ Last run: 2026-12-26 17:50 UTC. The bot has run 6130 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- USFF: quality score 99.69/100. Why not bought yet: price already rose a lot in the last hour (+72.30%), so it is probably too late - GAuuxhiwk6rJvb3ruxqULCbPABxN8V8T7fmBuzS5o2ve
-- UGR: quality score 90.54/100. Why not bought yet: entry candidate - 7XgKeax3riJM36uhdyZgmGd6HL1PjVpz6Eoj2DKspump
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- UGR: quality score 90.67/100. Why not bought yet: entry candidate - 7XgKeax3riJM36uhdyZgmGd6HL1PjVpz6Eoj2DKspump
+- USFF: quality score 81.07/100. Why not bought yet: price already rose a lot in the last hour (+60.19%), so it is probably too late - GAuuxhiwk6rJvb3ruxqULCbPABxN8V8T7fmBuzS5o2ve
 - 量子猫: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3us69x6tdtPikmdW1gygf96eGtffPNeSKCAvQNzy9dDC
-- DIDI: quality score 78.5/100. Why not bought yet: quality score 78.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - D3LnKXzSLq3EHWJQLAJgeiLyg38f1VM7Sq1siPDzq5S
-- didi: quality score 69.02/100. Why not bought yet: quality score 69.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump
-- Freenet: quality score 68.9/100. Why not bought yet: quality score 68.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - BV4GRSvQwzoemJRgjWjMXgq2MJzi2RWTWE7pHaSyWeqC
+- DIDI: quality score 72.62/100. Why not bought yet: quality score 72.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - D3LnKXzSLq3EHWJQLAJgeiLyg38f1VM7Sq1siPDzq5S
+- UGR: quality score 68.31/100. Why not bought yet: quality score 68.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 42Y2EQdo6trYmB9apTiApACEBb4oTn5WDn6KWTWqpump
 
-## What happened this run (run number 6130)
-- New coins found: 24
-- WATCHING USFF: price already rose a lot in the last hour (+72.30%), so it is probably too late; price is already 174% above its lowest recent level, so the bot does not chase it
-- WATCHING DIDI: quality score 78.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+544.25%), so it is probably too late; price is already 521% above its lowest recent level, so the bot does not chase it
-- WATCHING didi: quality score 69.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-18.25% in the last 5 minutes); price already rose a lot in the last hour (+186.08%), so it is probably too late; price is already 166% 
+## What happened this run (run number 6131)
+- New coins found: 35
+- WATCHING USFF: price already rose a lot in the last hour (+60.19%), so it is probably too late; price is already 181% above its lowest recent level, so the bot does not chase it
+- WATCHING DIDI: quality score 72.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+328.40%), so it is probably too late; price is already 533% above its lowest recent level, so the bot does not chase it
 - WATCHING 量子猫: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Freenet: quality score 68.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet); pric
+- WATCHING UGR: quality score 68.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
 - WATCHING UGR: the loss limit for today is reached, so new buying is paused
-- SKIPPED FOR NOW UGR: quality score 62.34/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW DIDI: quality score 56.48/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW BLASTED: quality score 60.85/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PPL: too little money in the pool (liquidity): $2,249, the bot needs at least $8,000
-- SKIPPED FOR NOW Happyfeet: too little money in the pool (liquidity): $7,439, the bot needs at least $8,000
-- REJECTED FOR GOOD didi: 10 wallets hold 47.9% of all coins (limit 45%)
+- SKIPPED FOR NOW didi: quality score 55.54/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW DIDI: quality score 57.74/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BLASTED: quality score 62.99/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Happyfeet: too little money in the pool (liquidity): $6,457, the bot needs at least $8,000
+- REJECTED FOR GOOD Freenet: 10 wallets hold 91.3% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
