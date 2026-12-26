@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-26 16:30 UTC. The bot has run 6114 times so far.
+Last run: 2026-12-26 16:35 UTC. The bot has run 6115 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-26 16:30 UTC. The bot has run 6114 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.23%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 143 trades finished so far: **18 won, 125 lost**. Profit or loss locked in: $252.59.
-- This run found **35 new coins** and made 8 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (2); a few wallets own too much (2); too little money in the pool (liquidity) (1).
+- This run found **34 new coins** and made 6 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 4 said no.
+- The most common reasons for saying no: too little trading (volume) (2); too little money in the pool (liquidity) (1); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -45,7 +45,7 @@ Last run: 2026-12-26 16:30 UTC. The bot has run 6114 times so far.
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
 - Expectancy (average result per trade): -$0.0158 (-150.99% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.29%
+- Cautious estimate of that average (95% sure it is at least this): -159.28%
 - Per-trade Sharpe-like ratio: -3.01
 - Biggest fall in value from finished trades: 221.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,19 +89,17 @@ Last run: 2026-12-26 16:30 UTC. The bot has run 6114 times so far.
 - USFF: price -94.22% since the buy, spent $0.0091, paper profit or loss -$0.0091, quality score 36.63/100 (selling is being retried) - 47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- TAPP: quality score 89.97/100. Why not bought yet: price already rose a lot in the last hour (+64.01%), so it is probably too late - EZcRhw2qmXwdCTTNak4ZLgw4933vsWEqoYtaX6g2qZB8
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+- TAPP: quality score 90.07/100. Why not bought yet: price is already 823% above its lowest recent level, so the bot does not chase it - EZcRhw2qmXwdCTTNak4ZLgw4933vsWEqoYtaX6g2qZB8
 
-## What happened this run (run number 6114)
-- New coins found: 35
+## What happened this run (run number 6115)
+- New coins found: 34
 - COULD NOT SELL (practice) USFF: stop-loss: the price fell 94.2% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING TAPP: price already rose a lot in the last hour (+64.01%), so it is probably too late; price is already 1244% above its lowest recent level, so the bot does not chase it
+- WATCHING TAPP: price is already 823% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW GD: too little money in the pool (liquidity): $7,079, the bot needs at least $8,000
 - SKIPPED FOR NOW JUMP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW UGR: too few different buyers in the last hour: 13, the bot needs at least 20
 - SKIPPED FOR NOW HXTT: too little trading in the last hour (volume): $1.19, the bot needs at least $2,000
-- REJECTED FOR GOOD $VERY: 10 wallets hold 83.1% of all coins (limit 45%); one wallet holds 80.0% of all coins (limit 15%)
-- REJECTED FOR GOOD QRL: 10 wallets hold 99.9% of all coins (limit 45%); one wallet holds 99.2% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USFF: a price far bigger than the money in the pool could support
