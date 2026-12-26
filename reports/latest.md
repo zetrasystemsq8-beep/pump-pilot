@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-26 03:05 UTC. The bot has run 5951 times so far.
+Last run: 2026-12-26 03:10 UTC. The bot has run 5952 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.2141. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.2142. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.65**. You started with $1.00, so that is +25264.50%.
+- Your pretend money is **$253.65**. You started with $1.00, so that is +25264.51%.
 - The bot is holding **7 coins** right now (see "Coins held" below).
 - 133 trades finished so far: **18 won, 115 lost**. Profit or loss locked in: $252.69.
-- This run found **34 new coins** and made 17 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3).
+- This run found **39 new coins** and made 18 decisions: 0 bought, 0 sold, 4 could not be sold (nobody will buy them), 3 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); too few buyers (1).
 - **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.65 (+25264.50%)
+- Total value if everything were sold now: $253.65 (+25264.51%)
 - Cash: $253.62. The bot may spend $126.96 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 7. Coins sold completely: 133.
 - Books check: start $1.00 plus locked-in result $252.69 should equal cash $253.62 plus $0.0735 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0700 at today's prices, about $0.0257 after the cost of selling.
+- Value of the coins held: $0.0702 at today's prices, about $0.0258 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.69
-- Profit or loss only on paper (coins not sold yet): -$0.0479. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0477. This is not real profit until the coin is sold.
 - Costs paid so far: $13.73 (platform fees $3.23, network fees $0.0710, price slippage $10.43)
 - Trades won / lost: 18 / 115 (14% won)
 - Average result per finished trade: +16419.87%
@@ -39,13 +39,13 @@ Last run: 2026-12-26 03:05 UTC. The bot has run 5951 times so far.
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
-- Net result after realistic costs: -$2.07 over 130 finished trades
+- Net result after realistic costs: -$2.06 over 130 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.7366. Those extra fees alone cost $1.33, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.02 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0159 (-151.12% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.04%
+- Expectancy (average result per trade): -$0.0159 (-151.09% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.01%
 - Per-trade Sharpe-like ratio: -2.91
 - Biggest fall in value from finished trades: 206.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-26 03:05 UTC. The bot has run 5951 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3502, win rate 0%
+  - baseline: 22 trades, net -$0.3501, win rate 0%
   - no-chase-v1: 108 trades, net -$1.71, win rate 1%
 
 ## Finished trades (newest first)
@@ -87,38 +87,39 @@ Last run: 2026-12-26 03:05 UTC. The bot has run 5951 times so far.
 
 ## Coins held right now
 - USFF: price -43.00% since the buy, spent $0.0143, paper profit or loss -$0.0143, quality score 37.6/100 (selling is being retried) - sCkx19VDKu92WcUomnurcR1Q4WjSqygBr6zxUzMpump
-- USFF: price +0.00% since the buy, spent $0.0100, paper profit or loss -$0.0012, quality score 85.23/100 - 3eRmcj7DbYwvzXMXKRGBzmrrMiDLLf3TX1U5D3uQpump
-- TIRED: price +14.29% since the buy, spent $0.0107, paper profit or loss -$0.0107, quality score 42.91/100 (selling is being retried) - 12Ey4BcaJxAeGWu4Kap1Go8qdLJAL3XHouwhxEvBEYoB
+- USFF: price +0.00% since the buy, spent $0.0100, paper profit or loss -$0.0012, quality score 85.01/100 - 3eRmcj7DbYwvzXMXKRGBzmrrMiDLLf3TX1U5D3uQpump
+- TIRED: price +14.29% since the buy, spent $0.0107, paper profit or loss -$0.0107, quality score 30.1/100 (selling is being retried) - 12Ey4BcaJxAeGWu4Kap1Go8qdLJAL3XHouwhxEvBEYoB
 - JELLYT: price +27.98% since the buy, spent $0.0104, paper profit or loss -$0.0104, quality score 49.29/100 (selling is being retried) - 8rByLE24QCa6KzmrAh51vkSHa4byqVvVbFCFHMekjy6
-- ZECARD: price +25.68% since the buy, spent $0.0093, paper profit or loss -$0.0093, quality score 50.5/100 (selling is being retried) - DaBH9HiN32K1ujW1XfXTFf6CJxGvpYbhw3rYaDRF4xGW
-- USFF: price +0.00% since the buy, spent $0.0091, paper profit or loss -$0.0012, quality score 86.67/100 - 47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump
-- GOAT: price +5.23% since the buy, spent $0.0097, paper profit or loss -$0.0008, quality score 90.83/100 - BXJ5YtFSobtmwtmcCRwMHL2d242FqqUBxcAZdbG9hG4P
+- ZECARD: price +25.68% since the buy, spent $0.0093, paper profit or loss -$0.0093, quality score 43/100 (selling is being retried) - DaBH9HiN32K1ujW1XfXTFf6CJxGvpYbhw3rYaDRF4xGW
+- USFF: price +0.00% since the buy, spent $0.0091, paper profit or loss -$0.0012, quality score 87.2/100 - 47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump
+- GOAT: price +6.71% since the buy, spent $0.0097, paper profit or loss -$0.0007, quality score 90.83/100 - BXJ5YtFSobtmwtmcCRwMHL2d242FqqUBxcAZdbG9hG4P
 
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- USOV: quality score 93.55/100. Why not bought yet: price already rose a lot in the last hour (+68.31%), so it is probably too late - 2N4XcDV2GzLcxkao2zgjRYYndvfQWNDL4iuJ23qmyvZv
-- $SUSDUCK: quality score 92.43/100. Why not bought yet: price is falling right now (-8.10% in the last 5 minutes) - 7JC5zmrewc3jXsQaPuBvFZbdgZHZiLq74iuweFobyJyW
-- ratio: quality score 85.86/100. Why not bought yet: price is spiking (+18.03% in 5 minutes), and the bot does not chase sudden jumps - FrAmzogTYaaEkpy51zHoTFRk3QMt2nqRxnSMWQpJuHZ6
+- USOV: quality score 93.84/100. Why not bought yet: price is spiking (+11.97% in 5 minutes), and the bot does not chase sudden jumps - 2N4XcDV2GzLcxkao2zgjRYYndvfQWNDL4iuJ23qmyvZv
+- $SUSDUCK: quality score 91.86/100. Why not bought yet: price already rose a lot in the last hour (+60.53%), so it is probably too late - 7JC5zmrewc3jXsQaPuBvFZbdgZHZiLq74iuweFobyJyW
+- ratio: quality score 87.38/100. Why not bought yet: price is spiking (+18.38% in 5 minutes), and the bot does not chase sudden jumps - FrAmzogTYaaEkpy51zHoTFRk3QMt2nqRxnSMWQpJuHZ6
 
-## What happened this run (run number 5951)
-- New coins found: 34
+## What happened this run (run number 5952)
+- New coins found: 39
 - COULD NOT SELL (practice) USFF: stop-loss: the price fell 43.0% below the buy price. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) TIRED: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) JELLYT: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) ZECARD: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING USFF: keeping it: +0.00% since the buy, quality score 85.23/100
-- HOLDING USFF: keeping it: +0.00% since the buy, quality score 86.67/100
-- HOLDING GOAT: keeping it: +5.23% since the buy, quality score 90.83/100
-- WATCHING $SUSDUCK: price is falling right now (-8.10% in the last 5 minutes); price already rose a lot in the last hour (+66.25%), so it is probably too late; price is already 65% above its lowest recent level, so the bot does not chase it
-- WATCHING USOV: price already rose a lot in the last hour (+68.31%), so it is probably too late; price is already 44% above its lowest recent level, so the bot does not chase it
-- WATCHING ratio: price is spiking (+18.03% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+60.97%), so it is probably too late; price is already 49% above its lowest recent level, so the bot does not chase it
+- HOLDING USFF: keeping it: +0.00% since the buy, quality score 85.01/100
+- HOLDING USFF: keeping it: +0.00% since the buy, quality score 87.2/100
+- HOLDING GOAT: keeping it: +6.71% since the buy, quality score 90.83/100
+- WATCHING $SUSDUCK: price already rose a lot in the last hour (+60.53%), so it is probably too late; price is already 59% above its lowest recent level, so the bot does not chase it
+- WATCHING USOV: price is spiking (+11.97% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+86.71%), so it is probably too late; price is already 68% above its lowest recent level, so the bot does not chase it
+- WATCHING ratio: price is spiking (+18.38% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+92.49%), so it is probably too late; price is already 76% above its lowest recent level, so the bot does not chase it
 - SKIPPED FOR NOW fatium: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW STION: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $AURA: too little money in the pool (liquidity): $6,980, the bot needs at least $8,000
 - SKIPPED FOR NOW PULSA: too little trading in the last hour (volume): $796.19, the bot needs at least $2,000
 - SKIPPED FOR NOW ety: too little trading in the last hour (volume): $54.23, the bot needs at least $2,000
-- SKIPPED FOR NOW ety: too little money in the pool (liquidity): $5,708, the bot needs at least $8,000
+- SKIPPED FOR NOW ety: too little money in the pool (liquidity): $5,710, the bot needs at least $8,000
 - SKIPPED FOR NOW HOLDZZ: too little money in the pool (liquidity): $6,539, the bot needs at least $8,000
+- SKIPPED FOR NOW FCR: too few different buyers in the last hour: 17, the bot needs at least 20
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USFF: a price far bigger than the money in the pool could support
