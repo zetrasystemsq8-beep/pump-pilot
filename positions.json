@@ -19,17 +19,20 @@
    "rentUsd": 0,
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
-   "lastPriceUsd": 0.16769077816224381,
-   "lastLiquidityUsd": 62684.6105,
+   "lastPriceUsd": 0.09557718680502973,
+   "lastLiquidityUsd": 0.0005231247505,
    "peakPriceUsd": 0.16769077816224381,
-   "lastScore": 98,
-   "lastSeenAt": 1798243816765,
+   "lastScore": 63,
+   "lastSeenAt": 1798244119840,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "stop-loss",
+    "reason": "stop-loss: the price fell 43.0% below the buy price"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus+geckoterminal-info",
@@ -145,9 +148,17 @@
      "priceUsd": 0.16769077816224381,
      "liquidityUsd": 62684.6105,
      "score": 98
+    },
+    {
+     "time": 1798244120425,
+     "poolAddress": "J59NhQG59DkTQZK5ixe8jDbHYiZfHjW4EDeQNJWNVwvK",
+     "priceUsd": 0.09557718680502973,
+     "liquidityUsd": 0.0005231247505,
+     "score": 63
     }
    ],
-   "suspectCycles": 2
+   "suspectCycles": 0,
+   "unsellableSince": 1798244119840
   }
  ],
  "closed": [
