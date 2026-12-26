@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-26 18:15 UTC. The bot has run 6135 times so far.
+Last run: 2026-12-26 18:20 UTC. The bot has run 6136 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-26 18:15 UTC. The bot has run 6135 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.23%.
 - The bot is **not holding any coins** right now.
 - 144 trades finished so far: **18 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 6 on the watch list, 4 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (2); quality score too low (1); money drained out of the pool (liquidity) (1).
+- This run found **34 new coins** and made 9 decisions: 0 bought, 0 sold, 4 on the watch list, 5 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1); quality score too low (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-26 18:15 UTC. The bot has run 6135 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-151.39% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.63%
+- Expectancy (average result per trade): -$0.0158 (-151.36% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.60%
 - Per-trade Sharpe-like ratio: -3.03
 - Biggest fall in value from finished trades: 223.4%
 - Checks that must all pass before the strategy counts as proven:
@@ -80,7 +80,7 @@ Last run: 2026-12-26 18:15 UTC. The bot has run 6135 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.44, leaving $251.14 locked in.
-- Each coin also needs a refundable deposit of about $0.1230 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1229 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,26 +89,23 @@ Last run: 2026-12-26 18:15 UTC. The bot has run 6135 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- UGR: quality score 84.61/100. Why not bought yet: entry candidate - 7XgKeax3riJM36uhdyZgmGd6HL1PjVpz6Eoj2DKspump
-- USFF: quality score 79.06/100. Why not bought yet: quality score 79.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - GAuuxhiwk6rJvb3ruxqULCbPABxN8V8T7fmBuzS5o2ve
-- BLASTED: quality score 77.13/100. Why not bought yet: quality score 77.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump
-- DIDI: quality score 75.77/100. Why not bought yet: quality score 75.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - D3LnKXzSLq3EHWJQLAJgeiLyg38f1VM7Sq1siPDzq5S
-- Happyfeet: quality score 70.56/100. Why not bought yet: quality score 70.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump
-- didi: quality score 67/100. Why not bought yet: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- UGR: quality score 84.63/100. Why not bought yet: entry candidate - 7XgKeax3riJM36uhdyZgmGd6HL1PjVpz6Eoj2DKspump
+- USFF: quality score 78.5/100. Why not bought yet: quality score 78.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - GAuuxhiwk6rJvb3ruxqULCbPABxN8V8T7fmBuzS5o2ve
+- BLASTED: quality score 75.71/100. Why not bought yet: quality score 75.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump
+- didi: quality score 67.91/100. Why not bought yet: quality score 67.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump
 
-## What happened this run (run number 6135)
-- New coins found: 35
-- WATCHING USFF: quality score 79.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price already rose a lot in the last hour (+80.32%), so it is probably too late; price is already 301% above its lowest recent level, so the bot does not chase it
-- WATCHING DIDI: quality score 75.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is already 511% above its lowest recent level, so the bot does not chase it
-- WATCHING didi: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+29.55% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+113.94%), so it is probably too late; pr
-- WATCHING BLASTED: quality score 77.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+1099.65%), so it is probably too late; price is already 284% above its lowest recent level, so the bot does not chase it
-- WATCHING Happyfeet: quality score 70.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is falling right now (-12.48% in the last 5 minutes); price has been weak over the last hour (-62.41%); price is already 50% above its lowest recent level, s
+## What happened this run (run number 6136)
+- New coins found: 34
+- WATCHING USFF: quality score 78.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+11.20% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+102.92%), so it is probably too late; 
+- WATCHING didi: quality score 67.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is falling right now (-9.36% in the last 5 minutes); price is already 215% above its lowest recent level, so the bot does not chase it
+- WATCHING BLASTED: quality score 75.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price already rose a lot in the last hour (+1029.07%), so it is probably too late; price is already 263% above its lowest recent level, so the bot does not chase it
 - WATCHING UGR: the loss limit for today is reached, so new buying is paused
-- SKIPPED FOR NOW UGR: quality score 62.85/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW $FILE: too little money in the pool (liquidity): $4,907, the bot needs at least $8,000
-- SKIPPED FOR NOW GOLD: too little money in the pool (liquidity): $2,739, the bot needs at least $8,000
-- REJECTED FOR GOOD FMM: money in the pool (liquidity) is down 90% from its recent high
+- SKIPPED FOR NOW UGR: quality score 62.46/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Happyfeet: too little money in the pool (liquidity): $7,379, the bot needs at least $8,000
+- SKIPPED FOR NOW $FILE: too little money in the pool (liquidity): $4,603, the bot needs at least $8,000
+- REJECTED FOR GOOD DIDI: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD 七: 10 wallets hold 98.6% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
