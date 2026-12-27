@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 09:55 UTC. The bot has run 6327 times so far.
+Last run: 2026-12-27 10:00 UTC. The bot has run 6328 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-27 09:55 UTC. The bot has run 6327 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.14%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 145 trades finished so far: **19 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **36 new coins** and made 11 decisions: 0 bought, 0 sold, 0 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (6); too few buyers (1); too little money in the pool (liquidity) (1).
+- This run found **20 new coins** and made 12 decisions: 0 bought, 0 sold, 0 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (7); too little money in the pool (liquidity) (3).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-27 09:55 UTC. The bot has run 6327 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-151.23% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.45%
+- Expectancy (average result per trade): -$0.0158 (-151.10% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.32%
 - Per-trade Sharpe-like ratio: -3.02
-- Biggest fall in value from finished trades: 224.8%
+- Biggest fall in value from finished trades: 224.6%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (142 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-27 09:55 UTC. The bot has run 6327 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3492, win rate 0%
+  - baseline: 22 trades, net -$0.3489, win rate 0%
   - no-chase-v1: 120 trades, net -$1.90, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,32 +80,33 @@ Last run: 2026-12-27 09:55 UTC. The bot has run 6327 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.47, leaving $251.12 locked in.
-- Each coin also needs a refundable deposit of about $0.1233 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1231 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 87.03/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
-- DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0014, quality score 91.94/100 - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
+- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 87/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
+- DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0014, quality score 92.05/100 - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
 - empty
 
-## What happened this run (run number 6327)
-- New coins found: 36
-- HOLDING USFF: keeping it: +0.00% since the buy, quality score 87.03/100
-- HOLDING DOF: keeping it: +0.00% since the buy, quality score 91.94/100
+## What happened this run (run number 6328)
+- New coins found: 20
+- HOLDING USFF: keeping it: +0.00% since the buy, quality score 87/100
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 92.05/100
 - SKIPPED FOR NOW CLAW: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CUTL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW GOF: too few different buyers in the last hour: 11, the bot needs at least 20
-- SKIPPED FOR NOW KN: too little trading in the last hour (volume): $161.00, the bot needs at least $2,000
+- SKIPPED FOR NOW GOF: too little trading in the last hour (volume): $772.25, the bot needs at least $2,000
+- SKIPPED FOR NOW KN: too little trading in the last hour (volume): $203.88, the bot needs at least $2,000
 - SKIPPED FOR NOW gift: too little trading in the last hour (volume): $154.81, the bot needs at least $2,000
 - SKIPPED FOR NOW MRLXWND: too little trading in the last hour (volume): $85.88, the bot needs at least $2,000
-- SKIPPED FOR NOW gift: too little money in the pool (liquidity): $4,228, the bot needs at least $8,000
+- SKIPPED FOR NOW gift: too little money in the pool (liquidity): $4,226, the bot needs at least $8,000
 - SKIPPED FOR NOW DeliveryGuy: too little trading in the last hour (volume): $1,094, the bot needs at least $2,000
-- REJECTED FOR GOOD USOV: 10 wallets hold 92.5% of all coins (limit 45%)
+- SKIPPED FOR NOW TOAD: too little money in the pool (liquidity): $5,997, the bot needs at least $8,000
+- SKIPPED FOR NOW BYE26: too little money in the pool (liquidity): $4,781, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USFF: a total coin value of $2 billion; a price far bigger than the money in the pool could support
