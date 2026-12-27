@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 23:00 UTC. The bot has run 6487 times so far.
+Last run: 2026-12-27 23:05 UTC. The bot has run 6488 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-27 23:00 UTC. The bot has run 6487 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.66%.
 - The bot is **not holding any coins** right now.
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **23 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (5); a few wallets own too much (1); too little money in the pool (liquidity) (1).
+- This run found **18 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (3).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-27 23:00 UTC. The bot has run 6487 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-150.68% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.79%
+- Expectancy (average result per trade): -$0.0158 (-150.69% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.80%
 - Per-trade Sharpe-like ratio: -3.04
 - Biggest fall in value from finished trades: 228.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,22 +89,22 @@ Last run: 2026-12-27 23:00 UTC. The bot has run 6487 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- SKYNET: quality score 73.6/100. Why not bought yet: quality score 73.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3MvDS8bxJcKoHVSSQmVo96wCjPAGd8eTncCG9ka2Bi76
-- RushWorld: quality score 67.26/100. Why not bought yet: quality score 67.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F1aovNQDTztE6yFHcpysK2bhDUVDYYvgBSXvnTA5tp5X
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- SKYNET: quality score 75.39/100. Why not bought yet: quality score 75.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3MvDS8bxJcKoHVSSQmVo96wCjPAGd8eTncCG9ka2Bi76
+- RushWorld: quality score 67.64/100. Why not bought yet: quality score 67.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F1aovNQDTztE6yFHcpysK2bhDUVDYYvgBSXvnTA5tp5X
 
-## What happened this run (run number 6487)
-- New coins found: 23
-- WATCHING RushWorld: quality score 67.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+59.26
-- WATCHING SKYNET: quality score 73.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.47%
+## What happened this run (run number 6488)
+- New coins found: 18
+- WATCHING RushWorld: quality score 67.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING SKYNET: quality score 75.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.62
 - SKIPPED FOR NOW RICK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CATBOY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW huxesh: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW mogwarts: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Ra84: too little trading in the last hour (volume): $402.69, the bot needs at least $2,000
-- SKIPPED FOR NOW pruple: too little money in the pool (liquidity): $5,422, the bot needs at least $8,000
-- REJECTED FOR GOOD minecat: 10 wallets hold 78.6% of all coins (limit 45%)
-- REJECTED FOR GOOD Hedwig: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW pruple: too little money in the pool (liquidity): $5,439, the bot needs at least $8,000
+- SKIPPED FOR NOW gork: too little money in the pool (liquidity): $2,470, the bot needs at least $8,000
+- SKIPPED FOR NOW GORK: too little money in the pool (liquidity): $2,693, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
