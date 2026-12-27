@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 01:00 UTC. The bot has run 6218 times so far.
+Last run: 2026-12-27 01:05 UTC. The bot has run 6219 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-27 01:00 UTC. The bot has run 6218 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.23%.
 - The bot is **not holding any coins** right now.
 - 144 trades finished so far: **18 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **32 new coins** and made 11 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (4); quality score too low (2); too little money in the pool (liquidity) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **15 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 10 said no.
+- The most common reasons for saying no: information is missing (5); money drained out of the pool (liquidity) (3); quality score too low (2).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,25 +89,29 @@ Last run: 2026-12-27 01:00 UTC. The bot has run 6218 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- HNY2027: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - C7yC2J5ebp2Lpq2ysUbe6krMn6kHo6Pn7B1Fng3rBzi9
-- Santa hat: quality score 72.91/100. Why not bought yet: quality score 72.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8vqumDA4rejNDNZ4diVXuSn1YHw5DPqgi5J2XEqt8A2c
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- HNY2027: quality score 68.18/100. Why not bought yet: quality score 68.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - C7yC2J5ebp2Lpq2ysUbe6krMn6kHo6Pn7B1Fng3rBzi9
+- Santa hat: quality score 65.34/100. Why not bought yet: quality score 65.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 8vqumDA4rejNDNZ4diVXuSn1YHw5DPqgi5J2XEqt8A2c
 
-## What happened this run (run number 6218)
-- New coins found: 32
-- WATCHING HNY2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Santa hat: quality score 72.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- SKIPPED FOR NOW RY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SPIT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW VIBSWA: too little money in the pool (liquidity): $5,304, the bot needs at least $8,000
-- SKIPPED FOR NOW MRPLF: too little trading in the last hour (volume): $909.65, the bot needs at least $2,000
-- SKIPPED FOR NOW STAR: too little trading in the last hour (volume): $309.38, the bot needs at least $2,000
-- SKIPPED FOR NOW $1: quality score 64.96/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW FORK: quality score 58.87/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW NBLSHV: too few different buyers in the last hour: 18, the bot needs at least 20
-- REJECTED FOR GOOD NEX Ai: 10 wallets hold 100.0% of all coins (limit 45%)
+## What happened this run (run number 6219)
+- New coins found: 15
+- WATCHING HNY2027: quality score 68.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Santa hat: quality score 65.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.41
+- SKIPPED FOR NOW RY: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SPIT: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW MRPLF: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW STAR: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW NBLSHV: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW TORRES: quality score 61/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 3DDAMIEN: quality score 60.02/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD $1: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD FORK: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD $1: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
 - enrichment: goplus: too many requests
 
 ## Words explained
