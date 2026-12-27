@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 11:05 UTC. The bot has run 6341 times so far.
+Last run: 2026-12-27 11:10 UTC. The bot has run 6342 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-27 11:05 UTC. The bot has run 6341 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.14%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 145 trades finished so far: **19 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **33 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (6); money drained out of the pool (liquidity) (1).
+- This run found **33 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (4); a few wallets own too much (1); quality score too low (1).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-27 11:05 UTC. The bot has run 6341 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-151.33% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.55%
-- Per-trade Sharpe-like ratio: -3.03
-- Biggest fall in value from finished trades: 224.9%
+- Expectancy (average result per trade): -$0.0158 (-151.21% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.43%
+- Per-trade Sharpe-like ratio: -3.02
+- Biggest fall in value from finished trades: 224.8%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (142 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-27 11:05 UTC. The bot has run 6341 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3495, win rate 0%
+  - baseline: 22 trades, net -$0.3492, win rate 0%
   - no-chase-v1: 120 trades, net -$1.90, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,35 +80,32 @@ Last run: 2026-12-27 11:05 UTC. The bot has run 6341 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.47, leaving $251.12 locked in.
-- Each coin also needs a refundable deposit of about $0.1234 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1233 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 89.19/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
-- DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0014, quality score 98.14/100 - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
+- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 89.43/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
+- DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0014, quality score 97.86/100 - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- WERWULF: quality score 77.62/100. Why not bought yet: quality score 77.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F6gGRW5U4UUSUQWe8QZuM2VjsDRB3yp4AzDeDTJ5Tnvr
-- Ocean: quality score 75.83/100. Why not bought yet: quality score 75.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5vd3ZuHcjH9MxTMJjYQqqSY7NVsLGa4SGggwYTgdWvLa
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Ocean: quality score 77.01/100. Why not bought yet: quality score 77.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5vd3ZuHcjH9MxTMJjYQqqSY7NVsLGa4SGggwYTgdWvLa
 - UGR: quality score 66.93/100. Why not bought yet: quality score 66.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - Hx98KoUpyBRdhSt4YMG2a2C7rtso6pVR6u8RNn4tpump
 
-## What happened this run (run number 6341)
+## What happened this run (run number 6342)
 - New coins found: 33
-- HOLDING USFF: keeping it: +0.00% since the buy, quality score 89.19/100
-- HOLDING DOF: keeping it: +0.00% since the buy, quality score 98.14/100
-- WATCHING WERWULF: quality score 77.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Ocean: quality score 75.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.36
+- HOLDING USFF: keeping it: +0.00% since the buy, quality score 89.43/100
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.86/100
+- WATCHING Ocean: quality score 77.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.45
 - WATCHING UGR: quality score 66.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%)
 - SKIPPED FOR NOW GOF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW KN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW gift: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW HUB+: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW PXMP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW gift: too little trading in the last hour (volume): $183.21, the bot needs at least $2,000
-- REJECTED FOR GOOD ACR: money in the pool (liquidity) is down 53% from its recent high
+- SKIPPED FOR NOW Hedwig: quality score 62.65/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD WERWULF: 10 wallets hold 86.1% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
