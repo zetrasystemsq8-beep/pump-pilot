@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 06:05 UTC. The bot has run 6280 times so far.
+Last run: 2026-12-27 06:10 UTC. The bot has run 6281 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-27 06:05 UTC. The bot has run 6280 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.28%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 145 trades finished so far: **19 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **17 new coins** and made 5 decisions: 0 bought, 0 sold, 0 on the watch list, 4 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (1).
+- This run found **31 new coins** and made 7 decisions: 0 bought, 0 sold, 1 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (1); a few wallets own too much (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-27 06:05 UTC. The bot has run 6280 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0158 (-150.50% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.72%
+- Expectancy (average result per trade): -$0.0158 (-150.53% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.74%
 - Per-trade Sharpe-like ratio: -3.01
-- Biggest fall in value from finished trades: 223.7%
+- Biggest fall in value from finished trades: 223.8%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (142 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -86,19 +86,21 @@ Last run: 2026-12-27 06:05 UTC. The bot has run 6280 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 89.75/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
+- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 89.35/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
-- empty
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- DOF: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8mEyeuEik9ENB9jJRiGkBnnNHpiKwBWN4RhsnPphNyZ
 
-## What happened this run (run number 6280)
-- New coins found: 17
-- HOLDING USFF: keeping it: +0.00% since the buy, quality score 89.75/100
-- SKIPPED FOR NOW 3DDAMIEN: quality score 62.17/100 is below the 65 needed to be watched
+## What happened this run (run number 6281)
+- New coins found: 31
+- HOLDING USFF: keeping it: +0.00% since the buy, quality score 89.35/100
+- WATCHING DOF: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW 3DDAMIEN: quality score 59.76/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW QUASAR74: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ATH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GLMV: too little trading in the last hour (volume): $187.93, the bot needs at least $2,000
+- REJECTED FOR GOOD Pilly: 10 wallets hold 94.7% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USFF: a total coin value of $2 billion; a price far bigger than the money in the pool could support
