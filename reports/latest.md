@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 22:20 UTC. The bot has run 6478 times so far.
+Last run: 2026-12-27 22:25 UTC. The bot has run 6479 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-27 22:20 UTC. The bot has run 6478 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.66%.
 - The bot is **not holding any coins** right now.
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **31 new coins** and made 10 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (5); money drained out of the pool (liquidity) (1); a few wallets own too much (1).
-- **No problems** were reported this run.
+- This run found **24 new coins** and made 11 decisions: 0 bought, 0 sold, 4 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (6); money drained out of the pool (liquidity) (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -39,15 +39,15 @@ Last run: 2026-12-27 22:20 UTC. The bot has run 6478 times so far.
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
-- Net result after realistic costs: -$2.29 over 144 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.8729. Those extra fees alone cost $1.42, which is why trades this small could never work with real money.
+- Net result after realistic costs: -$2.28 over 144 finished trades
+- The same trades before the extra fees a real wallet would pay: -$0.8729. Those extra fees alone cost $1.41, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: $0.0321. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0159 (-151.30% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.41%
-- Per-trade Sharpe-like ratio: -3.05
-- Biggest fall in value from finished trades: 229.0%
+- Average winning trade: $0.0322. Average losing trade: -$0.0162
+- Expectancy (average result per trade): -$0.0159 (-150.90% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.01%
+- Per-trade Sharpe-like ratio: -3.04
+- Biggest fall in value from finished trades: 228.4%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (144 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-27 22:20 UTC. The bot has run 6478 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3497, win rate 0%
+  - baseline: 22 trades, net -$0.3486, win rate 0%
   - no-chase-v1: 122 trades, net -$1.94, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-27 22:20 UTC. The bot has run 6478 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.47, leaving $251.09 locked in.
-- Each coin also needs a refundable deposit of about $0.1235 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1230 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,23 +89,28 @@ Last run: 2026-12-27 22:20 UTC. The bot has run 6478 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- Rushy: quality score 74.45/100. Why not bought yet: quality score 74.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EGb161YpCGEYnNo7RLm8kbVJYBMmj7ZmkqLLt6vDjsbG
-- ASHTON: quality score 70.02/100. Why not bought yet: quality score 70.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - dnXUWTZCCbSwYY6VrdWEvr9NGj3pziHVcHEhKn1kGLX
-- dINU: quality score 67.34/100. Why not bought yet: quality score 67.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3pVhV7RkwWhLE3tAR55G4aUGjtFeWvM65nrhamrsaNwT
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- minecat: quality score 82.36/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DJkh7nwpzfr3uprbd7uwtXwvT8j6XHpYM8piijF4igxE
+- Pilly: quality score 78.95/100. Why not bought yet: quality score 78.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HPJnWY8NJw1fHWN87EUPQGAwwRHbYBVuzRipoFBsmnNw
+- ASHTON: quality score 70.55/100. Why not bought yet: quality score 70.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - dnXUWTZCCbSwYY6VrdWEvr9NGj3pziHVcHEhKn1kGLX
+- dINU: quality score 69.59/100. Why not bought yet: quality score 69.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3pVhV7RkwWhLE3tAR55G4aUGjtFeWvM65nrhamrsaNwT
 
-## What happened this run (run number 6478)
-- New coins found: 31
-- WATCHING ASHTON: quality score 70.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.37
-- WATCHING dINU: quality score 67.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+35.43
-- WATCHING Rushy: quality score 74.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.81
+## What happened this run (run number 6479)
+- New coins found: 24
+- WATCHING ASHTON: quality score 70.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING dINU: quality score 69.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+29.64
+- WATCHING minecat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+71.34%), so it is probably too late; price is already 65% above its lowest r
+- WATCHING Pilly: quality score 78.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.08
 - SKIPPED FOR NOW $DY98: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW RICK: too little trading in the last hour (volume): $39.29, the bot needs at least $2,000
 - SKIPPED FOR NOW CATBOY: too little trading in the last hour (volume): $814.90, the bot needs at least $2,000
 - SKIPPED FOR NOW huxesh: too little trading in the last hour (volume): $256.29, the bot needs at least $2,000
 - SKIPPED FOR NOW mogwarts: too little trading in the last hour (volume): $473.19, the bot needs at least $2,000
-- REJECTED FOR GOOD 量子狗: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD clark: 10 wallets hold 69.7% of all coins (limit 45%)
+- SKIPPED FOR NOW Ra84: too little trading in the last hour (volume): $402.69, the bot needs at least $2,000
+- REJECTED FOR GOOD Rushy: money in the pool (liquidity) is down 100% from its recent high
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
