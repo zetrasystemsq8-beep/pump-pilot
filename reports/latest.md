@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 12:25 UTC. The bot has run 6357 times so far.
+Last run: 2026-12-27 12:30 UTC. The bot has run 6358 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-27 12:25 UTC. The bot has run 6357 times so far.
 - Your pretend money is **$253.57**. You started with $1.00, so that is +25256.91%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 145 trades finished so far: **19 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **24 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 9 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (3); money drained out of the pool (liquidity) (1).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **35 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (3); money drained out of the pool (liquidity) (2).
+- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,8 +44,8 @@ Last run: 2026-12-27 12:25 UTC. The bot has run 6357 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-151.20% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.43%
+- Expectancy (average result per trade): -$0.0158 (-151.18% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.40%
 - Per-trade Sharpe-like ratio: -3.02
 - Biggest fall in value from finished trades: 224.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-27 12:25 UTC. The bot has run 6357 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3492, win rate 0%
+  - baseline: 22 trades, net -$0.3491, win rate 0%
   - no-chase-v1: 120 trades, net -$1.90, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,38 +80,36 @@ Last run: 2026-12-27 12:25 UTC. The bot has run 6357 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.47, leaving $251.12 locked in.
-- Each coin also needs a refundable deposit of about $0.1233 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1232 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0138, quality score 37.17/100 (selling is being retried) - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
-- DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0014, quality score 97.98/100 - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
+- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0138, quality score 37.16/100 (selling is being retried) - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
+- DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0014, quality score 98.21/100 - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - OLANO: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3zY7aStHxT3t3CJoCqxZC2s34LzSSAEaY3wrD32dXRqM
-- TAPP: quality score 77.59/100. Why not bought yet: quality score 77.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 31rN6VtG4BgvfunR3EfCytWmfVvvK8UvrV4NhnnnJhfb
 
-## What happened this run (run number 6357)
-- New coins found: 24
+## What happened this run (run number 6358)
+- New coins found: 35
 - COULD NOT SELL (practice) USFF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.98/100
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 98.21/100
 - WATCHING OLANO: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING TAPP: quality score 77.59/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW gift: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW PUMPKINSKU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW gift: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CA29: too little money in the pool (liquidity): $7,668, the bot needs at least $8,000
-- SKIPPED FOR NOW SLLPC: too little money in the pool (liquidity): $6,918, the bot needs at least $8,000
-- SKIPPED FOR NOW TOUCAN: too little money in the pool (liquidity): $4,404, the bot needs at least $8,000
-- SKIPPED FOR NOW SCORPION: too little money in the pool (liquidity): $4,547, the bot needs at least $8,000
-- REJECTED FOR GOOD SINK: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD 量子猫: 10 wallets hold 87.3% of all coins (limit 45%)
+- SKIPPED FOR NOW SLLPC: too little money in the pool (liquidity): $6,910, the bot needs at least $8,000
+- SKIPPED FOR NOW TOUCAN: too little money in the pool (liquidity): $4,399, the bot needs at least $8,000
+- SKIPPED FOR NOW SCORPION: too little money in the pool (liquidity): $4,542, the bot needs at least $8,000
+- REJECTED FOR GOOD TAPP: 10 wallets hold 83.8% of all coins (limit 45%)
+- REJECTED FOR GOOD Sheep 2027: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD INFR: money in the pool (liquidity) is down 65% from its recent high
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for USFF: a total coin value of $2 billion; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for DOF: a price far bigger than the money in the pool could support
 
