@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 06:45 UTC. The bot has run 6288 times so far.
+Last run: 2026-12-27 06:50 UTC. The bot has run 6289 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-27 06:45 UTC. The bot has run 6288 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.28%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 145 trades finished so far: **19 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **33 new coins** and made 11 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (2); a few wallets own too much (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **35 new coins** and made 11 decisions: 0 bought, 0 sold, 2 on the watch list, 8 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
+- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,9 +44,9 @@ Last run: 2026-12-27 06:45 UTC. The bot has run 6288 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0158 (-150.70% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.92%
-- Per-trade Sharpe-like ratio: -3.02
+- Expectancy (average result per trade): -$0.0158 (-150.67% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.89%
+- Per-trade Sharpe-like ratio: -3.01
 - Biggest fall in value from finished trades: 224.0%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (142 of the 100 needed)
@@ -86,29 +86,29 @@ Last run: 2026-12-27 06:45 UTC. The bot has run 6288 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 89.14/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
+- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 89.02/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- ANSEM: quality score 78.64/100. Why not bought yet: quality score 78.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 39iFAu3XVkpBtV6JWRyYRXv94Jz1vRhFyKbE5voc3S8n
-- Hedwig: quality score 72.9/100. Why not bought yet: quality score 72.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - B9eV2nABwu8QJ6xS64Wyd4xSivTQw3dZw4tfBSPhzWB5
-- 860: quality score 66.03/100. Why not bought yet: quality score 66.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FYs2XHgdRrbquawzbwJapWzByHK3heBKQC9bftB58ChA
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Hedwig: quality score 73.03/100. Why not bought yet: quality score 73.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - B9eV2nABwu8QJ6xS64Wyd4xSivTQw3dZw4tfBSPhzWB5
+- 860: quality score 66.49/100. Why not bought yet: quality score 66.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FYs2XHgdRrbquawzbwJapWzByHK3heBKQC9bftB58ChA
 
-## What happened this run (run number 6288)
-- New coins found: 33
-- HOLDING USFF: keeping it: +0.00% since the buy, quality score 89.14/100
-- WATCHING 860: quality score 66.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.55
-- WATCHING ANSEM: quality score 78.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.53
-- WATCHING Hedwig: quality score 72.9/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+## What happened this run (run number 6289)
+- New coins found: 35
+- HOLDING USFF: keeping it: +0.00% since the buy, quality score 89.02/100
+- WATCHING 860: quality score 66.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Hedwig: quality score 73.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW ATH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GLMV: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW TURBOMOO: too little money in the pool (liquidity): $4,934, the bot needs at least $8,000
-- SKIPPED FOR NOW LUMB: too little money in the pool (liquidity): $7,475, the bot needs at least $8,000
-- SKIPPED FOR NOW PEPE+++: too little money in the pool (liquidity): $7,913, the bot needs at least $8,000
-- SKIPPED FOR NOW GERM: too little money in the pool (liquidity): $7,135, the bot needs at least $8,000
-- REJECTED FOR GOOD TAPP: 10 wallets hold 95.2% of all coins (limit 45%)
+- SKIPPED FOR NOW LUMB: too little money in the pool (liquidity): $7,472, the bot needs at least $8,000
+- SKIPPED FOR NOW PEPE+++: too little money in the pool (liquidity): $7,910, the bot needs at least $8,000
+- SKIPPED FOR NOW GERM: too little money in the pool (liquidity): $7,128, the bot needs at least $8,000
+- SKIPPED FOR NOW STONK: quality score 58.56/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD ANSEM: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD TAPP: 10 wallets hold 92.6% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 - ignored an impossible-looking price for USFF: a total coin value of $2 billion; a price far bigger than the money in the pool could support
 
 ## Words explained
