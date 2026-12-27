@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 14:50 UTC. The bot has run 6386 times so far.
+Last run: 2026-12-27 14:50 UTC. The bot has run 6387 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-27 14:50 UTC. The bot has run 6386 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.66%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 145 trades finished so far: **19 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **37 new coins** and made 16 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 2 on the watch list, 12 said no.
-- The most common reasons for saying no: too little trading (volume) (6); quality score too low (3); a few wallets own too much (1).
+- This run found **33 new coins** and made 13 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 2 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (6); quality score too low (3).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -90,28 +90,25 @@ Last run: 2026-12-27 14:50 UTC. The bot has run 6386 times so far.
 - DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0139, quality score 37.48/100 (selling is being retried) - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- POPCZ: quality score 74.52/100. Why not bought yet: quality score 74.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 346vPuU4qEU6PfGLmPWhMYufUZx1Wyz6UmooLLP5RcHp
-- Pilly: quality score 65.12/100. Why not bought yet: quality score 65.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FPLaLNm1bDr134jK8Sui4VLUNadEHNetViaSY4fa2r6U
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- POPCZ: quality score 74.74/100. Why not bought yet: quality score 74.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 346vPuU4qEU6PfGLmPWhMYufUZx1Wyz6UmooLLP5RcHp
+- Pilly: quality score 65.41/100. Why not bought yet: quality score 65.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FPLaLNm1bDr134jK8Sui4VLUNadEHNetViaSY4fa2r6U
 
-## What happened this run (run number 6386)
-- New coins found: 37
+## What happened this run (run number 6387)
+- New coins found: 33
 - COULD NOT SELL (practice) USFF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) DOF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING POPCZ: quality score 74.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.86
-- WATCHING Pilly: quality score 65.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING POPCZ: quality score 74.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.70
+- WATCHING Pilly: quality score 65.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW $GOAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW PUGZ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MOG: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FERSPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW POPCZ: quality score 63/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW POPCZ: quality score 62.76/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW BOY: too little trading in the last hour (volume): $1,082, the bot needs at least $2,000
 - SKIPPED FOR NOW gift: too little trading in the last hour (volume): $649.28, the bot needs at least $2,000
-- SKIPPED FOR NOW Burt: quality score 60.47/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Hedwig: quality score 57.78/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Bully: too little money in the pool (liquidity): $4,172, the bot needs at least $8,000
-- REJECTED FOR GOOD CATE: 10 wallets hold 69.9% of all coins (limit 45%)
-- REJECTED FOR GOOD TMP: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW Burt: quality score 60/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Hedwig: quality score 55.69/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
