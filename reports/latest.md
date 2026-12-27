@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 15:50 UTC. The bot has run 6399 times so far.
+Last run: 2026-12-27 15:55 UTC. The bot has run 6400 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-27 15:50 UTC. The bot has run 6399 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.66%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 145 trades finished so far: **19 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 5 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (3).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **34 new coins** and made 11 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (4); a few wallets own too much (1); money drained out of the pool (liquidity) (1).
+- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -86,35 +86,30 @@ Last run: 2026-12-27 15:50 UTC. The bot has run 6399 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0138, quality score 36.79/100 (selling is being retried) - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
-- DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0139, quality score 37.37/100 (selling is being retried) - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
+- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0138, quality score 36.78/100 (selling is being retried) - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
+- DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0139, quality score 37.36/100 (selling is being retried) - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- USFF: quality score 76.66/100. Why not bought yet: quality score 76.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9DHPnKxRbwPHpWDBhXXA2ARAdf47brLYW5nS1hScizKj
-- UASF: quality score 72.97/100. Why not bought yet: quality score 72.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ANfC5FEjoUhHzvEfc7QvAWANp6S6naiWtKU3fv3qpump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- USFF: quality score 77.04/100. Why not bought yet: quality score 77.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9DHPnKxRbwPHpWDBhXXA2ARAdf47brLYW5nS1hScizKj
+- UASF: quality score 73.64/100. Why not bought yet: quality score 73.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ANfC5FEjoUhHzvEfc7QvAWANp6S6naiWtKU3fv3qpump
 - SOLC: quality score 68.89/100. Why not bought yet: quality score 68.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - wuPToExaZrKtMaLAye9evuwM2hSAiSbgx75WWc3rUox
-- didi: quality score 66.83/100. Why not bought yet: quality score 66.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4CMEXd2YE4qctqtwffHGEzCdmTHzrDPZYonbJo49Gqan
-- Hedwig: quality score 65.69/100. Why not bought yet: quality score 65.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Uu1UMHqKvQnNvvehMN4mzoL7qxFowwn5biTbGEJLudm
 
-## What happened this run (run number 6399)
-- New coins found: 36
+## What happened this run (run number 6400)
+- New coins found: 34
 - COULD NOT SELL (practice) USFF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) DOF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING SOLC: quality score 68.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.93
-- WATCHING UASF: quality score 72.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING didi: quality score 66.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Hedwig: quality score 65.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING USFF: quality score 76.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.80
+- WATCHING SOLC: quality score 68.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING UASF: quality score 73.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.33
+- WATCHING USFF: quality score 77.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW BOY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW gift: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW RKBDJN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- REJECTED FOR GOOD ATC: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD GROKET: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD dusk: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW THREE: too little trading in the last hour (volume): $369.94, the bot needs at least $2,000
+- REJECTED FOR GOOD didi: 10 wallets hold 65.7% of all coins (limit 45%)
+- REJECTED FOR GOOD Hedwig: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for USFF: a total coin value of $2 billion; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for DOF: a price far bigger than the money in the pool could support
 
