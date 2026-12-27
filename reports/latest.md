@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 22:55 UTC. The bot has run 6485 times so far.
+Last run: 2026-12-27 22:55 UTC. The bot has run 6486 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-27 22:55 UTC. The bot has run 6485 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.66%.
 - The bot is **not holding any coins** right now.
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **25 new coins** and made 8 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
+- This run found **0 new coins** and made 8 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
 - The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -90,13 +90,13 @@ Last run: 2026-12-27 22:55 UTC. The bot has run 6485 times so far.
 
 ## Watch list
 2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- minecat: quality score 83.48/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DJkh7nwpzfr3uprbd7uwtXwvT8j6XHpYM8piijF4igxE
-- RushWorld: quality score 65.4/100. Why not bought yet: quality score 65.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F1aovNQDTztE6yFHcpysK2bhDUVDYYvgBSXvnTA5tp5X
+- minecat: quality score 83.56/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DJkh7nwpzfr3uprbd7uwtXwvT8j6XHpYM8piijF4igxE
+- RushWorld: quality score 65.36/100. Why not bought yet: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F1aovNQDTztE6yFHcpysK2bhDUVDYYvgBSXvnTA5tp5X
 
-## What happened this run (run number 6485)
-- New coins found: 25
-- WATCHING minecat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+104.64%), so it is probably too late; price is already 98% above its lowest 
-- WATCHING RushWorld: quality score 65.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 6486)
+- New coins found: 0
+- WATCHING minecat: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+102.64%), so it is probably too late; price is already 88% above its lowest 
+- WATCHING RushWorld: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW RICK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CATBOY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW huxesh: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
