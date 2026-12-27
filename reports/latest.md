@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 03:35 UTC. The bot has run 6250 times so far.
+Last run: 2026-12-27 03:40 UTC. The bot has run 6251 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-27 03:35 UTC. The bot has run 6250 times so far.
 - Your pretend money is **$253.57**. You started with $1.00, so that is +25257.01%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 144 trades finished so far: **18 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **17 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 9 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (3); quality score too low (1).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **36 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (3); a few wallets own too much (1).
+- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,10 +44,10 @@ Last run: 2026-12-27 03:35 UTC. The bot has run 6250 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0158 (-150.70% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.94%
+- Expectancy (average result per trade): -$0.0158 (-150.73% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.97%
 - Per-trade Sharpe-like ratio: -3.02
-- Biggest fall in value from finished trades: 222.4%
+- Biggest fall in value from finished trades: 222.5%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (141 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-27 03:35 UTC. The bot has run 6250 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3466, win rate 0%
+  - baseline: 22 trades, net -$0.3467, win rate 0%
   - no-chase-v1: 119 trades, net -$1.88, win rate 1%
 
 ## Finished trades (newest first)
@@ -87,29 +87,31 @@ Last run: 2026-12-27 03:35 UTC. The bot has run 6250 times so far.
 
 ## Coins held right now
 - HNY2027: price +32.38% since the buy, spent $0.0107, paper profit or loss -$0.0107, quality score 63/100 (selling is being retried) - C7yC2J5ebp2Lpq2ysUbe6krMn6kHo6Pn7B1Fng3rBzi9
-- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 90.93/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
+- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 90.87/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- 3DDAMIEN: quality score 73.82/100. Why not bought yet: quality score 73.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- 3DDAMIEN: quality score 74.17/100. Why not bought yet: quality score 74.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump
+- 2099: quality score 66.8/100. Why not bought yet: quality score 66.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6Rzdf3NrhYFM9mnsmUVoJkJ9AqPeJxQSp7AaQHGea8BK
 
-## What happened this run (run number 6250)
-- New coins found: 17
+## What happened this run (run number 6251)
+- New coins found: 36
 - COULD NOT SELL (practice) HNY2027: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING USFF: keeping it: +0.00% since the buy, quality score 90.93/100
-- WATCHING 3DDAMIEN: quality score 73.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is falling right now (-14.71% in the last 5 minutes); price is already 87% above its lowest recent level, so the bot does not chase it
-- SKIPPED FOR NOW deepfried: too little money in the pool (liquidity): $5,487, the bot needs at least $8,000
+- HOLDING USFF: keeping it: +0.00% since the buy, quality score 90.87/100
+- WATCHING 3DDAMIEN: quality score 74.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is already 84% above its lowest recent level, so the bot does not chase it
+- WATCHING 2099: quality score 66.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.30%
 - SKIPPED FOR NOW ULTRA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BADGER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SLBD: too little money in the pool (liquidity): $6,008, the bot needs at least $8,000
 - SKIPPED FOR NOW $AC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW HERO: too little money in the pool (liquidity): $4,920, the bot needs at least $8,000
-- SKIPPED FOR NOW PUMP: too little money in the pool (liquidity): $7,858, the bot needs at least $8,000
-- SKIPPED FOR NOW 2099: quality score 63.53/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ASTE47: too little money in the pool (liquidity): $7,802, the bot needs at least $8,000
+- SKIPPED FOR NOW HERO: too little money in the pool (liquidity): $4,927, the bot needs at least $8,000
+- SKIPPED FOR NOW PUMP: too little money in the pool (liquidity): $7,868, the bot needs at least $8,000
+- SKIPPED FOR NOW ASTE47: too little money in the pool (liquidity): $7,804, the bot needs at least $8,000
+- SKIPPED FOR NOW TIGERV: too little money in the pool (liquidity): $3,401, the bot needs at least $8,000
+- SKIPPED FOR NOW ROLLY: too little money in the pool (liquidity): $2,726, the bot needs at least $8,000
+- REJECTED FOR GOOD Man City: 10 wallets hold 100.0% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for HNY2027: 64 times the price one check earlier; a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for USFF: a total coin value of $2 billion; a price far bigger than the money in the pool could support
 
