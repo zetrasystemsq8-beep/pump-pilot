@@ -2,33 +2,33 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 01:40 UTC. The bot has run 6227 times so far.
+Last run: 2026-12-27 01:45 UTC. The bot has run 6228 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.1506. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.1508. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.58**. You started with $1.00, so that is +25258.15%.
+- Your pretend money is **$253.58**. You started with $1.00, so that is +25258.17%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 144 trades finished so far: **18 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); quality score too low (1); too little trading (volume) (1).
-- **No problems** were reported this run.
+- This run found **38 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); quality score too low (2); too little trading (volume) (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.58 (+25258.15%)
+- Total value if everything were sold now: $253.58 (+25258.17%)
 - Cash: $253.57. The bot may spend $126.91 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 144.
 - Books check: start $1.00 plus locked-in result $252.58 should equal cash $253.57 plus $0.0107 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0105 at today's prices, about $0.0099 after the cost of selling.
+- Value of the coins held: $0.0107 at today's prices, about $0.0101 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.58
-- Profit or loss only on paper (coins not sold yet): -$0.0008. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0006. This is not real profit until the coin is sold.
 - Costs paid so far: $13.74 (platform fees $3.24, network fees $0.0725, price slippage $10.43)
 - Trades won / lost: 18 / 126 (13% won)
 - Average result per finished trade: +15157.93%
@@ -45,7 +45,7 @@ Last run: 2026-12-27 01:40 UTC. The bot has run 6227 times so far.
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0161
 - Expectancy (average result per trade): -$0.0158 (-150.74% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.97%
+- Cautious estimate of that average (95% sure it is at least this): -158.98%
 - Per-trade Sharpe-like ratio: -3.02
 - Biggest fall in value from finished trades: 222.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -86,26 +86,28 @@ Last run: 2026-12-27 01:40 UTC. The bot has run 6227 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- HNY2027: price +4.66% since the buy, spent $0.0107, paper profit or loss -$0.0008, quality score 88/100 - C7yC2J5ebp2Lpq2ysUbe6krMn6kHo6Pn7B1Fng3rBzi9
+- HNY2027: price +6.33% since the buy, spent $0.0107, paper profit or loss -$0.0006, quality score 88/100 - C7yC2J5ebp2Lpq2ysUbe6krMn6kHo6Pn7B1Fng3rBzi9
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Santa hat: quality score 83.59/100. Why not bought yet: price is spiking (+11.77% in 5 minutes), and the bot does not chase sudden jumps - 8vqumDA4rejNDNZ4diVXuSn1YHw5DPqgi5J2XEqt8A2c
-- 3DDAMIEN: quality score 73.04/100. Why not bought yet: quality score 73.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump
-- Cryptokoin: quality score 71.87/100. Why not bought yet: quality score 71.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- Santa hat: quality score 83.59/100. Why not bought yet: price already rose a lot in the last hour (+488.03%), so it is probably too late - 8vqumDA4rejNDNZ4diVXuSn1YHw5DPqgi5J2XEqt8A2c
+- 3DDAMIEN: quality score 73.27/100. Why not bought yet: quality score 73.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%) - 7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump
 
-## What happened this run (run number 6227)
-- New coins found: 35
-- HOLDING HNY2027: keeping it: +4.66% since the buy, quality score 88/100
-- WATCHING Santa hat: price is spiking (+11.77% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+632.12%), so it is probably too late; price is already 1804% above its lowest recent level, so the bot does not chase it
-- WATCHING 3DDAMIEN: quality score 73.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+19.69% in 5 minutes), and the bot does not chase sudden jumps; price has been weak over the last hour (-53.36%)
-- WATCHING Cryptokoin: quality score 71.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is falling right now (-12.12% in the last 5 minutes); price has been weak over the last hour (-56.17%)
-- SKIPPED FOR NOW DRIPB: quality score 49.52/100 is below the 65 needed to be watched
+## What happened this run (run number 6228)
+- New coins found: 38
+- HOLDING HNY2027: keeping it: +6.33% since the buy, quality score 88/100
+- WATCHING Santa hat: price already rose a lot in the last hour (+488.03%), so it is probably too late; price is already 1921% above its lowest recent level, so the bot does not chase it
+- WATCHING 3DDAMIEN: quality score 73.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 100%); price is spiking (+11.24% in 5 minutes), and the bot does not chase sudden jumps; price has been weak over the last hour (-51.10%)
+- SKIPPED FOR NOW Cryptokoin: too little money in the pool (liquidity): $7,766, the bot needs at least $8,000
+- SKIPPED FOR NOW DRIPB: quality score 49.42/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW DREAM: too little trading in the last hour (volume): $97.53, the bot needs at least $2,000
 - SKIPPED FOR NOW PMLLCHPC: too little money in the pool (liquidity): $4,020, the bot needs at least $8,000
 - SKIPPED FOR NOW MYHM: too little money in the pool (liquidity): $3,911, the bot needs at least $8,000
 - SKIPPED FOR NOW deepfried: too little money in the pool (liquidity): $5,499, the bot needs at least $8,000
-- REJECTED FOR GOOD QPUMP: 10 wallets hold 75.4% of all coins (limit 45%)
+- SKIPPED FOR NOW QPUMP: quality score 57.85/100 is below the 65 needed to be watched
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
