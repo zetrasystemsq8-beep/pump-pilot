@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 05:45 UTC. The bot has run 6276 times so far.
+Last run: 2026-12-27 05:50 UTC. The bot has run 6277 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-27 05:45 UTC. The bot has run 6276 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.28%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 145 trades finished so far: **19 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **20 new coins** and made 12 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
-- The most common reasons for saying no: quality score too low (6); too little trading (volume) (3).
+- This run found **22 new coins** and made 15 decisions: 0 bought, 0 sold, 4 on the watch list, 10 said no.
+- The most common reasons for saying no: quality score too low (5); too little trading (volume) (3); a few wallets own too much (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-27 05:45 UTC. The bot has run 6276 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0158 (-150.59% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.80%
+- Expectancy (average result per trade): -$0.0158 (-150.60% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.82%
 - Per-trade Sharpe-like ratio: -3.01
-- Biggest fall in value from finished trades: 223.8%
+- Biggest fall in value from finished trades: 223.9%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (142 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-27 05:45 UTC. The bot has run 6276 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3474, win rate 0%
+  - baseline: 22 trades, net -$0.3475, win rate 0%
   - no-chase-v1: 120 trades, net -$1.89, win rate 1%
 
 ## Finished trades (newest first)
@@ -86,27 +86,32 @@ Last run: 2026-12-27 05:45 UTC. The bot has run 6276 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 90.03/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
+- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 89.86/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- Datacat: quality score 72.65/100. Why not bought yet: quality score 72.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BoqwekR9MVfjTfQ1yZR9j7Ei2oCECoRWs8A626jCEe8Z
-- XPAY: quality score 70.52/100. Why not bought yet: quality score 70.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4HVWHXb8i1a9Ec782DoCwXkQfimSEBV6dwsjE2nepump
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- Datacat: quality score 75.1/100. Why not bought yet: quality score 75.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BoqwekR9MVfjTfQ1yZR9j7Ei2oCECoRWs8A626jCEe8Z
+- Pilly: quality score 72.44/100. Why not bought yet: quality score 72.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BrXhLgoD9sfBocaxU48MfUd7nN8ERn8dTR83zqPnKnBB
+- XPAY: quality score 70.69/100. Why not bought yet: quality score 70.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4HVWHXb8i1a9Ec782DoCwXkQfimSEBV6dwsjE2nepump
+- Pilly: quality score 67.63/100. Why not bought yet: quality score 67.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BUEUe5HYxNvkVSUoM8Qy33BaQJJvJr8b5rnGGzME3Qgr
 
-## What happened this run (run number 6276)
-- New coins found: 20
-- HOLDING USFF: keeping it: +0.00% since the buy, quality score 90.03/100
-- WATCHING Datacat: quality score 72.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.29
-- WATCHING XPAY: quality score 70.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW 3DDAMIEN: quality score 52.6/100 is below the 65 needed to be watched
+## What happened this run (run number 6277)
+- New coins found: 22
+- HOLDING USFF: keeping it: +0.00% since the buy, quality score 89.86/100
+- WATCHING Datacat: quality score 75.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.44%
+- WATCHING Pilly: quality score 67.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING XPAY: quality score 70.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); more people are selling 
+- WATCHING Pilly: quality score 72.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW 3DDAMIEN: quality score 50.37/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW STENKS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW QUASAR74: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW ATH: quality score 44.89/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ATH: quality score 44.88/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW HANDOFF: quality score 48.04/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Pilly: quality score 64.37/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW GLMV: too little trading in the last hour (volume): $187.93, the bot needs at least $2,000
-- SKIPPED FOR NOW BABYGROK: quality score 53.34/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW TAPP: quality score 55.85/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BABYGROK: quality score 54.18/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TAPP: quality score 58.65/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MAYHEM: too little money in the pool (liquidity): $4,658, the bot needs at least $8,000
+- REJECTED FOR GOOD BabyGrok: 10 wallets hold 97.5% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
