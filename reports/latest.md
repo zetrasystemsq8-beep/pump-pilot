@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 12:50 UTC. The bot has run 6362 times so far.
+Last run: 2026-12-27 12:55 UTC. The bot has run 6363 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-27 12:50 UTC. The bot has run 6362 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.66%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 145 trades finished so far: **19 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **20 new coins** and made 15 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 1 on the watch list, 12 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (5); money drained out of the pool (liquidity) (1).
+- This run found **21 new coins** and made 17 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 0 on the watch list, 15 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (9); too little trading (volume) (5); a few wallets own too much (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -90,26 +90,28 @@ Last run: 2026-12-27 12:50 UTC. The bot has run 6362 times so far.
 - DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0139, quality score 66.98/100 (selling is being retried) - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- China: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GA78AtZC3wzGFbNxZ5haq53ck2Vgt2MQAyADfpcFRmJw
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+- empty
 
-## What happened this run (run number 6362)
-- New coins found: 20
+## What happened this run (run number 6363)
+- New coins found: 21
 - COULD NOT SELL (practice) USFF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) DOF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING China: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW PUMPKINSKU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW gift: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW CA29: too little money in the pool (liquidity): $7,668, the bot needs at least $8,000
-- SKIPPED FOR NOW SLLPC: too little money in the pool (liquidity): $6,910, the bot needs at least $8,000
-- SKIPPED FOR NOW TOUCAN: too little money in the pool (liquidity): $4,402, the bot needs at least $8,000
-- SKIPPED FOR NOW SCORPION: too little money in the pool (liquidity): $4,552, the bot needs at least $8,000
+- SKIPPED FOR NOW CA29: too little money in the pool (liquidity): $7,673, the bot needs at least $8,000
+- SKIPPED FOR NOW SLLPC: too little money in the pool (liquidity): $6,923, the bot needs at least $8,000
+- SKIPPED FOR NOW TOUCAN: too little money in the pool (liquidity): $4,407, the bot needs at least $8,000
+- SKIPPED FOR NOW SCORPION: too little money in the pool (liquidity): $4,550, the bot needs at least $8,000
 - SKIPPED FOR NOW FOXV: too little trading in the last hour (volume): $446.56, the bot needs at least $2,000
 - SKIPPED FOR NOW INUX: too little trading in the last hour (volume): $368.79, the bot needs at least $2,000
-- SKIPPED FOR NOW Envie: too little money in the pool (liquidity): $2,820, the bot needs at least $8,000
-- SKIPPED FOR NOW LMAO: too little money in the pool (liquidity): $6,259, the bot needs at least $8,000
+- SKIPPED FOR NOW LMAO: too little money in the pool (liquidity): $6,262, the bot needs at least $8,000
 - SKIPPED FOR NOW bullrun: too little trading in the last hour (volume): $674.81, the bot needs at least $2,000
-- REJECTED FOR GOOD AMM: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW gift: too little money in the pool (liquidity): $2,842, the bot needs at least $8,000
+- SKIPPED FOR NOW GAY: too little money in the pool (liquidity): $3,237, the bot needs at least $8,000
+- SKIPPED FOR NOW gift: too little money in the pool (liquidity): $3,720, the bot needs at least $8,000
+- SKIPPED FOR NOW LayerPad: too little money in the pool (liquidity): $3,344, the bot needs at least $8,000
+- REJECTED FOR GOOD China: 10 wallets hold 98.2% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USFF: a total coin value of $2 billion; a price far bigger than the money in the pool could support
