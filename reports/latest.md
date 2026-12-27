@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 09:35 UTC. The bot has run 6323 times so far.
+Last run: 2026-12-27 09:40 UTC. The bot has run 6324 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-27 09:35 UTC. The bot has run 6323 times so far.
 - Your pretend money is **$253.58**. You started with $1.00, so that is +25258.14%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 145 trades finished so far: **19 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **29 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too few buyers (1); quality score too low (1).
+- This run found **38 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too few buyers (1); money drained out of the pool (liquidity) (1).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -86,26 +86,30 @@ Last run: 2026-12-27 09:35 UTC. The bot has run 6323 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 87.11/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
-- DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0014, quality score 91.78/100 - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
+- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 87.04/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
+- DOF: price +0.00% since the buy, spent $0.0139, paper profit or loss -$0.0014, quality score 91.9/100 - SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - $250: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BssagLGbtZas4yVkPzBxmLa3eXxSrX2EALoa3ZZ2JrEy
-- Accelerate: quality score 72.79/100. Why not bought yet: quality score 72.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BmAGsMMJvVk7hNSbiKzDhDU4p2zB8ijmADPTHfK9harY
+- Accelerate: quality score 72.77/100. Why not bought yet: quality score 72.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BmAGsMMJvVk7hNSbiKzDhDU4p2zB8ijmADPTHfK9harY
+- Kuzuzangpo: quality score 65.35/100. Why not bought yet: quality score 65.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9kyHAyh9woYMJeQxGiDRB3qJumLbaaYMA7VfHi15hcox
 
-## What happened this run (run number 6323)
-- New coins found: 29
-- HOLDING USFF: keeping it: +0.00% since the buy, quality score 87.11/100
-- HOLDING DOF: keeping it: +0.00% since the buy, quality score 91.78/100
-- WATCHING $250: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 84% above 
-- WATCHING Accelerate: quality score 72.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 6324)
+- New coins found: 38
+- HOLDING USFF: keeping it: +0.00% since the buy, quality score 87.04/100
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 91.9/100
+- WATCHING $250: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 85% above 
+- WATCHING Accelerate: quality score 72.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Kuzuzangpo: quality score 65.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
 - SKIPPED FOR NOW CLAW: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW CUTL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GOF: too few different buyers in the last hour: 11, the bot needs at least 20
 - SKIPPED FOR NOW KN: too little trading in the last hour (volume): $161.00, the bot needs at least $2,000
 - SKIPPED FOR NOW gift: too little trading in the last hour (volume): $154.81, the bot needs at least $2,000
-- SKIPPED FOR NOW Claude AI: quality score 46.62/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MRLXWND: too little trading in the last hour (volume): $85.88, the bot needs at least $2,000
+- SKIPPED FOR NOW gift: too little money in the pool (liquidity): $4,230, the bot needs at least $8,000
+- REJECTED FOR GOOD Claude AI: money in the pool (liquidity) is down 78% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
