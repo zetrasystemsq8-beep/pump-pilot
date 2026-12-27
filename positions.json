@@ -20,10 +20,10 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 2.0340274230318927,
-   "lastLiquidityUsd": 276691.0526,
+   "lastLiquidityUsd": 276464.0806,
    "peakPriceUsd": 2.0340274230318927,
-   "lastScore": 88.16,
-   "lastSeenAt": 1798358118635,
+   "lastScore": 87.84,
+   "lastSeenAt": 1798358437746,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
@@ -48,13 +48,6 @@
     "similarHolderCluster": 0
    },
    "history": [
-    {
-     "time": 1798351536434,
-     "poolAddress": "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv",
-     "priceUsd": 2.0340274230318927,
-     "liquidityUsd": 265135.1036,
-     "score": 89.75
-    },
     {
      "time": 1798351819029,
      "poolAddress": "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv",
@@ -215,9 +208,94 @@
      "priceUsd": 2.0340274230318927,
      "liquidityUsd": 276691.0526,
      "score": 88.16
+    },
+    {
+     "time": 1798358438226,
+     "poolAddress": "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv",
+     "priceUsd": 2.0340274230318927,
+     "liquidityUsd": 276464.0806,
+     "score": 87.84
     }
    ],
-   "suspectCycles": 62
+   "suspectCycles": 63
+  },
+  {
+   "id": "c6304-buy-SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump",
+   "mint": "SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump",
+   "symbol": "DOF",
+   "name": "Digital Oil Fund",
+   "poolAddress": "2sudMmC6ZUVCh2NdTxpCEYUVZi5hY7D8cZLMLWAMmBP2",
+   "dex": "pumpswap",
+   "openedAt": 1798358437746,
+   "entryPriceUsd": 0.1597797553469539,
+   "entryFillPriceUsd": 0.16232877061890225,
+   "entryLiquidityUsd": 97498.3661,
+   "entryScore": 97.7,
+   "initialQuantity": 0.08285037796272167,
+   "quantity": 0.08285037796272167,
+   "initialCostUsd": 0.0139186446,
+   "costBasisUsd": 0.0139186446,
+   "rentUsd": 0,
+   "realisedPnlUsd": 0,
+   "failedFeesUsd": 0,
+   "lastPriceUsd": 0.1597797553469539,
+   "lastLiquidityUsd": 97498.3661,
+   "peakPriceUsd": 0.1597797553469539,
+   "lastScore": 97.7,
+   "lastSeenAt": 1798358437746,
+   "missedCycles": 0,
+   "lowScoreCycles": 0,
+   "unknownLiquidityCycles": 0,
+   "takeProfitDone": 0,
+   "momentumTrimmed": false,
+   "pendingExit": null,
+   "strategy": "no-chase-v1",
+   "security": {
+    "source": "goplus+geckoterminal-info",
+    "fetchedAt": 1798358438941,
+    "top10Pct": 0.7552886142606839,
+    "holderGap": null,
+    "largestHolderPct": 0.2584312580539635,
+    "creatorPct": 0.07,
+    "creator": "3oz85KNGrnwoyLiTnPycKLzrS4myN3BcspfdQp1yp3Ms",
+    "holderCount": 2102,
+    "mintAuthority": false,
+    "freezeAuthority": false,
+    "rugged": null,
+    "insidersDetected": null,
+    "risks": [],
+    "similarHolderCluster": 0
+   },
+   "history": [
+    {
+     "time": 1798357527112,
+     "poolAddress": "2sudMmC6ZUVCh2NdTxpCEYUVZi5hY7D8cZLMLWAMmBP2",
+     "priceUsd": 0.1601235282870572,
+     "liquidityUsd": 96709.9774,
+     "score": null
+    },
+    {
+     "time": 1798357817513,
+     "poolAddress": "2sudMmC6ZUVCh2NdTxpCEYUVZi5hY7D8cZLMLWAMmBP2",
+     "priceUsd": 0.15901767247996418,
+     "liquidityUsd": 96792.1515,
+     "score": null
+    },
+    {
+     "time": 1798358119210,
+     "poolAddress": "2sudMmC6ZUVCh2NdTxpCEYUVZi5hY7D8cZLMLWAMmBP2",
+     "priceUsd": 0.15942494228859452,
+     "liquidityUsd": 96730.0763,
+     "score": null
+    },
+    {
+     "time": 1798358438226,
+     "poolAddress": "2sudMmC6ZUVCh2NdTxpCEYUVZi5hY7D8cZLMLWAMmBP2",
+     "priceUsd": 0.1597797553469539,
+     "liquidityUsd": 97498.3661,
+     "score": 97.7
+    }
+   ]
   }
  ],
  "closed": [
