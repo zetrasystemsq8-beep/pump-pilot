@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-27 05:15 UTC. The bot has run 6270 times so far.
+Last run: 2026-12-27 05:20 UTC. The bot has run 6271 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-27 05:15 UTC. The bot has run 6270 times so far.
 - Your pretend money is **$253.57**. You started with $1.00, so that is +25257.01%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 144 trades finished so far: **18 won, 126 lost**. Profit or loss locked in: $252.58.
-- This run found **31 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 0 on the watch list, 11 said no.
+- This run found **29 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 0 on the watch list, 10 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (3); quality score too low (2).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -44,10 +44,10 @@ Last run: 2026-12-27 05:15 UTC. The bot has run 6270 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0158 (-150.79% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.03%
+- Expectancy (average result per trade): -$0.0158 (-150.76% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.00%
 - Per-trade Sharpe-like ratio: -3.02
-- Biggest fall in value from finished trades: 222.6%
+- Biggest fall in value from finished trades: 222.5%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (141 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-27 05:15 UTC. The bot has run 6270 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3469, win rate 0%
+  - baseline: 22 trades, net -$0.3468, win rate 0%
   - no-chase-v1: 119 trades, net -$1.88, win rate 1%
 
 ## Finished trades (newest first)
@@ -87,27 +87,26 @@ Last run: 2026-12-27 05:15 UTC. The bot has run 6270 times so far.
 
 ## Coins held right now
 - HNY2027: price +32.38% since the buy, spent $0.0107, paper profit or loss -$0.0107, quality score 37.6/100 (selling is being retried) - C7yC2J5ebp2Lpq2ysUbe6krMn6kHo6Pn7B1Fng3rBzi9
-- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 90.07/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
+- USFF: price +0.00% since the buy, spent $0.0138, paper profit or loss -$0.0015, quality score 90.04/100 - SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
 - empty
 
-## What happened this run (run number 6270)
-- New coins found: 31
+## What happened this run (run number 6271)
+- New coins found: 29
 - COULD NOT SELL (practice) HNY2027: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- HOLDING USFF: keeping it: +0.00% since the buy, quality score 90.07/100
-- SKIPPED FOR NOW 3DDAMIEN: quality score 58.45/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ASTE47: too little money in the pool (liquidity): $7,817, the bot needs at least $8,000
+- HOLDING USFF: keeping it: +0.00% since the buy, quality score 90.04/100
+- SKIPPED FOR NOW 3DDAMIEN: quality score 56.94/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW ASTE47: too little money in the pool (liquidity): $7,810, the bot needs at least $8,000
 - SKIPPED FOR NOW STENKS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW QUASAR74: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MATH: too little money in the pool (liquidity): $6,800, the bot needs at least $8,000
 - SKIPPED FOR NOW CRAZYCAP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW TCPSPC: too little money in the pool (liquidity): $6,396, the bot needs at least $8,000
-- SKIPPED FOR NOW PUGZ: too little money in the pool (liquidity): $6,453, the bot needs at least $8,000
+- SKIPPED FOR NOW TCPSPC: too little money in the pool (liquidity): $6,399, the bot needs at least $8,000
+- SKIPPED FOR NOW PUGZ: too little money in the pool (liquidity): $6,450, the bot needs at least $8,000
 - SKIPPED FOR NOW ATH: quality score 44.87/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Hedwig: money in the pool (liquidity) is down 99% from its recent high
-- REJECTED FOR GOOD JAWMOTHY: 10 wallets hold 98.7% of all coins (limit 45%)
+- REJECTED FOR GOOD 发财鸭: 10 wallets hold 96.7% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for HNY2027: 64 times the price one check earlier; a price far bigger than the money in the pool could support
