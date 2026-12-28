@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 04:50 UTC. The bot has run 6558 times so far.
+Last run: 2026-12-28 04:55 UTC. The bot has run 6559 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-28 04:50 UTC. The bot has run 6558 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.66%.
 - The bot is **not holding any coins** right now.
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **18 new coins** and made 14 decisions: 0 bought, 0 sold, 3 on the watch list, 11 said no.
-- The most common reasons for saying no: information is missing (7); quality score too low (3); money drained out of the pool (liquidity) (1).
-- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **33 new coins** and made 9 decisions: 0 bought, 0 sold, 6 on the watch list, 3 said no.
+- The most common reasons for saying no: too little trading (volume) (1); too little money in the pool (liquidity) (1); quality score too low (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,33 +89,27 @@ Last run: 2026-12-28 04:50 UTC. The bot has run 6558 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- eCash 2.0: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6WgUF1SyTwVvjanqFT3i2sYyBFhhkoT9pFFCZATpXQEG
-- TRADE WAR: quality score 70.03/100. Why not bought yet: quality score 70.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 44mxYXQAgDPYPKFEVz9P9Kc8snj7Em1BXw89rxDGp2oF
-- US.CUBA: quality score 68.5/100. Why not bought yet: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - CYt93QQDfCyQeDn9ivRw3C2XJtcYL3vM14P3HH5YBFTj
-- 이정현: quality score 66.82/100. Why not bought yet: quality score 66.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 256UYAp39K38gjoaJbqitanuBZ3m21ufKD41FmP9osup
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- TRADE WAR: quality score 79.66/100. Why not bought yet: quality score 79.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 44mxYXQAgDPYPKFEVz9P9Kc8snj7Em1BXw89rxDGp2oF
+- 이정현: quality score 75.94/100. Why not bought yet: quality score 75.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 256UYAp39K38gjoaJbqitanuBZ3m21ufKD41FmP9osup
+- Bert: quality score 73.98/100. Why not bought yet: quality score 73.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Hz4m7zREGAhyHTdS2zStc4L7P68wJ2Gq9kJ4LnQLTKfz
+- US.CUBA: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CYt93QQDfCyQeDn9ivRw3C2XJtcYL3vM14P3HH5YBFTj
+- HOUDINI: quality score 71.26/100. Why not bought yet: quality score 71.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - FKnxRt7bveFfJa1WhCrYeVDTLqZSe3qtTuKJnAQaT4ub
+- 2027: quality score 66.27/100. Why not bought yet: quality score 66.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump
 
-## What happened this run (run number 6558)
-- New coins found: 18
-- WATCHING US.CUBA: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 이정현: quality score 66.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING TRADE WAR: quality score 70.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- SKIPPED FOR NOW 2027: quality score 60.56/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW WIZARD: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW DOG: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW PORSCHE: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW pi60: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW $CAT: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW BMW: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW SAVPIR: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW HOUDINI: quality score 58.86/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 2099: quality score 45.83/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD eCash2.0: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 6559)
+- New coins found: 33
+- WATCHING 2027: quality score 66.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING US.CUBA: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 이정현: quality score 75.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING TRADE WAR: quality score 79.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.23
+- WATCHING HOUDINI: quality score 71.26/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet); pri
+- WATCHING Bert: quality score 73.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.61
+- SKIPPED FOR NOW eCash 2.0: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW ORBIT: too little money in the pool (liquidity): $3,181, the bot needs at least $8,000
+- SKIPPED FOR NOW 2099: quality score 59.69/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
-- discovery: geckoterminal: HTTP 429
-- market data: geckoterminal: per-run request budget used up
-- enrichment: geckoterminal: per-run request budget used up
 - enrichment: goplus: too many requests
 
 ## Words explained
