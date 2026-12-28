@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 10:15 UTC. The bot has run 6623 times so far.
+Last run: 2026-12-28 10:20 UTC. The bot has run 6624 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-28 10:15 UTC. The bot has run 6623 times so far.
 - Your pretend money is **$253.55**. You started with $1.00, so that is +25255.38%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **17 new coins** and made 11 decisions: 0 bought, 0 sold, 1 on the watch list, 8 said no.
-- The most common reasons for saying no: information is missing (4); money drained out of the pool (liquidity) (3); quality score too low (1).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **30 new coins** and made 5 decisions: 0 bought, 0 sold, 2 on the watch list, 1 said no.
+- The most common reasons for saying no: quality score too low (1).
+- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -43,11 +43,11 @@ Last run: 2026-12-28 10:15 UTC. The bot has run 6623 times so far.
 - The same trades before the extra fees a real wallet would pay: -$0.8729. Those extra fees alone cost $1.38, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: $0.0325. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0156 (-148.46% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -156.55%
+- Average winning trade: $0.0325. Average losing trade: -$0.0160
+- Expectancy (average result per trade): -$0.0156 (-148.49% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -156.58%
 - Per-trade Sharpe-like ratio: -3.00
-- Biggest fall in value from finished trades: 224.8%
+- Biggest fall in value from finished trades: 224.9%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (144 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -86,31 +86,25 @@ Last run: 2026-12-28 10:15 UTC. The bot has run 6623 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 98.14/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
-- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0014, quality score 84.29/100 - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 97.83/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0014, quality score 90.34/100 - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- GROK: quality score 66.97/100. Why not bought yet: quality score 66.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 3KLVxY3dpE7SVBhK2MeSh159x4q5mQX6XfJ9Qk4tVo5d
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- GROK: quality score 77.52/100. Why not bought yet: quality score 77.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3KLVxY3dpE7SVBhK2MeSh159x4q5mQX6XfJ9Qk4tVo5d
+- Q1: quality score 67.88/100. Why not bought yet: quality score 67.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%) - GKg2aojRd1qudmjBWg7WepG97scCuY74io7dk8Hbu3Dy
 
-## What happened this run (run number 6623)
-- New coins found: 17
-- HOLDING DOF: no price data this run, so nothing can be done
-- HOLDING GTFS: no price data this run, so nothing can be done
-- WATCHING GROK: quality score 66.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- SKIPPED FOR NOW SOUP: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW zmdl: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW SILBRA: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW sv: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW Q1: quality score 55.42/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD 2027: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD 3DDAMIEN: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD REDDITPAD: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 6624)
+- New coins found: 30
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.83/100
+- HOLDING GTFS: keeping it: -0.26% since the buy, quality score 90.34/100
+- WATCHING GROK: quality score 77.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Q1: quality score 67.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%); missing safety facts: share held by the top 10 wallets, the creator's share (the data provider has not published the list of biggest holders for this coin yet); pri
+- SKIPPED FOR NOW Fronke: quality score 57.87/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
-- discovery: geckoterminal: HTTP 429
-- market data: geckoterminal: rate limited, skipped for this run
-- enrichment: geckoterminal: rate limited, skipped for this run
+- ignored an impossible-looking price for DOF: a price far bigger than the money in the pool could support
+- ignored an impossible-looking price for GTFS: a price far bigger than the money in the pool could support
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
