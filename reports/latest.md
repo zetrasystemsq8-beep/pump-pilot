@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 06:35 UTC. The bot has run 6579 times so far.
+Last run: 2026-12-28 06:40 UTC. The bot has run 6580 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-28 06:35 UTC. The bot has run 6579 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.52%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **32 new coins** and made 11 decisions: 0 bought, 0 sold, 6 on the watch list, 4 said no.
-- The most common reasons for saying no: quality score too low (2); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
+- This run found **31 new coins** and made 11 decisions: 0 bought, 0 sold, 5 on the watch list, 5 said no.
+- The most common reasons for saying no: quality score too low (3); too little trading (volume) (1); a few wallets own too much (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-28 06:35 UTC. The bot has run 6579 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0157 (-149.10% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -157.20%
+- Expectancy (average result per trade): -$0.0157 (-149.04% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -157.14%
 - Per-trade Sharpe-like ratio: -3.01
-- Biggest fall in value from finished trades: 225.8%
+- Biggest fall in value from finished trades: 225.7%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (144 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-28 06:35 UTC. The bot has run 6579 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3435, win rate 0%
+  - baseline: 22 trades, net -$0.3433, win rate 0%
   - no-chase-v1: 122 trades, net -$1.91, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-28 06:35 UTC. The bot has run 6579 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.47, leaving $251.08 locked in.
-- Each coin also needs a refundable deposit of about $0.1207 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1206 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,27 +89,26 @@ Last run: 2026-12-28 06:35 UTC. The bot has run 6579 times so far.
 - DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 97.99/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- 2027: quality score 90.02/100. Why not bought yet: price is spiking (+13.69% in 5 minutes), and the bot does not chase sudden jumps - 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- 2027: quality score 90.02/100. Why not bought yet: price is spiking (+15.33% in 5 minutes), and the bot does not chase sudden jumps - 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump
 - 2027: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 48NRXGPUz8oVsqiNcN4whBzEMqDcj7Xj3ZhxiDm8vVtp
-- GIGA: quality score 75.81/100. Why not bought yet: quality score 75.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BZyfPZ1C2VAzTW8BfxMCuiCAakBM7xdX6omZAL6VEkMz
-- 2099: quality score 75.78/100. Why not bought yet: quality score 75.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AppV8s3ftX7JqqeJd3jUzQmiubkG2FuJ9XozU4o1fadX
-- US.CUBA: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CYt93QQDfCyQeDn9ivRw3C2XJtcYL3vM14P3HH5YBFTj
-- clark: quality score 70.27/100. Why not bought yet: quality score 70.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 134J5om6mNydc96aPfJhLFUtqxne9T2VCMXNuLDKcBwc
+- GIGA: quality score 76.74/100. Why not bought yet: quality score 76.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BZyfPZ1C2VAzTW8BfxMCuiCAakBM7xdX6omZAL6VEkMz
+- 2099: quality score 76.19/100. Why not bought yet: quality score 76.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AppV8s3ftX7JqqeJd3jUzQmiubkG2FuJ9XozU4o1fadX
+- clark: quality score 72.32/100. Why not bought yet: quality score 72.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 134J5om6mNydc96aPfJhLFUtqxne9T2VCMXNuLDKcBwc
 
-## What happened this run (run number 6579)
-- New coins found: 32
+## What happened this run (run number 6580)
+- New coins found: 31
 - HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.99/100
-- WATCHING 2027: price is spiking (+13.69% in 5 minutes), and the bot does not chase sudden jumps; price is already 502% above its lowest recent level, so the bot does not chase it
-- WATCHING US.CUBA: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 47% above 
-- WATCHING 2099: quality score 75.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING 2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 55% above 
-- WATCHING clark: quality score 70.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+29.96
-- WATCHING GIGA: quality score 75.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.91
+- WATCHING 2027: price is spiking (+15.33% in 5 minutes), and the bot does not chase sudden jumps; price is already 496% above its lowest recent level, so the bot does not chase it
+- WATCHING 2099: quality score 76.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING 2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 53% above 
+- WATCHING clark: quality score 72.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.86
+- WATCHING GIGA: quality score 76.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.22
 - SKIPPED FOR NOW eCash 2.0: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW NYNM: quality score 59.83/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW OBLIT: quality score 56.73/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD 🥣/ACC: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW NYNM: quality score 60.44/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW OBLIT: quality score 56.49/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Tesla: quality score 61.35/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD US.CUBA: 10 wallets hold 91.5% of all coins (limit 45%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
