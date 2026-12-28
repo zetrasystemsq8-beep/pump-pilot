@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 13:10 UTC. The bot has run 6659 times so far.
+Last run: 2026-12-28 13:15 UTC. The bot has run 6660 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-28 13:10 UTC. The bot has run 6659 times so far.
 - Your pretend money is **$253.52**. You started with $1.00, so that is +25251.72%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **34 new coins** and made 13 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); quality score too low (3); money drained out of the pool (liquidity) (1).
+- This run found **31 new coins** and made 13 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 2 on the watch list, 8 said no.
+- The most common reasons for saying no: quality score too low (4); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (1).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-28 13:10 UTC. The bot has run 6659 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0156 (-148.71% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -156.80%
+- Expectancy (average result per trade): -$0.0156 (-148.72% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -156.82%
 - Per-trade Sharpe-like ratio: -3.00
 - Biggest fall in value from finished trades: 225.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-28 13:10 UTC. The bot has run 6659 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3423, win rate 0%
+  - baseline: 22 trades, net -$0.3424, win rate 0%
   - no-chase-v1: 122 trades, net -$1.91, win rate 1%
 
 ## Finished trades (newest first)
@@ -86,31 +86,30 @@ Last run: 2026-12-28 13:10 UTC. The bot has run 6659 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0142, quality score 60.75/100 (selling is being retried) - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
-- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0136, quality score 59.03/100 (selling is being retried) - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0142, quality score 66.68/100 (selling is being retried) - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0136, quality score 59.01/100 (selling is being retried) - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
 - GTFS: price +0.00% since the buy, spent $0.0116, paper profit or loss -$0.0116, quality score 37.6/100 (selling is being retried) - Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
 - OLANO: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - E6Sz1b61GmEPSgsg1jjJNumHzh8HEfo3NP4oHhFaUsYx
-- Pilly: quality score 81.5/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9T2TGTythggzDnMThS4ZU7bTwgeGQCYzxNehHbyPAyzJ
-- 币安生活: quality score 69.23/100. Why not bought yet: quality score 69.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8QQ9awbvcou87N2giDdSDgDSKBtkQ5VpvqREm6D3MHzr
+- Pilly: quality score 82.42/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9T2TGTythggzDnMThS4ZU7bTwgeGQCYzxNehHbyPAyzJ
 
-## What happened this run (run number 6659)
-- New coins found: 34
+## What happened this run (run number 6660)
+- New coins found: 31
 - COULD NOT SELL (practice) DOF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) GTFS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) GTFS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Pilly: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+111.58%), so it is probably too late; price is already 789% above its lowest
+- WATCHING Pilly: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+101.28%), so it is probably too late; price is already 634% above its lowest
 - WATCHING OLANO: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 币安生活: quality score 69.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.33
-- SKIPPED FOR NOW HILL$: too little money in the pool (liquidity): $7,905, the bot needs at least $8,000
-- SKIPPED FOR NOW LANA: quality score 61.05/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 10k: too little money in the pool (liquidity): $3,197, the bot needs at least $8,000
-- SKIPPED FOR NOW QLXGRG: too little money in the pool (liquidity): $3,680, the bot needs at least $8,000
-- SKIPPED FOR NOW NORA: quality score 63.47/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW NORA: quality score 57.78/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Flower: money in the pool (liquidity) is down 47% from its recent high
+- SKIPPED FOR NOW HILL$: too little money in the pool (liquidity): $7,918, the bot needs at least $8,000
+- SKIPPED FOR NOW LANA: quality score 64.37/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 10k: too little money in the pool (liquidity): $3,204, the bot needs at least $8,000
+- SKIPPED FOR NOW 币安生活: quality score 63.37/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW QLXGRG: too little money in the pool (liquidity): $3,686, the bot needs at least $8,000
+- SKIPPED FOR NOW NORA: quality score 64.23/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NORA: quality score 57.54/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD NORA: money in the pool (liquidity) is down 38% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
