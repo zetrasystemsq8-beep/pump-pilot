@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 18:40 UTC. The bot has run 6725 times so far.
+Last run: 2026-12-28 18:45 UTC. The bot has run 6726 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-28 18:40 UTC. The bot has run 6725 times so far.
 - Your pretend money is **$253.52**. You started with $1.00, so that is +25251.72%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 148 trades finished so far: **19 won, 129 lost**. Profit or loss locked in: $252.55.
-- This run found **24 new coins** and made 17 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 5 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (4).
+- This run found **22 new coins** and made 17 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 5 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (5); quality score too low (3); money drained out of the pool (liquidity) (2).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-28 18:40 UTC. The bot has run 6725 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0157 (-148.97% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -157.01%
+- Expectancy (average result per trade): -$0.0157 (-149.10% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -157.14%
 - Per-trade Sharpe-like ratio: -3.02
-- Biggest fall in value from finished trades: 227.3%
+- Biggest fall in value from finished trades: 227.5%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (145 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-28 18:40 UTC. The bot has run 6725 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3431, win rate 0%
+  - baseline: 22 trades, net -$0.3434, win rate 0%
   - no-chase-v1: 123 trades, net -$1.93, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,42 +80,42 @@ Last run: 2026-12-28 18:40 UTC. The bot has run 6725 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.48, leaving $251.06 locked in.
-- Each coin also needs a refundable deposit of about $0.1205 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1207 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0142, quality score 36.83/100 (selling is being retried) - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0142, quality score 36.82/100 (selling is being retried) - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
 - GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0136, quality score 36.98/100 (selling is being retried) - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- SOULJA: quality score 71.88/100. Why not bought yet: quality score 71.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DuY7sT6zPZkG3ZCdwM8bMwcQCLM6cF3G3eH6Xkrxi9mt
-- FOLIO: quality score 70.87/100. Why not bought yet: quality score 70.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DDwZ46rFQghYLPf1X3JXFVqgXQsGoy117jTmnGqwpump
-- FCR: quality score 70.85/100. Why not bought yet: quality score 70.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AhkpGQy6SBVbpVbW2o9U4B6ocvaxXRDrewVjKDgDfS6M
-- swarmd: quality score 67.35/100. Why not bought yet: quality score 67.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8j9HrMLAAEw5NaBaaLxdc3fCVNBbxLkQfMuApcFu5umn
-- Coin: quality score 65.84/100. Why not bought yet: quality score 65.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7XhoRQeKXBqTxph1ThizhtLEqKAHhty6B2kHsuac2vXY
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+- FCR: quality score 72.4/100. Why not bought yet: quality score 72.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AhkpGQy6SBVbpVbW2o9U4B6ocvaxXRDrewVjKDgDfS6M
+- SOULJA: quality score 72.13/100. Why not bought yet: quality score 72.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DuY7sT6zPZkG3ZCdwM8bMwcQCLM6cF3G3eH6Xkrxi9mt
+- FOLIO: quality score 70.11/100. Why not bought yet: quality score 70.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DDwZ46rFQghYLPf1X3JXFVqgXQsGoy117jTmnGqwpump
+- 2099: quality score 67.33/100. Why not bought yet: quality score 67.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6a6P7vwdVNG6hEc1g23UfZrNSgizcyxRxvLqz6bqkTTx
+- Coin: quality score 66.61/100. Why not bought yet: quality score 66.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7XhoRQeKXBqTxph1ThizhtLEqKAHhty6B2kHsuac2vXY
 
-## What happened this run (run number 6725)
-- New coins found: 24
+## What happened this run (run number 6726)
+- New coins found: 22
 - COULD NOT SELL (practice) DOF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) GTFS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WRITTEN OFF GTFS: money in the pool (liquidity) fell 100%, so the bot is getting out. It could not be sold, so it now counts as a total loss
-- WATCHING FCR: quality score 70.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.41
-- WATCHING Coin: quality score 65.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING SOULJA: quality score 71.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING FOLIO: quality score 70.87/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING swarmd: quality score 67.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.17
-- SKIPPED FOR NOW Max: quality score 53.54/100 is below the 65 needed to be watched
+- WATCHING FCR: quality score 72.4/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING Coin: quality score 66.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING SOULJA: quality score 72.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING FOLIO: quality score 70.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 2099: quality score 67.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+30.28
+- SKIPPED FOR NOW Max: quality score 57.42/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW SNOOVATAR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Artevack: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BARKER: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Yayy !: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SOULJA: quality score 57.53/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW HAPPYUNI: too little trading in the last hour (volume): $388.45, the bot needs at least $2,000
-- SKIPPED FOR NOW PQPAY: quality score 61.03/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 2099: quality score 62.66/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PQPAY: quality score 57.06/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LANA: quality score 59.57/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD SOULJA: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD swarmd: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
