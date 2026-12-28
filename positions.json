@@ -1,229 +1,5 @@
 {
- "open": [
-  {
-   "id": "c6589-buy-WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump",
-   "mint": "WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump",
-   "symbol": "GTFS",
-   "name": "Global Trust Fund System",
-   "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-   "dex": "pumpswap",
-   "openedAt": 1798442717988,
-   "entryPriceUsd": 0.13962349024489398,
-   "entryFillPriceUsd": 0.14179290094572336,
-   "entryLiquidityUsd": 122077.7383,
-   "entryScore": 96.22,
-   "initialQuantity": 0.09260689295740124,
-   "quantity": 0.09260689295740124,
-   "initialCostUsd": 0.0135869576,
-   "costBasisUsd": 0.0135869576,
-   "rentUsd": 0,
-   "realisedPnlUsd": 0,
-   "failedFeesUsd": 0,
-   "lastPriceUsd": 0.13925730720373294,
-   "lastLiquidityUsd": 0.001932265569,
-   "peakPriceUsd": 0.13962349024489398,
-   "lastScore": 29.45,
-   "lastSeenAt": 1798484432884,
-   "missedCycles": 0,
-   "lowScoreCycles": 60,
-   "unknownLiquidityCycles": 0,
-   "takeProfitDone": 0,
-   "momentumTrimmed": false,
-   "pendingExit": {
-    "code": "liquidity",
-    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
-   },
-   "strategy": "no-chase-v1",
-   "security": {
-    "source": "goplus",
-    "fetchedAt": 1798484434116,
-    "top10Pct": 0.7238501497140712,
-    "holderGap": null,
-    "largestHolderPct": 0.2753075367878549,
-    "creatorPct": null,
-    "creator": null,
-    "holderCount": 2996,
-    "mintAuthority": false,
-    "freezeAuthority": false,
-    "rugged": null,
-    "insidersDetected": null,
-    "risks": [],
-    "similarHolderCluster": 0
-   },
-   "history": [
-    {
-     "time": 1798477529191,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.16
-    },
-    {
-     "time": 1798477822276,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.15
-    },
-    {
-     "time": 1798478120646,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.14
-    },
-    {
-     "time": 1798478424180,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.13
-    },
-    {
-     "time": 1798478719045,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.12
-    },
-    {
-     "time": 1798479023093,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.11
-    },
-    {
-     "time": 1798479319114,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.1
-    },
-    {
-     "time": 1798479648015,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.09
-    },
-    {
-     "time": 1798479921452,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.09
-    },
-    {
-     "time": 1798480240081,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.08
-    },
-    {
-     "time": 1798480534587,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.07
-    },
-    {
-     "time": 1798480827859,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.06
-    },
-    {
-     "time": 1798481138876,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.05
-    },
-    {
-     "time": 1798481447344,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.04
-    },
-    {
-     "time": 1798481737827,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.03
-    },
-    {
-     "time": 1798482023755,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.02
-    },
-    {
-     "time": 1798482318213,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.01
-    },
-    {
-     "time": 1798482630148,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37
-    },
-    {
-     "time": 1798482919950,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 36.99
-    },
-    {
-     "time": 1798483223407,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 36.98
-    },
-    {
-     "time": 1798483520129,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 36.98
-    },
-    {
-     "time": 1798483821696,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 36.97
-    },
-    {
-     "time": 1798484125447,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 36.96
-    },
-    {
-     "time": 1798484433730,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 29.45
-    }
-   ],
-   "suspectCycles": 134,
-   "unsellableSince": 1798463121341
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": "c51-buy-3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump",
@@ -5391,6 +5167,41 @@
    "strategy": "no-chase-v1",
    "suspectCycles": 154,
    "closedAt": 1798483820811,
+   "closeReason": "unable to sell for too long: insufficient liquidity to sell",
+   "returnPct": -100
+  },
+  {
+   "id": "c6589-buy-WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump",
+   "mint": "WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump",
+   "symbol": "GTFS",
+   "name": "Global Trust Fund System",
+   "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
+   "dex": "pumpswap",
+   "openedAt": 1798442717988,
+   "entryPriceUsd": 0.13962349024489398,
+   "entryFillPriceUsd": 0.14179290094572336,
+   "entryLiquidityUsd": 122077.7383,
+   "entryScore": 96.22,
+   "initialQuantity": 0.09260689295740124,
+   "quantity": 0,
+   "initialCostUsd": 0.0135869576,
+   "costBasisUsd": 0,
+   "rentUsd": 0,
+   "realisedPnlUsd": -0.0135869576,
+   "failedFeesUsd": 0,
+   "lastPriceUsd": 0.13925730720373294,
+   "lastLiquidityUsd": 0.001932265569,
+   "peakPriceUsd": 0.13962349024489398,
+   "lastScore": 36.94,
+   "lastSeenAt": 1798484725185,
+   "missedCycles": 0,
+   "lowScoreCycles": 61,
+   "unknownLiquidityCycles": 0,
+   "takeProfitDone": 0,
+   "momentumTrimmed": false,
+   "strategy": "no-chase-v1",
+   "suspectCycles": 135,
+   "closedAt": 1798484725185,
    "closeReason": "unable to sell for too long: insufficient liquidity to sell",
    "returnPct": -100
   }
