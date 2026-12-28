@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 06:05 UTC. The bot has run 6573 times so far.
+Last run: 2026-12-28 06:10 UTC. The bot has run 6574 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-28 06:05 UTC. The bot has run 6573 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.52%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **19 new coins** and made 11 decisions: 0 bought, 0 sold, 7 on the watch list, 3 said no.
-- The most common reasons for saying no: too little trading (volume) (1); quality score too low (1); money drained out of the pool (liquidity) (1).
+- This run found **28 new coins** and made 11 decisions: 0 bought, 0 sold, 6 on the watch list, 4 said no.
+- The most common reasons for saying no: quality score too low (2); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -57,7 +57,7 @@ Last run: 2026-12-28 06:05 UTC. The bot has run 6573 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3436, win rate 0%
+  - baseline: 22 trades, net -$0.3437, win rate 0%
   - no-chase-v1: 122 trades, net -$1.91, win rate 1%
 
 ## Finished trades (newest first)
@@ -86,31 +86,30 @@ Last run: 2026-12-28 06:05 UTC. The bot has run 6573 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 97.79/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 97.78/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
 - 2027: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 48NRXGPUz8oVsqiNcN4whBzEMqDcj7Xj3ZhxiDm8vVtp
-- Bert: quality score 76.44/100. Why not bought yet: quality score 76.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GSmwszGQLq65AuRQfn7ngKyCoXz69dg5StbzWVez6pJ7
-- 2099: quality score 73.99/100. Why not bought yet: quality score 73.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AppV8s3ftX7JqqeJd3jUzQmiubkG2FuJ9XozU4o1fadX
+- Bert: quality score 77.16/100. Why not bought yet: quality score 77.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GSmwszGQLq65AuRQfn7ngKyCoXz69dg5StbzWVez6pJ7
+- NORA: quality score 74.77/100. Why not bought yet: quality score 74.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8kenhWSR6Xp2KDm6B8tHjeybgaHZRoC4wNovTWVrLuPg
+- 2099: quality score 74.64/100. Why not bought yet: quality score 74.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AppV8s3ftX7JqqeJd3jUzQmiubkG2FuJ9XozU4o1fadX
 - US.CUBA: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CYt93QQDfCyQeDn9ivRw3C2XJtcYL3vM14P3HH5YBFTj
-- 2027: quality score 72.57/100. Why not bought yet: quality score 72.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump
-- NORA: quality score 71.79/100. Why not bought yet: quality score 71.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8kenhWSR6Xp2KDm6B8tHjeybgaHZRoC4wNovTWVrLuPg
-- 이정현: quality score 69.71/100. Why not bought yet: quality score 69.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 256UYAp39K38gjoaJbqitanuBZ3m21ufKD41FmP9osup
+- 2027: quality score 72.07/100. Why not bought yet: quality score 72.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump
 
-## What happened this run (run number 6573)
-- New coins found: 19
-- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.79/100
-- WATCHING 2027: quality score 72.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.19
+## What happened this run (run number 6574)
+- New coins found: 28
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.78/100
+- WATCHING 2027: quality score 72.07/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING US.CUBA: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 53% above 
-- WATCHING 이정현: quality score 69.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.69
-- WATCHING 2099: quality score 73.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING NORA: quality score 71.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING 2027: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Bert: quality score 76.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.19
+- WATCHING 2099: quality score 74.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING NORA: quality score 74.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.33
+- WATCHING 2027: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 41% above its lowest recent level, so the bot does not chase it
+- WATCHING Bert: quality score 77.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.52
 - SKIPPED FOR NOW eCash 2.0: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW NYNM: quality score 51.96/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD SI: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW NYNM: quality score 52.98/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SOUP: quality score 53.29/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD 이정현: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
