@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 10:40 UTC. The bot has run 6629 times so far.
+Last run: 2026-12-28 10:45 UTC. The bot has run 6630 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-28 10:40 UTC. The bot has run 6629 times so far.
 - Your pretend money is **$253.55**. You started with $1.00, so that is +25255.38%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **29 new coins** and made 11 decisions: 0 bought, 0 sold, 1 on the watch list, 8 said no.
-- The most common reasons for saying no: quality score too low (4); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (2).
+- This run found **36 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
+- The most common reasons for saying no: quality score too low (2); money drained out of the pool (liquidity) (2); too little money in the pool (liquidity) (1).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-28 10:40 UTC. The bot has run 6629 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0325. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0156 (-148.18% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -156.27%
+- Expectancy (average result per trade): -$0.0156 (-148.14% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -156.23%
 - Per-trade Sharpe-like ratio: -2.99
 - Biggest fall in value from finished trades: 224.4%
 - Checks that must all pass before the strategy counts as proven:
@@ -86,26 +86,26 @@ Last run: 2026-12-28 10:40 UTC. The bot has run 6629 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 97.86/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
-- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0014, quality score 84.04/100 - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 97.82/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0014, quality score 84.01/100 - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- Q1: quality score 72.67/100. Why not bought yet: quality score 72.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GKg2aojRd1qudmjBWg7WepG97scCuY74io7dk8Hbu3Dy
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- CATCASH: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Fp3JfVrHmoAkGdT84WBFAdwnqCbvHuGPfEc48zujtxZS
+- Q1: quality score 72.7/100. Why not bought yet: quality score 72.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GKg2aojRd1qudmjBWg7WepG97scCuY74io7dk8Hbu3Dy
 
-## What happened this run (run number 6629)
-- New coins found: 29
-- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.86/100
-- HOLDING GTFS: keeping it: -0.26% since the buy, quality score 84.04/100
-- WATCHING Q1: quality score 72.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
-- SKIPPED FOR NOW GROK: quality score 55.05/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Fronke: quality score 58.57/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW DOGV: too little money in the pool (liquidity): $3,298, the bot needs at least $8,000
-- SKIPPED FOR NOW VTEST2: quality score 54.99/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SINGAPORE: quality score 64.48/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW GRIMREAPER: too little money in the pool (liquidity): $5,197, the bot needs at least $8,000
-- REJECTED FOR GOOD 阳年: money in the pool (liquidity) is down 95% from its recent high
-- REJECTED FOR GOOD 阳年: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 6630)
+- New coins found: 36
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.82/100
+- HOLDING GTFS: keeping it: -0.26% since the buy, quality score 84.01/100
+- WATCHING Q1: quality score 72.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over 
+- WATCHING CATCASH: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW GROK: quality score 55.06/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SINGAPORE: quality score 59.21/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW GRIMREAPER: too little money in the pool (liquidity): $5,196, the bot needs at least $8,000
+- SKIPPED FOR NOW IMY: too little trading in the last hour (volume): $602.23, the bot needs at least $2,000
+- REJECTED FOR GOOD Fronke: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD VTEST2: money in the pool (liquidity) is down 46% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
