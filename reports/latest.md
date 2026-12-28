@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 04:35 UTC. The bot has run 6555 times so far.
+Last run: 2026-12-28 04:40 UTC. The bot has run 6556 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-28 04:35 UTC. The bot has run 6555 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.66%.
 - The bot is **not holding any coins** right now.
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **35 new coins** and made 11 decisions: 0 bought, 0 sold, 5 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); quality score too low (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **18 new coins** and made 12 decisions: 0 bought, 0 sold, 5 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (6); quality score too low (1).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,8 +44,8 @@ Last run: 2026-12-28 04:35 UTC. The bot has run 6555 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0157 (-149.00% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -157.10%
+- Expectancy (average result per trade): -$0.0157 (-148.97% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -157.06%
 - Per-trade Sharpe-like ratio: -3.01
 - Biggest fall in value from finished trades: 225.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-28 04:35 UTC. The bot has run 6555 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3432, win rate 0%
+  - baseline: 22 trades, net -$0.3431, win rate 0%
   - no-chase-v1: 122 trades, net -$1.91, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-28 04:35 UTC. The bot has run 6555 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.47, leaving $251.09 locked in.
-- Each coin also needs a refundable deposit of about $0.1206 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1205 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -90,28 +90,26 @@ Last run: 2026-12-28 04:35 UTC. The bot has run 6555 times so far.
 
 ## Watch list
 5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- eCash2.0: quality score 83.79/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Ge9LLURmp33HG82ktny3baWxbJaxZNQn4Jn7LHnSNAn8
-- TRADE WAR: quality score 79.53/100. Why not bought yet: quality score 79.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 44mxYXQAgDPYPKFEVz9P9Kc8snj7Em1BXw89rxDGp2oF
-- US.CUBA: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CYt93QQDfCyQeDn9ivRw3C2XJtcYL3vM14P3HH5YBFTj
-- 이정현: quality score 76.03/100. Why not bought yet: quality score 76.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 256UYAp39K38gjoaJbqitanuBZ3m21ufKD41FmP9osup
-- eCash 2.0: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6WgUF1SyTwVvjanqFT3i2sYyBFhhkoT9pFFCZATpXQEG
+- TRADE WAR: quality score 81.56/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 44mxYXQAgDPYPKFEVz9P9Kc8snj7Em1BXw89rxDGp2oF
+- eCash 2.0: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6WgUF1SyTwVvjanqFT3i2sYyBFhhkoT9pFFCZATpXQEG
+- eCash2.0: quality score 77.82/100. Why not bought yet: quality score 77.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Ge9LLURmp33HG82ktny3baWxbJaxZNQn4Jn7LHnSNAn8
+- 이정현: quality score 77.74/100. Why not bought yet: quality score 77.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 256UYAp39K38gjoaJbqitanuBZ3m21ufKD41FmP9osup
+- US.CUBA: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CYt93QQDfCyQeDn9ivRw3C2XJtcYL3vM14P3HH5YBFTj
 
-## What happened this run (run number 6555)
-- New coins found: 35
-- WATCHING eCash 2.0: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING eCash2.0: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+108.36%), so it is probably too late; price is already 231% above its lowest
-- WATCHING US.CUBA: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 이정현: quality score 76.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING TRADE WAR: quality score 79.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.58
-- SKIPPED FOR NOW 2027: quality score 59.24/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW WIZARD: too little money in the pool (liquidity): $2,843, the bot needs at least $8,000
-- SKIPPED FOR NOW DOG: too little money in the pool (liquidity): $2,940, the bot needs at least $8,000
-- SKIPPED FOR NOW PORSCHE: too little money in the pool (liquidity): $3,194, the bot needs at least $8,000
-- SKIPPED FOR NOW pi60: too little money in the pool (liquidity): $4,956, the bot needs at least $8,000
-- SKIPPED FOR NOW $CAT: too little money in the pool (liquidity): $5,487, the bot needs at least $8,000
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+## What happened this run (run number 6556)
+- New coins found: 18
+- WATCHING eCash 2.0: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+- WATCHING eCash2.0: quality score 77.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING US.CUBA: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 이정현: quality score 77.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.58
+- WATCHING TRADE WAR: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.71% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- SKIPPED FOR NOW 2027: quality score 58.94/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW WIZARD: too little money in the pool (liquidity): $2,841, the bot needs at least $8,000
+- SKIPPED FOR NOW DOG: too little money in the pool (liquidity): $2,938, the bot needs at least $8,000
+- SKIPPED FOR NOW PORSCHE: too little money in the pool (liquidity): $3,192, the bot needs at least $8,000
+- SKIPPED FOR NOW pi60: too little money in the pool (liquidity): $4,953, the bot needs at least $8,000
+- SKIPPED FOR NOW $CAT: too little money in the pool (liquidity): $5,480, the bot needs at least $8,000
+- SKIPPED FOR NOW BMW: too little money in the pool (liquidity): $3,187, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
