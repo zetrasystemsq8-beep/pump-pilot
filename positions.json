@@ -22,10 +22,10 @@
    "lastPriceUsd": 0.21459403749334865,
    "lastLiquidityUsd": 0.0237,
    "peakPriceUsd": 0.21459403749334865,
-   "lastScore": 36.84,
-   "lastSeenAt": 1798482919194,
+   "lastScore": 36.83,
+   "lastSeenAt": 1798483222652,
    "missedCycles": 0,
-   "lowScoreCycles": 58,
+   "lowScoreCycles": 59,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
@@ -51,13 +51,6 @@
     "similarHolderCluster": 0
    },
    "history": [
-    {
-     "time": 1798476035350,
-     "poolAddress": "FYj2WorD5XM6obMhXTA468xFXYUwj6B81tGm9gPwPBB8",
-     "priceUsd": 0.21459403749334865,
-     "liquidityUsd": 0.0235,
-     "score": 37.05
-    },
     {
      "time": 1798476319897,
      "poolAddress": "FYj2WorD5XM6obMhXTA468xFXYUwj6B81tGm9gPwPBB8",
@@ -218,9 +211,16 @@
      "priceUsd": 0.21459403749334865,
      "liquidityUsd": 0.0237,
      "score": 36.84
+    },
+    {
+     "time": 1798483223407,
+     "poolAddress": "FYj2WorD5XM6obMhXTA468xFXYUwj6B81tGm9gPwPBB8",
+     "priceUsd": 0.21459403749334865,
+     "liquidityUsd": 0.0237,
+     "score": 36.83
     }
    ],
-   "suspectCycles": 151,
+   "suspectCycles": 152,
    "unsellableSince": 1798462218600
   },
   {
@@ -245,10 +245,10 @@
    "lastPriceUsd": 0.13925730720373294,
    "lastLiquidityUsd": 0.001932265569,
    "peakPriceUsd": 0.13962349024489398,
-   "lastScore": 36.99,
-   "lastSeenAt": 1798482919194,
+   "lastScore": 36.98,
+   "lastSeenAt": 1798483222652,
    "missedCycles": 0,
-   "lowScoreCycles": 55,
+   "lowScoreCycles": 56,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
@@ -274,13 +274,6 @@
     "similarHolderCluster": 0
    },
    "history": [
-    {
-     "time": 1798476035350,
-     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
-     "priceUsd": 0.13925730720373294,
-     "liquidityUsd": 0.001932265569,
-     "score": 37.21
-    },
     {
      "time": 1798476319897,
      "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
@@ -441,233 +434,17 @@
      "priceUsd": 0.13925730720373294,
      "liquidityUsd": 0.001932265569,
      "score": 36.99
+    },
+    {
+     "time": 1798483223407,
+     "poolAddress": "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3",
+     "priceUsd": 0.13925730720373294,
+     "liquidityUsd": 0.001932265569,
+     "score": 36.98
     }
    ],
-   "suspectCycles": 129,
+   "suspectCycles": 130,
    "unsellableSince": 1798463121341
-  },
-  {
-   "id": "c6650-buy-Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump",
-   "mint": "Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump",
-   "symbol": "GTFS",
-   "name": "Global Trust Fund System",
-   "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-   "dex": "pumpswap",
-   "openedAt": 1798460737026,
-   "entryPriceUsd": 0.0878853502383323,
-   "entryFillPriceUsd": 0.09047318983578004,
-   "entryLiquidityUsd": 6384041.5976,
-   "entryScore": 88.24,
-   "initialQuantity": 0.1229867104298729,
-   "quantity": 0.1229867104298729,
-   "initialCostUsd": 0.0115593462,
-   "costBasisUsd": 0.0115593462,
-   "rentUsd": 0,
-   "realisedPnlUsd": 0,
-   "failedFeesUsd": 0,
-   "lastPriceUsd": 0.0878853502383323,
-   "lastLiquidityUsd": 0.00001448601738,
-   "peakPriceUsd": 0.0878853502383323,
-   "lastScore": 37.55,
-   "lastSeenAt": 1798482919194,
-   "missedCycles": 0,
-   "lowScoreCycles": 66,
-   "unknownLiquidityCycles": 0,
-   "takeProfitDone": 0,
-   "momentumTrimmed": false,
-   "pendingExit": {
-    "code": "liquidity",
-    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
-   },
-   "strategy": "no-chase-v1",
-   "security": {
-    "source": "goplus+geckoterminal-info",
-    "fetchedAt": 1798481738475,
-    "top10Pct": 0.5527208328444868,
-    "holderGap": null,
-    "largestHolderPct": 0.17688380754779437,
-    "creatorPct": 0.87,
-    "creator": "3e58ifUxqQZBtnezJsAg8ohZG3rawjVSNS3rhXrtjbXm",
-    "holderCount": 3161,
-    "mintAuthority": false,
-    "freezeAuthority": false,
-    "rugged": null,
-    "insidersDetected": null,
-    "risks": [],
-    "similarHolderCluster": 0
-   },
-   "history": [
-    {
-     "time": 1798476035350,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798476319897,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798476621322,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798476918943,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798477229601,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798477529191,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798477822276,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798478120646,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798478424180,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798478719045,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798479023093,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798479319114,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798479648015,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798479921452,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798480240081,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798480534587,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798480827859,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798481138876,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798481447344,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.6
-    },
-    {
-     "time": 1798481737827,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.59
-    },
-    {
-     "time": 1798482023755,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.58
-    },
-    {
-     "time": 1798482318213,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.57
-    },
-    {
-     "time": 1798482630148,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.56
-    },
-    {
-     "time": 1798482919950,
-     "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
-     "priceUsd": 0.0878853502383323,
-     "liquidityUsd": 0.00001448601738,
-     "score": 37.55
-    }
-   ],
-   "suspectCycles": 73,
-   "unsellableSince": 1798461323207
   }
  ],
  "closed": [
@@ -5767,6 +5544,41 @@
    "strategy": "no-chase-v1",
    "suspectCycles": 132,
    "closedAt": 1798397726125,
+   "closeReason": "unable to sell for too long: insufficient liquidity to sell",
+   "returnPct": -100
+  },
+  {
+   "id": "c6650-buy-Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump",
+   "mint": "Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump",
+   "symbol": "GTFS",
+   "name": "Global Trust Fund System",
+   "poolAddress": "2J94AC63yTXfHX36ugXd4EzeLH4FaxGk56YHPwinbMea",
+   "dex": "pumpswap",
+   "openedAt": 1798460737026,
+   "entryPriceUsd": 0.0878853502383323,
+   "entryFillPriceUsd": 0.09047318983578004,
+   "entryLiquidityUsd": 6384041.5976,
+   "entryScore": 88.24,
+   "initialQuantity": 0.1229867104298729,
+   "quantity": 0,
+   "initialCostUsd": 0.0115593462,
+   "costBasisUsd": 0,
+   "rentUsd": 0,
+   "realisedPnlUsd": -0.0115593462,
+   "failedFeesUsd": 0,
+   "lastPriceUsd": 0.0878853502383323,
+   "lastLiquidityUsd": 0.00001448601738,
+   "peakPriceUsd": 0.0878853502383323,
+   "lastScore": 37.54,
+   "lastSeenAt": 1798483222652,
+   "missedCycles": 0,
+   "lowScoreCycles": 67,
+   "unknownLiquidityCycles": 0,
+   "takeProfitDone": 0,
+   "momentumTrimmed": false,
+   "strategy": "no-chase-v1",
+   "suspectCycles": 74,
+   "closedAt": 1798483222652,
    "closeReason": "unable to sell for too long: insufficient liquidity to sell",
    "returnPct": -100
   }
