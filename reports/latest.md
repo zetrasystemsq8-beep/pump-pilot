@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 15:20 UTC. The bot has run 6685 times so far.
+Last run: 2026-12-28 15:25 UTC. The bot has run 6686 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-28 15:20 UTC. The bot has run 6685 times so far.
 - Your pretend money is **$253.52**. You started with $1.00, so that is +25251.72%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **34 new coins** and made 14 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 1 on the watch list, 10 said no.
-- The most common reasons for saying no: quality score too low (3); too little trading (volume) (3); too little money in the pool (liquidity) (3).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **25 new coins** and made 15 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (3); quality score too low (3).
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,10 +44,10 @@ Last run: 2026-12-28 15:20 UTC. The bot has run 6685 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0156 (-148.77% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -156.87%
+- Expectancy (average result per trade): -$0.0157 (-148.83% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -156.93%
 - Per-trade Sharpe-like ratio: -3.00
-- Biggest fall in value from finished trades: 225.3%
+- Biggest fall in value from finished trades: 225.4%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (144 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-28 15:20 UTC. The bot has run 6685 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3425, win rate 0%
+  - baseline: 22 trades, net -$0.3427, win rate 0%
   - no-chase-v1: 122 trades, net -$1.91, win rate 1%
 
 ## Finished trades (newest first)
@@ -86,32 +86,36 @@ Last run: 2026-12-28 15:20 UTC. The bot has run 6685 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0142, quality score 37.2/100 (selling is being retried) - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0142, quality score 37.19/100 (selling is being retried) - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
 - GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0136, quality score 37.35/100 (selling is being retried) - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
 - GTFS: price +0.00% since the buy, spent $0.0116, paper profit or loss -$0.0116, quality score 37.6/100 (selling is being retried) - Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- TRUMPO: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2cXG8oHMBLvsHSDXrDdj1Dr1HRsy5g1TqgYcm7iCWVC5
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- TRUMPO: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2cXG8oHMBLvsHSDXrDdj1Dr1HRsy5g1TqgYcm7iCWVC5
+- OLANO: quality score 69.44/100. Why not bought yet: quality score 69.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E6Sz1b61GmEPSgsg1jjJNumHzh8HEfo3NP4oHhFaUsYx
+- GPRO: quality score 65.36/100. Why not bought yet: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - H4MvGx3ae1NZhX7YvskSLgGLaY3P6ixd6j8z8rwpkYj4
 
-## What happened this run (run number 6685)
-- New coins found: 34
+## What happened this run (run number 6686)
+- New coins found: 25
 - COULD NOT SELL (practice) DOF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) GTFS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) GTFS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING TRUMPO: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- SKIPPED FOR NOW OLANO: quality score 63.37/100 is below the 65 needed to be watched
+- WATCHING OLANO: quality score 69.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING TRUMPO: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+- WATCHING GPRO: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.78
 - SKIPPED FOR NOW WEIRDCAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FLOATY: too little money in the pool (liquidity): $4,742, the bot needs at least $8,000
 - SKIPPED FOR NOW BUSTED: too little trading in the last hour (volume): $0.0276, the bot needs at least $2,000
 - SKIPPED FOR NOW DUCK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BLAST: too little money in the pool (liquidity): $6,760, the bot needs at least $8,000
-- SKIPPED FOR NOW GPRO: quality score 63.68/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW SNOOZER: too little money in the pool (liquidity): $5,229, the bot needs at least $8,000
-- SKIPPED FOR NOW PACKS: quality score 61.66/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD Starknet: money in the pool (liquidity) is down 90% from its recent high
+- SKIPPED FOR NOW PACKS: quality score 61.99/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW TENEO: quality score 59.06/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PCT: quality score 55.09/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 - ignored an impossible-looking price for DOF: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for GTFS: a price far bigger than the money in the pool could support
 
