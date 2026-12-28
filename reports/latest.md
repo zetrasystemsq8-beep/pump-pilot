@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 12:10 UTC. The bot has run 6647 times so far.
+Last run: 2026-12-28 12:15 UTC. The bot has run 6648 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-28 12:10 UTC. The bot has run 6647 times so far.
 - Your pretend money is **$253.55**. You started with $1.00, so that is +25255.38%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **34 new coins** and made 8 decisions: 0 bought, 0 sold, 2 on the watch list, 4 said no.
+- This run found **34 new coins** and made 10 decisions: 0 bought, 0 sold, 4 on the watch list, 4 said no.
 - The most common reasons for saying no: too little trading (volume) (4).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,10 +44,10 @@ Last run: 2026-12-28 12:10 UTC. The bot has run 6647 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0325. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0156 (-148.25% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -156.34%
+- Expectancy (average result per trade): -$0.0156 (-148.28% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -156.37%
 - Per-trade Sharpe-like ratio: -2.99
-- Biggest fall in value from finished trades: 224.5%
+- Biggest fall in value from finished trades: 224.6%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (144 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -86,26 +86,31 @@ Last run: 2026-12-28 12:10 UTC. The bot has run 6647 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 97.86/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
-- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0014, quality score 84.01/100 - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 97.61/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0014, quality score 83.81/100 - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Peace: quality score 75.77/100. Why not bought yet: quality score 75.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DdXDRkxVZNq8s8vocLTastvPkPnp8KFGRfd6Y1d7tdub
+- Q1: quality score 74.05/100. Why not bought yet: quality score 74.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ETFHffeTank3unvUAoBs9TzwVWxXcvwNitDURGavF7Nv
 - CATCASH: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fp3JfVrHmoAkGdT84WBFAdwnqCbvHuGPfEc48zujtxZS
-- Pilly: quality score 68.95/100. Why not bought yet: quality score 68.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9T2TGTythggzDnMThS4ZU7bTwgeGQCYzxNehHbyPAyzJ
+- Pilly: quality score 70.43/100. Why not bought yet: quality score 70.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9T2TGTythggzDnMThS4ZU7bTwgeGQCYzxNehHbyPAyzJ
 
-## What happened this run (run number 6647)
+## What happened this run (run number 6648)
 - New coins found: 34
-- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.86/100
-- HOLDING GTFS: keeping it: -0.26% since the buy, quality score 84.01/100
-- WATCHING CATCASH: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 49% above 
-- WATCHING Pilly: quality score 68.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.61/100
+- HOLDING GTFS: keeping it: -0.26% since the buy, quality score 83.81/100
+- WATCHING CATCASH: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 50% above 
+- WATCHING Pilly: quality score 70.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.94
+- WATCHING Q1: quality score 74.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.42
+- WATCHING Peace: quality score 75.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW SINGAPORE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HYPERCOF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW CLAVICULAR: too little trading in the last hour (volume): $330.34, the bot needs at least $2,000
+- SKIPPED FOR NOW CLAVICULAR: too little trading in the last hour (volume): $258.37, the bot needs at least $2,000
 
 ## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 - ignored an impossible-looking price for DOF: a price far bigger than the money in the pool could support
 - ignored an impossible-looking price for GTFS: a price far bigger than the money in the pool could support
 
