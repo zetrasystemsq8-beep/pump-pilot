@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 07:00 UTC. The bot has run 6584 times so far.
+Last run: 2026-12-28 07:05 UTC. The bot has run 6585 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-28 07:00 UTC. The bot has run 6584 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.52%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 7 on the watch list, 2 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (1); quality score too low (1).
+- This run found **35 new coins** and made 9 decisions: 0 bought, 0 sold, 6 on the watch list, 2 said no.
+- The most common reasons for saying no: quality score too low (1); money drained out of the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -86,30 +86,28 @@ Last run: 2026-12-28 07:00 UTC. The bot has run 6584 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 97.97/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 98.05/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- 2027: quality score 94.22/100. Why not bought yet: price is spiking (+18.85% in 5 minutes), and the bot does not chase sudden jumps - 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump
-- 2027: quality score 84.4/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Hi88YnnpbJywQGhZ7YYS1U18VEJRTyS27PutMhV79sLn
-- SI: quality score 79.71/100. Why not bought yet: quality score 79.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8kteNLQqzZNonVjVTquoXaxXWdg1wiGuDH4fG1nSxXaE
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- 2027: quality score 94.04/100. Why not bought yet: price is spiking (+19.74% in 5 minutes), and the bot does not chase sudden jumps - 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump
+- 2027: quality score 84.2/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Hi88YnnpbJywQGhZ7YYS1U18VEJRTyS27PutMhV79sLn
+- SI: quality score 80.94/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8kteNLQqzZNonVjVTquoXaxXWdg1wiGuDH4fG1nSxXaE
 - GIGA: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BZyfPZ1C2VAzTW8BfxMCuiCAakBM7xdX6omZAL6VEkMz
-- 2099: quality score 78.24/100. Why not bought yet: quality score 78.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AppV8s3ftX7JqqeJd3jUzQmiubkG2FuJ9XozU4o1fadX
+- 2099: quality score 78.57/100. Why not bought yet: quality score 78.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AppV8s3ftX7JqqeJd3jUzQmiubkG2FuJ9XozU4o1fadX
 - 2027: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 48NRXGPUz8oVsqiNcN4whBzEMqDcj7Xj3ZhxiDm8vVtp
-- Snape: quality score 68.16/100. Why not bought yet: quality score 68.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Bi7TisKk7Yep6K31RxFGeSQaMuKTcK5utf6bFJ7Kwcdi
 
-## What happened this run (run number 6584)
+## What happened this run (run number 6585)
 - New coins found: 35
-- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.97/100
-- WATCHING 2027: price is spiking (+18.85% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+131.83%), so it is probably too late; price is already 298% above its lowest recent level, so the bot does not chase it
-- WATCHING 2099: quality score 78.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING 2027: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 70% above 
-- WATCHING GIGA: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.56% i
-- WATCHING SI: quality score 79.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.76
-- WATCHING 2027: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+83.84%), so it is probably too late; price is already 52% above its lowest r
-- WATCHING Snape: quality score 68.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- SKIPPED FOR NOW Tesla: quality score 58.72/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD clark: money in the pool (liquidity) is down 100% from its recent high
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 98.05/100
+- WATCHING 2027: price is spiking (+19.74% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+139.16%), so it is probably too late; price is already 348% above its lowest recent level, so the bot does not chase it
+- WATCHING 2099: quality score 78.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING 2027: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 80% above 
+- WATCHING GIGA: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.63% i
+- WATCHING SI: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+85.93%), so it is probably too late; price is already 86% above its lowest r
+- WATCHING 2027: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+92.03%), so it is probably too late; price is already 58% above its lowest r
+- SKIPPED FOR NOW Tesla: quality score 58.9/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Snape: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
