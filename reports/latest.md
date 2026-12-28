@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 15:55 UTC. The bot has run 6692 times so far.
+Last run: 2026-12-28 16:00 UTC. The bot has run 6693 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-28 15:55 UTC. The bot has run 6692 times so far.
 - Your pretend money is **$253.52**. You started with $1.00, so that is +25251.72%.
 - The bot is holding **3 coins** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **35 new coins** and made 15 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 6 on the watch list, 6 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (3); too little trading (volume) (2); quality score too low (1).
+- This run found **24 new coins** and made 14 decisions: 0 bought, 0 sold, 3 could not be sold (nobody will buy them), 3 on the watch list, 8 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (4); too little trading (volume) (2); quality score too low (1).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-28 15:55 UTC. The bot has run 6692 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0156 (-148.70% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -156.79%
+- Expectancy (average result per trade): -$0.0156 (-148.71% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -156.80%
 - Per-trade Sharpe-like ratio: -3.00
 - Biggest fall in value from finished trades: 225.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -86,36 +86,32 @@ Last run: 2026-12-28 15:55 UTC. The bot has run 6692 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0142, quality score 37.13/100 (selling is being retried) - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
-- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0136, quality score 37.29/100 (selling is being retried) - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0142, quality score 37.12/100 (selling is being retried) - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0136, quality score 37.28/100 (selling is being retried) - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
 - GTFS: price +0.00% since the buy, spent $0.0116, paper profit or loss -$0.0116, quality score 37.6/100 (selling is being retried) - Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
-- BNB Sheep: quality score 79.27/100. Why not bought yet: quality score 79.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FouryPaJSkTYQnmaxKqjThojLDLdJg5wMwHBFQcHcNeD
-- UMBERFINCH: quality score 76.58/100. Why not bought yet: quality score 76.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8HrzP4NvrPkvaBfC6RYKCdgD9hN1eTuiNESn95UgqUQz
-- MOMENTS: quality score 76.15/100. Why not bought yet: quality score 76.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9v2XuyTJpwusFKNH4TLd9F1ABqNstUV48ruLninn2ANg
-- Max: quality score 73.66/100. Why not bought yet: quality score 73.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2AMm1Egez9zCZ6rXpjttzCMeu6cLBHWCJCiJ1s128GAi
-- TRUMPO: quality score 69.11/100. Why not bought yet: quality score 69.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2cXG8oHMBLvsHSDXrDdj1Dr1HRsy5g1TqgYcm7iCWVC5
-- PCT: quality score 66.16/100. Why not bought yet: quality score 66.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4HqcDHfCxT8eQ8UT2feFTcSX5kvb1xdNtMe7FCkh7Nir
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- BNB Sheep: quality score 80.45/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FouryPaJSkTYQnmaxKqjThojLDLdJg5wMwHBFQcHcNeD
+- MOMENTS: quality score 76.56/100. Why not bought yet: quality score 76.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9v2XuyTJpwusFKNH4TLd9F1ABqNstUV48ruLninn2ANg
+- Max: quality score 74.05/100. Why not bought yet: quality score 74.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2AMm1Egez9zCZ6rXpjttzCMeu6cLBHWCJCiJ1s128GAi
 
-## What happened this run (run number 6692)
-- New coins found: 35
+## What happened this run (run number 6693)
+- New coins found: 24
 - COULD NOT SELL (practice) DOF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) GTFS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) GTFS: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING TRUMPO: quality score 69.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING PCT: quality score 66.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.55
-- WATCHING UMBERFINCH: quality score 76.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.42
-- WATCHING MOMENTS: quality score 76.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.13
-- WATCHING BNB Sheep: quality score 79.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 48% abo
-- WATCHING Max: quality score 73.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING MOMENTS: quality score 76.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING BNB Sheep: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 57% above its lowest recent level, so the bot does not chase it
+- WATCHING Max: quality score 74.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
 - SKIPPED FOR NOW BUSTED: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DUCK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW TRUMPCUBA: quality score 59.46/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD OLANO: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD PACKS: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD Q1: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW TRUMPCUBA: quality score 59.52/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW INUX: too little money in the pool (liquidity): $2,837, the bot needs at least $8,000
+- REJECTED FOR GOOD TRUMPO: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD PCT: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD UMBERFINCH: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD NORA: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
