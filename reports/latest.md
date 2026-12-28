@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 05:10 UTC. The bot has run 6562 times so far.
+Last run: 2026-12-28 05:15 UTC. The bot has run 6563 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-28 05:10 UTC. The bot has run 6562 times so far.
 - Your pretend money is **$253.56**. You started with $1.00, so that is +25255.66%.
 - The bot is **not holding any coins** right now.
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **38 new coins** and made 10 decisions: 0 bought, 0 sold, 5 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (1); too little money in the pool (liquidity) (1).
-- **No problems** were reported this run.
+- This run found **37 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); quality score too low (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,10 +44,10 @@ Last run: 2026-12-28 05:10 UTC. The bot has run 6562 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0157 (-149.35% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -157.44%
+- Expectancy (average result per trade): -$0.0157 (-149.21% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -157.31%
 - Per-trade Sharpe-like ratio: -3.01
-- Biggest fall in value from finished trades: 226.1%
+- Biggest fall in value from finished trades: 225.9%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (144 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-28 05:10 UTC. The bot has run 6562 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3442, win rate 0%
+  - baseline: 22 trades, net -$0.3438, win rate 0%
   - no-chase-v1: 122 trades, net -$1.92, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-28 05:10 UTC. The bot has run 6562 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.47, leaving $251.09 locked in.
-- Each coin also needs a refundable deposit of about $0.1210 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1208 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,25 +89,31 @@ Last run: 2026-12-28 05:10 UTC. The bot has run 6562 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- 이정현: quality score 82.32/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 256UYAp39K38gjoaJbqitanuBZ3m21ufKD41FmP9osup
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
 - TRADE WAR: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 44mxYXQAgDPYPKFEVz9P9Kc8snj7Em1BXw89rxDGp2oF
-- HOUDINI: quality score 77.43/100. Why not bought yet: quality score 77.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FKnxRt7bveFfJa1WhCrYeVDTLqZSe3qtTuKJnAQaT4ub
+- HOUDINI: quality score 77.8/100. Why not bought yet: quality score 77.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FKnxRt7bveFfJa1WhCrYeVDTLqZSe3qtTuKJnAQaT4ub
+- Bert: quality score 74.78/100. Why not bought yet: quality score 74.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 52NznSampvJydQhZHpfdsemYfNjZmGuC7EgV1HaCnkAr
 - US.CUBA: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CYt93QQDfCyQeDn9ivRw3C2XJtcYL3vM14P3HH5YBFTj
-- 2027: quality score 65.1/100. Why not bought yet: quality score 65.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump
+- 이정현: quality score 69.22/100. Why not bought yet: quality score 69.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 256UYAp39K38gjoaJbqitanuBZ3m21ufKD41FmP9osup
+- 2027: quality score 66.13/100. Why not bought yet: quality score 66.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump
 
-## What happened this run (run number 6562)
-- New coins found: 38
-- WATCHING 2027: quality score 65.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right no
-- WATCHING US.CUBA: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 이정현: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 110% above its lowest recent level, so the bot does not chase it
-- WATCHING TRADE WAR: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.60% i
-- WATCHING HOUDINI: quality score 77.43/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+27.54
+## What happened this run (run number 6563)
+- New coins found: 37
+- WATCHING 2027: quality score 66.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.57
+- WATCHING US.CUBA: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 42% above 
+- WATCHING 이정현: quality score 69.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 115% ab
+- WATCHING TRADE WAR: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+- WATCHING HOUDINI: quality score 77.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.83%
+- WATCHING Bert: quality score 74.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.36
 - SKIPPED FOR NOW eCash 2.0: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW 2099: quality score 61.38/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW song: too little money in the pool (liquidity): $6,497, the bot needs at least $8,000
+- SKIPPED FOR NOW 2099: quality score 63.36/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW song: too little money in the pool (liquidity): $6,500, the bot needs at least $8,000
 - SKIPPED FOR NOW BRAVEOWL: too little trading in the last hour (volume): $180.19, the bot needs at least $2,000
 - SKIPPED FOR NOW STENKS: too little trading in the last hour (volume): $173.35, the bot needs at least $2,000
+- SKIPPED FOR NOW COSMICPI: too little money in the pool (liquidity): $6,712, the bot needs at least $8,000
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
