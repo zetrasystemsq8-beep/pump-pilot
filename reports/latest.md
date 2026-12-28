@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 08:55 UTC. The bot has run 6607 times so far.
+Last run: 2026-12-28 09:00 UTC. The bot has run 6608 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-28 08:55 UTC. The bot has run 6607 times so far.
 - Your pretend money is **$253.55**. You started with $1.00, so that is +25255.38%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **30 new coins** and made 15 decisions: 0 bought, 0 sold, 6 on the watch list, 7 said no.
-- The most common reasons for saying no: quality score too low (4); too little trading (volume) (3).
+- This run found **19 new coins** and made 17 decisions: 0 bought, 0 sold, 5 on the watch list, 10 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (3); too little trading (volume) (3); quality score too low (3).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,7 +44,7 @@ Last run: 2026-12-28 08:55 UTC. The bot has run 6607 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0325. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0156 (-148.36% of the amount spent)
+- Expectancy (average result per trade): -$0.0156 (-148.37% of the amount spent)
 - Cautious estimate of that average (95% sure it is at least this): -156.46%
 - Per-trade Sharpe-like ratio: -2.99
 - Biggest fall in value from finished trades: 224.7%
@@ -86,35 +86,36 @@ Last run: 2026-12-28 08:55 UTC. The bot has run 6607 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 98.09/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
-- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0014, quality score 84.32/100 - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 97.87/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0014, quality score 84.13/100 - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Snoopy: quality score 80.04/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FMpe2BtxXfkyxQagBSUjQXUy5zmaQBjEiFLG6iZnuwx3
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
+- Snoopy: quality score 80.23/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FMpe2BtxXfkyxQagBSUjQXUy5zmaQBjEiFLG6iZnuwx3
 - 2027: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Hi88YnnpbJywQGhZ7YYS1U18VEJRTyS27PutMhV79sLn
-- 2027: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8RHnLJWfLg4waRXGWKAwqBTJufu3xaFuBgGmERBjAyYW
-- GMC: quality score 77.32/100. Why not bought yet: quality score 77.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CbArbffs9xj2ykVxso45w8KrD3TNNuCUtE6DKEQeSed5
-- UNREDACTED: quality score 69.99/100. Why not bought yet: quality score 69.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8zcQ3vdLTfADUs9Vp28AqmNEjUE1zXkxY5jKu7rsbgxf
-- 3DDAMIEN: quality score 65.35/100. Why not bought yet: quality score 65.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEs5yMoPov91EAQMNtah1hjTZDKrAsQdNCsfkeE3awEY
+- GMC: quality score 78.83/100. Why not bought yet: quality score 78.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CbArbffs9xj2ykVxso45w8KrD3TNNuCUtE6DKEQeSed5
+- Q1: quality score 73.24/100. Why not bought yet: quality score 73.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9GSXmbgqATyH2X2TLRWJYHpneZsFTu45R385a1qmUqts
+- 3DDAMIEN: quality score 65.36/100. Why not bought yet: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EEs5yMoPov91EAQMNtah1hjTZDKrAsQdNCsfkeE3awEY
 
-## What happened this run (run number 6607)
-- New coins found: 30
-- HOLDING DOF: keeping it: +0.00% since the buy, quality score 98.09/100
-- HOLDING GTFS: keeping it: -0.26% since the buy, quality score 84.32/100
-- WATCHING 2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 98% above 
-- WATCHING UNREDACTED: quality score 69.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING GMC: quality score 77.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.14
-- WATCHING 2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.22% i
-- WATCHING 3DDAMIEN: quality score 65.35/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.63
-- WATCHING Snoopy: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+110.43%), so it is probably too late; price is already 85% above its lowest 
-- SKIPPED FOR NOW SI: quality score 61.18/100 is below the 65 needed to be watched
+## What happened this run (run number 6608)
+- New coins found: 19
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 97.87/100
+- HOLDING GTFS: keeping it: -0.26% since the buy, quality score 84.13/100
+- WATCHING 2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 94% above 
+- WATCHING GMC: quality score 78.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.15
+- WATCHING 3DDAMIEN: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Snoopy: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-6.86% in the last 5 minutes); price already rose a lot in the last hour (+98.70%), so it is
+- WATCHING Q1: quality score 73.24/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.53
 - SKIPPED FOR NOW KATANA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW PeaceCat: quality score 62.15/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW MARKETCAT: quality score 62.82/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PeaceCat: quality score 62.59/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW MARKETCAT: quality score 62.65/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW SOUP: too little trading in the last hour (volume): $457.57, the bot needs at least $2,000
-- SKIPPED FOR NOW INFR: quality score 58.33/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW INFR: quality score 62.58/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW zmdl: too little trading in the last hour (volume): $126.49, the bot needs at least $2,000
+- REJECTED FOR GOOD SI: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD UNREDACTED: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD 2027: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD GATO: the creator still holds 73.5% of all coins (limit 10%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
