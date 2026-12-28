@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-28 07:55 UTC. The bot has run 6595 times so far.
+Last run: 2026-12-28 08:00 UTC. The bot has run 6596 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-28 07:55 UTC. The bot has run 6595 times so far.
 - Your pretend money is **$253.55**. You started with $1.00, so that is +25255.38%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 147 trades finished so far: **19 won, 128 lost**. Profit or loss locked in: $252.56.
-- This run found **35 new coins** and made 16 decisions: 0 bought, 0 sold, 10 on the watch list, 4 said no.
-- The most common reasons for saying no: quality score too low (3); too little trading (volume) (1).
+- This run found **30 new coins** and made 16 decisions: 0 bought, 0 sold, 9 on the watch list, 5 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (3); too little trading (volume) (1); quality score too low (1).
 - **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-28 07:55 UTC. The bot has run 6595 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0325. Average losing trade: -$0.0159
-- Expectancy (average result per trade): -$0.0156 (-147.86% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -155.95%
+- Expectancy (average result per trade): -$0.0156 (-148.07% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -156.16%
 - Per-trade Sharpe-like ratio: -2.99
-- Biggest fall in value from finished trades: 223.9%
+- Biggest fall in value from finished trades: 224.2%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (144 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-28 07:55 UTC. The bot has run 6595 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3399, win rate 0%
+  - baseline: 22 trades, net -$0.3405, win rate 0%
   - no-chase-v1: 122 trades, net -$1.90, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,46 +80,45 @@ Last run: 2026-12-28 07:55 UTC. The bot has run 6595 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.48, leaving $251.08 locked in.
-- Each coin also needs a refundable deposit of about $0.1191 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1194 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 91.65/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
-- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0014, quality score 89.96/100 - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
+- DOF: price +0.00% since the buy, spent $0.0142, paper profit or loss -$0.0014, quality score 91.75/100 - nJUUZ956e7xaFLBjTCduZVr15wQbZSNfKGqfkaBpump
+- GTFS: price -0.26% since the buy, spent $0.0136, paper profit or loss -$0.0014, quality score 84.2/100 - WFPhvzsHYugqqW2Jpn5YfDHQDyxohqeFvcWZoDvpump
 
 ## Watch list
-10 coins on the watch list (passed the first checks, waiting for a good moment to buy). 10 more are still being checked.
-- UNREDACTED: quality score 79.5/100. Why not bought yet: quality score 79.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8zcQ3vdLTfADUs9Vp28AqmNEjUE1zXkxY5jKu7rsbgxf
+9 coins on the watch list (passed the first checks, waiting for a good moment to buy). 8 more are still being checked.
+- 怪蛙: quality score 79.91/100. Why not bought yet: quality score 79.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F2cVtZkUPJ6eJ9MZLZeMQkvaYMtvmxqGZJYuErmcEa1V
+- UNREDACTED: quality score 79.72/100. Why not bought yet: quality score 79.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8zcQ3vdLTfADUs9Vp28AqmNEjUE1zXkxY5jKu7rsbgxf
 - 2027: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Hi88YnnpbJywQGhZ7YYS1U18VEJRTyS27PutMhV79sLn
-- 怪蛙: quality score 78.49/100. Why not bought yet: quality score 78.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - F2cVtZkUPJ6eJ9MZLZeMQkvaYMtvmxqGZJYuErmcEa1V
-- 2027: quality score 78.02/100. Why not bought yet: quality score 78.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump
-- 2099: quality score 78/100. Why not bought yet: quality score 78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AppV8s3ftX7JqqeJd3jUzQmiubkG2FuJ9XozU4o1fadX
-- SI: quality score 77.83/100. Why not bought yet: quality score 77.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8kteNLQqzZNonVjVTquoXaxXWdg1wiGuDH4fG1nSxXaE
-- GOAT: quality score 76.17/100. Why not bought yet: quality score 76.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AnUsaVjpkFf6tftFs1vKzrMxs3nL2NfqQYtWpGziXzQy
-- PCT: quality score 75.39/100. Why not bought yet: quality score 75.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BBjNrpugyGDYBirkmLQpNZq6vDhorSQjKTX8YcLXmip7
-- PeaceCat: quality score 73.63/100. Why not bought yet: quality score 73.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CN8ybXTmshoNTiPKGnMjQA3ic1UhDDxZC563W7m6XQpv
-- Q1: quality score 73.49/100. Why not bought yet: quality score 73.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FJVAvM3EwG8btv2d4e69QafhWoqGfZrxjQmUJUkqpvAT
+- 2099: quality score 77.88/100. Why not bought yet: quality score 77.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AppV8s3ftX7JqqeJd3jUzQmiubkG2FuJ9XozU4o1fadX
+- GOAT: quality score 76.94/100. Why not bought yet: quality score 76.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AnUsaVjpkFf6tftFs1vKzrMxs3nL2NfqQYtWpGziXzQy
+- PeaceCat: quality score 74.98/100. Why not bought yet: quality score 74.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CN8ybXTmshoNTiPKGnMjQA3ic1UhDDxZC563W7m6XQpv
+- PCT: quality score 71.7/100. Why not bought yet: quality score 71.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BBjNrpugyGDYBirkmLQpNZq6vDhorSQjKTX8YcLXmip7
+- SI: quality score 70.08/100. Why not bought yet: quality score 70.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8kteNLQqzZNonVjVTquoXaxXWdg1wiGuDH4fG1nSxXaE
+- INFR: quality score 65.1/100. Why not bought yet: quality score 65.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AvTRsEuWKjrL5zcMaHZ6nStabmocmhNWcWecKNdZ2KV2
 
-## What happened this run (run number 6595)
-- New coins found: 35
-- HOLDING DOF: keeping it: +0.00% since the buy, quality score 91.65/100
-- HOLDING GTFS: keeping it: -0.26% since the buy, quality score 89.96/100
-- WATCHING 2027: quality score 78.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-19.72% in the last 5 minutes); price has been weak over the last hour (-24.45%); price is already 46% above its lowest recent level, so
-- WATCHING 2099: quality score 78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 118% above
-- WATCHING SI: quality score 77.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING 2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 117% above
-- WATCHING PeaceCat: quality score 73.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.68
-- WATCHING UNREDACTED: quality score 79.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING PCT: quality score 75.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING GOAT: quality score 76.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.69
-- WATCHING 怪蛙: quality score 78.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.42
-- WATCHING Q1: quality score 73.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.12
-- SKIPPED FOR NOW 2027: quality score 57.63/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW KATANA: too little trading in the last hour (volume): $6.71, the bot needs at least $2,000
-- SKIPPED FOR NOW VIGHT: quality score 49.48/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW INFR: quality score 64.96/100 is below the 65 needed to be watched
+## What happened this run (run number 6596)
+- New coins found: 30
+- HOLDING DOF: keeping it: +0.00% since the buy, quality score 91.75/100
+- HOLDING GTFS: keeping it: -0.26% since the buy, quality score 84.2/100
+- WATCHING 2099: quality score 77.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 99% abo
+- WATCHING SI: quality score 70.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING 2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 119% above
+- WATCHING PeaceCat: quality score 74.98/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.64
+- WATCHING UNREDACTED: quality score 79.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING PCT: quality score 71.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.25%
+- WATCHING INFR: quality score 65.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.05%
+- WATCHING GOAT: quality score 76.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.31
+- WATCHING 怪蛙: quality score 79.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.01
+- SKIPPED FOR NOW KATANA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW MARKETCAT: quality score 57.85/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD 2027: money in the pool (liquidity) is down 35% from its recent high
+- REJECTED FOR GOOD 2027: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD Q1: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
