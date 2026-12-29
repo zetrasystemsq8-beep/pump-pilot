@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-29 06:40 UTC. The bot has run 6871 times so far.
+Last run: 2026-12-29 06:45 UTC. The bot has run 6872 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-29 06:40 UTC. The bot has run 6871 times so far.
 - Your pretend money is **$253.51**. You started with $1.00, so that is +25250.72%.
 - The bot is **not holding any coins** right now.
 - 151 trades finished so far: **19 won, 132 lost**. Profit or loss locked in: $252.51.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (1); too few buyers (1).
-- **No problems** were reported this run.
+- This run found **37 new coins** and made 13 decisions: 0 bought, 0 sold, 4 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (6); quality score too low (2); too few buyers (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -90,26 +90,29 @@ Last run: 2026-12-29 06:40 UTC. The bot has run 6871 times so far.
 
 ## Watch list
 4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- HOPE: quality score 78.83/100. Why not bought yet: quality score 78.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DSE8S94L2GGrR9KpvU3ZNHHingB5Cgu5R62Wnr5cPbxP
-- TENEO: quality score 71.06/100. Why not bought yet: quality score 71.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BkmKs7tKrqye38DxscDxXFxgPDeaeUPrceWfJhWipump
-- CUBA: quality score 70.58/100. Why not bought yet: quality score 70.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EqnS6CDDNJHCry2jM6znGFFDuuQerjWYr7WApsxMpsj5
-- 2027: quality score 67.47/100. Why not bought yet: quality score 67.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7cU4cFjjCUkHBe2ScEvdm87EYwnAaRcWvuQJo97DQAoz
+- HOPE: quality score 79.18/100. Why not bought yet: quality score 79.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DSE8S94L2GGrR9KpvU3ZNHHingB5Cgu5R62Wnr5cPbxP
+- QUANT: quality score 74.7/100. Why not bought yet: quality score 74.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Gv8KaF5D3yymjechm4vjcZ1aaxq3oRvjG9AKEZPxPLxj
+- TENEO: quality score 70.83/100. Why not bought yet: quality score 70.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BkmKs7tKrqye38DxscDxXFxgPDeaeUPrceWfJhWipump
+- 2027: quality score 67.33/100. Why not bought yet: quality score 67.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7cU4cFjjCUkHBe2ScEvdm87EYwnAaRcWvuQJo97DQAoz
 
-## What happened this run (run number 6871)
-- New coins found: 36
-- WRITTEN OFF FCR: money in the pool (liquidity) fell 100%, so the bot is getting out. It could not be sold, so it now counts as a total loss
-- WATCHING CUBA: quality score 70.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING TENEO: quality score 71.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING HOPE: quality score 78.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.81
-- WATCHING 2027: quality score 67.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.52
+## What happened this run (run number 6872)
+- New coins found: 37
+- WATCHING TENEO: quality score 70.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); more people are selling 
+- WATCHING HOPE: quality score 79.18/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING 2027: quality score 67.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.64
+- WATCHING QUANT: quality score 74.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.28%
 - SKIPPED FOR NOW 2027: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW 2027: quality score 49.66/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 2027: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW trench: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW CUBA: quality score 50.05/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW dogbaton: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW DOOB: too little trading in the last hour (volume): $1,457, the bot needs at least $2,000
+- SKIPPED FOR NOW DOOB: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SXSN: too few different buyers in the last hour: 16, the bot needs at least 20
 - SKIPPED FOR NOW SOLJAC: too little trading in the last hour (volume): $1,228, the bot needs at least $2,000
-- REJECTED FOR GOOD GROK VS AI: 10 wallets hold 99.9% of all coins (limit 45%)
+- SKIPPED FOR NOW DOF: quality score 56.59/100 is below the 65 needed to be watched
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
