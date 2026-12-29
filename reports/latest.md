@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-29 20:30 UTC. The bot has run 7039 times so far.
+Last run: 2026-12-29 20:35 UTC. The bot has run 7040 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-29 20:30 UTC. The bot has run 7039 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 152 trades finished so far: **19 won, 133 lost**. Profit or loss locked in: $252.49.
-- This run found **36 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (6); money drained out of the pool (liquidity) (1); quality score too low (1).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **33 new coins** and made 11 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (5); money drained out of the pool (liquidity) (1); quality score too low (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -39,13 +39,13 @@ Last run: 2026-12-29 20:30 UTC. The bot has run 7039 times so far.
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
-- Net result after realistic costs: -$2.35 over 149 finished trades
+- Net result after realistic costs: -$2.34 over 149 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.9365. Those extra fees alone cost $1.41, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0324. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0157 (-148.68% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -156.51%
+- Expectancy (average result per trade): -$0.0157 (-148.65% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -156.48%
 - Per-trade Sharpe-like ratio: -3.05
 - Biggest fall in value from finished trades: 234.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-29 20:30 UTC. The bot has run 7039 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3424, win rate 0%
+  - baseline: 22 trades, net -$0.3423, win rate 0%
   - no-chase-v1: 127 trades, net -$2.00, win rate 1%
 
 ## Finished trades (newest first)
@@ -90,27 +90,25 @@ Last run: 2026-12-29 20:30 UTC. The bot has run 7039 times so far.
 
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Pilly: quality score 78.53/100. Why not bought yet: quality score 78.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DEqzwFX95LQAJAYz2764rNH87gKmCoJ3AXgqVKrVhPXj
-- 100m: quality score 78.39/100. Why not bought yet: quality score 78.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DRZjSysJFQNkELQEkrdFLVVz6KpKFEj6C1Gf4LPbXjxc
-- FUDEL: quality score 71.52/100. Why not bought yet: quality score 71.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8zzNDajxLKmGnMTVjxQ4DXdDTVFZT4RMppKSzSAY3rER
+- 100m: quality score 79.41/100. Why not bought yet: quality score 79.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DRZjSysJFQNkELQEkrdFLVVz6KpKFEj6C1Gf4LPbXjxc
+- Pilly: quality score 78.52/100. Why not bought yet: quality score 78.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DEqzwFX95LQAJAYz2764rNH87gKmCoJ3AXgqVKrVhPXj
+- 2028: quality score 73.31/100. Why not bought yet: quality score 73.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Kkkzq8XJD3bANY6zTj6TnjLN3YhQXUGKDDP9pU8Uei9
 
-## What happened this run (run number 7039)
-- New coins found: 36
+## What happened this run (run number 7040)
+- New coins found: 33
 - COULD NOT SELL (practice) UGR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Pilly: quality score 78.53/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING FUDEL: quality score 71.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING 100m: quality score 78.39/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.26
+- WATCHING Pilly: quality score 78.52/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
+- WATCHING 100m: quality score 79.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING 2028: quality score 73.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.50
 - SKIPPED FOR NOW NOODLE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW dvrvy: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Harry: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SUPERCAC: too little trading in the last hour (volume): $140.72, the bot needs at least $2,000
-- SKIPPED FOR NOW PUMPATHON: quality score 61.69/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SUPERCAC: too little trading in the last hour (volume): $63.67, the bot needs at least $2,000
+- SKIPPED FOR NOW PUMPATHON: quality score 64.51/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW SLICKER: too little trading in the last hour (volume): $162.41, the bot needs at least $2,000
 - SKIPPED FOR NOW Htnmplyb: too little trading in the last hour (volume): $883.04, the bot needs at least $2,000
-- REJECTED FOR GOOD 造浪: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD FUDEL: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for UGR: a price far bigger than the money in the pool could support
 
 ## Words explained
