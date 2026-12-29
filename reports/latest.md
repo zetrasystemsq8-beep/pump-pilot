@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-29 13:35 UTC. The bot has run 6955 times so far.
+Last run: 2026-12-29 13:40 UTC. The bot has run 6956 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-29 13:35 UTC. The bot has run 6955 times so far.
 - Your pretend money is **$253.49**. You started with $1.00, so that is +25249.29%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 151 trades finished so far: **19 won, 132 lost**. Profit or loss locked in: $252.51.
-- This run found **38 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
+- This run found **38 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 7 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -40,14 +40,14 @@ Last run: 2026-12-29 13:35 UTC. The bot has run 6955 times so far.
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 - Net result after realistic costs: -$2.34 over 148 finished trades
-- The same trades before the extra fees a real wallet would pay: -$0.9222. Those extra fees alone cost $1.42, which is why trades this small could never work with real money.
+- The same trades before the extra fees a real wallet would pay: -$0.9222. Those extra fees alone cost $1.41, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0158 (-149.54% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -157.42%
+- Expectancy (average result per trade): -$0.0158 (-149.46% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -157.34%
 - Per-trade Sharpe-like ratio: -3.06
-- Biggest fall in value from finished trades: 233.7%
+- Biggest fall in value from finished trades: 233.6%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (148 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-29 13:35 UTC. The bot has run 6955 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3448, win rate 0%
+  - baseline: 22 trades, net -$0.3445, win rate 0%
   - no-chase-v1: 126 trades, net -$1.99, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,35 +80,39 @@ Last run: 2026-12-29 13:35 UTC. The bot has run 6955 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.50, leaving $251.01 locked in.
-- Each coin also needs a refundable deposit of about $0.1213 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1212 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USOV: price +0.00% since the buy, spent $0.0143, paper profit or loss -$0.0143, quality score 61.54/100 (selling is being retried) - Bb8NKwoiuesYU7p4oF7ytB7cU29YGSVun1BZhzBpump
+- USOV: price +0.00% since the buy, spent $0.0143, paper profit or loss -$0.0143, quality score 37.6/100 (selling is being retried) - Bb8NKwoiuesYU7p4oF7ytB7cU29YGSVun1BZhzBpump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
 - QUANT: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - mA9XSjANf88uLaR7o2V2RpNRi6B7Fy2WVoF4JX3BwmH
-- WHOLE: quality score 73.27/100. Why not bought yet: quality score 73.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Dbgezj6KHMXTHkPBT9nZiGHHC6W6vi7xxJNjxpuLZ6aN
-- gfelber: quality score 71.54/100. Why not bought yet: quality score 71.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BGFbcw9WqVD61T51ksJaM6cysWPeWWG4gYJGoubPYpcJ
-- INFR: quality score 65.29/100. Why not bought yet: quality score 65.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DLH8rWS1N2pQKpTMyoPqQj7mgW8ikaXYyDGRgKjbbTZA
+- Lunarcoin: quality score 76.78/100. Why not bought yet: quality score 76.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EFv8CTPAmaoZRiodYszi8jqv19Eyj2HwmxecjKmxEWS7
+- WHOLE: quality score 75.79/100. Why not bought yet: quality score 75.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Dbgezj6KHMXTHkPBT9nZiGHHC6W6vi7xxJNjxpuLZ6aN
+- gfelber: quality score 71.94/100. Why not bought yet: quality score 71.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BGFbcw9WqVD61T51ksJaM6cysWPeWWG4gYJGoubPYpcJ
+- AGENT: quality score 67.34/100. Why not bought yet: quality score 67.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HHS3qhdaBWTbmzcdhxKHaYmQoym5VjGtCkiMsjt4JDSF
+- INFR: quality score 65.65/100. Why not bought yet: quality score 65.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DLH8rWS1N2pQKpTMyoPqQj7mgW8ikaXYyDGRgKjbbTZA
+- UGR: quality score 65.01/100. Why not bought yet: quality score 65.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5DU3TZTKirb8ut45LfUNSSwoKGnWVZ2cccrV3CEEu7NZ
 
-## What happened this run (run number 6955)
+## What happened this run (run number 6956)
 - New coins found: 38
 - COULD NOT SELL (practice) USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING WHOLE: quality score 73.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING gfelber: quality score 71.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING INFR: quality score 65.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING QUANT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING WHOLE: quality score 75.79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.85
+- WATCHING gfelber: quality score 71.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING INFR: quality score 65.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING UGR: quality score 65.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.54
+- WATCHING QUANT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.46% in 5 minutes), and the bot does not chase sudden jumps; price jumped since the last check
+- WATCHING AGENT: quality score 67.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING Lunarcoin: quality score 76.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW Noggin: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $JORN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $750.31, the bot needs at least $2,000
-- SKIPPED FOR NOW LUCKY: too little money in the pool (liquidity): $6,865, the bot needs at least $8,000
-- SKIPPED FOR NOW UGR: quality score 64.65/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW LMRN: too little money in the pool (liquidity): $6,839, the bot needs at least $8,000
-- REJECTED FOR GOOD BOOP: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $866.76, the bot needs at least $2,000
+- SKIPPED FOR NOW LUCKY: too little money in the pool (liquidity): $6,871, the bot needs at least $8,000
+- SKIPPED FOR NOW LMRN: too little money in the pool (liquidity): $6,828, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
