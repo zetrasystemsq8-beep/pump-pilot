@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-29 12:50 UTC. The bot has run 6946 times so far.
+Last run: 2026-12-29 12:55 UTC. The bot has run 6947 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-29 12:50 UTC. The bot has run 6946 times so far.
 - Your pretend money is **$253.49**. You started with $1.00, so that is +25249.29%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 151 trades finished so far: **19 won, 132 lost**. Profit or loss locked in: $252.51.
-- This run found **38 new coins** and made 18 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 7 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (3); quality score too low (1).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **35 new coins** and made 16 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 5 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (3); money drained out of the pool (liquidity) (2).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,8 +44,8 @@ Last run: 2026-12-29 12:50 UTC. The bot has run 6946 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0158 (-149.70% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -157.58%
+- Expectancy (average result per trade): -$0.0158 (-149.71% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -157.59%
 - Per-trade Sharpe-like ratio: -3.06
 - Biggest fall in value from finished trades: 234.0%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,38 +89,33 @@ Last run: 2026-12-29 12:50 UTC. The bot has run 6946 times so far.
 - USOV: price +0.00% since the buy, spent $0.0143, paper profit or loss -$0.0143, quality score 66.63/100 (selling is being retried) - Bb8NKwoiuesYU7p4oF7ytB7cU29YGSVun1BZhzBpump
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- Noggin: quality score 84.16/100. Why not bought yet: price has been weak over the last hour (-99.84%) - 9vJcAa9eDpoevHNL472iKTTeVmS3nSZhqSDXAFVUgGJM
-- 2027: quality score 77.37/100. Why not bought yet: quality score 77.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3BCWohMtVU2P4ABD2AqtBVqpa8UVAQgMS8cTYXET5KuD
-- Charlie: quality score 71.57/100. Why not bought yet: quality score 71.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HyFaQbkYkqWb37cNqkTs4hJ3xkuAvi6T88PcoTEb3vcj
-- WHOLE: quality score 68.73/100. Why not bought yet: quality score 68.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Dbgezj6KHMXTHkPBT9nZiGHHC6W6vi7xxJNjxpuLZ6aN
-- INFR: quality score 68.02/100. Why not bought yet: quality score 68.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7172AJzDMFdmAesHcAjWDmuXamwznLx3FxARV5ZejXkj
-- cbBTC: quality score 67.11/100. Why not bought yet: quality score 67.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - TQqgSZn2RdPe5XJsW3pVyQutoxQgUagW9sXH5GhAr7J
-- PENGUINS: quality score 65.14/100. Why not bought yet: quality score 65.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9M8hqDGMBmPVHFgEXiLKEPUo9uqHNL7UwiY5UUHUXy2d
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- Noggin: quality score 85.75/100. Why not bought yet: price has been weak over the last hour (-99.74%) - 9vJcAa9eDpoevHNL472iKTTeVmS3nSZhqSDXAFVUgGJM
+- 2027: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3BCWohMtVU2P4ABD2AqtBVqpa8UVAQgMS8cTYXET5KuD
+- Charlie: quality score 72.13/100. Why not bought yet: quality score 72.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HyFaQbkYkqWb37cNqkTs4hJ3xkuAvi6T88PcoTEb3vcj
+- WHOLE: quality score 69.83/100. Why not bought yet: quality score 69.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Dbgezj6KHMXTHkPBT9nZiGHHC6W6vi7xxJNjxpuLZ6aN
+- INFR: quality score 68.89/100. Why not bought yet: quality score 68.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7172AJzDMFdmAesHcAjWDmuXamwznLx3FxARV5ZejXkj
 
-## What happened this run (run number 6946)
-- New coins found: 38
+## What happened this run (run number 6947)
+- New coins found: 35
 - COULD NOT SELL (practice) USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING 2027: quality score 77.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING cbBTC: quality score 67.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Noggin: price has been weak over the last hour (-99.84%)
-- WATCHING INFR: quality score 68.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Charlie: quality score 71.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.45
-- WATCHING PENGUINS: quality score 65.14/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING WHOLE: quality score 68.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING 2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.71% i
+- WATCHING Noggin: price has been weak over the last hour (-99.74%)
+- WATCHING INFR: quality score 68.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.32
+- WATCHING Charlie: quality score 72.13/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.35
+- WATCHING WHOLE: quality score 69.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.22
 - SKIPPED FOR NOW DRIP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Anthropig: too little money in the pool (liquidity): $6,065, the bot needs at least $8,000
 - SKIPPED FOR NOW $JORN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MONKEY: too little money in the pool (liquidity): $6,729, the bot needs at least $8,000
-- SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $918.79, the bot needs at least $2,000
-- SKIPPED FOR NOW PHANTOM: too little money in the pool (liquidity): $5,033, the bot needs at least $8,000
-- SKIPPED FOR NOW TB: too little money in the pool (liquidity): $6,358, the bot needs at least $8,000
-- SKIPPED FOR NOW LUCKY: too little money in the pool (liquidity): $6,866, the bot needs at least $8,000
-- SKIPPED FOR NOW LORD: too little money in the pool (liquidity): $4,586, the bot needs at least $8,000
-- SKIPPED FOR NOW WHOLE: quality score 53/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $758.82, the bot needs at least $2,000
+- SKIPPED FOR NOW TB: too little money in the pool (liquidity): $6,366, the bot needs at least $8,000
+- SKIPPED FOR NOW LUCKY: too little money in the pool (liquidity): $6,868, the bot needs at least $8,000
+- SKIPPED FOR NOW WHOLE: quality score 53.38/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD cbBTC: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD PENGUINS: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for USOV: a price far bigger than the money in the pool could support
 
 ## Words explained
