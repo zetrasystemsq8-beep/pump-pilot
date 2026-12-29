@@ -20,16 +20,19 @@
    "realisedPnlUsd": 0,
    "failedFeesUsd": 0,
    "lastPriceUsd": 0.20580559151842337,
-   "lastLiquidityUsd": 96129.8116,
+   "lastLiquidityUsd": 0.0357,
    "peakPriceUsd": 0.20580559151842337,
-   "lastScore": 97.63,
-   "lastSeenAt": 1798548022306,
+   "lastScore": 66.63,
+   "lastSeenAt": 1798548339489,
    "missedCycles": 0,
    "lowScoreCycles": 0,
    "unknownLiquidityCycles": 0,
    "takeProfitDone": 0,
    "momentumTrimmed": false,
-   "pendingExit": null,
+   "pendingExit": {
+    "code": "liquidity",
+    "reason": "money in the pool (liquidity) fell 100%, so the bot is getting out"
+   },
    "strategy": "no-chase-v1",
    "security": {
     "source": "goplus+geckoterminal-info",
@@ -82,9 +85,17 @@
      "priceUsd": 0.20580559151842337,
      "liquidityUsd": 96129.8116,
      "score": 97.63
+    },
+    {
+     "time": 1798548340158,
+     "poolAddress": "rh7NguccjQ61FabeWeHdV2oum1X7wBnF1F8RUY7pXg2",
+     "priceUsd": 0.20580559151842337,
+     "liquidityUsd": 0.0357,
+     "score": 66.63
     }
    ],
-   "suspectCycles": 1
+   "suspectCycles": 2,
+   "unsellableSince": 1798548339489
   }
  ],
  "closed": [
