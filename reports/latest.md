@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-29 13:55 UTC. The bot has run 6959 times so far.
+Last run: 2026-12-29 14:00 UTC. The bot has run 6960 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-29 13:55 UTC. The bot has run 6959 times so far.
 - Your pretend money is **$253.49**. You started with $1.00, so that is +25249.29%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 151 trades finished so far: **19 won, 132 lost**. Profit or loss locked in: $252.51.
-- This run found **27 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 6 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (3).
+- This run found **34 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 6 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (1); money drained out of the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-29 13:55 UTC. The bot has run 6959 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0158 (-149.61% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -157.49%
+- Expectancy (average result per trade): -$0.0158 (-149.62% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -157.50%
 - Per-trade Sharpe-like ratio: -3.06
-- Biggest fall in value from finished trades: 233.8%
+- Biggest fall in value from finished trades: 233.9%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (148 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-29 13:55 UTC. The bot has run 6959 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3449, win rate 0%
+  - baseline: 22 trades, net -$0.3450, win rate 0%
   - no-chase-v1: 126 trades, net -$1.99, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,29 +89,28 @@ Last run: 2026-12-29 13:55 UTC. The bot has run 6959 times so far.
 - USOV: price +0.00% since the buy, spent $0.0143, paper profit or loss -$0.0143, quality score 37.6/100 (selling is being retried) - Bb8NKwoiuesYU7p4oF7ytB7cU29YGSVun1BZhzBpump
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Lunarcoin: quality score 81.18/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - EFv8CTPAmaoZRiodYszi8jqv19Eyj2HwmxecjKmxEWS7
-- QUANT: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - mA9XSjANf88uLaR7o2V2RpNRi6B7Fy2WVoF4JX3BwmH
-- gfelber: quality score 72.62/100. Why not bought yet: quality score 72.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BGFbcw9WqVD61T51ksJaM6cysWPeWWG4gYJGoubPYpcJ
-- AGENT: quality score 67.81/100. Why not bought yet: quality score 67.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HHS3qhdaBWTbmzcdhxKHaYmQoym5VjGtCkiMsjt4JDSF
-- UGR: quality score 66.78/100. Why not bought yet: quality score 66.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5DU3TZTKirb8ut45LfUNSSwoKGnWVZ2cccrV3CEEu7NZ
-- INFR: quality score 66.34/100. Why not bought yet: quality score 66.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DLH8rWS1N2pQKpTMyoPqQj7mgW8ikaXYyDGRgKjbbTZA
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
+- Lunarcoin: quality score 82.77/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - EFv8CTPAmaoZRiodYszi8jqv19Eyj2HwmxecjKmxEWS7
+- QUANT: quality score 78.58/100. Why not bought yet: quality score 78.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - mA9XSjANf88uLaR7o2V2RpNRi6B7Fy2WVoF4JX3BwmH
+- 2027: quality score 68.62/100. Why not bought yet: quality score 68.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3DfL5MWfKiUta5LeapHjWPLA8Pwpmtkm1dgDpQm5pump
+- UGR: quality score 68.36/100. Why not bought yet: quality score 68.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5DU3TZTKirb8ut45LfUNSSwoKGnWVZ2cccrV3CEEu7NZ
+- AGENT: quality score 67.83/100. Why not bought yet: quality score 67.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HHS3qhdaBWTbmzcdhxKHaYmQoym5VjGtCkiMsjt4JDSF
+- INFR: quality score 66.6/100. Why not bought yet: quality score 66.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DLH8rWS1N2pQKpTMyoPqQj7mgW8ikaXYyDGRgKjbbTZA
 
-## What happened this run (run number 6959)
-- New coins found: 27
+## What happened this run (run number 6960)
+- New coins found: 34
 - COULD NOT SELL (practice) USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING gfelber: quality score 72.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING INFR: quality score 66.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING UGR: quality score 66.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING QUANT: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING AGENT: quality score 67.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Lunarcoin: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.53% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING INFR: quality score 66.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING UGR: quality score 68.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.03
+- WATCHING QUANT: quality score 78.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING AGENT: quality score 67.83/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Lunarcoin: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.30% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING 2027: quality score 68.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW Noggin: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $855.41, the bot needs at least $2,000
-- SKIPPED FOR NOW LUCKY: too little money in the pool (liquidity): $6,871, the bot needs at least $8,000
-- SKIPPED FOR NOW LMRN: too little money in the pool (liquidity): $6,835, the bot needs at least $8,000
+- SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $976.64, the bot needs at least $2,000
+- SKIPPED FOR NOW LUCKY: too little money in the pool (liquidity): $6,860, the bot needs at least $8,000
 - SKIPPED FOR NOW HELMET: too little trading in the last hour (volume): $1,015, the bot needs at least $2,000
-- SKIPPED FOR NOW MCH: too little money in the pool (liquidity): $3,935, the bot needs at least $8,000
+- REJECTED FOR GOOD gfelber: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
