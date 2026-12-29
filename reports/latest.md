@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-29 18:25 UTC. The bot has run 7013 times so far.
+Last run: 2026-12-29 18:30 UTC. The bot has run 7014 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-29 18:25 UTC. The bot has run 7013 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 151 trades finished so far: **19 won, 132 lost**. Profit or loss locked in: $252.51.
-- This run found **30 new coins** and made 17 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 1 on the watch list, 14 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (5); quality score too low (2).
+- This run found **32 new coins** and made 15 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 2 on the watch list, 11 said no.
+- The most common reasons for saying no: too little trading (volume) (5); too little money in the pool (liquidity) (5); money drained out of the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-29 18:25 UTC. The bot has run 7013 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0325. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0157 (-148.51% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -156.38%
+- Expectancy (average result per trade): -$0.0157 (-148.48% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -156.35%
 - Per-trade Sharpe-like ratio: -3.04
-- Biggest fall in value from finished trades: 232.2%
+- Biggest fall in value from finished trades: 232.1%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (148 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-29 18:25 UTC. The bot has run 7013 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3418, win rate 0%
+  - baseline: 22 trades, net -$0.3417, win rate 0%
   - no-chase-v1: 126 trades, net -$1.98, win rate 1%
 
 ## Finished trades (newest first)
@@ -86,32 +86,31 @@ Last run: 2026-12-29 18:25 UTC. The bot has run 7013 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- USOV: price +0.00% since the buy, spent $0.0143, paper profit or loss -$0.0143, quality score 37.59/100 (selling is being retried) - Bb8NKwoiuesYU7p4oF7ytB7cU29YGSVun1BZhzBpump
+- USOV: price +0.00% since the buy, spent $0.0143, paper profit or loss -$0.0143, quality score 37.58/100 (selling is being retried) - Bb8NKwoiuesYU7p4oF7ytB7cU29YGSVun1BZhzBpump
 - UGR: price +0.00% since the buy, spent $0.0100, paper profit or loss -$0.0100, quality score 33.85/100 (selling is being retried) - gwcF9YUA8MUvAko2kP3wUp86emisNjgAkYGquwapump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- Pilly: quality score 77.8/100. Why not bought yet: quality score 77.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FZapmCwbnr9GYpLWJ3HXGoperPqPZANKDQBuK2YZtP5g
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- Pilly: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FZapmCwbnr9GYpLWJ3HXGoperPqPZANKDQBuK2YZtP5g
+- ZEC: quality score 69.33/100. Why not bought yet: quality score 69.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BjbgCaeaqXd9MrhoiTdTuh3RuWQ1q8zbYm43yD8NmeHr
 
-## What happened this run (run number 7013)
-- New coins found: 30
+## What happened this run (run number 7014)
+- New coins found: 32
 - COULD NOT SELL (practice) USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) UGR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Pilly: quality score 77.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.34%
+- WATCHING Pilly: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.23% i
+- WATCHING ZEC: quality score 69.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW TOKZ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SATINU: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW TIGHT: too little money in the pool (liquidity): $7,938, the bot needs at least $8,000
-- SKIPPED FOR NOW FCR: too little trading in the last hour (volume): $553.81, the bot needs at least $2,000
-- SKIPPED FOR NOW CLUE: too little money in the pool (liquidity): $3,392, the bot needs at least $8,000
-- SKIPPED FOR NOW ZEC: quality score 61.21/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW ST: too little money in the pool (liquidity): $4,552, the bot needs at least $8,000
-- SKIPPED FOR NOW AGO: too little money in the pool (liquidity): $3,494, the bot needs at least $8,000
+- SKIPPED FOR NOW FCR: too little trading in the last hour (volume): $1,052, the bot needs at least $2,000
+- SKIPPED FOR NOW CLUE: too little money in the pool (liquidity): $3,397, the bot needs at least $8,000
+- SKIPPED FOR NOW ST: too little money in the pool (liquidity): $4,556, the bot needs at least $8,000
+- SKIPPED FOR NOW AGO: too little money in the pool (liquidity): $3,497, the bot needs at least $8,000
 - SKIPPED FOR NOW TRI: too little trading in the last hour (volume): $158.40, the bot needs at least $2,000
-- SKIPPED FOR NOW TOAD: too little money in the pool (liquidity): $6,218, the bot needs at least $8,000
-- SKIPPED FOR NOW Neo: too little money in the pool (liquidity): $3,177, the bot needs at least $8,000
-- SKIPPED FOR NOW 2028: quality score 42.08/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD HELP: money in the pool (liquidity) is down 90% from its recent high
+- SKIPPED FOR NOW TOAD: too little money in the pool (liquidity): $6,224, the bot needs at least $8,000
+- REJECTED FOR GOOD 2028: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USOV: a price far bigger than the money in the pool could support
