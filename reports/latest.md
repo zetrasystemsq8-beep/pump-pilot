@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-29 03:30 UTC. The bot has run 6832 times so far.
+Last run: 2026-12-29 03:31 UTC. The bot has run 6833 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-29 03:30 UTC. The bot has run 6832 times so far.
 - Your pretend money is **$253.51**. You started with $1.00, so that is +25250.72%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 150 trades finished so far: **19 won, 131 lost**. Profit or loss locked in: $252.52.
-- This run found **29 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); money drained out of the pool (liquidity) (2).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **13 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 5 on the watch list, 4 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (1).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,10 +44,10 @@ Last run: 2026-12-29 03:30 UTC. The bot has run 6832 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0159 (-150.58% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.53%
-- Per-trade Sharpe-like ratio: -3.06
-- Biggest fall in value from finished trades: 233.8%
+- Expectancy (average result per trade): -$0.0159 (-150.60% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.54%
+- Per-trade Sharpe-like ratio: -3.07
+- Biggest fall in value from finished trades: 233.9%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (147 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -89,29 +89,25 @@ Last run: 2026-12-29 03:30 UTC. The bot has run 6832 times so far.
 - FCR: price -2.97% since the buy, spent $0.0100, paper profit or loss -$0.0100, quality score 37.6/100 (selling is being retried) - yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- Coin: quality score 81.9/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 34RHzrNQwNah6jo5g8cruMj3WTpBidBHhTifZefxEMe5
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- Coin: quality score 82.51/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 34RHzrNQwNah6jo5g8cruMj3WTpBidBHhTifZefxEMe5
 - 2027: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2UU9Lw1c8pAJXg8ATsAPcWEsYtm8vJSQB9vscxX6wBvd
-- 多啦A梦: quality score 78.5/100. Why not bought yet: quality score 78.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BZgSqCCfsgPTb5f7bSAjbR5jXa6BdZnW9QeCVhsQEgDT
-- XPAY: quality score 71.3/100. Why not bought yet: quality score 71.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GhEhtUFRxfu4jgfbZ2knobh8k9JuAT3qPcKbEco2pump
+- 多啦A梦: quality score 78.62/100. Why not bought yet: quality score 78.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BZgSqCCfsgPTb5f7bSAjbR5jXa6BdZnW9QeCVhsQEgDT
+- XPAY: quality score 71.22/100. Why not bought yet: quality score 71.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GhEhtUFRxfu4jgfbZ2knobh8k9JuAT3qPcKbEco2pump
+- AGI: quality score 65.29/100. Why not bought yet: quality score 65.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump
 
-## What happened this run (run number 6832)
-- New coins found: 29
+## What happened this run (run number 6833)
+- New coins found: 13
 - COULD NOT SELL (practice) FCR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING Coin: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+184.17%), so it is probably too late; price is already 1403% above its lowes
-- WATCHING XPAY: quality score 71.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 42% above 
-- WATCHING 多啦A梦: quality score 78.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+24.32%
+- WATCHING Coin: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+159.49%), so it is probably too late; price is already 1397% above its lowes
+- WATCHING XPAY: quality score 71.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 2027: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 44% above 
+- WATCHING 多啦A梦: quality score 78.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING AGI: quality score 65.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
 - SKIPPED FOR NOW USFF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW 赭雀: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW PUMPFORK: quality score 54.8/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PUMPFORK: quality score 61.4/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW queldle: too little trading in the last hour (volume): $1,057, the bot needs at least $2,000
-- SKIPPED FOR NOW AGI: quality score 64.57/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD WISHLAMP: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD WCSR: money in the pool (liquidity) is down 99% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
