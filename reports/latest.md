@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-29 16:55 UTC. The bot has run 6995 times so far.
+Last run: 2026-12-29 17:00 UTC. The bot has run 6996 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-29 16:55 UTC. The bot has run 6995 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 151 trades finished so far: **19 won, 132 lost**. Profit or loss locked in: $252.51.
-- This run found **34 new coins** and made 15 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 4 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (5); money drained out of the pool (liquidity) (2); quality score too low (1).
+- This run found **37 new coins** and made 15 decisions: 0 bought, 0 sold, 2 could not be sold (nobody will buy them), 4 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (6); quality score too low (1); too little money in the pool (liquidity) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-29 16:55 UTC. The bot has run 6995 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0161
-- Expectancy (average result per trade): -$0.0158 (-149.78% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -157.67%
+- Expectancy (average result per trade): -$0.0158 (-149.61% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -157.49%
 - Per-trade Sharpe-like ratio: -3.06
-- Biggest fall in value from finished trades: 234.1%
+- Biggest fall in value from finished trades: 233.8%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (148 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-29 16:55 UTC. The bot has run 6995 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3454, win rate 0%
-  - no-chase-v1: 126 trades, net -$2.00, win rate 1%
+  - baseline: 22 trades, net -$0.3449, win rate 0%
+  - no-chase-v1: 126 trades, net -$1.99, win rate 1%
 
 ## Finished trades (newest first)
 - 109 of 151 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,7 +80,7 @@ Last run: 2026-12-29 16:55 UTC. The bot has run 6995 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.50, leaving $251.00 locked in.
-- Each coin also needs a refundable deposit of about $0.1216 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1214 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -90,29 +90,29 @@ Last run: 2026-12-29 16:55 UTC. The bot has run 6995 times so far.
 - UGR: price +0.00% since the buy, spent $0.0100, paper profit or loss -$0.0100, quality score 56.42/100 (selling is being retried) - gwcF9YUA8MUvAko2kP3wUp86emisNjgAkYGquwapump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- ZEC: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5YjS5KtNZ98wpm8eGzWW84pfP1sBoEqXVthmuW9QKA8A
-- Crowd: quality score 78.94/100. Why not bought yet: quality score 78.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 23GcSRB1Vom1JiSksNjw1zqJdJU2ZM5sK3G2wCzGNNWN
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- ZEC: quality score 78.91/100. Why not bought yet: quality score 78.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5YjS5KtNZ98wpm8eGzWW84pfP1sBoEqXVthmuW9QKA8A
+- Crowd: quality score 78.89/100. Why not bought yet: quality score 78.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 23GcSRB1Vom1JiSksNjw1zqJdJU2ZM5sK3G2wCzGNNWN
 - US.CUBA: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - B4fHqLbxZxgi9B3mpCnufqSRsuag1ECYyu4ejE6MRBwH
-- ZEC: quality score 67.51/100. Why not bought yet: quality score 67.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9F1gUaiHeHrAsG81NqBRR8jw7eK2hmmgF4YdAULuhTcW
+- ZEC: quality score 69.12/100. Why not bought yet: quality score 69.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9F1gUaiHeHrAsG81NqBRR8jw7eK2hmmgF4YdAULuhTcW
 
-## What happened this run (run number 6995)
-- New coins found: 34
+## What happened this run (run number 6996)
+- New coins found: 37
 - COULD NOT SELL (practice) USOV: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - COULD NOT SELL (practice) UGR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING US.CUBA: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 48% above 
-- WATCHING Crowd: quality score 78.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING ZEC: quality score 67.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.97
-- WATCHING ZEC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 41% above its lowest recent level, so the bot does not chase it
+- WATCHING US.CUBA: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 49% above 
+- WATCHING Crowd: quality score 78.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING ZEC: quality score 69.12/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.52
+- WATCHING ZEC: quality score 78.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW TOKZ: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SNEAKY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MINIPEPE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW STONK: quality score 54.76/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW STONK: quality score 55.08/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW DICE: too little trading in the last hour (volume): $383.30, the bot needs at least $2,000
 - SKIPPED FOR NOW SATINU: too little trading in the last hour (volume): $452.02, the bot needs at least $2,000
-- SKIPPED FOR NOW Soly: too little money in the pool (liquidity): $5,393, the bot needs at least $8,000
+- SKIPPED FOR NOW Soly: too little money in the pool (liquidity): $5,383, the bot needs at least $8,000
+- SKIPPED FOR NOW TIGHT: too little trading in the last hour (volume): $94.65, the bot needs at least $2,000
 - REJECTED FOR GOOD 2028: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD Charlie: money in the pool (liquidity) is down 38% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for USOV: a price far bigger than the money in the pool could support
