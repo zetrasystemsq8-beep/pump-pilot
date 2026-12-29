@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-29 05:25 UTC. The bot has run 6856 times so far.
+Last run: 2026-12-29 05:30 UTC. The bot has run 6857 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-29 05:25 UTC. The bot has run 6856 times so far.
 - Your pretend money is **$253.51**. You started with $1.00, so that is +25250.72%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 150 trades finished so far: **19 won, 131 lost**. Profit or loss locked in: $252.52.
-- This run found **34 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 6 said no.
+- This run found **37 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 6 said no.
 - The most common reasons for saying no: too little trading (volume) (2); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -44,10 +44,10 @@ Last run: 2026-12-29 05:25 UTC. The bot has run 6856 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0159 (-150.59% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.53%
-- Per-trade Sharpe-like ratio: -3.06
-- Biggest fall in value from finished trades: 233.8%
+- Expectancy (average result per trade): -$0.0159 (-150.60% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.54%
+- Per-trade Sharpe-like ratio: -3.07
+- Biggest fall in value from finished trades: 233.9%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (147 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -86,26 +86,26 @@ Last run: 2026-12-29 05:25 UTC. The bot has run 6856 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- FCR: price -2.97% since the buy, spent $0.0100, paper profit or loss -$0.0100, quality score 37.45/100 (selling is being retried) - yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump
+- FCR: price -2.97% since the buy, spent $0.0100, paper profit or loss -$0.0100, quality score 37.44/100 (selling is being retried) - yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump
 
 ## Watch list
 3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- 2027: quality score 78.37/100. Why not bought yet: quality score 78.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 24rYJRreitro31VxYfQVgRNek6KPsQmyn5CuFNMLN2vn
-- XPAY: quality score 73.22/100. Why not bought yet: quality score 73.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GhEhtUFRxfu4jgfbZ2knobh8k9JuAT3qPcKbEco2pump
-- USOV: quality score 68.19/100. Why not bought yet: quality score 68.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 63anqGj1ZGwxYuDedjTVRraYFx4qnZakC9AqDcdGzabR
+- 2027: quality score 79.55/100. Why not bought yet: quality score 79.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 24rYJRreitro31VxYfQVgRNek6KPsQmyn5CuFNMLN2vn
+- XPAY: quality score 72.19/100. Why not bought yet: quality score 72.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GhEhtUFRxfu4jgfbZ2knobh8k9JuAT3qPcKbEco2pump
+- USOV: quality score 65.28/100. Why not bought yet: quality score 65.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 63anqGj1ZGwxYuDedjTVRraYFx4qnZakC9AqDcdGzabR
 
-## What happened this run (run number 6856)
-- New coins found: 34
+## What happened this run (run number 6857)
+- New coins found: 37
 - COULD NOT SELL (practice) FCR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING XPAY: quality score 73.22/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 2027: quality score 78.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING USOV: quality score 68.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING XPAY: quality score 72.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 2027: quality score 79.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.78
+- WATCHING USOV: quality score 65.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+81397
 - SKIPPED FOR NOW 2027: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW trench: too little trading in the last hour (volume): $351.71, the bot needs at least $2,000
-- SKIPPED FOR NOW OSAI: too little money in the pool (liquidity): $3,648, the bot needs at least $8,000
 - SKIPPED FOR NOW GORILLA: too little money in the pool (liquidity): $4,211, the bot needs at least $8,000
-- SKIPPED FOR NOW PEPAD: quality score 55.21/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD FIDEL: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW cap: too little money in the pool (liquidity): $6,162, the bot needs at least $8,000
+- SKIPPED FOR NOW 2027: quality score 63.16/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD PEPAD: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
