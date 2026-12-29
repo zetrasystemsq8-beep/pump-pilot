@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-29 00:45 UTC. The bot has run 6799 times so far.
+Last run: 2026-12-29 00:50 UTC. The bot has run 6800 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-29 00:45 UTC. The bot has run 6799 times so far.
 - Your pretend money is **$253.51**. You started with $1.00, so that is +25250.72%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 150 trades finished so far: **19 won, 131 lost**. Profit or loss locked in: $252.52.
-- This run found **35 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 7 said no.
+- This run found **33 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 5 on the watch list, 7 said no.
 - The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -44,10 +44,10 @@ Last run: 2026-12-29 00:45 UTC. The bot has run 6799 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0159 (-150.27% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.21%
+- Expectancy (average result per trade): -$0.0159 (-150.22% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.16%
 - Per-trade Sharpe-like ratio: -3.06
-- Biggest fall in value from finished trades: 233.4%
+- Biggest fall in value from finished trades: 233.3%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (147 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-29 00:45 UTC. The bot has run 6799 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3471, win rate 0%
+  - baseline: 22 trades, net -$0.3469, win rate 0%
   - no-chase-v1: 125 trades, net -$1.99, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,35 +80,37 @@ Last run: 2026-12-29 00:45 UTC. The bot has run 6799 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.49, leaving $251.03 locked in.
-- Each coin also needs a refundable deposit of about $0.1223 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1222 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- FCR: price -0.16% since the buy, spent $0.0100, paper profit or loss -$0.0100, quality score 59.5/100 (selling is being retried) - yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump
+- FCR: price -0.16% since the buy, spent $0.0100, paper profit or loss -$0.0100, quality score 59.34/100 (selling is being retried) - yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- USFF: quality score 78.7/100. Why not bought yet: quality score 78.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EaT6AzR89d85fX1JzDtHLkXZ6svDx8CNQiUj6mRvyTZE
-- Fartcoin: quality score 77.37/100. Why not bought yet: quality score 77.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8pKab3sNDpGLW5wajVuqi1N12ZQHLdeEqQzo4rRVgdSC
-- SI: quality score 73.81/100. Why not bought yet: quality score 73.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - vL4FYfdmPciH8hC5JaKEjZGLaDi6mqWVi91W94v5Unu
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- USFF: quality score 79.82/100. Why not bought yet: quality score 79.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EaT6AzR89d85fX1JzDtHLkXZ6svDx8CNQiUj6mRvyTZE
+- Fartcoin: quality score 78.29/100. Why not bought yet: quality score 78.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8pKab3sNDpGLW5wajVuqi1N12ZQHLdeEqQzo4rRVgdSC
+- SI: quality score 74.5/100. Why not bought yet: quality score 74.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - vL4FYfdmPciH8hC5JaKEjZGLaDi6mqWVi91W94v5Unu
 - UNRESTRICTED: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8iYcpomBB9JqtWbPFd8pUGDPAsk6uGPwnYhdXBpQGTWz
+- SAFU: quality score 65.76/100. Why not bought yet: quality score 65.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BoGwYKsLodEgCfLEEmoZ2xkCk4zRtMtKwSqSqoNNV7eg
 
-## What happened this run (run number 6799)
-- New coins found: 35
+## What happened this run (run number 6800)
+- New coins found: 33
 - COULD NOT SELL (practice) FCR: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING SI: quality score 73.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING UNRESTRICTED: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 74% above 
-- WATCHING USFF: quality score 78.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.77%
-- WATCHING Fartcoin: quality score 77.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.40
+- WATCHING SI: quality score 74.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- WATCHING UNRESTRICTED: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 83% above 
+- WATCHING USFF: quality score 79.82/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Fartcoin: quality score 78.29/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.61
+- WATCHING SAFU: quality score 65.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+38.79
 - SKIPPED FOR NOW YE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ELIZABETH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW DoZer: too little trading in the last hour (volume): $1,199, the bot needs at least $2,000
-- SKIPPED FOR NOW ALIEN: too little money in the pool (liquidity): $5,242, the bot needs at least $8,000
-- SKIPPED FOR NOW MMTerminal: quality score 59.7/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW PUDDLECOIN: too little money in the pool (liquidity): $5,242, the bot needs at least $8,000
-- REJECTED FOR GOOD SOLOTTR: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW DoZer: too little trading in the last hour (volume): $475.62, the bot needs at least $2,000
+- SKIPPED FOR NOW ALIEN: too little money in the pool (liquidity): $5,240, the bot needs at least $8,000
+- SKIPPED FOR NOW MMTerminal: quality score 62.23/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PUDDLECOIN: too little money in the pool (liquidity): $5,233, the bot needs at least $8,000
+- REJECTED FOR GOOD BERTCOIN: 10 wallets hold 67.2% of all coins (limit 45%); one wallet holds 52.0% of all coins (limit 15%)
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
