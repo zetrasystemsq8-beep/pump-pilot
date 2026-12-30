@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-30 19:35 UTC. The bot has run 7319 times so far.
+Last run: 2026-12-30 19:40 UTC. The bot has run 7320 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-30 19:35 UTC. The bot has run 7319 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **36 new coins** and made 10 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); money drained out of the pool (liquidity) (1).
-- **No problems** were reported this run.
+- This run found **33 new coins** and made 10 decisions: 0 bought, 0 sold, 6 on the watch list, 4 said no.
+- The most common reasons for saying no: too little trading (volume) (2); too little money in the pool (liquidity) (2).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,24 +89,29 @@ Last run: 2026-12-30 19:35 UTC. The bot has run 7319 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- ASS: quality score 79.73/100. Why not bought yet: quality score 79.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HokCXckfrZmuT2EuNTKeNGyKxsKYe7CEdKdJg1RiPaR8
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- CONSTUTION: quality score 81.35/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 8YGEszCwQs486K54NLQzuRtLL6YdyyJV5woHXm2ZxdqR
+- ASS: quality score 79.97/100. Why not bought yet: quality score 79.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HokCXckfrZmuT2EuNTKeNGyKxsKYe7CEdKdJg1RiPaR8
 - James: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fj49hcgSiih2RiCcUHmfVpNZjtVYCmdm1oLFEKoJRHeA
-- Bagwork: quality score 76.62/100. Why not bought yet: quality score 76.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3EWP3vAB9aXx4R1QBUze3dQokQWqZ8e75BuaBnQP7Tn2
-- FOLIO: quality score 75.88/100. Why not bought yet: quality score 75.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AWbBLNc69daf4iKTSzKAffyRyBuvYvc75nA3exaupump
+- Bagwork: quality score 76.75/100. Why not bought yet: quality score 76.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3EWP3vAB9aXx4R1QBUze3dQokQWqZ8e75BuaBnQP7Tn2
+- FOLIO: quality score 76.71/100. Why not bought yet: quality score 76.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AWbBLNc69daf4iKTSzKAffyRyBuvYvc75nA3exaupump
+- PNN: quality score 65.45/100. Why not bought yet: quality score 65.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump
 
-## What happened this run (run number 7319)
-- New coins found: 36
-- WATCHING FOLIO: quality score 75.88/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING ASS: quality score 79.73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Bagwork: quality score 76.62/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING James: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 7320)
+- New coins found: 33
+- WATCHING FOLIO: quality score 76.71/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING ASS: quality score 79.97/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING PNN: quality score 65.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+255.8
+- WATCHING Bagwork: quality score 76.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING James: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 48% above 
+- WATCHING CONSTUTION: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.94% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
 - SKIPPED FOR NOW TILUMBR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW RICK: too little money in the pool (liquidity): $4,786, the bot needs at least $8,000
 - SKIPPED FOR NOW CHURCHWO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW PNN: too little money in the pool (liquidity): $7,860, the bot needs at least $8,000
 - SKIPPED FOR NOW TROLL: too little money in the pool (liquidity): $5,862, the bot needs at least $8,000
-- REJECTED FOR GOOD TREMP: money in the pool (liquidity) is down 57% from its recent high
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
