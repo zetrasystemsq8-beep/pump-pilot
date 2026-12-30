@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-30 15:20 UTC. The bot has run 7268 times so far.
+Last run: 2026-12-30 15:25 UTC. The bot has run 7269 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-30 15:20 UTC. The bot has run 7268 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **35 new coins** and made 8 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
-- The most common reasons for saying no: quality score too low (3); money drained out of the pool (liquidity) (2); information is missing (1).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **25 new coins** and made 10 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
+- The most common reasons for saying no: quality score too low (5); money drained out of the pool (liquidity) (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -45,7 +45,7 @@ Last run: 2026-12-30 15:20 UTC. The bot has run 7268 times so far.
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
 - Expectancy (average result per trade): -$0.0159 (-150.54% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.33%
+- Cautious estimate of that average (95% sure it is at least this): -158.32%
 - Per-trade Sharpe-like ratio: -3.09
 - Biggest fall in value from finished trades: 238.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,25 +89,26 @@ Last run: 2026-12-30 15:20 UTC. The bot has run 7268 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- FOLIO: quality score 74.86/100. Why not bought yet: quality score 74.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AWbBLNc69daf4iKTSzKAffyRyBuvYvc75nA3exaupump
-- ZOE: quality score 69/100. Why not bought yet: quality score 69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 4gBRWF1zahXxEP2RRu9mqaroj2Bv3vvqi9LsR4Q8E6bc
-- U.S.CUBA: quality score 67.5/100. Why not bought yet: quality score 67.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - HMzvQNUuibxTjHghsK4U6KJbvEm1LB7MkJBFqsNQ4h2M
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- ZOE: quality score 80.5/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4gBRWF1zahXxEP2RRu9mqaroj2Bv3vvqi9LsR4Q8E6bc
+- U.S.CUBA: quality score 77.99/100. Why not bought yet: quality score 77.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HMzvQNUuibxTjHghsK4U6KJbvEm1LB7MkJBFqsNQ4h2M
+- FOLIO: quality score 74.31/100. Why not bought yet: quality score 74.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AWbBLNc69daf4iKTSzKAffyRyBuvYvc75nA3exaupump
+- 2026: quality score 68.42/100. Why not bought yet: quality score 68.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HbsiFUnk2dkKUsi2gr2fnRuMprMFrzxH3w5LZXQ2fp6V
 
-## What happened this run (run number 7268)
-- New coins found: 35
-- WATCHING U.S.CUBA: quality score 67.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING ZOE: quality score 69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.88% i
-- SKIPPED FOR NOW MM: quality score 56.46/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 2026: quality score 57.33/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 量子羊: quality score 48.68/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW QUANTIUM: cannot see how much money is in the coin's pool (liquidity)
-- REJECTED FOR GOOD FXIon: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD TAPED: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 7269)
+- New coins found: 25
+- WATCHING FOLIO: quality score 74.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); more people are selling 
+- WATCHING U.S.CUBA: quality score 77.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING ZOE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+81.86%), so it is probably too late; price is already 81% above its lowest r
+- WATCHING 2026: quality score 68.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- SKIPPED FOR NOW MM: quality score 61.78/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW OYEN: quality score 47.08/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 量子羊: quality score 64.74/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 2027: quality score 63.9/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 2027: quality score 64.86/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD Eve: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
-- market data: geckoterminal: HTTP 429
-- enrichment: geckoterminal: per-run request budget used up
 - enrichment: goplus: too many requests
 
 ## Words explained
