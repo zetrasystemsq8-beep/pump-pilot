@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-30 02:00 UTC. The bot has run 7106 times so far.
+Last run: 2026-12-30 02:05 UTC. The bot has run 7107 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-30 02:00 UTC. The bot has run 7106 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **39 new coins** and made 12 decisions: 0 bought, 0 sold, 6 on the watch list, 6 said no.
+- This run found **23 new coins** and made 11 decisions: 0 bought, 0 sold, 5 on the watch list, 6 said no.
 - The most common reasons for saying no: too little trading (volume) (3); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,31 +89,26 @@ Last run: 2026-12-30 02:00 UTC. The bot has run 7106 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
-- Max: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 85J7UPVVR3FzaFezSTLuJ4zPLSGgSRwKwdbWYwgSgve4
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- Max: quality score 81.08/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 85J7UPVVR3FzaFezSTLuJ4zPLSGgSRwKwdbWYwgSgve4
 - Unison: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GqQ97p4Xh1FXqgehby5zx96arqhWhmq9L4BMUS6osyWY
-- Trump: quality score 76.92/100. Why not bought yet: quality score 76.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HoWwzu1R4md6sthni5r8FeWDUMtwZEXMohBuSuCGtxLz
-- AI: quality score 70.75/100. Why not bought yet: quality score 70.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EBLGpLrAg8J55h7BYsam78QVLMzb2RBikrx5MdTg7wPo
-- oracle: quality score 69.99/100. Why not bought yet: quality score 69.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 45zr2kZWUCGk5Rwkh6wG66uX9nxt7JRKxy683r5Tpump
-- QUINNIE: quality score 68.31/100. Why not bought yet: quality score 68.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump
+- Trump: quality score 78.72/100. Why not bought yet: quality score 78.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HoWwzu1R4md6sthni5r8FeWDUMtwZEXMohBuSuCGtxLz
+- AI: quality score 71.93/100. Why not bought yet: quality score 71.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EBLGpLrAg8J55h7BYsam78QVLMzb2RBikrx5MdTg7wPo
+- QUINNIE: quality score 65.68/100. Why not bought yet: quality score 65.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump
 
-## What happened this run (run number 7106)
-- New coins found: 39
-- WATCHING oracle: quality score 69.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING QUINNIE: quality score 68.31/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 165% ab
-- WATCHING Max: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now 
+## What happened this run (run number 7107)
+- New coins found: 23
+- WATCHING QUINNIE: quality score 65.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 155% ab
+- WATCHING Max: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-32.69% in the last 5 minutes); price already rose a lot in the last hour (+216.83%), so it 
 - WATCHING Unison: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING AI: quality score 70.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Trump: quality score 76.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING AI: quality score 71.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.43
+- WATCHING Trump: quality score 78.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.72
 - SKIPPED FOR NOW SIR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW BOLT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW dogbaton: too little money in the pool (liquidity): $4,095, the bot needs at least $8,000
 - SKIPPED FOR NOW $Eren: too little trading in the last hour (volume): $106.16, the bot needs at least $2,000
-- SKIPPED FOR NOW LINE: too little money in the pool (liquidity): $6,425, the bot needs at least $8,000
-- REJECTED FOR GOOD FEICRAB: money in the pool (liquidity) is down 100% from its recent high
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW LINE: too little money in the pool (liquidity): $6,408, the bot needs at least $8,000
+- SKIPPED FOR NOW MINIPEPE: too little money in the pool (liquidity): $4,618, the bot needs at least $8,000
+- REJECTED FOR GOOD oracle: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
