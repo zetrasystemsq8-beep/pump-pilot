@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-30 21:10 UTC. The bot has run 7338 times so far.
+Last run: 2026-12-30 21:10 UTC. The bot has run 7339 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-30 21:10 UTC. The bot has run 7338 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **33 new coins** and made 11 decisions: 0 bought, 0 sold, 4 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (1); too few buyers (1).
+- This run found **0 new coins** and made 10 decisions: 0 bought, 0 sold, 3 on the watch list, 7 said no.
+- The most common reasons for saying no: too little trading (volume) (3); too few buyers (1); quality score too low (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -89,25 +89,23 @@ Last run: 2026-12-30 21:10 UTC. The bot has run 7338 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- Buttcoin: quality score 77.64/100. Why not bought yet: quality score 77.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FeHiKkM1oraEKrTtFr9VpDykzmN9LSiw5ngqA9ivLa1T
-- FOLIO: quality score 76.05/100. Why not bought yet: quality score 76.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AWbBLNc69daf4iKTSzKAffyRyBuvYvc75nA3exaupump
-- 2029: quality score 68.63/100. Why not bought yet: quality score 68.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 99XwUt9NZHiK5NgDYPBABDR1L1fvKuxwvcTEMBSQLZ7p
-- XRX: quality score 66.92/100. Why not bought yet: quality score 66.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2oPg7iwJCr5J8qfvhGQUpk44RaGzmquCY7QbtTmFi1oC
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- Buttcoin: quality score 77.7/100. Why not bought yet: quality score 77.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FeHiKkM1oraEKrTtFr9VpDykzmN9LSiw5ngqA9ivLa1T
+- FOLIO: quality score 76.04/100. Why not bought yet: quality score 76.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AWbBLNc69daf4iKTSzKAffyRyBuvYvc75nA3exaupump
+- 2029: quality score 68.56/100. Why not bought yet: quality score 68.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 99XwUt9NZHiK5NgDYPBABDR1L1fvKuxwvcTEMBSQLZ7p
 
-## What happened this run (run number 7338)
-- New coins found: 33
-- WATCHING FOLIO: quality score 76.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 2029: quality score 68.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Buttcoin: quality score 77.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.22
-- WATCHING XRX: quality score 66.92/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.63
+## What happened this run (run number 7339)
+- New coins found: 0
+- WATCHING FOLIO: quality score 76.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 2029: quality score 68.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Buttcoin: quality score 77.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.57%
 - SKIPPED FOR NOW James: too few different buyers in the last hour: 10, the bot needs at least 20
 - SKIPPED FOR NOW $ASD: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW RO24: too little trading in the last hour (volume): $871.02, the bot needs at least $2,000
-- SKIPPED FOR NOW Max: quality score 64.04/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Max: quality score 63.98/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW DOVL: too little trading in the last hour (volume): $472.12, the bot needs at least $2,000
 - SKIPPED FOR NOW srmbrpf: too little money in the pool (liquidity): $7,490, the bot needs at least $8,000
-- REJECTED FOR GOOD PNN: money in the pool (liquidity) is down 33% from its recent high
+- REJECTED FOR GOOD XRX: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
