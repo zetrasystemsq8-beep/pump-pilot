@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-30 10:45 UTC. The bot has run 7212 times so far.
+Last run: 2026-12-30 10:50 UTC. The bot has run 7213 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-30 10:45 UTC. The bot has run 7212 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **37 new coins** and made 14 decisions: 0 bought, 0 sold, 7 on the watch list, 7 said no.
+- This run found **28 new coins** and made 13 decisions: 0 bought, 0 sold, 7 on the watch list, 6 said no.
 - The most common reasons for saying no: too little trading (volume) (3); quality score too low (2); too few buyers (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -44,8 +44,8 @@ Last run: 2026-12-30 10:45 UTC. The bot has run 7212 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0160 (-150.79% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.57%
+- Expectancy (average result per trade): -$0.0160 (-150.80% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.59%
 - Per-trade Sharpe-like ratio: -3.10
 - Biggest fall in value from finished trades: 239.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-30 10:45 UTC. The bot has run 7212 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3483, win rate 0%
+  - baseline: 22 trades, net -$0.3484, win rate 0%
   - no-chase-v1: 128 trades, net -$2.04, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,31 +89,30 @@ Last run: 2026-12-30 10:45 UTC. The bot has run 7212 times so far.
 - none
 
 ## Watch list
-7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 12 more are still being checked.
-- P27: quality score 84.07/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HEoEMrZW3NksjGJpiSH8K3VKKbesvuguVhv5djiG1Pnj
-- JTVO: quality score 79.68/100. Why not bought yet: quality score 79.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5NYk9GQ6wkwJBdk6YUKDbK865ohBpY1McXbZ8KYhqTgU
-- RECRUITER: quality score 79.3/100. Why not bought yet: quality score 79.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HvhAfUzb2TtTZyN35PhpV1Uq9c7AVWf6XsQ3Cs3QJxd1
-- DOF: quality score 75.63/100. Why not bought yet: quality score 75.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3DybQdfF8qjHFpp729R1yNGpRAQfmBY3FWY3Lb2BbmjV
-- INFR: quality score 67.84/100. Why not bought yet: quality score 67.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GJhMgHAt7X3yK6w6BSMkG1pwZWGMDjcByS1s5ETmf1w2
-- PERMA: quality score 66.04/100. Why not bought yet: quality score 66.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HVz5oTK4CjNRza7QAVSjY56QYd3fqdM4AEnVz4Sa69w
-- RETIRE: quality score 65.58/100. Why not bought yet: quality score 65.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Bj8kcxad1JzapFju8xbotHtMdeDdZ583ar6v89NuSG43
+7 coins on the watch list (passed the first checks, waiting for a good moment to buy). 13 more are still being checked.
+- JTVO: quality score 79.72/100. Why not bought yet: quality score 79.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5NYk9GQ6wkwJBdk6YUKDbK865ohBpY1McXbZ8KYhqTgU
+- RECRUITER: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HvhAfUzb2TtTZyN35PhpV1Uq9c7AVWf6XsQ3Cs3QJxd1
+- DOF: quality score 76.93/100. Why not bought yet: quality score 76.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 3DybQdfF8qjHFpp729R1yNGpRAQfmBY3FWY3Lb2BbmjV
+- P27: quality score 69.01/100. Why not bought yet: quality score 69.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HEoEMrZW3NksjGJpiSH8K3VKKbesvuguVhv5djiG1Pnj
+- INFR: quality score 67.89/100. Why not bought yet: quality score 67.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GJhMgHAt7X3yK6w6BSMkG1pwZWGMDjcByS1s5ETmf1w2
+- PERMA: quality score 66.05/100. Why not bought yet: quality score 66.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HVz5oTK4CjNRza7QAVSjY56QYd3fqdM4AEnVz4Sa69w
+- RETIRE: quality score 65.75/100. Why not bought yet: quality score 65.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Bj8kcxad1JzapFju8xbotHtMdeDdZ583ar6v89NuSG43
 
-## What happened this run (run number 7212)
-- New coins found: 37
-- WATCHING INFR: quality score 67.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
-- WATCHING P27: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+34.59% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING RECRUITER: quality score 79.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.45%
-- WATCHING PERMA: quality score 66.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING DOF: quality score 75.63/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.87
-- WATCHING JTVO: quality score 79.68/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING RETIRE: quality score 65.58/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 7213)
+- New coins found: 28
+- WATCHING INFR: quality score 67.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
+- WATCHING P27: quality score 69.01/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.44
+- WATCHING RECRUITER: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
+- WATCHING PERMA: quality score 66.05/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING DOF: quality score 76.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+26.89
+- WATCHING JTVO: quality score 79.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING RETIRE: quality score 65.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+44.52
 - SKIPPED FOR NOW SAMURAI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW VERITY: quality score 63.66/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW VERITY: quality score 59.92/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW SLOTH: too few different buyers in the last hour: 7, the bot needs at least 20
 - SKIPPED FOR NOW trump: too little trading in the last hour (volume): $255.95, the bot needs at least $2,000
 - SKIPPED FOR NOW $FOUR: too little trading in the last hour (volume): $268.89, the bot needs at least $2,000
-- SKIPPED FOR NOW RETIRE: quality score 41.99/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD CARROT: money in the pool (liquidity) is down 41% from its recent high
+- SKIPPED FOR NOW RETIRE: quality score 42/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
