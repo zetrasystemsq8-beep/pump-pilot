@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-30 06:00 UTC. The bot has run 7154 times so far.
+Last run: 2026-12-30 06:05 UTC. The bot has run 7155 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-30 06:00 UTC. The bot has run 7154 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **38 new coins** and made 7 decisions: 0 bought, 0 sold, 2 on the watch list, 5 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (1); too little trading (volume) (1).
+- This run found **23 new coins** and made 8 decisions: 0 bought, 0 sold, 2 on the watch list, 6 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -45,7 +45,7 @@ Last run: 2026-12-30 06:00 UTC. The bot has run 7154 times so far.
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0163
 - Expectancy (average result per trade): -$0.0159 (-150.66% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.45%
+- Cautious estimate of that average (95% sure it is at least this): -158.44%
 - Per-trade Sharpe-like ratio: -3.10
 - Biggest fall in value from finished trades: 239.1%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,19 +89,20 @@ Last run: 2026-12-30 06:00 UTC. The bot has run 7154 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- BGB: quality score 76.85/100. Why not bought yet: quality score 76.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HVRGhPbb8cWQAyKLSef8mLiNBrFrSoyvJqjNEaoyqj4P
-- LIVEGUY: quality score 70.56/100. Why not bought yet: quality score 70.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CT2jMBWzwQaWpi6dZYWasHK63HaqyHt7XsyV1VMg1Yh7
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- BGB: quality score 77.74/100. Why not bought yet: quality score 77.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HVRGhPbb8cWQAyKLSef8mLiNBrFrSoyvJqjNEaoyqj4P
+- LIVEGUY: quality score 70.95/100. Why not bought yet: quality score 70.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CT2jMBWzwQaWpi6dZYWasHK63HaqyHt7XsyV1VMg1Yh7
 
-## What happened this run (run number 7154)
-- New coins found: 38
-- WATCHING LIVEGUY: quality score 70.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.04
-- WATCHING BGB: quality score 76.85/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.84
-- SKIPPED FOR NOW GROCUT: too little money in the pool (liquidity): $4,775, the bot needs at least $8,000
-- SKIPPED FOR NOW USMS: too little money in the pool (liquidity): $2,917, the bot needs at least $8,000
-- SKIPPED FOR NOW AI POWER: too little money in the pool (liquidity): $3,318, the bot needs at least $8,000
+## What happened this run (run number 7155)
+- New coins found: 23
+- WATCHING LIVEGUY: quality score 70.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING BGB: quality score 77.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.27
+- SKIPPED FOR NOW GROCUT: too little money in the pool (liquidity): $4,780, the bot needs at least $8,000
+- SKIPPED FOR NOW USMS: too little money in the pool (liquidity): $2,921, the bot needs at least $8,000
+- SKIPPED FOR NOW AI POWER: too little money in the pool (liquidity): $3,322, the bot needs at least $8,000
 - SKIPPED FOR NOW nobinik: too little trading in the last hour (volume): $356.58, the bot needs at least $2,000
-- REJECTED FOR GOOD LAUNCH2027: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW bishop: too little money in the pool (liquidity): $4,261, the bot needs at least $8,000
+- SKIPPED FOR NOW att: too little money in the pool (liquidity): $3,821, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
