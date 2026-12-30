@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-30 07:05 UTC. The bot has run 7168 times so far.
+Last run: 2026-12-30 07:10 UTC. The bot has run 7169 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-30 07:05 UTC. The bot has run 7168 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **35 new coins** and made 6 decisions: 0 bought, 0 sold, 2 on the watch list, 4 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (1).
+- This run found **38 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (3); money drained out of the pool (liquidity) (1); quality score too low (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-30 07:05 UTC. The bot has run 7168 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0159 (-150.24% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.03%
+- Expectancy (average result per trade): -$0.0159 (-150.26% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.04%
 - Per-trade Sharpe-like ratio: -3.09
-- Biggest fall in value from finished trades: 238.4%
+- Biggest fall in value from finished trades: 238.5%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (150 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -89,18 +89,22 @@ Last run: 2026-12-30 07:05 UTC. The bot has run 7168 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- AINN: quality score 79.74/100. Why not bought yet: quality score 79.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fb6rfEQ22UuA2N9YzJ3RjDTwhwtynXW21kDpMuwYfBk6
-- 2027: quality score 69.15/100. Why not bought yet: quality score 69.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7iz5kxxkQ7osUZ7eYBA3LyzBhWvw9VocFehfp4MS25mU
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- AINN: quality score 80.32/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Fb6rfEQ22UuA2N9YzJ3RjDTwhwtynXW21kDpMuwYfBk6
+- PS3: quality score 74.44/100. Why not bought yet: quality score 74.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9KmkK3cmhathX3wYF1F9gvkYMQLBF1YLc6i6MR31XUfP
+- 2027: quality score 69.02/100. Why not bought yet: quality score 69.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7iz5kxxkQ7osUZ7eYBA3LyzBhWvw9VocFehfp4MS25mU
 
-## What happened this run (run number 7168)
-- New coins found: 35
-- WATCHING AINN: quality score 79.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING 2027: quality score 69.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.53
-- SKIPPED FOR NOW LIVEGUY: quality score 58.54/100 is below the 65 needed to be watched
+## What happened this run (run number 7169)
+- New coins found: 38
+- WATCHING AINN: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 81% above its lowest recent level, so the bot does not chase it
+- WATCHING 2027: quality score 69.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.03
+- WATCHING PS3: quality score 74.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.67
 - SKIPPED FOR NOW DINOSAUR: too little trading in the last hour (volume): $199.04, the bot needs at least $2,000
 - SKIPPED FOR NOW RABBIT: too little trading in the last hour (volume): $1,661, the bot needs at least $2,000
 - SKIPPED FOR NOW jorpo: too little trading in the last hour (volume): $158.40, the bot needs at least $2,000
+- SKIPPED FOR NOW INFR: quality score 62.28/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Drone: too little money in the pool (liquidity): $6,239, the bot needs at least $8,000
+- REJECTED FOR GOOD LIVEGUY: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
