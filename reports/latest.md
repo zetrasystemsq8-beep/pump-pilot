@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-30 20:50 UTC. The bot has run 7334 times so far.
+Last run: 2026-12-30 20:55 UTC. The bot has run 7335 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-30 20:50 UTC. The bot has run 7334 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **39 new coins** and made 10 decisions: 0 bought, 0 sold, 5 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (2); quality score too low (1); too few buyers (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **37 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little trading (volume) (2); money drained out of the pool (liquidity) (2); quality score too low (1).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,8 +44,8 @@ Last run: 2026-12-30 20:50 UTC. The bot has run 7334 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0325. Average losing trade: -$0.0160
-- Expectancy (average result per trade): -$0.0157 (-148.37% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -156.14%
+- Expectancy (average result per trade): -$0.0157 (-148.35% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -156.12%
 - Per-trade Sharpe-like ratio: -3.06
 - Biggest fall in value from finished trades: 235.5%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,28 +89,22 @@ Last run: 2026-12-30 20:50 UTC. The bot has run 7334 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- SOCK: quality score 81.07/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - BMWqnP6DHTF5BoUdCe5mfHPYMkavZTWUEyoa4YkiHfbM
-- PNN: quality score 77.37/100. Why not bought yet: quality score 77.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4dT4Aq5bE3qtRtzquXv3bx9Q3TLzEfvVu1C5p9RoC52d
-- FOLIO: quality score 75.41/100. Why not bought yet: quality score 75.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AWbBLNc69daf4iKTSzKAffyRyBuvYvc75nA3exaupump
-- Buttcoin: quality score 73.67/100. Why not bought yet: quality score 73.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FeHiKkM1oraEKrTtFr9VpDykzmN9LSiw5ngqA9ivLa1T
-- 2029: quality score 66.75/100. Why not bought yet: quality score 66.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 99XwUt9NZHiK5NgDYPBABDR1L1fvKuxwvcTEMBSQLZ7p
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- Buttcoin: quality score 75.57/100. Why not bought yet: quality score 75.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FeHiKkM1oraEKrTtFr9VpDykzmN9LSiw5ngqA9ivLa1T
+- FOLIO: quality score 75.5/100. Why not bought yet: quality score 75.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AWbBLNc69daf4iKTSzKAffyRyBuvYvc75nA3exaupump
+- 2029: quality score 68.66/100. Why not bought yet: quality score 68.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 99XwUt9NZHiK5NgDYPBABDR1L1fvKuxwvcTEMBSQLZ7p
 
-## What happened this run (run number 7334)
-- New coins found: 39
-- WATCHING FOLIO: quality score 75.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 2029: quality score 66.75/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 714% ab
-- WATCHING SOCK: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+69.73%), so it is probably too late; price is already 91% above its lowest r
-- WATCHING PNN: quality score 77.37/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING Buttcoin: quality score 73.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.66
-- SKIPPED FOR NOW PNN: quality score 58.15/100 is below the 65 needed to be watched
+## What happened this run (run number 7335)
+- New coins found: 37
+- WATCHING FOLIO: quality score 75.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING 2029: quality score 68.66/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.65
+- WATCHING Buttcoin: quality score 75.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.91
+- SKIPPED FOR NOW PNN: quality score 58.4/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW James: too few different buyers in the last hour: 10, the bot needs at least 20
-- SKIPPED FOR NOW TIGER: too little money in the pool (liquidity): $6,679, the bot needs at least $8,000
 - SKIPPED FOR NOW $ASD: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW RO24: too little trading in the last hour (volume): $871.02, the bot needs at least $2,000
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- REJECTED FOR GOOD SOCK: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD PNN: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
