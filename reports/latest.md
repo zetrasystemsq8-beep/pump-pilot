@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-30 23:40 UTC. The bot has run 7369 times so far.
+Last run: 2026-12-30 23:45 UTC. The bot has run 7370 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-30 23:40 UTC. The bot has run 7369 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **31 new coins** and made 13 decisions: 0 bought, 0 sold, 5 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (5); too few buyers (1); too little money in the pool (liquidity) (1).
+- This run found **37 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (5); money drained out of the pool (liquidity) (2); too little money in the pool (liquidity) (2).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -45,7 +45,7 @@ Last run: 2026-12-30 23:40 UTC. The bot has run 7369 times so far.
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0163
 - Expectancy (average result per trade): -$0.0159 (-150.59% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.38%
+- Cautious estimate of that average (95% sure it is at least this): -158.37%
 - Per-trade Sharpe-like ratio: -3.10
 - Biggest fall in value from finished trades: 239.0%
 - Checks that must all pass before the strategy counts as proven:
@@ -89,28 +89,26 @@ Last run: 2026-12-30 23:40 UTC. The bot has run 7369 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- CRYPTOK: quality score 84.47/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Aqqr9k9xjModwCYdN5KHNmSmowmnTGrxiTtGgt8wfYyw
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
 - cbBTC: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - GRcF6rvQ4yjH2dsb81c5rupzQBwxN3bSCzj9tJvLyUyw
-- FOLIO: quality score 75.69/100. Why not bought yet: quality score 75.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AWbBLNc69daf4iKTSzKAffyRyBuvYvc75nA3exaupump
-- PNN: quality score 70.16/100. Why not bought yet: quality score 70.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CvM4yuaqx85GUz8o6kZ78fpjhgU8cmH7HpZTMr8vuP3
-- UGR: quality score 65.78/100. Why not bought yet: quality score 65.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7v1TeXER9EQmzKszNXpjRL77HW48n4ut7MbwSezhuGBQ
+- CRYPTOK: quality score 78.46/100. Why not bought yet: quality score 78.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Aqqr9k9xjModwCYdN5KHNmSmowmnTGrxiTtGgt8wfYyw
+- UGR: quality score 66.15/100. Why not bought yet: quality score 66.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7v1TeXER9EQmzKszNXpjRL77HW48n4ut7MbwSezhuGBQ
 
-## What happened this run (run number 7369)
-- New coins found: 31
-- WATCHING FOLIO: quality score 75.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); more people are selling 
-- WATCHING PNN: quality score 70.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 298% ab
-- WATCHING cbBTC: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING UGR: quality score 65.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+20.78
-- WATCHING CRYPTOK: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+81.26%), so it is probably too late; price is already 48% above its lowest r
+## What happened this run (run number 7370)
+- New coins found: 37
+- WATCHING cbBTC: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.18% i
+- WATCHING UGR: quality score 66.15/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING CRYPTOK: quality score 78.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW Oniichan: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SAUSAGE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ASTROP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FCR: too few different buyers in the last hour: 10, the bot needs at least 20
 - SKIPPED FOR NOW $LA BEAST: too little trading in the last hour (volume): $871.89, the bot needs at least $2,000
-- SKIPPED FOR NOW PANDA: too little money in the pool (liquidity): $6,579, the bot needs at least $8,000
+- SKIPPED FOR NOW PANDA: too little money in the pool (liquidity): $6,577, the bot needs at least $8,000
 - SKIPPED FOR NOW MOONWHAL: too little trading in the last hour (volume): $843.49, the bot needs at least $2,000
-- REJECTED FOR GOOD CRYPTOK: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW Miyamoto: too little money in the pool (liquidity): $2,822, the bot needs at least $8,000
+- REJECTED FOR GOOD FOLIO: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD PNN: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
