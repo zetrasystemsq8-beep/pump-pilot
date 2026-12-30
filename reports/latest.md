@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-30 06:59 UTC. The bot has run 7166 times so far.
+Last run: 2026-12-30 07:00 UTC. The bot has run 7167 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-30 06:59 UTC. The bot has run 7166 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **39 new coins** and made 7 decisions: 0 bought, 0 sold, 2 on the watch list, 5 said no.
-- The most common reasons for saying no: too little trading (volume) (3); quality score too low (1); money drained out of the pool (liquidity) (1).
+- This run found **25 new coins** and made 6 decisions: 0 bought, 0 sold, 2 on the watch list, 4 said no.
+- The most common reasons for saying no: too little trading (volume) (3); quality score too low (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -89,19 +89,18 @@ Last run: 2026-12-30 06:59 UTC. The bot has run 7166 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- AINN: quality score 79.57/100. Why not bought yet: quality score 79.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fb6rfEQ22UuA2N9YzJ3RjDTwhwtynXW21kDpMuwYfBk6
-- 2027: quality score 68.3/100. Why not bought yet: quality score 68.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7iz5kxxkQ7osUZ7eYBA3LyzBhWvw9VocFehfp4MS25mU
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- AINN: quality score 79.46/100. Why not bought yet: quality score 79.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fb6rfEQ22UuA2N9YzJ3RjDTwhwtynXW21kDpMuwYfBk6
+- 2027: quality score 68.42/100. Why not bought yet: quality score 68.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7iz5kxxkQ7osUZ7eYBA3LyzBhWvw9VocFehfp4MS25mU
 
-## What happened this run (run number 7166)
-- New coins found: 39
-- WATCHING AINN: quality score 79.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING 2027: quality score 68.3/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- SKIPPED FOR NOW LIVEGUY: quality score 58.39/100 is below the 65 needed to be watched
+## What happened this run (run number 7167)
+- New coins found: 25
+- WATCHING AINN: quality score 79.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING 2027: quality score 68.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- SKIPPED FOR NOW LIVEGUY: quality score 58.43/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW DINOSAUR: too little trading in the last hour (volume): $199.04, the bot needs at least $2,000
 - SKIPPED FOR NOW RABBIT: too little trading in the last hour (volume): $1,661, the bot needs at least $2,000
 - SKIPPED FOR NOW jorpo: too little trading in the last hour (volume): $158.40, the bot needs at least $2,000
-- REJECTED FOR GOOD BGB: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
