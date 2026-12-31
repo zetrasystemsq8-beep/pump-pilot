@@ -2,25 +2,25 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 15:50 UTC. The bot has run 7563 times so far.
+Last run: 2026-12-31 15:55 UTC. The bot has run 7564 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.0423. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.0424. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.47**. You started with $1.00, so that is +25247.32%.
+- Your pretend money is **$253.47**. You started with $1.00, so that is +25247.33%.
 - The bot is holding **2 coins** right now (see "Coins held" below).
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **21 new coins** and made 16 decisions: 1 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 11 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (5); too little money in the pool (liquidity) (5); quality score too low (1).
-- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **37 new coins** and made 11 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 2 on the watch list, 7 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); money drained out of the pool (liquidity) (2); quality score too low (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.47 (+25247.32%)
+- Total value if everything were sold now: $253.47 (+25247.33%)
 - Cash: $253.47. The bot may spend $126.80 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 2. Coins sold completely: 153.
 - Books check: start $1.00 plus locked-in result $252.48 should equal cash $253.47 plus $0.0174 still tied up in coins at their buy cost. It balances.
@@ -43,11 +43,11 @@ Last run: 2026-12-31 15:50 UTC. The bot has run 7563 times so far.
 - The same trades before the extra fees a real wallet would pay: -$0.9465. Those extra fees alone cost $1.44, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: $0.0322. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0159 (-150.68% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.47%
-- Per-trade Sharpe-like ratio: -3.10
-- Biggest fall in value from finished trades: 239.1%
+- Average winning trade: $0.0322. Average losing trade: -$0.0162
+- Expectancy (average result per trade): -$0.0159 (-150.51% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.29%
+- Per-trade Sharpe-like ratio: -3.09
+- Biggest fall in value from finished trades: 238.8%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (150 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-31 15:50 UTC. The bot has run 7563 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3480, win rate 0%
+  - baseline: 22 trades, net -$0.3475, win rate 0%
   - no-chase-v1: 128 trades, net -$2.04, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,42 +80,35 @@ Last run: 2026-12-31 15:50 UTC. The bot has run 7563 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.51, leaving $250.97 locked in.
-- Each coin also needs a refundable deposit of about $0.1228 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1225 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
 - P27: price +0.00% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 33.85/100 (selling is being retried) - tj6pJuu4KU2SfiPWNJiKXKzu7UUGbRf5WDDm7nopump
-- Katniss: price +0.00% since the buy, spent $0.0088, paper profit or loss -$0.0011, quality score 83.46/100 - 6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump
+- Katniss: price +0.31% since the buy, spent $0.0088, paper profit or loss -$0.0011, quality score 85.44/100 - 6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 11 more are still being checked.
-- AINN: quality score 79.28/100. Why not bought yet: quality score 79.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AXnqLXcVt9CFngn482pBvZevsVjdkM7tjHQ9DXCbN27i
-- P27: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BUTHRHwNS4WXzqnXidiZRgwAzPzj4BjRDXJfuij81Tp8
-- FOLIO: quality score 75.44/100. Why not bought yet: quality score 75.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ASyoF527cGK7qizCiWpRycNPqXKqqkNhe9ExQ9pXpump
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- AINN: quality score 79.6/100. Why not bought yet: quality score 79.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AXnqLXcVt9CFngn482pBvZevsVjdkM7tjHQ9DXCbN27i
+- FOLIO: quality score 74.81/100. Why not bought yet: quality score 74.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ASyoF527cGK7qizCiWpRycNPqXKqqkNhe9ExQ9pXpump
 
-## What happened this run (run number 7563)
-- New coins found: 21
-- BOUGHT (practice) Katniss: quality score 83.46/100; buying and selling is expected to cost about 13.7% in fees and slippage
+## What happened this run (run number 7564)
+- New coins found: 37
 - COULD NOT SELL (practice) P27: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING FOLIO: quality score 75.44/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING AINN: quality score 79.28/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.46
-- WATCHING P27: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW 1: quality score 59.71/100 is below the 65 needed to be watched
+- HOLDING Katniss: keeping it: +0.31% since the buy, quality score 85.44/100
+- WATCHING FOLIO: quality score 74.81/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING AINN: quality score 79.6/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+12.64%
+- SKIPPED FOR NOW 1: quality score 47.78/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $6,049, the bot needs at least $8,000
 - SKIPPED FOR NOW $BWIZ: too little money in the pool (liquidity): $4,268, the bot needs at least $8,000
 - SKIPPED FOR NOW Nbzrslth: too little money in the pool (liquidity): $4,842, the bot needs at least $8,000
-- SKIPPED FOR NOW ADDY: too little money in the pool (liquidity): $3,700, the bot needs at least $8,000
-- SKIPPED FOR NOW DATUM: too little money in the pool (liquidity): $3,599, the bot needs at least $8,000
-- REJECTED FOR GOOD autopilot: money in the pool (liquidity) is down 89% from its recent high
-- REJECTED FOR GOOD New Year: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD LIVE: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD 365: money in the pool (liquidity) is down 32% from its recent high
-- REJECTED FOR GOOD GOF: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW ADDY: too little money in the pool (liquidity): $3,693, the bot needs at least $8,000
+- REJECTED FOR GOOD P27: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD DATUM: money in the pool (liquidity) is down 62% from its recent high
 
 ## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
 - ignored an impossible-looking price for P27: a price far bigger than the money in the pool could support
 
 ## Words explained
