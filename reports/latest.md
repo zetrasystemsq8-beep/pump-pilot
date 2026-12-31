@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 10:00 UTC. The bot has run 7494 times so far.
+Last run: 2026-12-31 10:05 UTC. The bot has run 7495 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-31 10:00 UTC. The bot has run 7494 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **37 new coins** and made 13 decisions: 0 bought, 0 sold, 6 on the watch list, 7 said no.
+- This run found **28 new coins** and made 14 decisions: 0 bought, 0 sold, 5 on the watch list, 9 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (2); too few buyers (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -89,29 +89,29 @@ Last run: 2026-12-31 10:00 UTC. The bot has run 7494 times so far.
 - none
 
 ## Watch list
-6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- VAR: quality score 81.51/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Cyes5dicAywnHfGCPcMktEJUz5L76D5u8jC9hHSFpump
-- 2027: quality score 79.42/100. Why not bought yet: quality score 79.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 36GU3vgYVWRywVWrb99vrtpmeVzVWRPTfLBL6zLMgt1q
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- VAR: quality score 82.03/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Cyes5dicAywnHfGCPcMktEJUz5L76D5u8jC9hHSFpump
+- 2027: quality score 80.75/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 36GU3vgYVWRywVWrb99vrtpmeVzVWRPTfLBL6zLMgt1q
 - LAUNCH2027: quality score 77.06/100. Why not bought yet: quality score 77.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DjqYXAvTB6AqBCKy8Qod74FZLXjgYFjrqLffUATZFJ4b
-- 币安故事: quality score 76.47/100. Why not bought yet: quality score 76.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - RA1yvTkuNYjUmLCxSx1d1KAW15cE7oWTTJMd4ZYBtTn
-- HCAT: quality score 68.89/100. Why not bought yet: quality score 68.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - bL2HD2UMghNvFZWxLUqAEu4G6u3ujimgse5UKyXMFXx
-- GOAT: quality score 65.36/100. Why not bought yet: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5KWLBZkSUamuQStk3ES4Mzstsk9pdnZTZX87muDu7777
+- VERITY: quality score 67/100. Why not bought yet: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DZMighYG9mGeWYzh5DfjkKC26XUQK3g6omiZhd2wBiZ4
+- GOAT: quality score 65.41/100. Why not bought yet: quality score 65.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5KWLBZkSUamuQStk3ES4Mzstsk9pdnZTZX87muDu7777
 
-## What happened this run (run number 7494)
-- New coins found: 37
+## What happened this run (run number 7495)
+- New coins found: 28
 - WATCHING LAUNCH2027: quality score 77.06/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
-- WATCHING HCAT: quality score 68.89/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 90% abo
 - WATCHING VAR: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING 2027: quality score 79.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING GOAT: quality score 65.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
-- WATCHING 币安故事: quality score 76.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.64
+- WATCHING 2027: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.09% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING GOAT: quality score 65.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
+- WATCHING VERITY: quality score 67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+31.27% i
+- SKIPPED FOR NOW HCAT: quality score 62.19/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW INTERNAL: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Bosz: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW COFFEE: too little money in the pool (liquidity): $7,534, the bot needs at least $8,000
 - SKIPPED FOR NOW DUCK: too few different buyers in the last hour: 17, the bot needs at least 20
-- SKIPPED FOR NOW ACO: too little money in the pool (liquidity): $4,074, the bot needs at least $8,000
-- SKIPPED FOR NOW dogbaton: too little money in the pool (liquidity): $7,052, the bot needs at least $8,000
+- SKIPPED FOR NOW ACO: too little money in the pool (liquidity): $4,084, the bot needs at least $8,000
+- SKIPPED FOR NOW dogbaton: too little money in the pool (liquidity): $7,061, the bot needs at least $8,000
 - SKIPPED FOR NOW SE29: too few different buyers in the last hour: 17, the bot needs at least 20
+- REJECTED FOR GOOD 币安故事: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
