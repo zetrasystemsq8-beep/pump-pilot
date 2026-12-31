@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 02:45 UTC. The bot has run 7407 times so far.
+Last run: 2026-12-31 02:50 UTC. The bot has run 7408 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-31 02:45 UTC. The bot has run 7407 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **28 new coins** and made 11 decisions: 0 bought, 0 sold, 5 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (2).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **18 new coins** and made 13 decisions: 0 bought, 0 sold, 2 on the watch list, 11 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (4); information is missing (4); quality score too low (2).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,28 +89,30 @@ Last run: 2026-12-31 02:45 UTC. The bot has run 7407 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- P27: quality score 82.98/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CF4kp9ZuRcPCryC6x1iLUKDKvPZBdV2H9t48RBMyQyth
-- ELON: quality score 81.47/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FaBv4jbJu6gsbtbKrmkNBtqNvag7B65v71RdLYLB2CE4
-- TIKAANI: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EqHpv5JcoixwcTXbc789835MwfPU3k1VCxDgvafovQPe
-- FINALS: quality score 78.95/100. Why not bought yet: quality score 78.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5rWuaCyZf9iHWRvd87pcQdR6iusTitCbFEt1mgrfeQgw
-- Holdyear: quality score 77.65/100. Why not bought yet: quality score 77.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - TU5CGuKhNUQWLUGsfW7Abmdswgm5TEuApJPcGV2yzB7
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- ELON: quality score 68.5/100. Why not bought yet: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - FaBv4jbJu6gsbtbKrmkNBtqNvag7B65v71RdLYLB2CE4
+- Holdyear: quality score 67.03/100. Why not bought yet: quality score 67.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - TU5CGuKhNUQWLUGsfW7Abmdswgm5TEuApJPcGV2yzB7
 
-## What happened this run (run number 7407)
-- New coins found: 28
-- WATCHING P27: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+125.18%), so it is probably too late; price is already 160% above its lowest
-- WATCHING Holdyear: quality score 77.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 72% abo
-- WATCHING FINALS: quality score 78.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
-- WATCHING TIKAANI: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over th
-- WATCHING ELON: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.56% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $4,873, the bot needs at least $8,000
-- SKIPPED FOR NOW Crys: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW $CAT: too little money in the pool (liquidity): $6,379, the bot needs at least $8,000
-- SKIPPED FOR NOW 方师傅: too little money in the pool (liquidity): $4,800, the bot needs at least $8,000
-- SKIPPED FOR NOW RHINOCEROS: too little money in the pool (liquidity): $4,540, the bot needs at least $8,000
+## What happened this run (run number 7408)
+- New coins found: 18
+- WATCHING Holdyear: quality score 67.03/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 68% abo
+- WATCHING ELON: quality score 68.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- SKIPPED FOR NOW diamonds: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Crys: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW $CAT: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW 方师傅: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW LUDLOW: quality score 61.31/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LORIA: too little money in the pool (liquidity): $5,488, the bot needs at least $8,000
+- SKIPPED FOR NOW 48: quality score 39.02/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD UGR: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD P27: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD FINALS: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD TIKAANI: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
 - enrichment: goplus: too many requests
 
 ## Words explained
