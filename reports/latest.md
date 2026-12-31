@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 03:15 UTC. The bot has run 7413 times so far.
+Last run: 2026-12-31 03:20 UTC. The bot has run 7414 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2026-12-31 03:15 UTC. The bot has run 7413 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **39 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 8 said no.
-- The most common reasons for saying no: quality score too low (3); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (2).
-- **No problems** were reported this run.
+- This run found **0 new coins** and made 10 decisions: 0 bought, 0 sold, 1 on the watch list, 9 said no.
+- The most common reasons for saying no: quality score too low (4); information is missing (3); too little money in the pool (liquidity) (1).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,22 +89,27 @@ Last run: 2026-12-31 03:15 UTC. The bot has run 7413 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- ELON: quality score 80.22/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FaBv4jbJu6gsbtbKrmkNBtqNvag7B65v71RdLYLB2CE4
-- LUDLOW: quality score 73.02/100. Why not bought yet: quality score 73.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5v3bMP31muSwGFTHAuQGez1XANS1rHp3Y1DucQrkS6UR
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- ELON: quality score 71.8/100. Why not bought yet: quality score 71.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - FaBv4jbJu6gsbtbKrmkNBtqNvag7B65v71RdLYLB2CE4
 
-## What happened this run (run number 7413)
-- New coins found: 39
-- WATCHING ELON: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+251.22%), so it is probably too late; price is already 262% above its lowest
-- WATCHING LUDLOW: quality score 73.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.49
-- SKIPPED FOR NOW LUDLOW: quality score 62.3/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW LORIA: too little money in the pool (liquidity): $5,964, the bot needs at least $8,000
-- SKIPPED FOR NOW 48: quality score 39.65/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SQUIRRELV: too little money in the pool (liquidity): $3,383, the bot needs at least $8,000
-- SKIPPED FOR NOW DURAG: quality score 61.91/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SPIDER: too little money in the pool (liquidity): $4,182, the bot needs at least $8,000
-- REJECTED FOR GOOD ELON: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD YUTO: money in the pool (liquidity) is down 100% from its recent high
+## What happened this run (run number 7414)
+- New coins found: 0
+- WATCHING ELON: quality score 71.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
+- SKIPPED FOR NOW LUDLOW: quality score 56.94/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LORIA: too little money in the pool (liquidity): $6,127, the bot needs at least $8,000
+- SKIPPED FOR NOW 48: quality score 23.78/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SQUIRRELV: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW LUDLOW: quality score 62.82/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW DURAG: quality score 51.76/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SPIDER: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW FOLIO: cannot see how much money is in the coin's pool (liquidity)
+- REJECTED FOR GOOD MCAP: money in the pool (liquidity) is down 100% from its recent high
+
+## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
