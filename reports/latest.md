@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 04:35 UTC. The bot has run 7429 times so far.
+Last run: 2026-12-31 04:40 UTC. The bot has run 7430 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-31 04:35 UTC. The bot has run 7429 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **35 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (1); money drained out of the pool (liquidity) (1).
+- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 5 on the watch list, 5 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (1); quality score too low (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-31 04:35 UTC. The bot has run 7429 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0161 (-152.06% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.86%
+- Expectancy (average result per trade): -$0.0161 (-152.09% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.89%
 - Per-trade Sharpe-like ratio: -3.12
 - Biggest fall in value from finished trades: 241.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-31 04:35 UTC. The bot has run 7429 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3520, win rate 0%
+  - baseline: 22 trades, net -$0.3521, win rate 0%
   - no-chase-v1: 128 trades, net -$2.06, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,22 +89,25 @@ Last run: 2026-12-31 04:35 UTC. The bot has run 7429 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
 - 马斯克: quality score 82.99/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4LfTYynN3ZmSE24icPSMd1Q3RbmAKdpR5Qiwft92ViaB
-- DOF: quality score 68.67/100. Why not bought yet: quality score 68.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 332qMXPPCpazk9tSoKrdCZR9zG6Y7GXFnLKwBpnfhuZ7
-- Al: quality score 68.42/100. Why not bought yet: quality score 68.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4Jt8B6hhDMSmzWXj1P276wZ44qXE6Rf7htFxN9fdv14L
+- GMC: quality score 77.51/100. Why not bought yet: quality score 77.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6s1B1fr6tBaWnF1MPTymQJSdoCU3XxP7MGmy2fLQH1kG
+- DOF: quality score 69.49/100. Why not bought yet: quality score 69.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 332qMXPPCpazk9tSoKrdCZR9zG6Y7GXFnLKwBpnfhuZ7
+- Al: quality score 69.08/100. Why not bought yet: quality score 69.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4Jt8B6hhDMSmzWXj1P276wZ44qXE6Rf7htFxN9fdv14L
+- DURAG: quality score 65.78/100. Why not bought yet: quality score 65.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 49rDqU9Fa1mgBoab3CNiQBMbJwCrC3CqHoJXWz67Ja1A
 
-## What happened this run (run number 7429)
+## What happened this run (run number 7430)
 - New coins found: 35
 - WATCHING 马斯克: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+140.33%), so it is probably too late; price is already 154% above its lowest
-- WATCHING Al: quality score 68.42/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING DOF: quality score 68.67/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING Al: quality score 69.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.75
+- WATCHING DOF: quality score 69.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING GMC: quality score 77.51/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING DURAG: quality score 65.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW USMS: too little money in the pool (liquidity): $4,285, the bot needs at least $8,000
 - SKIPPED FOR NOW WILDBANA: too little trading in the last hour (volume): $509.79, the bot needs at least $2,000
-- SKIPPED FOR NOW MGOAT: too little money in the pool (liquidity): $3,865, the bot needs at least $8,000
 - SKIPPED FOR NOW KEK: quality score 54.35/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW BOY: too little money in the pool (liquidity): $4,089, the bot needs at least $8,000
-- REJECTED FOR GOOD LUCKY: money in the pool (liquidity) is down 31% from its recent high
+- SKIPPED FOR NOW NLS: too little money in the pool (liquidity): $5,228, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
