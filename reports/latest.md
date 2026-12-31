@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 08:38 UTC. The bot has run 7478 times so far.
+Last run: 2026-12-31 08:40 UTC. The bot has run 7479 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-31 08:38 UTC. The bot has run 7478 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **37 new coins** and made 13 decisions: 0 bought, 0 sold, 6 on the watch list, 7 said no.
+- This run found **24 new coins** and made 13 decisions: 0 bought, 0 sold, 6 on the watch list, 7 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (2); too few buyers (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -44,10 +44,10 @@ Last run: 2026-12-31 08:38 UTC. The bot has run 7478 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0161 (-151.78% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.57%
+- Expectancy (average result per trade): -$0.0160 (-151.72% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.52%
 - Per-trade Sharpe-like ratio: -3.12
-- Biggest fall in value from finished trades: 240.8%
+- Biggest fall in value from finished trades: 240.7%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (150 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-31 08:38 UTC. The bot has run 7478 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3512, win rate 0%
+  - baseline: 22 trades, net -$0.3510, win rate 0%
   - no-chase-v1: 128 trades, net -$2.06, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-31 08:38 UTC. The bot has run 7478 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.50, leaving $250.98 locked in.
-- Each coin also needs a refundable deposit of about $0.1242 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1241 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -90,21 +90,21 @@ Last run: 2026-12-31 08:38 UTC. The bot has run 7478 times so far.
 
 ## Watch list
 6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- LAUNCH2027: quality score 82.79/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DjqYXAvTB6AqBCKy8Qod74FZLXjgYFjrqLffUATZFJ4b
-- Bosz: quality score 81.88/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - F97GkqMMHymNhr9XaMCd7VvcrDfHKxJcBjDSWQvcs19K
-- HCAT: quality score 81.68/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - bL2HD2UMghNvFZWxLUqAEu4G6u3ujimgse5UKyXMFXx
-- VAR: quality score 79.34/100. Why not bought yet: quality score 79.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Cyes5dicAywnHfGCPcMktEJUz5L76D5u8jC9hHSFpump
-- faucet: quality score 77.55/100. Why not bought yet: quality score 77.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - TwtzmRd3fUS7HCjjiVPva3bQTUB2xGaGR71XjLfVThW
-- bob: quality score 74.23/100. Why not bought yet: quality score 74.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2HT9Ry1KegAeYCdMYnpN1MUs8L3vYr9Mw8NBFmCEYMD1
+- LAUNCH2027: quality score 83.02/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - DjqYXAvTB6AqBCKy8Qod74FZLXjgYFjrqLffUATZFJ4b
+- HCAT: quality score 81.77/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - bL2HD2UMghNvFZWxLUqAEu4G6u3ujimgse5UKyXMFXx
+- Bosz: quality score 81.51/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - F97GkqMMHymNhr9XaMCd7VvcrDfHKxJcBjDSWQvcs19K
+- VAR: quality score 79.49/100. Why not bought yet: quality score 79.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Cyes5dicAywnHfGCPcMktEJUz5L76D5u8jC9hHSFpump
+- bob: quality score 74.64/100. Why not bought yet: quality score 74.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2HT9Ry1KegAeYCdMYnpN1MUs8L3vYr9Mw8NBFmCEYMD1
+- faucet: quality score 71.48/100. Why not bought yet: quality score 71.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - TwtzmRd3fUS7HCjjiVPva3bQTUB2xGaGR71XjLfVThW
 
-## What happened this run (run number 7478)
-- New coins found: 37
-- WATCHING LAUNCH2027: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+105.49%), so it is probably too late; price is already 385% above its lowest
-- WATCHING faucet: quality score 77.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING HCAT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+192.81%), so it is probably too late; price is already 329% above its lowest
-- WATCHING VAR: quality score 79.34/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Bosz: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.69% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING bob: quality score 74.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+## What happened this run (run number 7479)
+- New coins found: 24
+- WATCHING LAUNCH2027: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+113.12%), so it is probably too late; price is already 346% above its lowest
+- WATCHING faucet: quality score 71.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING HCAT: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+189.14%), so it is probably too late; price is already 335% above its lowest
+- WATCHING VAR: quality score 79.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Bosz: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+30.43% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING bob: quality score 74.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW Cederus: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW TIGERV: too few different buyers in the last hour: 5, the bot needs at least 20
 - SKIPPED FOR NOW BALIWEX: too little money in the pool (liquidity): $5,510, the bot needs at least $8,000
