@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 11:25 UTC. The bot has run 7511 times so far.
+Last run: 2026-12-31 11:30 UTC. The bot has run 7512 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-31 11:25 UTC. The bot has run 7511 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
-- The most common reasons for saying no: too little trading (volume) (5); quality score too low (3); too few buyers (1).
+- This run found **23 new coins** and made 14 decisions: 0 bought, 0 sold, 4 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (5); quality score too low (2); too little money in the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-31 11:25 UTC. The bot has run 7511 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0161 (-151.83% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.62%
+- Expectancy (average result per trade): -$0.0161 (-151.86% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.65%
 - Per-trade Sharpe-like ratio: -3.12
 - Biggest fall in value from finished trades: 240.9%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2026-12-31 11:25 UTC. The bot has run 7511 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3513, win rate 0%
+  - baseline: 22 trades, net -$0.3514, win rate 0%
   - no-chase-v1: 128 trades, net -$2.06, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,26 +89,28 @@ Last run: 2026-12-31 11:25 UTC. The bot has run 7511 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- Katniss: quality score 85/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9Gc89hFxYGb3WDXVCdB2U4qWDh9Ta4WDTBmjqhSH9wW
-- VAR: quality score 81/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Cyes5dicAywnHfGCPcMktEJUz5L76D5u8jC9hHSFpump
-- 2027: quality score 76.55/100. Why not bought yet: quality score 76.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - D4mWo4gQHM8qDvSDT3TKd3ZPYfLjdvja516XezT7EwDk
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
+- Katniss: quality score 84.47/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 9Gc89hFxYGb3WDXVCdB2U4qWDh9Ta4WDTBmjqhSH9wW
+- VAR: quality score 81.76/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - Cyes5dicAywnHfGCPcMktEJUz5L76D5u8jC9hHSFpump
+- 2027: quality score 77.27/100. Why not bought yet: quality score 77.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - D4mWo4gQHM8qDvSDT3TKd3ZPYfLjdvja516XezT7EwDk
+- 2027: quality score 65.96/100. Why not bought yet: quality score 65.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HcMvch9FUrcsZ48HPh5x4nvoUzUFn7Zu6Q8Gcif2gnZL
 
-## What happened this run (run number 7511)
-- New coins found: 36
-- WATCHING VAR: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); more people are selling than buying right now
-- WATCHING Katniss: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+25.84% in 5 minutes), and the bot does not chase sudden jumps; price is already 50% above its lowest 
-- WATCHING 2027: quality score 76.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.48
+## What happened this run (run number 7512)
+- New coins found: 23
+- WATCHING VAR: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING Katniss: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.30% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING 2027: quality score 77.27/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.82
+- WATCHING 2027: quality score 65.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+23.82
 - SKIPPED FOR NOW Bosz: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DUCK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW GOAT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW VERITY: quality score 54.39/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW VERITY: quality score 54.98/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW USFF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MBS: too little trading in the last hour (volume): $1,018, the bot needs at least $2,000
 - SKIPPED FOR NOW DOF: too few different buyers in the last hour: 11, the bot needs at least 20
-- SKIPPED FOR NOW 我们: quality score 62.12/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 2027: quality score 63.02/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD SAM: 10 wallets hold 97.2% of all coins (limit 45%)
+- SKIPPED FOR NOW 我们: quality score 62.13/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SOL: too little money in the pool (liquidity): $4,896, the bot needs at least $8,000
+- SKIPPED FOR NOW PARROT: too little money in the pool (liquidity): $3,993, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
