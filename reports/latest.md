@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 04:05 UTC. The bot has run 7423 times so far.
+Last run: 2026-12-31 04:10 UTC. The bot has run 7424 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-31 04:05 UTC. The bot has run 7423 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **40 new coins** and made 9 decisions: 0 bought, 0 sold, 2 on the watch list, 7 said no.
-- The most common reasons for saying no: money drained out of the pool (liquidity) (3); too little money in the pool (liquidity) (3); too little trading (volume) (1).
+- This run found **24 new coins** and made 6 decisions: 0 bought, 0 sold, 2 on the watch list, 4 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); too little trading (volume) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2026-12-31 04:05 UTC. The bot has run 7423 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0161 (-152.28% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.08%
+- Expectancy (average result per trade): -$0.0161 (-152.29% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.09%
 - Per-trade Sharpe-like ratio: -3.12
 - Biggest fall in value from finished trades: 241.6%
 - Checks that must all pass before the strategy counts as proven:
@@ -80,7 +80,7 @@ Last run: 2026-12-31 04:05 UTC. The bot has run 7423 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.50, leaving $250.98 locked in.
-- Each coin also needs a refundable deposit of about $0.1248 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1249 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,21 +89,18 @@ Last run: 2026-12-31 04:05 UTC. The bot has run 7423 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- 马斯克: quality score 79.94/100. Why not bought yet: quality score 79.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4LfTYynN3ZmSE24icPSMd1Q3RbmAKdpR5Qiwft92ViaB
-- FNF: quality score 79.61/100. Why not bought yet: quality score 79.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - E7HxasA9aaweq6QRgiBKQ2yBW1rCscX9ka222yb3HpF3
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- 马斯克: quality score 80.62/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 4LfTYynN3ZmSE24icPSMd1Q3RbmAKdpR5Qiwft92ViaB
+- FNF: quality score 80.36/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - E7HxasA9aaweq6QRgiBKQ2yBW1rCscX9ka222yb3HpF3
 
-## What happened this run (run number 7423)
-- New coins found: 40
-- WATCHING FNF: quality score 79.61/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.09
-- WATCHING 马斯克: quality score 79.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- SKIPPED FOR NOW USMS: too little money in the pool (liquidity): $4,289, the bot needs at least $8,000
+## What happened this run (run number 7424)
+- New coins found: 24
+- WATCHING FNF: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+118.12%), so it is probably too late; price is already 122% above its lowest
+- WATCHING 马斯克: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.41% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- SKIPPED FOR NOW USMS: too little money in the pool (liquidity): $4,286, the bot needs at least $8,000
 - SKIPPED FOR NOW WILDBANA: too little trading in the last hour (volume): $509.79, the bot needs at least $2,000
-- SKIPPED FOR NOW MGOAT: too little money in the pool (liquidity): $3,876, the bot needs at least $8,000
+- SKIPPED FOR NOW MGOAT: too little money in the pool (liquidity): $3,874, the bot needs at least $8,000
 - SKIPPED FOR NOW MANBEA: too little money in the pool (liquidity): $3,632, the bot needs at least $8,000
-- REJECTED FOR GOOD LORIA: money in the pool (liquidity) is down 31% from its recent high
-- REJECTED FOR GOOD 48: money in the pool (liquidity) is down 32% from its recent high
-- REJECTED FOR GOOD LUDLOW: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
