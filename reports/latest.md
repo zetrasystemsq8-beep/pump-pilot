@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 02:35 UTC. The bot has run 7405 times so far.
+Last run: 2026-12-31 02:40 UTC. The bot has run 7406 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-31 02:35 UTC. The bot has run 7405 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **28 new coins** and made 16 decisions: 0 bought, 0 sold, 5 on the watch list, 11 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (8); too little trading (volume) (2); a few wallets own too much (1).
+- This run found **32 new coins** and made 15 decisions: 0 bought, 0 sold, 5 on the watch list, 10 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (8); too little trading (volume) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2026-12-31 02:35 UTC. The bot has run 7405 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0161 (-152.33% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.13%
+- Expectancy (average result per trade): -$0.0161 (-152.31% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.11%
 - Per-trade Sharpe-like ratio: -3.13
-- Biggest fall in value from finished trades: 241.7%
+- Biggest fall in value from finished trades: 241.6%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (150 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -90,30 +90,29 @@ Last run: 2026-12-31 02:35 UTC. The bot has run 7405 times so far.
 
 ## Watch list
 5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
-- P27: quality score 81.41/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CF4kp9ZuRcPCryC6x1iLUKDKvPZBdV2H9t48RBMyQyth
-- ELON: quality score 79.48/100. Why not bought yet: quality score 79.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FaBv4jbJu6gsbtbKrmkNBtqNvag7B65v71RdLYLB2CE4
+- P27: quality score 81.95/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - CF4kp9ZuRcPCryC6x1iLUKDKvPZBdV2H9t48RBMyQyth
+- ELON: quality score 80.42/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FaBv4jbJu6gsbtbKrmkNBtqNvag7B65v71RdLYLB2CE4
 - TIKAANI: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EqHpv5JcoixwcTXbc789835MwfPU3k1VCxDgvafovQPe
 - FINALS: quality score 78.95/100. Why not bought yet: quality score 78.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5rWuaCyZf9iHWRvd87pcQdR6iusTitCbFEt1mgrfeQgw
-- Holdyear: quality score 76.64/100. Why not bought yet: quality score 76.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - TU5CGuKhNUQWLUGsfW7Abmdswgm5TEuApJPcGV2yzB7
+- Holdyear: quality score 77.23/100. Why not bought yet: quality score 77.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - TU5CGuKhNUQWLUGsfW7Abmdswgm5TEuApJPcGV2yzB7
 
-## What happened this run (run number 7405)
-- New coins found: 28
-- WATCHING P27: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+141.54%), so it is probably too late; price is already 138% above its lowest
-- WATCHING Holdyear: quality score 76.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+## What happened this run (run number 7406)
+- New coins found: 32
+- WATCHING P27: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+158.58%), so it is probably too late; price is already 153% above its lowest
+- WATCHING Holdyear: quality score 77.23/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - WATCHING FINALS: quality score 78.95/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
 - WATCHING TIKAANI: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over th
-- WATCHING ELON: quality score 79.48/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING ELON: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.59% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
 - SKIPPED FOR NOW UGR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW $AURA: too little money in the pool (liquidity): $6,103, the bot needs at least $8,000
 - SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $4,873, the bot needs at least $8,000
 - SKIPPED FOR NOW Crys: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW 2027: too little money in the pool (liquidity): $4,338, the bot needs at least $8,000
-- SKIPPED FOR NOW CATV: too little money in the pool (liquidity): $4,479, the bot needs at least $8,000
-- SKIPPED FOR NOW $CAT: too little money in the pool (liquidity): $6,384, the bot needs at least $8,000
-- SKIPPED FOR NOW ULTRA: too little money in the pool (liquidity): $3,972, the bot needs at least $8,000
-- SKIPPED FOR NOW 方师傅: too little money in the pool (liquidity): $4,802, the bot needs at least $8,000
-- SKIPPED FOR NOW RHINOCEROS: too little money in the pool (liquidity): $4,544, the bot needs at least $8,000
-- REJECTED FOR GOOD NIFE: the creator still holds 31.8% of all coins (limit 10%)
+- SKIPPED FOR NOW 2027: too little money in the pool (liquidity): $4,326, the bot needs at least $8,000
+- SKIPPED FOR NOW CATV: too little money in the pool (liquidity): $4,465, the bot needs at least $8,000
+- SKIPPED FOR NOW $CAT: too little money in the pool (liquidity): $6,368, the bot needs at least $8,000
+- SKIPPED FOR NOW ULTRA: too little money in the pool (liquidity): $3,963, the bot needs at least $8,000
+- SKIPPED FOR NOW 方师傅: too little money in the pool (liquidity): $4,792, the bot needs at least $8,000
+- SKIPPED FOR NOW RHINOCEROS: too little money in the pool (liquidity): $4,532, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
