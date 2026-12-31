@@ -2,40 +2,40 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 13:50 UTC. The bot has run 7539 times so far.
+Last run: 2026-12-31 13:55 UTC. The bot has run 7540 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.0509. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.0435. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.48**. You started with $1.00, so that is +25248.18%.
+- Your pretend money is **$253.47**. You started with $1.00, so that is +25247.44%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **39 new coins** and made 8 decisions: 0 bought, 0 sold, 3 on the watch list, 4 said no.
+- This run found **34 new coins** and made 9 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 4 on the watch list, 4 said no.
 - The most common reasons for saying no: too little trading (volume) (2); too few buyers (1); too little money in the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.48 (+25248.18%)
+- Total value if everything were sold now: $253.47 (+25247.44%)
 - Cash: $253.47. The bot may spend $126.81 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 153.
 - Books check: start $1.00 plus locked-in result $252.48 should equal cash $253.47 plus $0.0085 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0080 at today's prices, about $0.0074 after the cost of selling.
+- Value of the coins held: $0.0080 at today's prices, about $0.0000 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.48
-- Profit or loss only on paper (coins not sold yet): -$0.0011. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0085. This is not real profit until the coin is sold.
 - Costs paid so far: $13.74 (platform fees $3.24, network fees $0.0754, price slippage $10.43)
 - Trades won / lost: 19 / 134 (12% won)
 - Average result per finished trade: +14261.18%
 - Biggest fall from the highest value: 10.34%
-- Trades that failed to go through: 121
+- Trades that failed to go through: 122
 - Best coin: READTWEET +503.03% (sold)
-- Worst coin: UGR -100.00% (written off, could not be sold)
+- Worst coin: P27 -100.00% (still held, not locked in)
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -86,24 +86,26 @@ Last run: 2026-12-31 13:50 UTC. The bot has run 7539 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- P27: price +0.00% since the buy, spent $0.0085, paper profit or loss -$0.0011, quality score 81/100 - tj6pJuu4KU2SfiPWNJiKXKzu7UUGbRf5WDDm7nopump
+- P27: price +0.00% since the buy, spent $0.0085, paper profit or loss -$0.0085, quality score 56/100 (selling is being retried) - tj6pJuu4KU2SfiPWNJiKXKzu7UUGbRf5WDDm7nopump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - Katniss: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DQqr49myNQ2Pjrfj1MZebfcm3P5YniTuyQG5gTddbZu5
-- FOLIO: quality score 73.47/100. Why not bought yet: quality score 73.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ASyoF527cGK7qizCiWpRycNPqXKqqkNhe9ExQ9pXpump
-- VETO: quality score 67.32/100. Why not bought yet: quality score 67.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CQFDVxpXHgnK3Szr3LV9JgFPVHsWzMQo5G4Vxapjw2YL
+- FOLIO: quality score 73.36/100. Why not bought yet: quality score 73.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - ASyoF527cGK7qizCiWpRycNPqXKqqkNhe9ExQ9pXpump
+- AINN: quality score 72.78/100. Why not bought yet: quality score 72.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - AAdU4xNkyiXkzhBcEDjcE3ENJEUyzNjH4VN4uwseD4FR
+- VETO: quality score 67.33/100. Why not bought yet: quality score 67.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - CQFDVxpXHgnK3Szr3LV9JgFPVHsWzMQo5G4Vxapjw2YL
 
-## What happened this run (run number 7539)
-- New coins found: 39
-- HOLDING P27: keeping it: +0.00% since the buy, quality score 81/100
-- WATCHING Katniss: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 104% above
-- WATCHING FOLIO: quality score 73.47/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING VETO: quality score 67.32/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
+## What happened this run (run number 7540)
+- New coins found: 34
+- COULD NOT SELL (practice) P27: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
+- WATCHING Katniss: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 96% above 
+- WATCHING FOLIO: quality score 73.36/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- WATCHING VETO: quality score 67.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price has been weak over
+- WATCHING AINN: quality score 72.78/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW $BSK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW QUARKX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ULTRA: too few different buyers in the last hour: 14, the bot needs at least 20
-- SKIPPED FOR NOW ANI: too little money in the pool (liquidity): $3,174, the bot needs at least $8,000
+- SKIPPED FOR NOW ANI: too little money in the pool (liquidity): $3,180, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for P27: a price far bigger than the money in the pool could support
