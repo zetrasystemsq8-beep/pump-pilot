@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 06:35 UTC. The bot has run 7453 times so far.
+Last run: 2026-12-31 06:40 UTC. The bot has run 7454 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2026-12-31 06:35 UTC. The bot has run 7453 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **39 new coins** and made 12 decisions: 0 bought, 0 sold, 5 on the watch list, 7 said no.
+- This run found **38 new coins** and made 13 decisions: 0 bought, 0 sold, 6 on the watch list, 7 said no.
 - The most common reasons for saying no: too little trading (volume) (5); quality score too low (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -44,10 +44,10 @@ Last run: 2026-12-31 06:35 UTC. The bot has run 7453 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0161 (-152.42% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.22%
+- Expectancy (average result per trade): -$0.0161 (-152.46% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -160.26%
 - Per-trade Sharpe-like ratio: -3.13
-- Biggest fall in value from finished trades: 241.8%
+- Biggest fall in value from finished trades: 241.9%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (150 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,8 +57,8 @@ Last run: 2026-12-31 06:35 UTC. The bot has run 7453 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3531, win rate 0%
-  - no-chase-v1: 128 trades, net -$2.06, win rate 1%
+  - baseline: 22 trades, net -$0.3532, win rate 0%
+  - no-chase-v1: 128 trades, net -$2.07, win rate 1%
 
 ## Finished trades (newest first)
 - 111 of 153 finished trades lost almost everything (the coin crashed or its pool was emptied).
@@ -80,7 +80,7 @@ Last run: 2026-12-31 06:35 UTC. The bot has run 7453 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.50, leaving $250.98 locked in.
-- Each coin also needs a refundable deposit of about $0.1250 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1251 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,27 +89,29 @@ Last run: 2026-12-31 06:35 UTC. The bot has run 7453 times so far.
 - none
 
 ## Watch list
-5 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- UFC: quality score 80.84/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7sxnbJVgjrd4kr4N7fkG5cCFLFHF9DtHoDdkUCQZpRKf
-- UGR: quality score 80.02/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - AuPYjKangq1m2arbbDYXBxTcLVjcnwtXYRLas37dBdeq
+6 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- UGR: quality score 81.67/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - AuPYjKangq1m2arbbDYXBxTcLVjcnwtXYRLas37dBdeq
+- UFC: quality score 81.3/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7sxnbJVgjrd4kr4N7fkG5cCFLFHF9DtHoDdkUCQZpRKf
 - three: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - HtUWqr2uAkjNkpmPW5GmP1wxAxBfiMPE7JzVA4yQ5W9T
-- MC: quality score 77.64/100. Why not bought yet: quality score 77.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5BasHFEbyyiF6RLJAcK7ZteTnABaSviJbp4mUJuFw3NT
-- BIGCHUNGUS: quality score 69.55/100. Why not bought yet: quality score 69.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4D9BFkdHX4z8WKV2nD9UA4TxugrLJGacw37wunfDfXhg
+- MC: quality score 78.17/100. Why not bought yet: quality score 78.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5BasHFEbyyiF6RLJAcK7ZteTnABaSviJbp4mUJuFw3NT
+- BIGCHUNGUS: quality score 69.91/100. Why not bought yet: quality score 69.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4D9BFkdHX4z8WKV2nD9UA4TxugrLJGacw37wunfDfXhg
+- LAUNCH2027: quality score 67.65/100. Why not bought yet: quality score 67.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DjqYXAvTB6AqBCKy8Qod74FZLXjgYFjrqLffUATZFJ4b
 
-## What happened this run (run number 7453)
-- New coins found: 39
+## What happened this run (run number 7454)
+- New coins found: 38
 - WATCHING three: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in
-- WATCHING UFC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right now (-19.51% in the last 5 minutes); price already rose a lot in the last hour (+139.52%), so it 
-- WATCHING BIGCHUNGUS: quality score 69.55/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.77
-- WATCHING MC: quality score 77.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.25
-- WATCHING UGR: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+72.08%), so it is probably too late; price is already 64% above its lowest r
+- WATCHING UFC: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+155.82%), so it is probably too late; price is already 142% above its lowest
+- WATCHING BIGCHUNGUS: quality score 69.91/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING MC: quality score 78.17/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+10.97
+- WATCHING UGR: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.94% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING LAUNCH2027: quality score 67.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW FOLIO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Chameleon: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW QUANT: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ZEBRA: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW cdd: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW LAUNCH2027: quality score 62.89/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW WOODCOCK: quality score 63.72/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW WOODCOCK: quality score 63.74/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW CSBE: quality score 62.39/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
