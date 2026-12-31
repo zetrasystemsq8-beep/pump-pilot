@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2026-12-31 03:10 UTC. The bot has run 7412 times so far.
+Last run: 2026-12-31 03:15 UTC. The bot has run 7413 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2026-12-31 03:10 UTC. The bot has run 7412 times so far.
 - Your pretend money is **$253.48**. You started with $1.00, so that is +25248.29%.
 - The bot is **not holding any coins** right now.
 - 153 trades finished so far: **19 won, 134 lost**. Profit or loss locked in: $252.48.
-- This run found **33 new coins** and made 7 decisions: 0 bought, 0 sold, 2 on the watch list, 5 said no.
-- The most common reasons for saying no: quality score too low (2); too little money in the pool (liquidity) (2); money drained out of the pool (liquidity) (1).
+- This run found **39 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 8 said no.
+- The most common reasons for saying no: quality score too low (3); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (2).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -39,15 +39,15 @@ Last run: 2026-12-31 03:10 UTC. The bot has run 7412 times so far.
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
-- Net result after realistic costs: -$2.42 over 150 finished trades
+- Net result after realistic costs: -$2.41 over 150 finished trades
 - The same trades before the extra fees a real wallet would pay: -$0.9465. Those extra fees alone cost $1.47, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0320. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0161 (-152.28% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -160.08%
+- Expectancy (average result per trade): -$0.0161 (-152.16% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.95%
 - Per-trade Sharpe-like ratio: -3.12
-- Biggest fall in value from finished trades: 241.6%
+- Biggest fall in value from finished trades: 241.4%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (150 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2026-12-31 03:10 UTC. The bot has run 7412 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3527, win rate 0%
+  - baseline: 22 trades, net -$0.3523, win rate 0%
   - no-chase-v1: 128 trades, net -$2.06, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2026-12-31 03:10 UTC. The bot has run 7412 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.50, leaving $250.98 locked in.
-- Each coin also needs a refundable deposit of about $0.1248 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1247 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,19 +89,22 @@ Last run: 2026-12-31 03:10 UTC. The bot has run 7412 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- ELON: quality score 79.8/100. Why not bought yet: quality score 79.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - FaBv4jbJu6gsbtbKrmkNBtqNvag7B65v71RdLYLB2CE4
-- ELON: quality score 77.69/100. Why not bought yet: quality score 77.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - f9JHLfCw6uKA9ne37Wprb6nq9veesLgMqJrPdtc99Ce
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- ELON: quality score 80.22/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - FaBv4jbJu6gsbtbKrmkNBtqNvag7B65v71RdLYLB2CE4
+- LUDLOW: quality score 73.02/100. Why not bought yet: quality score 73.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 5v3bMP31muSwGFTHAuQGez1XANS1rHp3Y1DucQrkS6UR
 
-## What happened this run (run number 7412)
-- New coins found: 33
-- WATCHING ELON: quality score 79.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot 
-- WATCHING ELON: quality score 77.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.97
-- SKIPPED FOR NOW LUDLOW: quality score 62.93/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW LORIA: too little money in the pool (liquidity): $5,506, the bot needs at least $8,000
-- SKIPPED FOR NOW 48: quality score 50.12/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW SQUIRRELV: too little money in the pool (liquidity): $3,386, the bot needs at least $8,000
-- REJECTED FOR GOOD 2027: money in the pool (liquidity) is down 45% from its recent high
+## What happened this run (run number 7413)
+- New coins found: 39
+- WATCHING ELON: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+251.22%), so it is probably too late; price is already 262% above its lowest
+- WATCHING LUDLOW: quality score 73.02/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.49
+- SKIPPED FOR NOW LUDLOW: quality score 62.3/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LORIA: too little money in the pool (liquidity): $5,964, the bot needs at least $8,000
+- SKIPPED FOR NOW 48: quality score 39.65/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SQUIRRELV: too little money in the pool (liquidity): $3,383, the bot needs at least $8,000
+- SKIPPED FOR NOW DURAG: quality score 61.91/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW SPIDER: too little money in the pool (liquidity): $4,182, the bot needs at least $8,000
+- REJECTED FOR GOOD ELON: money in the pool (liquidity) is down 100% from its recent high
+- REJECTED FOR GOOD YUTO: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
