@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 05:40 UTC. The bot has run 7732 times so far.
+Last run: 2027-01-01 05:45 UTC. The bot has run 7733 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2027-01-01 05:40 UTC. The bot has run 7732 times so far.
 - Your pretend money is **$253.47**. You started with $1.00, so that is +25247.08%.
 - The bot is **not holding any coins** right now.
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **32 new coins** and made 11 decisions: 0 bought, 0 sold, 4 on the watch list, 7 said no.
-- The most common reasons for saying no: too little trading (volume) (4); a few wallets own too much (1); quality score too low (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **29 new coins** and made 13 decisions: 0 bought, 0 sold, 1 on the watch list, 12 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); a few wallets own too much (2).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,28 +89,24 @@ Last run: 2027-01-01 05:40 UTC. The bot has run 7732 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
-- XSPA: quality score 77.04/100. Why not bought yet: quality score 77.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 6obhTpANRnfgHbGEjMGZfgSnESDWdEQZJZs8ge4w8KVS
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 15 more are still being checked.
 - FCR: quality score 76.96/100. Why not bought yet: quality score 76.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 23Wg3d5EPozKFbswKe14sDNLAxRJsxNkABT485rDpump
-- FIRST2027: quality score 74.74/100. Why not bought yet: quality score 74.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EWraUkGRmChUEhgyR9g4eFYoimhZRyYpP8zi9mcMxaKJ
-- AGENT4: quality score 69.46/100. Why not bought yet: quality score 69.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Gc96hfThh1WcsfHRQgkw9YkNaH8KvUuRbQTqowQSMpby
 
-## What happened this run (run number 7732)
-- New coins found: 32
+## What happened this run (run number 7733)
+- New coins found: 29
 - WATCHING FCR: quality score 76.96/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%)
-- WATCHING AGENT4: quality score 69.46/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING XSPA: quality score 77.04/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.50
-- WATCHING FIRST2027: quality score 74.74/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
 - SKIPPED FOR NOW APP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW DOOROC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW MILOP: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SELEL: too little trading in the last hour (volume): $306.95, the bot needs at least $2,000
 - SKIPPED FOR NOW P27: quality score 62.9/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW UGR: too few different buyers in the last hour: 13, the bot needs at least 20
-- REJECTED FOR GOOD Katniss: 10 wallets hold 52.0% of all coins (limit 45%)
-
-## Warnings (problems the bot ran into)
-- enrichment: goplus: too many requests
+- SKIPPED FOR NOW MIBNIK: too little money in the pool (liquidity): $7,525, the bot needs at least $8,000
+- SKIPPED FOR NOW GAMING: too little money in the pool (liquidity): $3,889, the bot needs at least $8,000
+- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $6,984, the bot needs at least $8,000
+- REJECTED FOR GOOD AGENT4: 10 wallets hold 72.5% of all coins (limit 45%)
+- REJECTED FOR GOOD XSPA: money in the pool (liquidity) is down 96% from its recent high
+- REJECTED FOR GOOD FIRST2027: 10 wallets hold 90.0% of all coins (limit 45%)
+- REJECTED FOR GOOD UGR: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
