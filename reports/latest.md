@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 08:45 UTC. The bot has run 7769 times so far.
+Last run: 2027-01-01 08:50 UTC. The bot has run 7770 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-01 08:45 UTC. The bot has run 7769 times so far.
 - Your pretend money is **$253.47**. You started with $1.00, so that is +25247.08%.
 - The bot is **not holding any coins** right now.
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **38 new coins** and made 11 decisions: 0 bought, 0 sold, 2 on the watch list, 9 said no.
-- The most common reasons for saying no: too little trading (volume) (6); a few wallets own too much (2); too little money in the pool (liquidity) (1).
+- This run found **33 new coins** and made 11 decisions: 0 bought, 0 sold, 1 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (6); too little money in the pool (liquidity) (2); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2027-01-01 08:45 UTC. The bot has run 7769 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0159 (-151.10% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.79%
+- Expectancy (average result per trade): -$0.0159 (-151.08% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.77%
 - Per-trade Sharpe-like ratio: -3.12
 - Biggest fall in value from finished trades: 242.3%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2027-01-01 08:45 UTC. The bot has run 7769 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3484, win rate 0%
+  - baseline: 22 trades, net -$0.3483, win rate 0%
   - no-chase-v1: 130 trades, net -$2.07, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,23 +89,22 @@ Last run: 2027-01-01 08:45 UTC. The bot has run 7769 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- SYDNEY: quality score 78.1/100. Why not bought yet: quality score 78.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - DHaY4FbHkdgEJSPY6kCvAzGJcPz4CfcMkSft6mE6nGhm
-- UGR: quality score 73.77/100. Why not bought yet: quality score 73.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BZbgqMv3tioe9PY4V8hrHpUR5yv68rdyGzXmqzzHyJpT
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- UGR: quality score 74.19/100. Why not bought yet: quality score 74.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BZbgqMv3tioe9PY4V8hrHpUR5yv68rdyGzXmqzzHyJpT
 
-## What happened this run (run number 7769)
-- New coins found: 38
-- WATCHING SYDNEY: quality score 78.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.99%
-- WATCHING UGR: quality score 73.77/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+## What happened this run (run number 7770)
+- New coins found: 33
+- WATCHING UGR: quality score 74.19/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW wind: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW Corn: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW ECLIPSEON: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW HELPER: too little money in the pool (liquidity): $6,688, the bot needs at least $8,000
+- SKIPPED FOR NOW HELPER: too little money in the pool (liquidity): $6,684, the bot needs at least $8,000
 - SKIPPED FOR NOW ZION: too little trading in the last hour (volume): $778.13, the bot needs at least $2,000
 - SKIPPED FOR NOW YELOP: too little trading in the last hour (volume): $250.34, the bot needs at least $2,000
 - SKIPPED FOR NOW NE71: too little trading in the last hour (volume): $670.53, the bot needs at least $2,000
-- REJECTED FOR GOOD P27: 10 wallets hold 96.3% of all coins (limit 45%)
-- REJECTED FOR GOOD LAUNCH2027: 10 wallets hold 99.5% of all coins (limit 45%)
+- SKIPPED FOR NOW HIPPO: too little money in the pool (liquidity): $4,856, the bot needs at least $8,000
+- REJECTED FOR GOOD SYDNEY: 10 wallets hold 98.5% of all coins (limit 45%)
+- REJECTED FOR GOOD Volteel: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
