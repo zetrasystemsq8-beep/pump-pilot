@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 01:20 UTC. The bot has run 7679 times so far.
+Last run: 2027-01-01 01:25 UTC. The bot has run 7680 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2027-01-01 01:20 UTC. The bot has run 7679 times so far.
 - Your pretend money is **$253.47**. You started with $1.00, so that is +25247.08%.
 - The bot is **not holding any coins** right now.
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **38 new coins** and made 13 decisions: 0 bought, 0 sold, 3 on the watch list, 10 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (4); a few wallets own too much (1).
-- **No problems** were reported this run.
+- This run found **26 new coins** and made 13 decisions: 0 bought, 0 sold, 2 on the watch list, 11 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (4); a few wallets own too much (1).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,26 +89,28 @@ Last run: 2027-01-01 01:20 UTC. The bot has run 7679 times so far.
 - none
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
 - P27: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9N2ubHJwM8zoMYEfNns3uApCNYj9n5XzSUa86KekxYP5
 - P27: quality score 79/100. Why not bought yet: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2gXtF1Ccq4nCm2KEeRGcdB4Fh4bx2Cbu2L62iPeh5TzE
-- CLAUDIA: quality score 76.45/100. Why not bought yet: quality score 76.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BcjknWbWyignhM1EBCbJU7MuhmUcBck7dPebxJQyWYag
 
-## What happened this run (run number 7679)
-- New coins found: 38
+## What happened this run (run number 7680)
+- New coins found: 26
 - WATCHING P27: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING CLAUDIA: quality score 76.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.96
 - WATCHING P27: quality score 79/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW SOL: too little money in the pool (liquidity): $6,773, the bot needs at least $8,000
-- SKIPPED FOR NOW USMS: too little money in the pool (liquidity): $7,701, the bot needs at least $8,000
+- SKIPPED FOR NOW SOL: too little money in the pool (liquidity): $6,746, the bot needs at least $8,000
+- SKIPPED FOR NOW USMS: too little money in the pool (liquidity): $7,667, the bot needs at least $8,000
 - SKIPPED FOR NOW TACO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW ELEPHANT: too little money in the pool (liquidity): $5,289, the bot needs at least $8,000
+- SKIPPED FOR NOW ELEPHANT: too little money in the pool (liquidity): $5,268, the bot needs at least $8,000
 - SKIPPED FOR NOW $nobody: too little trading in the last hour (volume): $0.8829, the bot needs at least $2,000
 - SKIPPED FOR NOW MAYBENOW: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW KETTLE SAW: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW OLS: too little money in the pool (liquidity): $5,830, the bot needs at least $8,000
-- SKIPPED FOR NOW ULTRA: too little money in the pool (liquidity): $4,128, the bot needs at least $8,000
-- REJECTED FOR GOOD P27: 10 wallets hold 99.8% of all coins (limit 45%)
+- SKIPPED FOR NOW ROKO: quality score 60.56/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD CLAUDIA: 10 wallets hold 83.5% of all coins (limit 45%)
+- REJECTED FOR GOOD HACKTRON: money in the pool (liquidity) is down 74% from its recent high
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
