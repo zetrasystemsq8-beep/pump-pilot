@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 19:45 UTC. The bot has run 7903 times so far.
+Last run: 2027-01-01 19:50 UTC. The bot has run 7904 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2027-01-01 19:45 UTC. The bot has run 7903 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25246.14%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **39 new coins** and made 12 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 0 on the watch list, 11 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (10); too little trading (volume) (1).
-- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **15 new coins** and made 15 decisions: 0 bought, 0 sold, 0 on the watch list, 14 said no.
+- The most common reasons for saying no: information is missing (10); too little money in the pool (liquidity) (2); quality score too low (2).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,26 +89,32 @@ Last run: 2027-01-01 19:45 UTC. The bot has run 7903 times so far.
 - UOAF: price -0.26% since the buy, spent $0.0094, paper profit or loss -$0.0094, quality score 33.85/100 (selling is being retried) - dscL4x7KvNnUXaEnubRAr26YVZEgSiMioVJLFYmpump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
 - empty
 
-## What happened this run (run number 7903)
-- New coins found: 39
-- COULD NOT SELL (practice) UOAF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- SKIPPED FOR NOW MGOAT: too little money in the pool (liquidity): $4,573, the bot needs at least $8,000
-- SKIPPED FOR NOW CHAROC: too little money in the pool (liquidity): $6,624, the bot needs at least $8,000
-- SKIPPED FOR NOW GODFREYC: too little money in the pool (liquidity): $6,084, the bot needs at least $8,000
-- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $4,020, the bot needs at least $8,000
-- SKIPPED FOR NOW CH14: too little money in the pool (liquidity): $5,134, the bot needs at least $8,000
-- SKIPPED FOR NOW SOL: too little money in the pool (liquidity): $4,785, the bot needs at least $8,000
-- SKIPPED FOR NOW SCRVAN: too little money in the pool (liquidity): $5,564, the bot needs at least $8,000
-- SKIPPED FOR NOW STENKS: too little money in the pool (liquidity): $5,059, the bot needs at least $8,000
-- SKIPPED FOR NOW OTTER: too little money in the pool (liquidity): $3,303, the bot needs at least $8,000
-- SKIPPED FOR NOW pmbnk: too little trading in the last hour (volume): $300.95, the bot needs at least $2,000
-- SKIPPED FOR NOW LLM: too little money in the pool (liquidity): $2,412, the bot needs at least $8,000
+## What happened this run (run number 7904)
+- New coins found: 15
+- HOLDING UOAF: no price data this run, so nothing can be done
+- SKIPPED FOR NOW MGOAT: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW CHAROC: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW GODFREYC: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SATINU: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW CH14: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SOL: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SCRVAN: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW STENKS: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW pmbnk: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW DRAGON: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SOMM: too little money in the pool (liquidity): $6,795, the bot needs at least $8,000
+- SKIPPED FOR NOW FOUNTAIN: too little money in the pool (liquidity): $6,498, the bot needs at least $8,000
+- SKIPPED FOR NOW SRO: quality score 47.83/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW NEMOTRON: quality score 47.33/100 is below the 65 needed to be watched
 
 ## Warnings (problems the bot ran into)
-- ignored an impossible-looking price for UOAF: a price far bigger than the money in the pool could support
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
