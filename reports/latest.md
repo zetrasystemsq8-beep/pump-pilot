@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 02:54 UTC. The bot has run 7698 times so far.
+Last run: 2027-01-01 02:55 UTC. The bot has run 7699 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,7 +13,7 @@ Last run: 2027-01-01 02:54 UTC. The bot has run 7698 times so far.
 - Your pretend money is **$253.47**. You started with $1.00, so that is +25247.08%.
 - The bot is **not holding any coins** right now.
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **36 new coins** and made 13 decisions: 0 bought, 0 sold, 1 on the watch list, 12 said no.
+- This run found **0 new coins** and made 13 decisions: 0 bought, 0 sold, 1 on the watch list, 12 said no.
 - The most common reasons for saying no: too little money in the pool (liquidity) (10); quality score too low (1); too little trading (volume) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -92,11 +92,11 @@ Last run: 2027-01-01 02:54 UTC. The bot has run 7698 times so far.
 1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
 - QUANT: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EbPduxQhFfsmNDJcay3AZqxEUycR3hmNsmRAED279oku
 
-## What happened this run (run number 7698)
-- New coins found: 36
-- WATCHING QUANT: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 120% above
+## What happened this run (run number 7699)
+- New coins found: 0
+- WATCHING QUANT: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is already 123% above
 - SKIPPED FOR NOW OLS: too little money in the pool (liquidity): $5,836, the bot needs at least $8,000
-- SKIPPED FOR NOW fomo: too little money in the pool (liquidity): $5,012, the bot needs at least $8,000
+- SKIPPED FOR NOW fomo: too little money in the pool (liquidity): $5,019, the bot needs at least $8,000
 - SKIPPED FOR NOW XPAY: quality score 58.01/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW STENKS: too little money in the pool (liquidity): $3,948, the bot needs at least $8,000
 - SKIPPED FOR NOW GrenCAT: too little money in the pool (liquidity): $4,770, the bot needs at least $8,000
@@ -104,8 +104,8 @@ Last run: 2027-01-01 02:54 UTC. The bot has run 7698 times so far.
 - SKIPPED FOR NOW AMZN: too little money in the pool (liquidity): $4,004, the bot needs at least $8,000
 - SKIPPED FOR NOW FROSTYTE: too little money in the pool (liquidity): $3,938, the bot needs at least $8,000
 - SKIPPED FOR NOW $Help: too little trading in the last hour (volume): $424.16, the bot needs at least $2,000
-- SKIPPED FOR NOW Wanna: too little money in the pool (liquidity): $2,499, the bot needs at least $8,000
-- SKIPPED FOR NOW SAMURAI: too little money in the pool (liquidity): $2,512, the bot needs at least $8,000
+- SKIPPED FOR NOW Wanna: too little money in the pool (liquidity): $2,503, the bot needs at least $8,000
+- SKIPPED FOR NOW SAMURAI: too little money in the pool (liquidity): $2,516, the bot needs at least $8,000
 - SKIPPED FOR NOW MOGLON: too little money in the pool (liquidity): $2,525, the bot needs at least $8,000
 
 ## Words explained
