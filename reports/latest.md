@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 12:55 UTC. The bot has run 7820 times so far.
+Last run: 2027-01-01 13:00 UTC. The bot has run 7821 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-01 12:55 UTC. The bot has run 7820 times so far.
 - Your pretend money is **$253.47**. You started with $1.00, so that is +25247.08%.
 - The bot is **not holding any coins** right now.
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **34 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 8 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (7); too little trading (volume) (1).
+- This run found **37 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (8); too little trading (volume) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2027-01-01 12:55 UTC. The bot has run 7820 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0160 (-151.60% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.30%
+- Expectancy (average result per trade): -$0.0160 (-151.69% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.39%
 - Per-trade Sharpe-like ratio: -3.13
-- Biggest fall in value from finished trades: 243.1%
+- Biggest fall in value from finished trades: 243.2%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (152 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2027-01-01 12:55 UTC. The bot has run 7820 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3498, win rate 0%
+  - baseline: 22 trades, net -$0.3501, win rate 0%
   - no-chase-v1: 130 trades, net -$2.08, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2027-01-01 12:55 UTC. The bot has run 7820 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.52, leaving $250.95 locked in.
-- Each coin also needs a refundable deposit of about $0.1236 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1237 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,22 +89,25 @@ Last run: 2027-01-01 12:55 UTC. The bot has run 7820 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- PONSCAT: quality score 74.08/100. Why not bought yet: quality score 74.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9MmSp3ztZJ2k916aPjhoNru3C8w7q7YGM8r2G1H3Gd3Y
-- Opium: quality score 72.49/100. Why not bought yet: quality score 72.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- PONSCAT: quality score 75.93/100. Why not bought yet: quality score 75.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9MmSp3ztZJ2k916aPjhoNru3C8w7q7YGM8r2G1H3Gd3Y
+- Opium: quality score 71.72/100. Why not bought yet: quality score 71.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump
+- xQc: quality score 65.76/100. Why not bought yet: quality score 65.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - 57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump
 
-## What happened this run (run number 7820)
-- New coins found: 34
-- WATCHING Opium: quality score 72.49/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is already 355% above its lowest recent level, so the bot does not chase it
-- WATCHING PONSCAT: quality score 74.08/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+19.38
+## What happened this run (run number 7821)
+- New coins found: 37
+- WATCHING Opium: quality score 71.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-16.69% in the last 5 minutes); price is already 274% above its lowest recent level, so the bot does not chase it
+- WATCHING PONSCAT: quality score 75.93/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+14.86
+- WATCHING xQc: quality score 65.76/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is falling right now (-9.10% in the last 5 minutes)
 - SKIPPED FOR NOW CORWEN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW qu: too little money in the pool (liquidity): $7,619, the bot needs at least $8,000
-- SKIPPED FOR NOW Slncsmc: too little money in the pool (liquidity): $6,293, the bot needs at least $8,000
-- SKIPPED FOR NOW Milan: too little money in the pool (liquidity): $3,904, the bot needs at least $8,000
-- SKIPPED FOR NOW RABBIT: too little money in the pool (liquidity): $4,577, the bot needs at least $8,000
-- SKIPPED FOR NOW TURTLE: too little money in the pool (liquidity): $3,963, the bot needs at least $8,000
-- SKIPPED FOR NOW spimax: too little money in the pool (liquidity): $4,924, the bot needs at least $8,000
-- SKIPPED FOR NOW Richfrog: too little money in the pool (liquidity): $6,477, the bot needs at least $8,000
+- SKIPPED FOR NOW qu: too little money in the pool (liquidity): $7,631, the bot needs at least $8,000
+- SKIPPED FOR NOW Slncsmc: too little money in the pool (liquidity): $6,304, the bot needs at least $8,000
+- SKIPPED FOR NOW RABBIT: too little money in the pool (liquidity): $4,581, the bot needs at least $8,000
+- SKIPPED FOR NOW TURTLE: too little money in the pool (liquidity): $3,974, the bot needs at least $8,000
+- SKIPPED FOR NOW spimax: too little money in the pool (liquidity): $4,934, the bot needs at least $8,000
+- SKIPPED FOR NOW Richfrog: too little money in the pool (liquidity): $6,489, the bot needs at least $8,000
+- SKIPPED FOR NOW kittylick: too little money in the pool (liquidity): $4,051, the bot needs at least $8,000
+- SKIPPED FOR NOW SNAIL: too little money in the pool (liquidity): $7,611, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
