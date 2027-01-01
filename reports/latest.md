@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 02:15 UTC. The bot has run 7690 times so far.
+Last run: 2027-01-01 02:20 UTC. The bot has run 7691 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-01 02:15 UTC. The bot has run 7690 times so far.
 - Your pretend money is **$253.47**. You started with $1.00, so that is +25247.08%.
 - The bot is **not holding any coins** right now.
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **37 new coins** and made 10 decisions: 0 bought, 0 sold, 4 on the watch list, 6 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (5); too little trading (volume) (1).
+- This run found **36 new coins** and made 9 decisions: 0 bought, 0 sold, 3 on the watch list, 6 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (4); too little trading (volume) (1); quality score too low (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2027-01-01 02:15 UTC. The bot has run 7690 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0323. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0158 (-150.14% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -157.82%
+- Expectancy (average result per trade): -$0.0158 (-150.13% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -157.81%
 - Per-trade Sharpe-like ratio: -3.10
 - Biggest fall in value from finished trades: 240.8%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2027-01-01 02:15 UTC. The bot has run 7690 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3456, win rate 0%
+  - baseline: 22 trades, net -$0.3455, win rate 0%
   - no-chase-v1: 130 trades, net -$2.06, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,24 +89,22 @@ Last run: 2027-01-01 02:15 UTC. The bot has run 7690 times so far.
 - none
 
 ## Watch list
-4 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
-- QUANT: quality score 77.84/100. Why not bought yet: quality score 77.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EbPduxQhFfsmNDJcay3AZqxEUycR3hmNsmRAED279oku
-- faucet: quality score 75.94/100. Why not bought yet: quality score 75.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4yUq8c5Ai9Ge9EAH7sGPkwnerTt4da1tWpzGfczxtU2B
-- $LEANBOY: quality score 73.56/100. Why not bought yet: quality score 73.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9NJ7Nvxocv9w8XS9YKKXe5u36UxFqFeX7cLWwtzUtAo9
-- SF: quality score 69.57/100. Why not bought yet: quality score 69.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EGPnPno5sg61kSfm1ruhrtaAvBdbiEtetXDYu9TAHapJ
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 16 more are still being checked.
+- QUANT: quality score 77.65/100. Why not bought yet: quality score 77.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - EbPduxQhFfsmNDJcay3AZqxEUycR3hmNsmRAED279oku
+- faucet: quality score 76.69/100. Why not bought yet: quality score 76.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4yUq8c5Ai9Ge9EAH7sGPkwnerTt4da1tWpzGfczxtU2B
+- $LEANBOY: quality score 75.45/100. Why not bought yet: quality score 75.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 9NJ7Nvxocv9w8XS9YKKXe5u36UxFqFeX7cLWwtzUtAo9
 
-## What happened this run (run number 7690)
-- New coins found: 37
-- WATCHING QUANT: quality score 77.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
-- WATCHING faucet: quality score 75.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.98
-- WATCHING SF: quality score 69.57/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
-- WATCHING $LEANBOY: quality score 73.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+16.07
+## What happened this run (run number 7691)
+- New coins found: 36
+- WATCHING QUANT: quality score 77.65/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
+- WATCHING faucet: quality score 76.69/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.55
+- WATCHING $LEANBOY: quality score 75.45/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.99
 - SKIPPED FOR NOW KETTLE SAW: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW OLS: too little money in the pool (liquidity): $5,820, the bot needs at least $8,000
-- SKIPPED FOR NOW captain: too little money in the pool (liquidity): $3,499, the bot needs at least $8,000
-- SKIPPED FOR NOW SCRVAN: too little money in the pool (liquidity): $2,912, the bot needs at least $8,000
-- SKIPPED FOR NOW captain: too little money in the pool (liquidity): $3,829, the bot needs at least $8,000
-- SKIPPED FOR NOW fomo: too little money in the pool (liquidity): $4,991, the bot needs at least $8,000
+- SKIPPED FOR NOW captain: too little money in the pool (liquidity): $3,833, the bot needs at least $8,000
+- SKIPPED FOR NOW SF: quality score 64.12/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW fomo: too little money in the pool (liquidity): $4,989, the bot needs at least $8,000
+- SKIPPED FOR NOW BEARV: too little money in the pool (liquidity): $3,567, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
