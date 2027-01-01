@@ -2,40 +2,40 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 14:35 UTC. The bot has run 7840 times so far.
+Last run: 2027-01-01 14:40 UTC. The bot has run 7841 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
-- Without them, the pretend money would be about $0.0387. The big total above still includes them because the old history is never rewritten.
+- Without them, the pretend money would be about $0.0305. The big total above still includes them because the old history is never rewritten.
 - From now on the bot ignores impossible prices for coins it holds.
 
 ## In plain words
-- Your pretend money is **$253.47**. You started with $1.00, so that is +25246.95%.
+- Your pretend money is **$253.46**. You started with $1.00, so that is +25246.14%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **30 new coins** and made 8 decisions: 0 bought, 0 sold, 3 on the watch list, 4 said no.
-- The most common reasons for saying no: quality score too low (3); too little trading (volume) (1).
+- This run found **37 new coins** and made 11 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 3 on the watch list, 7 said no.
+- The most common reasons for saying no: quality score too low (3); a few wallets own too much (2); too little trading (volume) (1).
 - **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
 - Started with: $1.00
-- Total value if everything were sold now: $253.47 (+25246.95%)
+- Total value if everything were sold now: $253.46 (+25246.14%)
 - Cash: $253.46. The bot may spend $126.80 of it; $126.66 is kept back as a safety reserve.
 - Coins held: 1. Coins sold completely: 155.
 - Books check: start $1.00 plus locked-in result $252.47 should equal cash $253.46 plus $0.0094 still tied up in coins at their buy cost. It balances.
-- Value of the coins held: $0.0087 at today's prices, about $0.0081 after the cost of selling.
+- Value of the coins held: $0.0087 at today's prices, about $0.0000 after the cost of selling.
 
 ## How the trades went
 - Profit or loss locked in (after costs): $252.47
-- Profit or loss only on paper (coins not sold yet): -$0.0012. This is not real profit until the coin is sold.
+- Profit or loss only on paper (coins not sold yet): -$0.0094. This is not real profit until the coin is sold.
 - Costs paid so far: $13.74 (platform fees $3.24, network fees $0.0764, price slippage $10.43)
 - Trades won / lost: 19 / 136 (12% won)
 - Average result per finished trade: +14076.26%
 - Biggest fall from the highest value: 10.34%
-- Trades that failed to go through: 122
+- Trades that failed to go through: 123
 - Best coin: READTWEET +503.03% (sold)
-- Worst coin: P27 -100.00% (written off, could not be sold)
+- Worst coin: UOAF -100.00% (still held, not locked in)
 
 ## Scorecard: is the strategy any good?
 **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
@@ -86,24 +86,27 @@ Last run: 2027-01-01 14:35 UTC. The bot has run 7840 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- UOAF: price -0.26% since the buy, spent $0.0094, paper profit or loss -$0.0012, quality score 85.32/100 - dscL4x7KvNnUXaEnubRAr26YVZEgSiMioVJLFYmpump
+- UOAF: price -0.26% since the buy, spent $0.0094, paper profit or loss -$0.0094, quality score 55.41/100 (selling is being retried) - dscL4x7KvNnUXaEnubRAr26YVZEgSiMioVJLFYmpump
 
 ## Watch list
-3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- Druk: quality score 81.63/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - AX2HUbwr77XTuX9NBANG35877iUgo42Luad1k3sUfsBH
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 14 more are still being checked.
+- Druk: quality score 81.49/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - AX2HUbwr77XTuX9NBANG35877iUgo42Luad1k3sUfsBH
 - P27: quality score 73/100. Why not bought yet: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - BFTaG5yJY2XHFFDMbapLtty4RG46tQwarK7VaPPvJDGk
-- DIABLO: quality score 71.72/100. Why not bought yet: quality score 71.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Qy8C9Zv4gCPVRQhZsWtsebpfrbrNVhmeq6vuukcWk61
+- DIABLO: quality score 72.99/100. Why not bought yet: quality score 72.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 8Qy8C9Zv4gCPVRQhZsWtsebpfrbrNVhmeq6vuukcWk61
 
-## What happened this run (run number 7840)
-- New coins found: 30
-- HOLDING UOAF: keeping it: -0.26% since the buy, quality score 85.32/100
+## What happened this run (run number 7841)
+- New coins found: 37
+- COULD NOT SELL (practice) UOAF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - WATCHING P27: quality score 73/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- WATCHING Druk: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.39% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- WATCHING DIABLO: quality score 71.72/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is falling right n
+- WATCHING Druk: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+18.23% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING DIABLO: quality score 72.99/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+37.05
 - SKIPPED FOR NOW FCR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW CINDERWAKE: quality score 62.79/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW FART: quality score 54.29/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW HNY: quality score 58.71/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW CINDERWAKE: quality score 62.72/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW FART: quality score 54.24/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW HNY: quality score 58.69/100 is below the 65 needed to be watched
+- REJECTED FOR GOOD GRANDPA: the creator still holds 77.2% of all coins (limit 10%)
+- REJECTED FOR GOOD Rig: 10 wallets hold 98.0% of all coins (limit 45%)
+- REJECTED FOR GOOD NBC: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
