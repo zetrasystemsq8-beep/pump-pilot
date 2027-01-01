@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 15:30 UTC. The bot has run 7851 times so far.
+Last run: 2027-01-01 15:35 UTC. The bot has run 7852 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-01 15:30 UTC. The bot has run 7851 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25246.14%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **18 new coins** and made 8 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2).
+- This run found **35 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 8 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (3); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2027-01-01 15:30 UTC. The bot has run 7851 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0160 (-151.44% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.14%
+- Expectancy (average result per trade): -$0.0160 (-151.38% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.08%
 - Per-trade Sharpe-like ratio: -3.13
-- Biggest fall in value from finished trades: 242.8%
+- Biggest fall in value from finished trades: 242.7%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (152 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2027-01-01 15:30 UTC. The bot has run 7851 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3493, win rate 0%
+  - baseline: 22 trades, net -$0.3492, win rate 0%
   - no-chase-v1: 130 trades, net -$2.08, win rate 1%
 
 ## Finished trades (newest first)
@@ -86,22 +86,24 @@ Last run: 2027-01-01 15:30 UTC. The bot has run 7851 times so far.
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
 
 ## Coins held right now
-- UOAF: price -0.26% since the buy, spent $0.0094, paper profit or loss -$0.0094, quality score 50.42/100 (selling is being retried) - dscL4x7KvNnUXaEnubRAr26YVZEgSiMioVJLFYmpump
+- UOAF: price -0.26% since the buy, spent $0.0094, paper profit or loss -$0.0094, quality score 53.46/100 (selling is being retried) - dscL4x7KvNnUXaEnubRAr26YVZEgSiMioVJLFYmpump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- SAMOYED: quality score 80.47/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7eDMHPWyAXNF2Co5qH8p9tsy5rYv6RfxGxFrMVEfZsAW
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- SAMOYED: quality score 80.48/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 7eDMHPWyAXNF2Co5qH8p9tsy5rYv6RfxGxFrMVEfZsAW
 
-## What happened this run (run number 7851)
-- New coins found: 18
+## What happened this run (run number 7852)
+- New coins found: 35
 - COULD NOT SELL (practice) UOAF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING SAMOYED: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+95.73%), so it is probably too late; price is already 95% above its lowest r
+- WATCHING SAMOYED: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot in the last hour (+105.04%), so it is probably too late; price is already 107% above its lowest
 - SKIPPED FOR NOW CINDERWAKE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW HNY: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW ch: too little trading in the last hour (volume): $504.35, the bot needs at least $2,000
+- SKIPPED FOR NOW ch: too little trading in the last hour (volume): $4.67, the bot needs at least $2,000
 - SKIPPED FOR NOW $MINI: too little trading in the last hour (volume): $382.14, the bot needs at least $2,000
-- SKIPPED FOR NOW 2027: too little money in the pool (liquidity): $4,642, the bot needs at least $8,000
-- SKIPPED FOR NOW Jeremy: too little money in the pool (liquidity): $5,462, the bot needs at least $8,000
+- SKIPPED FOR NOW 2027: too little money in the pool (liquidity): $4,636, the bot needs at least $8,000
+- SKIPPED FOR NOW Jeremy: too little money in the pool (liquidity): $5,890, the bot needs at least $8,000
+- SKIPPED FOR NOW $BWIZ: too little money in the pool (liquidity): $4,419, the bot needs at least $8,000
+- REJECTED FOR GOOD 10M: money in the pool (liquidity) is down 81% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for UOAF: a price far bigger than the money in the pool could support
