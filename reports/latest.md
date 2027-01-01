@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 03:25 UTC. The bot has run 7705 times so far.
+Last run: 2027-01-01 03:30 UTC. The bot has run 7706 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2027-01-01 03:25 UTC. The bot has run 7705 times so far.
 - Your pretend money is **$253.47**. You started with $1.00, so that is +25247.08%.
 - The bot is **not holding any coins** right now.
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **17 new coins** and made 10 decisions: 0 bought, 0 sold, 0 on the watch list, 10 said no.
-- The most common reasons for saying no: information is missing (9); quality score too low (1).
-- **3 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
+- This run found **36 new coins** and made 2 decisions: 0 bought, 0 sold, 0 on the watch list, 2 said no.
+- The most common reasons for saying no: money drained out of the pool (liquidity) (1); a few wallets own too much (1).
+- **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,10 +44,10 @@ Last run: 2027-01-01 03:25 UTC. The bot has run 7705 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0322. Average losing trade: -$0.0162
-- Expectancy (average result per trade): -$0.0159 (-150.65% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -158.34%
+- Expectancy (average result per trade): -$0.0159 (-150.61% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -158.30%
 - Per-trade Sharpe-like ratio: -3.11
-- Biggest fall in value from finished trades: 241.6%
+- Biggest fall in value from finished trades: 241.5%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (152 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2027-01-01 03:25 UTC. The bot has run 7705 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3470, win rate 0%
+  - baseline: 22 trades, net -$0.3469, win rate 0%
   - no-chase-v1: 130 trades, net -$2.07, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,26 +89,13 @@ Last run: 2027-01-01 03:25 UTC. The bot has run 7705 times so far.
 - none
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
 - empty
 
-## What happened this run (run number 7705)
-- New coins found: 17
-- SKIPPED FOR NOW fomo: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW XPAY: quality score 42.13/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW STENKS: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW GrenCAT: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW Lone: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW AMZN: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW FROSTYTE: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW $Help: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW SXSN: cannot see how much money is in the coin's pool (liquidity)
-- SKIPPED FOR NOW USMS: cannot see how much money is in the coin's pool (liquidity)
-
-## Warnings (problems the bot ran into)
-- discovery: geckoterminal: HTTP 429
-- market data: geckoterminal: per-run request budget used up
-- enrichment: geckoterminal: per-run request budget used up
+## What happened this run (run number 7706)
+- New coins found: 36
+- REJECTED FOR GOOD XPAY: money in the pool (liquidity) is down 89% from its recent high
+- REJECTED FOR GOOD P27: 10 wallets hold 99.8% of all coins (limit 45%)
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
