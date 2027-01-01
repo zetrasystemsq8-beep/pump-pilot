@@ -7664,6 +7664,18 @@
    "reason": "unable to sell for too long: insufficient liquidity to sell",
    "realisedPnlUsd": -0.0093578381,
    "closed": true
+  },
+  {
+   "id": "c7920-sell-H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "time": 1798837820566,
+   "side": "sell",
+   "status": "failed",
+   "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "symbol": "LM",
+   "reason": "trailing stop: the price fell 33.1% from its highest point since the buy",
+   "failure": "transaction failed (simulated)",
+   "networkFeeUsd": 0.0002994268,
+   "realisedPnlUsd": -0.0002994268
   }
  ]
 }
