@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 11:45 UTC. The bot has run 7806 times so far.
+Last run: 2027-01-01 11:50 UTC. The bot has run 7807 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-01 11:45 UTC. The bot has run 7806 times so far.
 - Your pretend money is **$253.47**. You started with $1.00, so that is +25247.08%.
 - The bot is **not holding any coins** right now.
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **29 new coins** and made 9 decisions: 0 bought, 0 sold, 1 on the watch list, 8 said no.
-- The most common reasons for saying no: too little trading (volume) (6); too little money in the pool (liquidity) (2).
+- This run found **28 new coins** and made 10 decisions: 0 bought, 0 sold, 1 on the watch list, 9 said no.
+- The most common reasons for saying no: too little trading (volume) (6); too little money in the pool (liquidity) (2); quality score too low (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,7 +44,7 @@ Last run: 2027-01-01 11:45 UTC. The bot has run 7806 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0160 (-151.73% of the amount spent)
+- Expectancy (average result per trade): -$0.0160 (-151.74% of the amount spent)
 - Cautious estimate of that average (95% sure it is at least this): -159.44%
 - Per-trade Sharpe-like ratio: -3.13
 - Biggest fall in value from finished trades: 243.3%
@@ -92,8 +92,8 @@ Last run: 2027-01-01 11:45 UTC. The bot has run 7806 times so far.
 1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
 - UOAF: quality score 71.1/100. Why not bought yet: quality score 71.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump
 
-## What happened this run (run number 7806)
-- New coins found: 29
+## What happened this run (run number 7807)
+- New coins found: 28
 - WATCHING UOAF: quality score 71.1/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%)
 - SKIPPED FOR NOW sol: too little money in the pool (liquidity): $7,392, the bot needs at least $8,000
 - SKIPPED FOR NOW CHAROC: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
@@ -103,6 +103,7 @@ Last run: 2027-01-01 11:45 UTC. The bot has run 7806 times so far.
 - SKIPPED FOR NOW LEGOS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW FRFRZM: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW my: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
+- SKIPPED FOR NOW Opium: quality score 56.7/100 is below the 65 needed to be watched
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
