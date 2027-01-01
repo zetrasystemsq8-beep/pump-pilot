@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 18:50 UTC. The bot has run 7892 times so far.
+Last run: 2027-01-01 18:55 UTC. The bot has run 7893 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-01 18:50 UTC. The bot has run 7892 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25246.14%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **37 new coins** and made 10 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 8 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (8).
+- This run found **35 new coins** and made 13 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 1 on the watch list, 11 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (10); money drained out of the pool (liquidity) (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,10 +44,10 @@ Last run: 2027-01-01 18:50 UTC. The bot has run 7892 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0321. Average losing trade: -$0.0163
-- Expectancy (average result per trade): -$0.0160 (-151.77% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.47%
+- Expectancy (average result per trade): -$0.0160 (-151.75% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.45%
 - Per-trade Sharpe-like ratio: -3.13
-- Biggest fall in value from finished trades: 243.4%
+- Biggest fall in value from finished trades: 243.3%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (152 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2027-01-01 18:50 UTC. The bot has run 7892 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3503, win rate 0%
+  - baseline: 22 trades, net -$0.3502, win rate 0%
   - no-chase-v1: 130 trades, net -$2.08, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,21 +89,24 @@ Last run: 2027-01-01 18:50 UTC. The bot has run 7892 times so far.
 - UOAF: price -0.26% since the buy, spent $0.0094, paper profit or loss -$0.0094, quality score 33.85/100 (selling is being retried) - dscL4x7KvNnUXaEnubRAr26YVZEgSiMioVJLFYmpump
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- APPLE: quality score 81.28/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - AXH8mDjsqw4eiMQ5TTzHyf23yrthjWG6vyypwowodjX5
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- APPLE: quality score 82.28/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - AXH8mDjsqw4eiMQ5TTzHyf23yrthjWG6vyypwowodjX5
 
-## What happened this run (run number 7892)
-- New coins found: 37
+## What happened this run (run number 7893)
+- New coins found: 35
 - COULD NOT SELL (practice) UOAF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
-- WATCHING APPLE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+21.49% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
-- SKIPPED FOR NOW SOL: too little money in the pool (liquidity): $3,686, the bot needs at least $8,000
-- SKIPPED FOR NOW CHART: too little money in the pool (liquidity): $4,683, the bot needs at least $8,000
-- SKIPPED FOR NOW MGOAT: too little money in the pool (liquidity): $4,574, the bot needs at least $8,000
-- SKIPPED FOR NOW Tekius: too little money in the pool (liquidity): $3,598, the bot needs at least $8,000
-- SKIPPED FOR NOW CHAROC: too little money in the pool (liquidity): $6,625, the bot needs at least $8,000
-- SKIPPED FOR NOW GODFREYC: too little money in the pool (liquidity): $6,083, the bot needs at least $8,000
-- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $4,017, the bot needs at least $8,000
-- SKIPPED FOR NOW CH14: too little money in the pool (liquidity): $5,131, the bot needs at least $8,000
+- WATCHING APPLE: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+15.62% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- SKIPPED FOR NOW SOL: too little money in the pool (liquidity): $3,689, the bot needs at least $8,000
+- SKIPPED FOR NOW CHART: too little money in the pool (liquidity): $4,678, the bot needs at least $8,000
+- SKIPPED FOR NOW MGOAT: too little money in the pool (liquidity): $4,575, the bot needs at least $8,000
+- SKIPPED FOR NOW CHAROC: too little money in the pool (liquidity): $6,635, the bot needs at least $8,000
+- SKIPPED FOR NOW GODFREYC: too little money in the pool (liquidity): $6,093, the bot needs at least $8,000
+- SKIPPED FOR NOW SATINU: too little money in the pool (liquidity): $4,023, the bot needs at least $8,000
+- SKIPPED FOR NOW CH14: too little money in the pool (liquidity): $5,139, the bot needs at least $8,000
+- SKIPPED FOR NOW THROATZILLA: too little money in the pool (liquidity): $7,709, the bot needs at least $8,000
+- SKIPPED FOR NOW SOL: too little money in the pool (liquidity): $4,782, the bot needs at least $8,000
+- SKIPPED FOR NOW SCRVAN: too little money in the pool (liquidity): $5,560, the bot needs at least $8,000
+- REJECTED FOR GOOD Tekius: money in the pool (liquidity) is down 34% from its recent high
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for UOAF: a price far bigger than the money in the pool could support
