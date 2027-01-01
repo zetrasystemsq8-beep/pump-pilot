@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-01 18:05 UTC. The bot has run 7882 times so far.
+Last run: 2027-01-01 18:10 UTC. The bot has run 7883 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-01 18:05 UTC. The bot has run 7882 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25246.14%.
 - The bot is holding **1 coin** right now (see "Coins held" below).
 - 155 trades finished so far: **19 won, 136 lost**. Profit or loss locked in: $252.47.
-- This run found **33 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 0 on the watch list, 13 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (11); quality score too low (1); money drained out of the pool (liquidity) (1).
+- This run found **20 new coins** and made 14 decisions: 0 bought, 0 sold, 1 could not be sold (nobody will buy them), 0 on the watch list, 13 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (12); quality score too low (1).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -43,9 +43,9 @@ Last run: 2027-01-01 18:05 UTC. The bot has run 7882 times so far.
 - The same trades before the extra fees a real wallet would pay: -$0.9586. Those extra fees alone cost $1.48, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: $0.0321. Average losing trade: -$0.0164
-- Expectancy (average result per trade): -$0.0160 (-151.99% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -159.69%
+- Average winning trade: $0.0321. Average losing trade: -$0.0163
+- Expectancy (average result per trade): -$0.0160 (-151.96% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -159.66%
 - Per-trade Sharpe-like ratio: -3.14
 - Biggest fall in value from finished trades: 243.7%
 - Checks that must all pass before the strategy counts as proven:
@@ -80,7 +80,7 @@ Last run: 2027-01-01 18:05 UTC. The bot has run 7882 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.53, leaving $250.94 locked in.
-- Each coin also needs a refundable deposit of about $0.1241 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1240 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -89,25 +89,25 @@ Last run: 2027-01-01 18:05 UTC. The bot has run 7882 times so far.
 - UOAF: price -0.26% since the buy, spent $0.0094, paper profit or loss -$0.0094, quality score 33.85/100 (selling is being retried) - dscL4x7KvNnUXaEnubRAr26YVZEgSiMioVJLFYmpump
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
 - empty
 
-## What happened this run (run number 7882)
-- New coins found: 33
+## What happened this run (run number 7883)
+- New coins found: 20
 - COULD NOT SELL (practice) UOAF: money in the pool (liquidity) fell 100%, so the bot is getting out. The practice sale could not go through (insufficient liquidity to sell), so the bot keeps trying
 - SKIPPED FOR NOW DOLPHIN: too little money in the pool (liquidity): $5,197, the bot needs at least $8,000
 - SKIPPED FOR NOW $GOBLIN: too little money in the pool (liquidity): $3,189, the bot needs at least $8,000
 - SKIPPED FOR NOW COGE: too little money in the pool (liquidity): $5,771, the bot needs at least $8,000
 - SKIPPED FOR NOW SOL: too little money in the pool (liquidity): $3,706, the bot needs at least $8,000
 - SKIPPED FOR NOW CHAROC: too little money in the pool (liquidity): $3,200, the bot needs at least $8,000
-- SKIPPED FOR NOW CHART: too little money in the pool (liquidity): $4,694, the bot needs at least $8,000
-- SKIPPED FOR NOW Dittmann: quality score 57.91/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW LM: too little money in the pool (liquidity): $2,686, the bot needs at least $8,000
-- SKIPPED FOR NOW HOM: too little money in the pool (liquidity): $2,929, the bot needs at least $8,000
-- SKIPPED FOR NOW ROBLOX: too little money in the pool (liquidity): $3,443, the bot needs at least $8,000
-- SKIPPED FOR NOW MGOAT: too little money in the pool (liquidity): $4,591, the bot needs at least $8,000
-- SKIPPED FOR NOW Tekius: too little money in the pool (liquidity): $4,632, the bot needs at least $8,000
-- REJECTED FOR GOOD TEDDY: money in the pool (liquidity) is down 46% from its recent high
+- SKIPPED FOR NOW CHART: too little money in the pool (liquidity): $4,693, the bot needs at least $8,000
+- SKIPPED FOR NOW Dittmann: quality score 60.29/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LM: too little money in the pool (liquidity): $2,619, the bot needs at least $8,000
+- SKIPPED FOR NOW HOM: too little money in the pool (liquidity): $2,927, the bot needs at least $8,000
+- SKIPPED FOR NOW ROBLOX: too little money in the pool (liquidity): $3,440, the bot needs at least $8,000
+- SKIPPED FOR NOW MGOAT: too little money in the pool (liquidity): $4,587, the bot needs at least $8,000
+- SKIPPED FOR NOW Tekius: too little money in the pool (liquidity): $4,873, the bot needs at least $8,000
+- SKIPPED FOR NOW 大钱: too little money in the pool (liquidity): $3,075, the bot needs at least $8,000
 
 ## Warnings (problems the bot ran into)
 - ignored an impossible-looking price for UOAF: a price far bigger than the money in the pool could support
