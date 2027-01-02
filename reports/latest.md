@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-02 06:00 UTC. The bot has run 8028 times so far.
+Last run: 2027-01-02 06:05 UTC. The bot has run 8029 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -43,11 +43,11 @@ Last run: 2027-01-02 06:00 UTC. The bot has run 8028 times so far.
 - The same trades before the extra fees a real wallet would pay: -$0.9697. Those extra fees alone cost $1.41, which is why trades this small could never work with real money.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
-- Average winning trade: $0.0328. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0155 (-146.74% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -154.31%
+- Average winning trade: $0.0327. Average losing trade: -$0.0158
+- Expectancy (average result per trade): -$0.0155 (-146.85% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -154.42%
 - Per-trade Sharpe-like ratio: -3.06
-- Biggest fall in value from finished trades: 238.1%
+- Biggest fall in value from finished trades: 238.2%
 - Checks that must all pass before the strategy counts as proven:
   - passed: enough finished trades (154 of the 100 needed)
   - not yet: average trade makes money after costs (average result per trade is above zero)
@@ -57,7 +57,7 @@ Last run: 2027-01-02 06:00 UTC. The bot has run 8028 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3352, win rate 0%
+  - baseline: 22 trades, net -$0.3356, win rate 0%
   - no-chase-v1: 132 trades, net -$2.05, win rate 1%
 
 ## Finished trades (newest first)
@@ -80,7 +80,7 @@ Last run: 2027-01-02 06:00 UTC. The bot has run 8028 times so far.
 
 ## If this were real money
 - Real trades pay extra network fees. Here that would add about $1.55, leaving $250.91 locked in.
-- Each coin also needs a refundable deposit of about $0.1170 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
+- Each coin also needs a refundable deposit of about $0.1171 on the real network. That is far more than the $0.0100 spent on one coin, which is why tiny real trades do not work.
 
 ## How any profit would be split (bookkeeping only, no money moves)
 - Reinvested: $126.66. Protected reserve: $76.00. Running costs: $50.67.
@@ -92,16 +92,16 @@ Last run: 2027-01-02 06:00 UTC. The bot has run 8028 times so far.
 0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
 - empty
 
-## What happened this run (run number 8028)
+## What happened this run (run number 8029)
 - New coins found: 36
 - SKIPPED FOR NOW fg: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SHARK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW WAR: too little money in the pool (liquidity): $5,272, the bot needs at least $8,000
-- SKIPPED FOR NOW RABBIT: too little money in the pool (liquidity): $7,720, the bot needs at least $8,000
+- SKIPPED FOR NOW WAR: too little money in the pool (liquidity): $4,924, the bot needs at least $8,000
+- SKIPPED FOR NOW RABBIT: too little money in the pool (liquidity): $7,702, the bot needs at least $8,000
 - SKIPPED FOR NOW LARRY: too little money in the pool (liquidity): $7,046, the bot needs at least $8,000
 - SKIPPED FOR NOW HALH: too little trading in the last hour (volume): $805.02, the bot needs at least $2,000
 - SKIPPED FOR NOW SOOTS: too little trading in the last hour (volume): $1,058, the bot needs at least $2,000
-- SKIPPED FOR NOW BUYCLUB: too little money in the pool (liquidity): $6,212, the bot needs at least $8,000
+- SKIPPED FOR NOW BUYCLUB: too little money in the pool (liquidity): $6,208, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
