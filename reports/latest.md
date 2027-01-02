@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-02 05:45 UTC. The bot has run 8024 times so far.
+Last run: 2027-01-02 05:50 UTC. The bot has run 8025 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-02 05:45 UTC. The bot has run 8024 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25245.94%.
 - The bot is **not holding any coins** right now.
 - 157 trades finished so far: **19 won, 138 lost**. Profit or loss locked in: $252.46.
-- This run found **37 new coins** and made 14 decisions: 0 bought, 0 sold, 0 on the watch list, 14 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (8); too little trading (volume) (5); quality score too low (1).
+- This run found **38 new coins** and made 12 decisions: 0 bought, 0 sold, 0 on the watch list, 12 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (6); too little trading (volume) (5); quality score too low (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -89,25 +89,23 @@ Last run: 2027-01-02 05:45 UTC. The bot has run 8024 times so far.
 - none
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
 - empty
 
-## What happened this run (run number 8024)
-- New coins found: 37
-- SKIPPED FOR NOW GOOPER: too little money in the pool (liquidity): $5,636, the bot needs at least $8,000
+## What happened this run (run number 8025)
+- New coins found: 38
 - SKIPPED FOR NOW fg: too little money in the pool (liquidity): $7,255, the bot needs at least $8,000
 - SKIPPED FOR NOW RICK: too little money in the pool (liquidity): $6,303, the bot needs at least $8,000
 - SKIPPED FOR NOW vrl: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW fg: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SHARK: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW WAR: too little money in the pool (liquidity): $5,645, the bot needs at least $8,000
-- SKIPPED FOR NOW RABBIT: too little money in the pool (liquidity): $7,708, the bot needs at least $8,000
-- SKIPPED FOR NOW LARRY: too little money in the pool (liquidity): $7,057, the bot needs at least $8,000
+- SKIPPED FOR NOW WAR: too little money in the pool (liquidity): $5,649, the bot needs at least $8,000
+- SKIPPED FOR NOW RABBIT: too little money in the pool (liquidity): $7,691, the bot needs at least $8,000
+- SKIPPED FOR NOW LARRY: too little money in the pool (liquidity): $7,046, the bot needs at least $8,000
 - SKIPPED FOR NOW HALH: too little trading in the last hour (volume): $805.02, the bot needs at least $2,000
-- SKIPPED FOR NOW Quant: too little money in the pool (liquidity): $4,724, the bot needs at least $8,000
 - SKIPPED FOR NOW SOOTS: too little trading in the last hour (volume): $1,058, the bot needs at least $2,000
-- SKIPPED FOR NOW BUYCLUB: too little money in the pool (liquidity): $6,201, the bot needs at least $8,000
-- SKIPPED FOR NOW GROKBOY: quality score 51.71/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW BUYCLUB: too little money in the pool (liquidity): $6,185, the bot needs at least $8,000
+- SKIPPED FOR NOW GROKBOY: quality score 50.7/100 is below the 65 needed to be watched
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
