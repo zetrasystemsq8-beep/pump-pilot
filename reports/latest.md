@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-02 07:00 UTC. The bot has run 8040 times so far.
+Last run: 2027-01-02 07:05 UTC. The bot has run 8041 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2027-01-02 07:00 UTC. The bot has run 8040 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25245.94%.
 - The bot is **not holding any coins** right now.
 - 157 trades finished so far: **19 won, 138 lost**. Profit or loss locked in: $252.46.
-- This run found **22 new coins** and made 12 decisions: 0 bought, 0 sold, 1 on the watch list, 11 said no.
-- The most common reasons for saying no: too little trading (volume) (7); money drained out of the pool (liquidity) (2); too little money in the pool (liquidity) (1).
-- **No problems** were reported this run.
+- This run found **23 new coins** and made 11 decisions: 0 bought, 0 sold, 1 on the watch list, 10 said no.
+- The most common reasons for saying no: information is missing (9); money drained out of the pool (liquidity) (1).
+- **2 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -44,8 +44,8 @@ Last run: 2027-01-02 07:00 UTC. The bot has run 8040 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0327. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0155 (-146.82% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -154.40%
+- Expectancy (average result per trade): -$0.0155 (-146.84% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -154.42%
 - Per-trade Sharpe-like ratio: -3.06
 - Biggest fall in value from finished trades: 238.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2027-01-02 07:00 UTC. The bot has run 8040 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3355, win rate 0%
+  - baseline: 22 trades, net -$0.3356, win rate 0%
   - no-chase-v1: 132 trades, net -$2.05, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,23 +89,26 @@ Last run: 2027-01-02 07:00 UTC. The bot has run 8040 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- Mango: quality score 84.38/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - 5yXUsz9mxnmhbohirxfG8ukTeNWNbHq8hANmmuCUgstK
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- Mango: quality score 74.5/100. Why not bought yet: quality score 74.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%) - 5yXUsz9mxnmhbohirxfG8ukTeNWNbHq8hANmmuCUgstK
 
-## What happened this run (run number 8040)
-- New coins found: 22
-- WATCHING Mango: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
-- SKIPPED FOR NOW HALH: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW SOOTS: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW BUYCLUB: too little money in the pool (liquidity): $6,210, the bot needs at least $8,000
-- SKIPPED FOR NOW Quinnk: too little trading in the last hour (volume): $14.37, the bot needs at least $2,000
-- SKIPPED FOR NOW huxael: too little trading in the last hour (volume): $93.89, the bot needs at least $2,000
-- SKIPPED FOR NOW SAUDIMISS: too little trading in the last hour (volume): $480.03, the bot needs at least $2,000
-- SKIPPED FOR NOW cat: too little trading in the last hour (volume): $168.42, the bot needs at least $2,000
-- SKIPPED FOR NOW Pimzr: too little trading in the last hour (volume): $1,279, the bot needs at least $2,000
-- SKIPPED FOR NOW IPG: quality score 62.91/100 is below the 65 needed to be watched
-- REJECTED FOR GOOD P27: money in the pool (liquidity) is down 100% from its recent high
-- REJECTED FOR GOOD COSMICGH: money in the pool (liquidity) is down 49% from its recent high
+## What happened this run (run number 8041)
+- New coins found: 23
+- WATCHING Mango: quality score 74.5/100 (a buy needs 80+ and at least 85% of the data visible; it can see 75%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
+- SKIPPED FOR NOW HALH: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SOOTS: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW BUYCLUB: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Quinnk: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW huxael: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SAUDIMISS: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW cat: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Pimzr: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW CASH: cannot see how much money is in the coin's pool (liquidity)
+- REJECTED FOR GOOD WNN: money in the pool (liquidity) is down 75% from its recent high
+
+## Warnings (problems the bot ran into)
+- market data: geckoterminal: HTTP 429
+- enrichment: geckoterminal: rate limited, skipped for this run
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
