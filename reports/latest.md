@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-02 00:00 UTC. The bot has run 7954 times so far.
+Last run: 2027-01-02 00:02 UTC. The bot has run 7955 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2027-01-02 00:00 UTC. The bot has run 7954 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25245.97%.
 - The bot is **not holding any coins** right now.
 - 157 trades finished so far: **19 won, 138 lost**. Profit or loss locked in: $252.46.
-- This run found **38 new coins** and made 12 decisions: 0 bought, 0 sold, 1 on the watch list, 11 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (8); too little trading (volume) (3).
-- **No problems** were reported this run.
+- This run found **14 new coins** and made 13 decisions: 0 bought, 0 sold, 0 on the watch list, 13 said no.
+- The most common reasons for saying no: information is missing (10); quality score too low (3).
+- **4 problems reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,23 +89,30 @@ Last run: 2027-01-02 00:00 UTC. The bot has run 7954 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
-- 0: quality score 71.33/100. Why not bought yet: quality score 71.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%) - azHfUFZCbCEog9EaUEwFkwRZfGTH6RFWoqpd1Qhpump
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
+- empty
 
-## What happened this run (run number 7954)
-- New coins found: 38
-- WATCHING 0: quality score 71.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 96%); price is spiking (+10.76% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last hour (+105.48%), so it is probably too late; 
-- SKIPPED FOR NOW Fox: too little money in the pool (liquidity): $3,897, the bot needs at least $8,000
-- SKIPPED FOR NOW FOXV: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW Paid: too little money in the pool (liquidity): $7,945, the bot needs at least $8,000
-- SKIPPED FOR NOW RUKAR: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW BRMMPPND: too little money in the pool (liquidity): $6,063, the bot needs at least $8,000
-- SKIPPED FOR NOW SAMURAI: too little trading in the last hour (volume): $4.31, the bot needs at least $2,000
-- SKIPPED FOR NOW diamonds: too little money in the pool (liquidity): $5,989, the bot needs at least $8,000
-- SKIPPED FOR NOW pa: too little money in the pool (liquidity): $5,072, the bot needs at least $8,000
-- SKIPPED FOR NOW MONY: too little money in the pool (liquidity): $5,128, the bot needs at least $8,000
-- SKIPPED FOR NOW fg: too little money in the pool (liquidity): $7,089, the bot needs at least $8,000
-- SKIPPED FOR NOW THALA: too little money in the pool (liquidity): $6,572, the bot needs at least $8,000
+## What happened this run (run number 7955)
+- New coins found: 14
+- SKIPPED FOR NOW FOXV: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW Paid: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW RUKAR: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW BRMMPPND: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SAMURAI: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW 0: quality score 60.72/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW diamonds: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW pa: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW MONY: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW fg: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW THALA: cannot see how much money is in the coin's pool (liquidity)
+- SKIPPED FOR NOW SAN: quality score 51.76/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LP: quality score 46.02/100 is below the 65 needed to be watched
+
+## Warnings (problems the bot ran into)
+- discovery: geckoterminal: HTTP 429
+- market data: geckoterminal: rate limited, skipped for this run
+- enrichment: geckoterminal: rate limited, skipped for this run
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
