@@ -9,12 +9,12 @@
    "createdAt": 1798855732000,
    "addedAt": 1798855819566,
    "status": "pending",
-   "evaluations": 3,
+   "evaluations": 4,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 11874.28,
-   "lastScore": 56.85,
-   "lastReason": "quality score 56.85/100 is below the 65 needed to be watched",
+   "liquidityUsd": 12968.6,
+   "lastScore": 56.86,
+   "lastReason": "quality score 56.86/100 is below the 65 needed to be watched",
    "security": {
     "source": "goplus+geckoterminal-info",
     "fetchedAt": 1798856727236,
@@ -73,6 +73,13 @@
      "priceUsd": 0.00004156,
      "liquidityUsd": 11874.28,
      "score": 56.85
+    },
+    {
+     "time": 1798857616088,
+     "poolAddress": "AxGj6ghVCCjsZrc4jXiaNHSC1ne95R1JKdSGp4ohab68",
+     "priceUsd": 0.00004794,
+     "liquidityUsd": 12968.6,
+     "score": 56.86
     }
    ]
   },
@@ -88,17 +95,17 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 34637.0016,
-   "lastScore": 72.84,
-   "lastReason": "quality score 72.84/100 (a buy needs 80+ and at least 85% of the data visible; it can see 78%)",
+   "liquidityUsd": 33707.9995,
+   "lastScore": 80.41,
+   "lastReason": "missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)",
    "security": {
-    "source": "goplus",
-    "fetchedAt": 1798857041096,
+    "source": "goplus+geckoterminal-info",
+    "fetchedAt": 1798857616189,
     "top10Pct": null,
     "holderGap": "no-holder-list",
     "largestHolderPct": null,
-    "creatorPct": null,
-    "creator": null,
+    "creatorPct": 0,
+    "creator": "BQk5oGLbx28smbxw6qvVE5JUh6DRcmQ1MCDahjRFrNPQ",
     "holderCount": null,
     "mintAuthority": false,
     "freezeAuthority": false,
@@ -142,8 +149,16 @@
      "priceUsd": 0.00005974542671065497,
      "liquidityUsd": 34637.0016,
      "score": 72.84
+    },
+    {
+     "time": 1798857616033,
+     "poolAddress": "FzGGYFfcHjYSAp4DTBimrZjzhctRjBeQsthqEfB2Cbke",
+     "priceUsd": 0.000057098518034516584,
+     "liquidityUsd": 33707.9995,
+     "score": 80.41
     }
-   ]
+   ],
+   "creatorLookups": 1
   },
   "2g7zv1wif9nh7PtZjzshxettrJiBgzrQ31uaGkvqCZo2": {
    "mint": "2g7zv1wif9nh7PtZjzshxettrJiBgzrQ31uaGkvqCZo2",
@@ -157,12 +172,12 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 29953.7639,
-   "lastScore": 76.41,
-   "lastReason": "quality score 76.41/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%)",
+   "liquidityUsd": 31464.1518,
+   "lastScore": 77.8,
+   "lastReason": "quality score 77.8/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%)",
    "security": {
-    "source": "goplus+geckoterminal-info",
-    "fetchedAt": 1798857316336,
+    "source": "goplus+geckoterminal-info+geckoterminal-info",
+    "fetchedAt": 1798857616379,
     "top10Pct": null,
     "holderGap": "no-holder-list",
     "largestHolderPct": null,
@@ -204,6 +219,13 @@
      "priceUsd": 0.000021120203530457287,
      "liquidityUsd": 29953.7639,
      "score": 76.41
+    },
+    {
+     "time": 1798857616033,
+     "poolAddress": "8zu7g5WJZXiuynMUZ7rgivt86gYsFTyNWCjAo2cWz3Ad",
+     "priceUsd": 0.000022802605682643864,
+     "liquidityUsd": 31464.1518,
+     "score": 77.8
     }
    ]
   },
@@ -219,9 +241,9 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 33353.8916,
-   "lastScore": 77.54,
-   "lastReason": "quality score 77.54/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%)",
+   "liquidityUsd": 32889.1705,
+   "lastScore": 77.33,
+   "lastReason": "quality score 77.33/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%)",
    "security": {
     "source": "goplus+geckoterminal-info",
     "fetchedAt": 1798857317930,
@@ -266,119 +288,13 @@
      "priceUsd": 0.000018986717157649263,
      "liquidityUsd": 33353.8916,
      "score": 77.54
-    }
-   ]
-  },
-  "EdKZ1p6vA7Qhidnx3keBKjWy1p3yNELXd4jroZ3vBAGS": {
-   "mint": "EdKZ1p6vA7Qhidnx3keBKjWy1p3yNELXd4jroZ3vBAGS",
-   "symbol": "Millio",
-   "name": "Millwall Lion",
-   "poolAddress": "9h2qjj43KAkbC1oWUNBXDoThm5vCwnDVUsJEk4wZuYMg",
-   "dex": "pumpswap",
-   "createdAt": 1798856622000,
-   "addedAt": 1798856726148,
-   "status": "pending",
-   "evaluations": 0,
-   "missed": 0,
-   "failedBuys": 0,
-   "liquidityUsd": 0.058,
-   "lastScore": null,
-   "lastReason": "too new: waiting until it is 15 minutes old",
-   "security": null,
-   "history": [
-    {
-     "time": 1798856726297,
-     "poolAddress": "9h2qjj43KAkbC1oWUNBXDoThm5vCwnDVUsJEk4wZuYMg",
-     "priceUsd": 0.02539724975275459,
-     "liquidityUsd": 45481.7565,
-     "score": null
     },
     {
-     "time": 1798857040467,
-     "poolAddress": "9h2qjj43KAkbC1oWUNBXDoThm5vCwnDVUsJEk4wZuYMg",
-     "priceUsd": 0.03604,
-     "liquidityUsd": 55917.43,
-     "score": null
-    },
-    {
-     "time": 1798857315884,
-     "poolAddress": "9h2qjj43KAkbC1oWUNBXDoThm5vCwnDVUsJEk4wZuYMg",
-     "priceUsd": 0.040732427688515226,
-     "liquidityUsd": 0.058,
-     "score": null
-    }
-   ]
-  },
-  "9ZVf5kLa8gGKCxwttsuxkVvyMwy9sULRSK7YFKprmoon": {
-   "mint": "9ZVf5kLa8gGKCxwttsuxkVvyMwy9sULRSK7YFKprmoon",
-   "symbol": "Lecrob",
-   "name": "LECUN ROBOT",
-   "poolAddress": "79KAKYCpWikFrJa5qihMgxjJ9gx6hsesFLwmvyb6h6C3",
-   "dex": "pumpswap",
-   "createdAt": 1798856612000,
-   "addedAt": 1798856726148,
-   "status": "pending",
-   "evaluations": 0,
-   "missed": 0,
-   "failedBuys": 0,
-   "liquidityUsd": 0.0116,
-   "lastScore": null,
-   "lastReason": "too new: waiting until it is 15 minutes old",
-   "security": null,
-   "history": [
-    {
-     "time": 1798856726297,
-     "poolAddress": "79KAKYCpWikFrJa5qihMgxjJ9gx6hsesFLwmvyb6h6C3",
-     "priceUsd": 0.023224450729245897,
-     "liquidityUsd": 28305.3728,
-     "score": null
-    },
-    {
-     "time": 1798857040467,
-     "poolAddress": "79KAKYCpWikFrJa5qihMgxjJ9gx6hsesFLwmvyb6h6C3",
-     "priceUsd": 0.03026,
-     "liquidityUsd": 33345.92,
-     "score": null
-    },
-    {
-     "time": 1798857315884,
-     "poolAddress": "79KAKYCpWikFrJa5qihMgxjJ9gx6hsesFLwmvyb6h6C3",
-     "priceUsd": 0.030301097958264026,
-     "liquidityUsd": 0.0116,
-     "score": null
-    }
-   ]
-  },
-  "23Wg3d5EPozKFbswKe14sDNLAxRJsxNkABT485rDpump": {
-   "mint": "23Wg3d5EPozKFbswKe14sDNLAxRJsxNkABT485rDpump",
-   "symbol": "FCR",
-   "name": "Federal Crypto Reserve",
-   "poolAddress": "9mCQnFPU2yDMUF1SCrzu6eiKvZLQWxWzRrsomEj5753c",
-   "dex": "pumpswap",
-   "createdAt": 1798856681000,
-   "addedAt": 1798856726148,
-   "status": "pending",
-   "evaluations": 0,
-   "missed": 0,
-   "failedBuys": 0,
-   "liquidityUsd": 6.6702,
-   "lastScore": null,
-   "lastReason": "too new: waiting until it is 15 minutes old",
-   "security": null,
-   "history": [
-    {
-     "time": 1798856726278,
-     "poolAddress": "9mCQnFPU2yDMUF1SCrzu6eiKvZLQWxWzRrsomEj5753c",
-     "priceUsd": 0.3694604661878619,
-     "liquidityUsd": 149024.1789,
-     "score": null
-    },
-    {
-     "time": 1798857315884,
-     "poolAddress": "9mCQnFPU2yDMUF1SCrzu6eiKvZLQWxWzRrsomEj5753c",
-     "priceUsd": 0.36844362234375766,
-     "liquidityUsd": 6.6702,
-     "score": null
+     "time": 1798857616033,
+     "poolAddress": "4ARyCrud5UybefU2i37H5w7uH26evrxVc7Z3r1xKy9TT",
+     "priceUsd": 0.000018673352599418422,
+     "liquidityUsd": 32889.1705,
+     "score": 77.33
     }
    ]
   },
@@ -394,7 +310,7 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 13161.1811,
+   "liquidityUsd": 15450.408,
    "lastScore": null,
    "lastReason": "too new: waiting until it is 15 minutes old",
    "security": null,
@@ -412,38 +328,12 @@
      "priceUsd": 0.00000846694191180921,
      "liquidityUsd": 13161.1811,
      "score": null
-    }
-   ]
-  },
-  "LfGTpwKXqyGQYK7BNEiUL6vU3CDhp4KsDYYCuwCpump": {
-   "mint": "LfGTpwKXqyGQYK7BNEiUL6vU3CDhp4KsDYYCuwCpump",
-   "symbol": "USIRAN",
-   "name": "Eagle vs Lion",
-   "poolAddress": "ARNSmhq1uD3mC7ZY7pLiZFrmNA6t6rBXurN8x3GqAKYA",
-   "dex": "pump-fun",
-   "createdAt": 1798856965000,
-   "addedAt": 1798857037067,
-   "status": "pending",
-   "evaluations": 0,
-   "missed": 0,
-   "failedBuys": 0,
-   "liquidityUsd": 1308.5436,
-   "lastScore": null,
-   "lastReason": "too new: waiting until it is 15 minutes old",
-   "security": null,
-   "history": [
-    {
-     "time": 1798857037269,
-     "poolAddress": "ARNSmhq1uD3mC7ZY7pLiZFrmNA6t6rBXurN8x3GqAKYA",
-     "priceUsd": 0.000003817331997613882,
-     "liquidityUsd": 2530.9932,
-     "score": null
     },
     {
-     "time": 1798857315884,
-     "poolAddress": "ARNSmhq1uD3mC7ZY7pLiZFrmNA6t6rBXurN8x3GqAKYA",
-     "priceUsd": 0.000001649822514061,
-     "liquidityUsd": 1308.5436,
+     "time": 1798857616033,
+     "poolAddress": "PiWirNR2WFdLyTVL8EXaizgaGAKSjT7jtthnjevxNq1",
+     "priceUsd": 0.000011865379797675259,
+     "liquidityUsd": 15450.408,
      "score": null
     }
    ]
@@ -460,7 +350,7 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 28767.0509,
+   "liquidityUsd": 26940.3931,
    "lastScore": null,
    "lastReason": "too new: waiting until it is 15 minutes old",
    "security": null,
@@ -478,6 +368,13 @@
      "priceUsd": 0.00014753066643225987,
      "liquidityUsd": 28767.0509,
      "score": null
+    },
+    {
+     "time": 1798857616033,
+     "poolAddress": "GYf8ydkBPSZScmfekAR9uSiDQ1QgjcZNFEMZ1kb6ogu",
+     "priceUsd": 0.00011843119735778949,
+     "liquidityUsd": 26940.3931,
+     "score": null
     }
    ]
   },
@@ -493,7 +390,7 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 2637.4871,
+   "liquidityUsd": 1309.4832,
    "lastScore": null,
    "lastReason": "too new: waiting until it is 15 minutes old",
    "security": null,
@@ -503,6 +400,13 @@
      "poolAddress": "Emuue5nYWrMWx3DKsyVTHJLzK9PqthUkpzZufK9evHi2",
      "priceUsd": 0.00000409649067629174,
      "liquidityUsd": 2637.4871,
+     "score": null
+    },
+    {
+     "time": 1798857616033,
+     "poolAddress": "Emuue5nYWrMWx3DKsyVTHJLzK9PqthUkpzZufK9evHi2",
+     "priceUsd": 0.0000016515798671926876,
+     "liquidityUsd": 1309.4832,
      "score": null
     }
    ]
@@ -519,7 +423,7 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 81434.5061,
+   "liquidityUsd": 81487.3681,
    "lastScore": null,
    "lastReason": "too new: waiting until it is 15 minutes old",
    "security": null,
@@ -530,31 +434,12 @@
      "priceUsd": 0.036879300953369505,
      "liquidityUsd": 81434.5061,
      "score": null
-    }
-   ]
-  },
-  "Az3PscmkdanyGdk7YqCxHRE8GTUR13wFG3kHs96Kpump": {
-   "mint": "Az3PscmkdanyGdk7YqCxHRE8GTUR13wFG3kHs96Kpump",
-   "symbol": "PEACE",
-   "name": "Live Until World Peace",
-   "poolAddress": "6W2aWxjwAQe4DdyyJMx8CSXWbsY9z7da6fwWMdtw824D",
-   "dex": "pump-fun",
-   "createdAt": 1798857260000,
-   "addedAt": 1798857314946,
-   "status": "pending",
-   "evaluations": 0,
-   "missed": 0,
-   "failedBuys": 0,
-   "liquidityUsd": 2082.9142,
-   "lastScore": null,
-   "lastReason": "too new: waiting until it is 15 minutes old",
-   "security": null,
-   "history": [
+    },
     {
-     "time": 1798857315202,
-     "poolAddress": "6W2aWxjwAQe4DdyyJMx8CSXWbsY9z7da6fwWMdtw824D",
-     "priceUsd": 0.0000026435722375679436,
-     "liquidityUsd": 2082.9142,
+     "time": 1798857616033,
+     "poolAddress": "442fggN9ax2ZEZPtogR51ZBRJ2E2UtQQZm87uJqDc5Vf",
+     "priceUsd": 0.03694769331725464,
+     "liquidityUsd": 81487.3681,
      "score": null
     }
    ]
@@ -571,7 +456,7 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 25371.1652,
+   "liquidityUsd": 26650.7018,
    "lastScore": null,
    "lastReason": "too new: waiting until it is 15 minutes old",
    "security": null,
@@ -581,6 +466,13 @@
      "poolAddress": "7FFfGafMqPP6wHxeySq6aGMf1EUgDAQH99RUxueXqZhk",
      "priceUsd": 0.00001339827804102897,
      "liquidityUsd": 25371.1652,
+     "score": null
+    },
+    {
+     "time": 1798857616033,
+     "poolAddress": "7FFfGafMqPP6wHxeySq6aGMf1EUgDAQH99RUxueXqZhk",
+     "priceUsd": 0.000014848761673879873,
+     "liquidityUsd": 26650.7018,
      "score": null
     }
    ]
@@ -597,7 +489,7 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 20232.8246,
+   "liquidityUsd": 0.2031,
    "lastScore": null,
    "lastReason": "too new: waiting until it is 15 minutes old",
    "security": null,
@@ -607,6 +499,13 @@
      "poolAddress": "6vCH2XiMU5cM3D2ENDrv9zJyFpXPKEw6JdA9RqN45qsM",
      "priceUsd": 0.000010491612470737025,
      "liquidityUsd": 20232.8246,
+     "score": null
+    },
+    {
+     "time": 1798857616033,
+     "poolAddress": "6vCH2XiMU5cM3D2ENDrv9zJyFpXPKEw6JdA9RqN45qsM",
+     "priceUsd": 0.003216702979293186,
+     "liquidityUsd": 0.2031,
      "score": null
     }
    ]
@@ -623,7 +522,7 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 3040.0813,
+   "liquidityUsd": 1294.8506,
    "lastScore": null,
    "lastReason": "too new: waiting until it is 15 minutes old",
    "security": null,
@@ -633,6 +532,13 @@
      "poolAddress": "5o2qX2jqVLgk2jYqLWWgkaNyUgbYjn3gNupz1crjZuca",
      "priceUsd": 0.00000524200583637599,
      "liquidityUsd": 3040.0813,
+     "score": null
+    },
+    {
+     "time": 1798857616033,
+     "poolAddress": "5o2qX2jqVLgk2jYqLWWgkaNyUgbYjn3gNupz1crjZuca",
+     "priceUsd": 0.0000016320299810297546,
+     "liquidityUsd": 1294.8506,
      "score": null
     }
    ]
@@ -649,7 +555,7 @@
    "evaluations": 0,
    "missed": 0,
    "failedBuys": 0,
-   "liquidityUsd": 2378.54,
+   "liquidityUsd": 1555.2691,
    "lastScore": null,
    "lastReason": "too new: waiting until it is 15 minutes old",
    "security": null,
@@ -659,6 +565,221 @@
      "poolAddress": "CVHTZWn6hDYbn1fozqMLaznovqKhHG3MTmycRjqi5Wsv",
      "priceUsd": 0.0000025967952780875945,
      "liquidityUsd": 2378.54,
+     "score": null
+    },
+    {
+     "time": 1798857616033,
+     "poolAddress": "CVHTZWn6hDYbn1fozqMLaznovqKhHG3MTmycRjqi5Wsv",
+     "priceUsd": 0.000002124047563995161,
+     "liquidityUsd": 1555.2691,
+     "score": null
+    }
+   ]
+  },
+  "APUyduqhtjRdNd2eGQfCdx6TGoRXKSWP9PKEEf8Dpump": {
+   "mint": "APUyduqhtjRdNd2eGQfCdx6TGoRXKSWP9PKEEf8Dpump",
+   "symbol": "PERPLE",
+   "name": "Perple",
+   "poolAddress": "7UGE9JpQ8FEYq8NaDSKrVdm2DchunFgMcYVBdV76GqSq",
+   "dex": "pump-fun",
+   "createdAt": 1798857598000,
+   "addedAt": 1798857615284,
+   "status": "pending",
+   "evaluations": 0,
+   "missed": 0,
+   "failedBuys": 0,
+   "liquidityUsd": 2558.53460208712,
+   "lastScore": null,
+   "lastReason": "too new: waiting until it is 15 minutes old",
+   "security": null,
+   "history": [
+    {
+     "time": 1798857615505,
+     "poolAddress": "7UGE9JpQ8FEYq8NaDSKrVdm2DchunFgMcYVBdV76GqSq",
+     "priceUsd": 0.000003897503192498173,
+     "liquidityUsd": 2558.53460208712,
+     "score": null
+    }
+   ]
+  },
+  "GDBpiYeE4nzgsUKtAhZTo1xcVL9zUhB2YfGguE2Zpump": {
+   "mint": "GDBpiYeE4nzgsUKtAhZTo1xcVL9zUhB2YfGguE2Zpump",
+   "symbol": "Fox",
+   "name": "Megan Fox",
+   "poolAddress": "FHU3i2CncDCVNQNHBTNKHBrBFEnXrhh5V9eJ3M5dSTmL",
+   "dex": "pump-fun",
+   "createdAt": 1798857588000,
+   "addedAt": 1798857615284,
+   "status": "pending",
+   "evaluations": 0,
+   "missed": 0,
+   "failedBuys": 0,
+   "liquidityUsd": 2219.4746,
+   "lastScore": null,
+   "lastReason": "too new: waiting until it is 15 minutes old",
+   "security": null,
+   "history": [
+    {
+     "time": 1798857615505,
+     "poolAddress": "FHU3i2CncDCVNQNHBTNKHBrBFEnXrhh5V9eJ3M5dSTmL",
+     "priceUsd": 0.000001010787429387925,
+     "liquidityUsd": 2219.4746,
+     "score": null
+    }
+   ]
+  },
+  "AfdnbiYeLjkkaQR2zJWEN48kMkrKgMz5aQo8gDgBpump": {
+   "mint": "AfdnbiYeLjkkaQR2zJWEN48kMkrKgMz5aQo8gDgBpump",
+   "symbol": "song",
+   "name": "song coin",
+   "poolAddress": "DRLrCGxvFNgQ7BKdheDB5TsSboNxRLEPobWGPGzLWLTh",
+   "dex": "pump-fun",
+   "createdAt": 1798857581000,
+   "addedAt": 1798857615284,
+   "status": "pending",
+   "evaluations": 0,
+   "missed": 0,
+   "failedBuys": 0,
+   "liquidityUsd": 2196.6439,
+   "lastScore": null,
+   "lastReason": "too new: waiting until it is 15 minutes old",
+   "security": null,
+   "history": [
+    {
+     "time": 1798857615505,
+     "poolAddress": "DRLrCGxvFNgQ7BKdheDB5TsSboNxRLEPobWGPGzLWLTh",
+     "priceUsd": 0.000002614926731661666,
+     "liquidityUsd": 2196.6439,
+     "score": null
+    }
+   ]
+  },
+  "4GJH8ApmwiZQrvmQnqbRcyVyjbVzNKMhXcqGm81eSPTB": {
+   "mint": "4GJH8ApmwiZQrvmQnqbRcyVyjbVzNKMhXcqGm81eSPTB",
+   "symbol": "DEER",
+   "name": "Deer",
+   "poolAddress": "FCCgZpV9LWjtyoo5avMsyhQRUVK6bL7CyL5o6BUtyELt",
+   "dex": "pump-fun",
+   "createdAt": 1798857575000,
+   "addedAt": 1798857615284,
+   "status": "pending",
+   "evaluations": 0,
+   "missed": 0,
+   "failedBuys": 0,
+   "liquidityUsd": 2231.4698,
+   "lastScore": null,
+   "lastReason": "too new: waiting until it is 15 minutes old",
+   "security": null,
+   "history": [
+    {
+     "time": 1798857615505,
+     "poolAddress": "FCCgZpV9LWjtyoo5avMsyhQRUVK6bL7CyL5o6BUtyELt",
+     "priceUsd": 0.000002819637753462362,
+     "liquidityUsd": 2231.4698,
+     "score": null
+    }
+   ]
+  },
+  "APEM7s4YR8xUgYEBn5f4LQB6M8N1V79RT5Pq6PrRgLAq": {
+   "mint": "APEM7s4YR8xUgYEBn5f4LQB6M8N1V79RT5Pq6PrRgLAq",
+   "symbol": "GMBLLG",
+   "name": "gumball goat",
+   "poolAddress": "583DD5nPuDwN8vqQzWPSoY8JJLjX954DceCV9QPLsgdd",
+   "dex": "pump-fun",
+   "createdAt": 1798857549000,
+   "addedAt": 1798857615284,
+   "status": "pending",
+   "evaluations": 0,
+   "missed": 0,
+   "failedBuys": 0,
+   "liquidityUsd": 6722.5415,
+   "lastScore": null,
+   "lastReason": "too new: waiting until it is 15 minutes old",
+   "security": null,
+   "history": [
+    {
+     "time": 1798857615580,
+     "poolAddress": "583DD5nPuDwN8vqQzWPSoY8JJLjX954DceCV9QPLsgdd",
+     "priceUsd": 0.000012526893420077389,
+     "liquidityUsd": 6722.5415,
+     "score": null
+    }
+   ]
+  },
+  "BRxtWp9vz5mrGom5AyA7qwwfuFcyCYvPCqB1TG8SXuXg": {
+   "mint": "BRxtWp9vz5mrGom5AyA7qwwfuFcyCYvPCqB1TG8SXuXg",
+   "symbol": "blub",
+   "name": "blub",
+   "poolAddress": "EAkvywXdyBBV3s5xM2zdq6raQsaLHsxSajN2zPq88QyR",
+   "dex": "pumpswap",
+   "createdAt": 1798857544000,
+   "addedAt": 1798857615284,
+   "status": "pending",
+   "evaluations": 0,
+   "missed": 0,
+   "failedBuys": 0,
+   "liquidityUsd": 23450.4262,
+   "lastScore": null,
+   "lastReason": "too new: waiting until it is 15 minutes old",
+   "security": null,
+   "history": [
+    {
+     "time": 1798857615580,
+     "poolAddress": "EAkvywXdyBBV3s5xM2zdq6raQsaLHsxSajN2zPq88QyR",
+     "priceUsd": 0.00001195498531570027,
+     "liquidityUsd": 23450.4262,
+     "score": null
+    }
+   ]
+  },
+  "EuJC8JdTzXF4gZh8q7i8R91vvtG4VRTpRcbkCMtroqZ3": {
+   "mint": "EuJC8JdTzXF4gZh8q7i8R91vvtG4VRTpRcbkCMtroqZ3",
+   "symbol": "ROBOT",
+   "name": "Royal Robot",
+   "poolAddress": "2C7KuMAeneMWgmyLAneFvgEWua9wqosoqaXvQsN7Scyp",
+   "dex": "pump-fun",
+   "createdAt": 1798857540000,
+   "addedAt": 1798857615284,
+   "status": "pending",
+   "evaluations": 0,
+   "missed": 0,
+   "failedBuys": 0,
+   "liquidityUsd": 9337.2569,
+   "lastScore": null,
+   "lastReason": "too new: waiting until it is 15 minutes old",
+   "security": null,
+   "history": [
+    {
+     "time": 1798857615580,
+     "poolAddress": "2C7KuMAeneMWgmyLAneFvgEWua9wqosoqaXvQsN7Scyp",
+     "priceUsd": 0.000012384590397780205,
+     "liquidityUsd": 9337.2569,
+     "score": null
+    }
+   ]
+  },
+  "5cyHsYQVVw5rA6RBYrHPRDoRAqdXkawP9mPCfNuZpump": {
+   "mint": "5cyHsYQVVw5rA6RBYrHPRDoRAqdXkawP9mPCfNuZpump",
+   "symbol": "JEFFREY",
+   "name": "STAGE 4 TERMINAL BRAIN CANCER",
+   "poolAddress": "G6cVVqptUPb5eLKpmecx26SqZcvStsvV4fMaihLjNDRM",
+   "dex": "pump-fun",
+   "createdAt": 1798857535000,
+   "addedAt": 1798857615284,
+   "status": "pending",
+   "evaluations": 0,
+   "missed": 0,
+   "failedBuys": 0,
+   "liquidityUsd": 2357.1382,
+   "lastScore": null,
+   "lastReason": "too new: waiting until it is 15 minutes old",
+   "security": null,
+   "history": [
+    {
+     "time": 1798857615580,
+     "poolAddress": "G6cVVqptUPb5eLKpmecx26SqZcvStsvV4fMaihLjNDRM",
+     "priceUsd": 0.0000029842337815909336,
+     "liquidityUsd": 2357.1382,
      "score": null
     }
    ]
