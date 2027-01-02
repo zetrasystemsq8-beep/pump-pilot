@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-02 12:45 UTC. The bot has run 8109 times so far.
+Last run: 2027-01-02 12:49 UTC. The bot has run 8110 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-02 12:45 UTC. The bot has run 8109 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25245.94%.
 - The bot is **not holding any coins** right now.
 - 157 trades finished so far: **19 won, 138 lost**. Profit or loss locked in: $252.46.
-- This run found **36 new coins** and made 14 decisions: 0 bought, 0 sold, 1 on the watch list, 13 said no.
-- The most common reasons for saying no: quality score too low (8); too little trading (volume) (3); too few buyers (1).
+- This run found **29 new coins** and made 16 decisions: 0 bought, 0 sold, 1 on the watch list, 15 said no.
+- The most common reasons for saying no: quality score too low (7); too little trading (volume) (3); too little money in the pool (liquidity) (2).
 - **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -44,8 +44,8 @@ Last run: 2027-01-02 12:45 UTC. The bot has run 8109 times so far.
 - Win rate: 1% (counted after the extra real-wallet fees, so it can be lower than the win count above)
 - Profit factor: 0.01 (profit made for every $1 lost; it must be well above 1)
 - Average winning trade: $0.0327. Average losing trade: -$0.0158
-- Expectancy (average result per trade): -$0.0155 (-146.84% of the amount spent)
-- Cautious estimate of that average (95% sure it is at least this): -154.42%
+- Expectancy (average result per trade): -$0.0155 (-146.86% of the amount spent)
+- Cautious estimate of that average (95% sure it is at least this): -154.43%
 - Per-trade Sharpe-like ratio: -3.06
 - Biggest fall in value from finished trades: 238.2%
 - Checks that must all pass before the strategy counts as proven:
@@ -57,7 +57,7 @@ Last run: 2027-01-02 12:45 UTC. The bot has run 8109 times so far.
   - not yet: results are consistent over time (at least 3 of 4 time periods are profitable)
   - not yet: losses stay small (the biggest fall stays under 20%)
 - Each strategy on its own:
-  - baseline: 22 trades, net -$0.3355, win rate 0%
+  - baseline: 22 trades, net -$0.3356, win rate 0%
   - no-chase-v1: 132 trades, net -$2.05, win rate 1%
 
 ## Finished trades (newest first)
@@ -89,25 +89,27 @@ Last run: 2027-01-02 12:45 UTC. The bot has run 8109 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 19 more are still being checked.
-- Katniss: quality score 67.56/100. Why not bought yet: quality score 67.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 4y5CHeeN73hMTZ1tvdBnEEgWiGwJiNnaP1NCQNvwWbde
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- Willow: quality score 65.86/100. Why not bought yet: quality score 65.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7ZhX74jKSQgTReXXwSYkEh4JQ9Uh9JW3LdvrYMcStm5z
 
-## What happened this run (run number 8109)
-- New coins found: 36
-- WATCHING Katniss: quality score 67.56/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+22.09
+## What happened this run (run number 8110)
+- New coins found: 29
+- WATCHING Willow: quality score 65.86/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price already rose a lot
 - SKIPPED FOR NOW SLEEPYSN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW cat: too little trading in the last hour (volume): $386.98, the bot needs at least $2,000
 - SKIPPED FOR NOW SANTAFRAUD: quality score 47.47/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW SOAR: too few different buyers in the last hour: 13, the bot needs at least 20
-- SKIPPED FOR NOW Willow: quality score 63.6/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW mumunch: quality score 57.6/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW 5IRED: quality score 50.99/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW DFB: quality score 63.54/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW Appol: quality score 59.64/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW mumunch: quality score 63.98/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW 5IRED: quality score 52.31/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW DFB: quality score 63.55/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Appol: quality score 60.55/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW GOOPER: too little trading in the last hour (volume): $1,217, the bot needs at least $2,000
-- SKIPPED FOR NOW LIONV: too little money in the pool (liquidity): $4,034, the bot needs at least $8,000
-- SKIPPED FOR NOW VAR: quality score 40.77/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW faucet: quality score 42.88/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW LIONV: too little money in the pool (liquidity): $4,035, the bot needs at least $8,000
+- SKIPPED FOR NOW VAR: quality score 42.81/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW G.O.A.T: quality score 59.28/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW PUMP: too little money in the pool (liquidity): $6,287, the bot needs at least $8,000
+- REJECTED FOR GOOD Katniss: 10 wallets hold 70.8% of all coins (limit 45%)
+- REJECTED FOR GOOD faucet: money in the pool (liquidity) is down 100% from its recent high
 
 ## Warnings (problems the bot ran into)
 - enrichment: goplus: too many requests
