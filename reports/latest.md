@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-02 11:15 UTC. The bot has run 8091 times so far.
+Last run: 2027-01-02 11:20 UTC. The bot has run 8092 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-02 11:15 UTC. The bot has run 8091 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25245.94%.
 - The bot is **not holding any coins** right now.
 - 157 trades finished so far: **19 won, 138 lost**. Profit or loss locked in: $252.46.
-- This run found **28 new coins** and made 13 decisions: 0 bought, 0 sold, 1 on the watch list, 12 said no.
-- The most common reasons for saying no: too little trading (volume) (6); too little money in the pool (liquidity) (3); a few wallets own too much (2).
+- This run found **33 new coins** and made 10 decisions: 0 bought, 0 sold, 0 on the watch list, 10 said no.
+- The most common reasons for saying no: too little trading (volume) (6); too little money in the pool (liquidity) (2); a few wallets own too much (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -89,24 +89,21 @@ Last run: 2027-01-02 11:15 UTC. The bot has run 8091 times so far.
 - none
 
 ## Watch list
-1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- JLP: quality score 75.16/100. Why not bought yet: quality score 75.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - Fc6RuVKbQAMdUDEvmKyU5TiWXtHhhXBcCMPjn6CKcWJG
+0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- empty
 
-## What happened this run (run number 8091)
-- New coins found: 28
-- WATCHING JLP: quality score 75.16/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.34
+## What happened this run (run number 8092)
+- New coins found: 33
 - SKIPPED FOR NOW FOLIO: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW NF: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SAMURAI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW COGE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW LMX: too little trading in the last hour (volume): $849.55, the bot needs at least $2,000
-- SKIPPED FOR NOW free: quality score 64.53/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW FRFRITA: too little money in the pool (liquidity): $3,037, the bot needs at least $8,000
+- SKIPPED FOR NOW LMX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SLEEPYSN: too little trading in the last hour (volume): $142.58, the bot needs at least $2,000
-- SKIPPED FOR NOW RICK: too little money in the pool (liquidity): $7,805, the bot needs at least $8,000
-- SKIPPED FOR NOW ChadVice: too little money in the pool (liquidity): $3,185, the bot needs at least $8,000
-- REJECTED FOR GOOD 2027: 10 wallets hold 88.5% of all coins (limit 45%)
-- REJECTED FOR GOOD TIKTOK: 10 wallets hold 82.0% of all coins (limit 45%)
+- SKIPPED FOR NOW RICK: too little money in the pool (liquidity): $7,798, the bot needs at least $8,000
+- SKIPPED FOR NOW MEERKAT: too little money in the pool (liquidity): $4,307, the bot needs at least $8,000
+- REJECTED FOR GOOD JLP: 10 wallets hold 88.6% of all coins (limit 45%)
+- REJECTED FOR GOOD free: money in the pool (liquidity) is down 100% from its recent high
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
