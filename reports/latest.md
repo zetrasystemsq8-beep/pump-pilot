@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-02 11:55 UTC. The bot has run 8099 times so far.
+Last run: 2027-01-02 12:00 UTC. The bot has run 8100 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,8 +13,8 @@ Last run: 2027-01-02 11:55 UTC. The bot has run 8099 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25245.94%.
 - The bot is **not holding any coins** right now.
 - 157 trades finished so far: **19 won, 138 lost**. Profit or loss locked in: $252.46.
-- This run found **38 new coins** and made 6 decisions: 0 bought, 0 sold, 0 on the watch list, 6 said no.
-- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (2).
+- This run found **35 new coins** and made 6 decisions: 0 bought, 0 sold, 1 on the watch list, 5 said no.
+- The most common reasons for saying no: too little trading (volume) (4); too little money in the pool (liquidity) (1).
 - **No problems** were reported this run.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
@@ -89,17 +89,17 @@ Last run: 2027-01-02 11:55 UTC. The bot has run 8099 times so far.
 - none
 
 ## Watch list
-0 coins on the watch list (passed the first checks, waiting for a good moment to buy). 20 more are still being checked.
-- empty
+1 coin on the watch list (passed the first checks, waiting for a good moment to buy). 18 more are still being checked.
+- LEANWAVE: quality score 65.64/100. Why not bought yet: quality score 65.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 2RRpq4QBxkFxWFeBu2tNp1aZo89qEjCqA193gRNei544
 
-## What happened this run (run number 8099)
-- New coins found: 38
+## What happened this run (run number 8100)
+- New coins found: 35
+- WATCHING LEANWAVE: quality score 65.64/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet)
 - SKIPPED FOR NOW SAMURAI: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW COGE: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW LMX: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
 - SKIPPED FOR NOW SLEEPYSN: too little trading in the last hour (volume): $0.0000, the bot needs at least $2,000
-- SKIPPED FOR NOW RICK: too little money in the pool (liquidity): $7,791, the bot needs at least $8,000
-- SKIPPED FOR NOW TREMP: too little money in the pool (liquidity): $2,436, the bot needs at least $8,000
+- SKIPPED FOR NOW RICK: too little money in the pool (liquidity): $7,788, the bot needs at least $8,000
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
