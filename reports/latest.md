@@ -2,7 +2,7 @@
 
 **PRACTICE ONLY (PAPER TRADING ONLY).** No real money is used. Practice fills can be much better than real ones.
 Cost setting: **lab**. HYPOTHETICAL: base network fee only. No priority fee and no token-account rent. Results overstate what live trading could achieve.
-Last run: 2027-01-02 03:20 UTC. The bot has run 7995 times so far.
+Last run: 2027-01-02 03:25 UTC. The bot has run 7996 times so far.
 
 ## WARNING: some profits look fake
 - 3 finished trades show gains that are impossible (G20 +980920.56%, DOOMSDAY +836046.42%, WEIGHTS +373590.32%), worth $253.43 on paper. They came from bad prices in the data feeds, so they are **not counted** in the scorecard or in "best coin".
@@ -13,9 +13,9 @@ Last run: 2027-01-02 03:20 UTC. The bot has run 7995 times so far.
 - Your pretend money is **$253.46**. You started with $1.00, so that is +25245.94%.
 - The bot is **not holding any coins** right now.
 - 157 trades finished so far: **19 won, 138 lost**. Profit or loss locked in: $252.46.
-- This run found **20 new coins** and made 10 decisions: 0 bought, 0 sold, 2 on the watch list, 8 said no.
-- The most common reasons for saying no: too little money in the pool (liquidity) (3); quality score too low (2); money drained out of the pool (liquidity) (1).
-- **No problems** were reported this run.
+- This run found **39 new coins** and made 12 decisions: 0 bought, 0 sold, 3 on the watch list, 9 said no.
+- The most common reasons for saying no: too little money in the pool (liquidity) (3); quality score too low (3); too few buyers (2).
+- **1 problem reported this run** (see "Warnings"). The bot never buys when data is missing.
 - **NOT PROVEN: enough trades have finished, but 6 of the 7 checks failed. Do not use real money.**
 
 ## Your pretend money
@@ -89,22 +89,28 @@ Last run: 2027-01-02 03:20 UTC. The bot has run 7995 times so far.
 - none
 
 ## Watch list
-2 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
-- oracle: quality score 81.33/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HSHhj152JoSXQr9mTVCHC6UFCqZpC4GcPXVYj1X4XRgs
-- Peace: quality score 74.94/100. Why not bought yet: quality score 74.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7Pd1jjfc44GVWhU8cDzUaTX21Q6UhF8M1Mg33rsbf16
+3 coins on the watch list (passed the first checks, waiting for a good moment to buy). 17 more are still being checked.
+- oracle: quality score 81.99/100. Why not bought yet: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet) - HSHhj152JoSXQr9mTVCHC6UFCqZpC4GcPXVYj1X4XRgs
+- Peace: quality score 75.7/100. Why not bought yet: quality score 75.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 7Pd1jjfc44GVWhU8cDzUaTX21Q6UhF8M1Mg33rsbf16
+- 2027: quality score 75.11/100. Why not bought yet: quality score 75.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%) - 84dCrEYqbijuphgS15Q4NDNvTKEp48TN998cPnJZnyqn
 
-## What happened this run (run number 7995)
-- New coins found: 20
-- WATCHING Peace: quality score 74.94/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.51
-- WATCHING oracle: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.10% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+## What happened this run (run number 7996)
+- New coins found: 39
+- WATCHING Peace: quality score 75.7/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+17.50%
+- WATCHING oracle: missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+11.73% in 5 minutes), and the bot does not chase sudden jumps; price already rose a lot in the last h
+- WATCHING 2027: quality score 75.11/100 (a buy needs 80+ and at least 85% of the data visible; it can see 85%); missing safety facts: share held by the top 10 wallets (the data provider has not published the list of biggest holders for this coin yet); price is spiking (+13.36
 - SKIPPED FOR NOW GMBLLG: too little money in the pool (liquidity): $6,257, the bot needs at least $8,000
 - SKIPPED FOR NOW ROBOT: too little trading in the last hour (volume): $483.29, the bot needs at least $2,000
 - SKIPPED FOR NOW Lumelo: too little money in the pool (liquidity): $5,075, the bot needs at least $8,000
 - SKIPPED FOR NOW TINDER: too few different buyers in the last hour: 13, the bot needs at least 20
-- SKIPPED FOR NOW Dunhuang: quality score 59.88/100 is below the 65 needed to be watched
-- SKIPPED FOR NOW OFFICIAL: quality score 63.8/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW Dunhuang: quality score 63.22/100 is below the 65 needed to be watched
+- SKIPPED FOR NOW OFFICIAL: quality score 63.65/100 is below the 65 needed to be watched
 - SKIPPED FOR NOW cat: too little money in the pool (liquidity): $3,880, the bot needs at least $8,000
-- REJECTED FOR GOOD NBC: money in the pool (liquidity) is down 100% from its recent high
+- SKIPPED FOR NOW PIMX: too few different buyers in the last hour: 10, the bot needs at least 20
+- SKIPPED FOR NOW MOAB: quality score 44.78/100 is below the 65 needed to be watched
+
+## Warnings (problems the bot ran into)
+- enrichment: goplus: too many requests
 
 ## Words explained
 - **Paper trading:** Practice only. The bot uses pretend money and never touches a real wallet, so nothing here can win or lose real money.
